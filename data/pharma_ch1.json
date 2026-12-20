@@ -1,0 +1,2538 @@
+{
+  "id": "pharma_ch1",
+  "subject": "pharmacology",
+  "title": "Ch. 1 — General Pharmacology (PK & PD)",
+  "subtitle": "75 MCQs (اسئلة فارما.pdf) + 24 Practical MCQs (سد الحنك)",
+  "term": "Term 1",
+  "source": "Drive: local_pharma_parsed.json",
+  "count": 97,
+  "sections": [
+    "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+    "Practical — Dosage Forms & Routes of Administration",
+    "Practical — Routes of Administration"
+  ],
+  "questions": [
+    {
+      "id": "pharma_gen_q1",
+      "num": 1,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Comparing simple diffusion with active transport, active transport:",
+      "options": [
+        "Occurs along concentration gradient.",
+        "Depends on lipid solubility.",
+        "Requires energy.",
+        "Does not need a carrier."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q2",
+      "num": 2,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "All of the following regarding facilitated diffusion are correct EXCEPT:",
+      "options": [
+        "It involves large molecular drugs.",
+        "It helps drugs to pass through lipid membranes.",
+        "It occurs against concentration gradient.",
+        "It is carrier mediated transfer."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q3",
+      "num": 3,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Active transport differs from simple diffusion in following:",
+      "options": [
+        "Carrier is involved.",
+        "Energy is required.",
+        "It is against concentration gradient.",
+        "All of the above."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q4",
+      "num": 4,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "A process that involves invagination of a part of the cell membrane to form small vesicle to help absorption of macromolecules:",
+      "options": [
+        "Filtration.",
+        "Pinocytosis.",
+        "Passive diffusion.",
+        "Active transport."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q5",
+      "num": 5,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following is INCORRECT concerning diffusion of drugs across cell membranes:",
+      "options": [
+        "Acidification of urine increase excretion of weakly acidic drugs.",
+        "Most drugs cross cell Membranes primarily by passive diffusion.",
+        "Diffusion depends on lipid-solubility.",
+        "Drugs can cross cell membrane mainly in non-ionized form."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q6",
+      "num": 6,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Regarding factors related to the drugs that affect drug absorption:",
+      "options": [
+        "Ferrous iron is better absorbed than ferric iron.",
+        "The more water solubility the faster the rate of absorption.",
+        "Organic compounds are better absorbed than inorganic compound.",
+        "Suspensions are more easily absorbed than aqueous solutions."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q7",
+      "num": 7,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The following sentence is true regarding the absorption of drugs:",
+      "options": [
+        "The prokinetic drugs slow the absorption of paracetamol.",
+        "Hepatic first pass effect increases the oral bioavailability.",
+        "Non-ionized drugs are better absorbed than ionized drugs.",
+        "Absorption of inhaled drugs from lung is limited."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q8",
+      "num": 8,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Regarding oral absorption of drugs, which of the following is CORRECT:",
+      "options": [
+        "Tetracycline increases calcium absorption.",
+        "Cholestyramine increases drug absorption.",
+        "Grape fruit juice decreases methotrexate absorption.",
+        "Tea decreases iron absorption."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q9",
+      "num": 9,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Regarding oral absorption of drugs, which of the following is INCORRECT:",
+      "options": [
+        "Tetracyclines increase calcium absorption.",
+        "Cholestyramine decreases absorption of drugs.",
+        "Intrinsic factor from stomach is essential for Vit B12 absorption.",
+        "Acidic drugs are better absorbed in stomach."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q10",
+      "num": 10,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Grape fruit juice enhances oral drug efficacy through:",
+      "options": [
+        "Displace it from plasma protein.",
+        "Inhibition of gut P glycoprotein.",
+        "Inhibition of its hepatic metabolism.",
+        "Decrease its renal excretion."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q11",
+      "num": 11,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Verapamil enhances the cytotoxic action of methotrexate as verapamil:",
+      "options": [
+        "Increases gut motility.",
+        "Increases gastric acidity.",
+        "Inhibits gut metabolizing enzymes.",
+        "Inhibits P-glycoprotein transporters."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q12",
+      "num": 12,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "First pass effect of a drug means:",
+      "options": [
+        "Transfer of the drug from administration site to blood.",
+        "Passage of the drug from blood to intracellular fluid.",
+        "Metabolism of the drug by Phase I metabolism.",
+        "Metabolism of the drug before reaching systemic circulation."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q13",
+      "num": 13,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "To overcome the hepatic first pass effect, we must:",
+      "options": [
+        "Decrease the dose of the drug.",
+        "Use the intravenous route of administration.",
+        "Give the drug by the oral route.",
+        "Give the drug with food intake."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q14",
+      "num": 14,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "First pass metabolism:",
+      "options": [
+        "Includes drugs given by sublingual route.",
+        "Occur after systemic distribution of the drug.",
+        "Can be overcome by increase the dose of the drug.",
+        "Kidney is the main site of it."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q15",
+      "num": 15,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "First pass effect:",
+      "options": [
+        "Leads to prolonged duration of drug action.",
+        "Decreases bioavailability.",
+        "Is low for nitroglycerin.",
+        "Is high for intravenous injection."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q16",
+      "num": 16,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "A drug’s bioavailability refers to:",
+      "options": [
+        "The amount of drug that reaches its target tissue.",
+        "The fraction of the drug that reaches the systemic circulation in unchanged form.",
+        "The total amount of drug absorbed into the blood.",
+        "The rate at which the drug is eliminated from the body."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q17",
+      "num": 17,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Concerning bioavailability, which of the following is CORRECT:",
+      "options": [
+        "It is the amount of changed drug reaching the systemic circulation.",
+        "It usually reaches %100 after the oral route.",
+        "It is high for drugs undergoing extensive first pass metabolism.",
+        "It may be altered by pharmaceutical formulation."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q18",
+      "num": 18,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following is INCORRECT regarding bioavailability:",
+      "options": [
+        "Usually less than %100 after oral route.",
+        "It is higher for drugs undergoing extensive first pass hepatic metabolism.",
+        "May be altered by pharmaceutical formulation.",
+        "The PH of the absorption medium can affect it."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q19",
+      "num": 19,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "As regards patterns of drug distribution:",
+      "options": [
+        "Large molecular weight hydrophilic drugs are distributed intravascular.",
+        "Small molecular weight lipophilic drugs are distributed in all water body compartments.",
+        "Low molecular weight hydrophilic drugs are distributed in the extracellular compartment.",
+        "All of the above."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q20",
+      "num": 20,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Heparin follows one compartment model for drug distribution as it:",
+      "options": [
+        "Has high molecular weight.",
+        "Is highly bound to plasma proteins.",
+        "Is hydrophobic.",
+        "Concentrated in thyroid gland."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q21",
+      "num": 21,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The following is True about an ionized drug with large molecular weight:",
+      "options": [
+        "Can pass to CNS.",
+        "Is distributed all over the body.",
+        "Is removed easily by dialysis.",
+        "Large loading dose should be needed to reach desired concentration."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q22",
+      "num": 22,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Volume of distribution is useful in calculation of:",
+      "options": [
+        "Maintenance dose.",
+        "Loading dose.",
+        "Bioavailability.",
+        "Half-life."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q23",
+      "num": 23,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Distribution of drugs to specific tissues:",
+      "options": [
+        "Is independent of blood flow to the organ.",
+        "Is independent of the solubility of the drug in that tissue.",
+        "Depends on the unbound drug concentration gradient.",
+        "Is increased for drugs that are strongly bound to plasma proteins."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q24",
+      "num": 24,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The highly ionized drug:",
+      "options": [
+        "Can pass easily to the brain.",
+        "Can pass easily through cell membrane.",
+        "Has no C.N.S. action.",
+        "Is poorly excreted in urine."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q25",
+      "num": 25,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Unionized drugs pass the blood brain barrier because: a- Large particle size. b- Fat solubility. c- Water solubility. d- Binding to plasma protein. 26 The binding of the drug to plasma protein leads to an increase in:",
+      "options": [
+        "Excretion.",
+        "Plasma half-life.",
+        "Distribution.",
+        "Metabolism."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q27",
+      "num": 27,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Drug bound to plasma protein is:",
+      "options": [
+        "Pharmacologically active.",
+        "Diffusible through capillaries.",
+        "Excreted by glomeruli filtration.",
+        "A reservoir from which free drug can be dissociated."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q28",
+      "num": 28,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The following applies to binding of drugs to plasma proteins:",
+      "options": [
+        "Is increased with hypoalbuminemia.",
+        "Increased binding leads to increased toxicity.",
+        "Salicylates are poorly bound to plasma proteins.",
+        "Bound drugs persist in the body longer than less bound fraction."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q29",
+      "num": 29,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following is correct regarding passage of drugs across blood brain barrier:",
+      "options": [
+        "Ionized drugs pass easily to the central nervous system.",
+        "Inflammation decreases blood brain barrier permeability.",
+        "Penicillin can pass inflamed meninges.",
+        "Drugs bound to plasma protein can pass blood brain barrier."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q30",
+      "num": 30,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The following is WRONG about passage of drugs to CNS:",
+      "options": [
+        "Is higher when the drug is non-ionized.",
+        "Increases in meningitis.",
+        "Tertiary amines can easily penetrate.",
+        "Quaternary amines have high incidence of CNS side effects."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q31",
+      "num": 31,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "All of the following statements about excretion of drugs in breast milk are correct EXCEPT:",
+      "options": [
+        "Almost all drugs are detectable in breast milk.",
+        "Basic drugs are not excreted in breast milk.",
+        "Lipophilic drugs are concentrated in breast milk due to its high lipid content.",
+        "Some drugs excreted in breast milk may harm the suckling baby."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q32",
+      "num": 32,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following regarding passage of drugs is INCORRECT:",
+      "options": [
+        "Lipid non-ionized drugs can pass the blood brain barrier.",
+        "Penicillin can pass inflamed meninges.",
+        "Morphine can pass the placental barrier and cause neonatal asphyxia.",
+        "Acidic drugs are ionized and accumulated in breast milk."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q33",
+      "num": 33,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Choose the correct statement:",
+      "options": [
+        "Tetracyclines are safe during pregnancy.",
+        "Morphine is contraindicated during labor because it may cause neonatal asphyxia.",
+        "In cases of meningitis, the permeability of BBB decreases.",
+        "Sulphonamides are safe in neonates."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q34",
+      "num": 34,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Alkalization of urine hastens the excretion of:",
+      "options": [
+        "Weakly basic drugs.",
+        "Weakly acidic drugs.",
+        "Strong electrolytes.",
+        "Nonpolar drugs."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q35",
+      "num": 35,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The following is WRONG about weak acids:",
+      "options": [
+        "Excretion increases in alkaline urine.",
+        "Absorption is better in stomach.",
+        "Absorption is better in intestine.",
+        "Acidification of urine decreases their excretion."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q36",
+      "num": 36,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Excretion of aspirin is increased by:",
+      "options": [
+        "Ascorbic acid.",
+        "K acetate.",
+        "Na citrate.",
+        "Na bicarbonate."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q37",
+      "num": 37,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "An example of ion trapping is:",
+      "options": [
+        "Excretion of basic drugs in breast milk.",
+        "Excretion of aspirin after urine acidification.",
+        "Excretion of basic drugs in urine after intake of NaHCO3.",
+        "Secretion of bile acids into bile."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q38",
+      "num": 38,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Non synthetic reactions include the followings EXCEPT:",
+      "options": [
+        "Glucuronide conjugation.",
+        "Reduction.",
+        "Oxidation.",
+        "Hydrolysis."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q39",
+      "num": 39,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "All of the following are possible consequences of phase I (non-synthetic) EXCEPT:",
+      "options": [
+        "Production of a pharmacologically inactive metabolite.",
+        "Conversion of one pharmacologically active to another active substance.",
+        "Conversion of a pharmacologically inactive to an active substance.",
+        "Combination of a drug with an endogenous substance."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q40",
+      "num": 40,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Synthetic reactions are:",
+      "options": [
+        "Called as phase II reactions.",
+        "Reduction.",
+        "Oxidation.",
+        "Hydrolysis."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q41",
+      "num": 41,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Regarding biotransformation of most of the drugs:",
+      "options": [
+        "The general aim is to convert active lipid soluble drugs into inactive water-soluble metabolites.",
+        "Phase I metabolism includes conjugation with glucuronic acid.",
+        "Always leads to inactivation of drugs.",
+        "Phase II metabolism includes hydrolysis."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q42",
+      "num": 42,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Choose the wrong statement regarding drug metabolism:",
+      "options": [
+        "Phase I reactions include oxidation, reduction, or hydrolysis.",
+        "Phase II conjugation reactions always lead to drug inactivation.",
+        "Prodrugs are drugs that are inactive and are activated by metabolic reactions.",
+        "Isoniazid is acetylated then undergoes hydrolysis."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q43",
+      "num": 43,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Microsomal oxidation undergo to the drug which is more:",
+      "options": [
+        "Lipid soluble.",
+        "Water soluble.",
+        "Low molecular weight.",
+        "High molecular weight."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q44",
+      "num": 44,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following drug metabolizing reactions is entirely non-microsomal:",
+      "options": [
+        "Glucuronide conjugation.",
+        "Acetylation.",
+        "Oxidation.",
+        "Reduction."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q45",
+      "num": 45,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Cimetidine is one of the best examples of a drug that inhibits the P 450 system. That means it inhibits the......... of some drugs:",
+      "options": [
+        "Absorption.",
+        "Metabolism.",
+        "Distribution.",
+        "Excretion."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q46",
+      "num": 46,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following statements is WRONG about metabolism:",
+      "options": [
+        "Impaired in premature babies.",
+        "May convert an active drug into an active metabolite.",
+        "Converts lipid soluble drugs into more polar compounds.",
+        "Androgen inhibits drug metabolism."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q47",
+      "num": 47,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following is a hepatic microsomal enzyme inducer:",
+      "options": [
+        "Estrogen.",
+        "Phynytoin.",
+        "Quinolones.",
+        "Chloramphenicol."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q48",
+      "num": 48,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following is a hepatic microsomal enzyme inhibitor:",
+      "options": [
+        "Erythromycin.",
+        "Phenobarbitone.",
+        "Phenytoin.",
+        "Rifampicin."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q49",
+      "num": 49,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following conditions doesn’t cause phenytoin toxicity: a- Rifampicin treatment. b- Liver disease. c- Malnutrition. d- Hypoalbuminemia. 50 Choose the correct statement:",
+      "options": [
+        "Patients with hypoalbuminemia should receive higher doses of drugs as phenytoin.",
+        "Giving aspirin and warfarin concomitantly requires lowering the dose of warfarin.",
+        "The dose of drugs should be lower in smokers than in non-smokers.",
+        "As a general rule → females should receive larger doses of drugs than males."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q51",
+      "num": 51,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Drugs may act by all of the following mechanisms EXCEPT:",
+      "options": [
+        "Binding to plasma proteins.",
+        "Binding to specific receptors.",
+        "Changing the permeability of the cell membrane to specific ions.",
+        "Acting on specific enzymes."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q52",
+      "num": 52,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "NaHCO3 (Antacid) + HCl (Gastric acid) in treatment of hyperacidity, this mechanism of action:",
+      "options": [
+        "Physical.",
+        "Chemical.",
+        "Inhibition of enzyme.",
+        "Interference with cell division."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q53",
+      "num": 53,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The mechanism of action of NaHCO 3 in the treatment of pepticulcers is called:",
+      "options": [
+        "Adsorption.",
+        "Osmosis.",
+        "Chelation.",
+        "Neutralization."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q54",
+      "num": 54,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following is a tyrosine kinase linked receptor:",
+      "options": [
+        "Muscarinic cholinergic receptor.",
+        "Nicotinic cholinergic receptor.",
+        "Glucocorticoid receptor.",
+        "Insulin receptor."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q55",
+      "num": 55,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The phrase «ability to bind to a receptor» fits the definition of:",
+      "options": [
+        "Affinity.",
+        "Antagonist.",
+        "Agonist.",
+        "Efficacy."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q56",
+      "num": 56,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Drugs acting as «agonists» are characterized by:",
+      "options": [
+        "Having the ability to bind and fit onto specific receptors.",
+        "Having the ability to elicit a response.",
+        "Having a rapid rate of association and dissociation to and from the receptor.",
+        "All of the above."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q57",
+      "num": 57,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Partial agonist is characterized by:",
+      "options": [
+        "Having no affinity.",
+        "Having no efficacy.",
+        "Having a rapid dissociation from the receptor.",
+        "Stimulating and blocking receptors."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q58",
+      "num": 58,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Antagonists have all the following characters EXCEPT:",
+      "options": [
+        "They have affinity.",
+        "They have efficacy.",
+        "They have slow dissociation from the receptor",
+        "They may be competitive or non-competitive."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q59",
+      "num": 59,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "In presence of competitive antagonist:",
+      "options": [
+        "Maximum response of agonist can never be achieved.",
+        "Maximum response can be achieved by increasing the dose of the agonist.",
+        "Maximum response can be achieved only if the antagonist is having intrinsic activity.",
+        "None of the above."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q60",
+      "num": 60,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Regarding a competitive antagonist, The statement which is CORRECT:",
+      "options": [
+        "It causes parallel shift to the right of dose-response curve for agonist.",
+        "It causes non-parallel shift in the dose-response curve.",
+        "It decreases the maximal effect obtained by the agonist.",
+        "High dose of the agonist cannot overcome its effect."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q61",
+      "num": 61,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Non-competitive antagonists have the following criteria except:",
+      "options": [
+        "May be reversible or irreversible.",
+        "Cannot be displaced from the receptor by increasing the dose of the agonist.",
+        "Cause non-parallel shift to the right of the dose-response curve of the agonist.",
+        "All of the above."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": "Source question lists three true statements about non-competitive antagonists (reversible/irreversible, cannot be overcome by agonist, non-parallel shift). Flagged for quick review."
+    },
+    {
+      "id": "pharma_gen_q62",
+      "num": 62,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "The effect of the reversible non-competitive antagonist can be ended by:",
+      "options": [
+        "Increase the concentration of the agonist.",
+        "Metabolism of the antagonist.",
+        "Increase the receptor sensitivity.",
+        "Re-synthesis of new receptors."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q63",
+      "num": 63,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Down regulation of receptors can occur as a consequence of:",
+      "options": [
+        "Continuous use of agonists.",
+        "Chronic use of CNS depressants.",
+        "Continuous use of antagonists.",
+        "Denervation."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q64",
+      "num": 64,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Abnormal unpredictable response due to antigen antibody reaction is termed:",
+      "options": [
+        "Idiosyncrasy.",
+        "Hypersensitivity.",
+        "Teratogenicity.",
+        "Iatrogenic."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q65",
+      "num": 65,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Unpredictable abnormal response to usual dose of a drug due to genetic defect:",
+      "options": [
+        "Idiosyncracy.",
+        "Teratogenicity.",
+        "Supersensitivity.",
+        "Tolerance."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q66",
+      "num": 66,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Drug allergy is:",
+      "options": [
+        "Not dose dependent.",
+        "Due to genetic variation.",
+        "Occurs in all patient.",
+        "Occurs with the first exposure to the drug."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q67",
+      "num": 67,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Aspirin induced hemolytic anemia in G-6-PD deficiency is termed:",
+      "options": [
+        "Teratogenicity.",
+        "Drug dependence.",
+        "Idiosyncrasy.",
+        "Hypersensitivity."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q68",
+      "num": 68,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Failure of responsiveness to usual dose of a drug is called:",
+      "options": [
+        "Idiosyncracy.",
+        "Teratogenicity.",
+        "Supersensitivity.",
+        "Tolerance."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q69",
+      "num": 69,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Cytotoxicity of a drug is a:",
+      "options": [
+        "Predictable adverse effect.",
+        "Unpredictable adverse effect.",
+        "Delayed adverse effect.",
+        "End of use adverse effect."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q70",
+      "num": 70,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Tolerance and dependence for a drug is considered as:",
+      "options": [
+        "Predictable adverse effect.",
+        "Unpredictable adverse effect.",
+        "Chronic adverse effect.",
+        "Delayed adverse effect."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q71",
+      "num": 71,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Acquired tolerance is characterized by all of the following EXCEPT:",
+      "options": [
+        "It does not affect all actions of the drug.",
+        "It is variable from one drug to another.",
+        "It affects toxic dose of the drug while the therapeutic dose is not affected.",
+        "It may be due to change in the kinetics or dynamics of the drug."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q72",
+      "num": 72,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Which of the following statements best describes the term “Teratogenicity”:",
+      "options": [
+        "Abnormal response due to antigen-antibody reaction.",
+        "Drug-induced disease.",
+        "The ability of a drug to cause fetal malformation.",
+        "Increased response to the normal dose of a drug."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q73",
+      "num": 73,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Iatrogenic diseases are produced by:",
+      "options": [
+        "Bacterial microorganisms.",
+        "Drugs prescribed by doctors.",
+        "Old age.",
+        "Blocking certain receptors."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q74",
+      "num": 74,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "What does «Placebo» mean:",
+      "options": [
+        "active metabolite of the drug.",
+        "prodrug.",
+        "Inert substance excludes psychological response.",
+        "Exaggerated response of drug."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_gen_q75",
+      "num": 75,
+      "type": "mcq",
+      "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+      "stem": "Prodrug term means:",
+      "options": [
+        "The drug that prevent absorption of other drugs.",
+        "Inactive drug that converted to active one by metabolism.",
+        "Drug that converted to toxic product.",
+        "Drug that inhibits metabolism of other drugs."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "اسئلة فارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q1",
+      "num": 74,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "The following oral dosage form is the most suitable for acid-labile drugs:",
+      "options": [
+        "Prolonged-release tablets.",
+        "Sustained-release tablets.",
+        "Enteric-coated capsules.",
+        "Soft gelatin capsules."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q2",
+      "num": 75,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "Choose the True statement:",
+      "options": [
+        "Elixir: aqueous solution of the drug.",
+        "Syrup: sweated aqueous solution of the drug.",
+        "Tincture: sweated hydroalcoholic solution.",
+        "Suspension: soluble solid suspended in water."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q3",
+      "num": 76,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "All of the following are aqueous preparations EXCEPT:",
+      "options": [
+        "Suspension.",
+        "Elixir.",
+        "Emulsion.",
+        "Syrup."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q4",
+      "num": 77,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "All of the following are dosage forms given orally EXCEPT:",
+      "options": [
+        "Syrup.",
+        "Elixir.",
+        "Pellet",
+        "Suspension"
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q5",
+      "num": 78,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "Regarding modified-release preparations, all are correct EXCEPT:",
+      "options": [
+        "Extends drug absorption time.",
+        "Improves patient compliance.",
+        "Rapid release from tablet or capsule.",
+        "Reduces dosing frequency."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q6",
+      "num": 79,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "All of the following are disadvantages of oral EXCEPT:",
+      "options": [
+        "Delayed onset.",
+        "Variable bioavailability.",
+        "Not suitable for lipophilic drugs.",
+        "Not suitable during emergencies."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q7",
+      "num": 80,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "Advantages of the oral route of drug administration include the following:",
+      "options": [
+        "Most convenient.",
+        "Most economical.",
+        "Easiest route.",
+        "Best route in emergency"
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q8",
+      "num": 81,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "A disadvantage of the inhalation route is:",
+      "options": [
+        "Rapid onset.",
+        "Low bioavailability.",
+        "Inaccurate dosing.",
+        "Bypassing gut/hepatic first pass effect."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q9",
+      "num": 82,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "All of the following is dosage forms of inhalational route EXCEPT:",
+      "options": [
+        "Gas.",
+        "Aerosol.",
+        "Syrup.",
+        "Powder."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q10",
+      "num": 83,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "An aqueous liquid applied to skin/mucous membranes without rubbing is a:",
+      "options": [
+        "Lotion.",
+        "Dusting powder.",
+        "Ointment.",
+        "Cream."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q11",
+      "num": 84,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "Emulsions of oil and water used topically:",
+      "options": [
+        "Ointment.",
+        "Cream.",
+        "Lotion.",
+        "Dusting powder."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "B",
+      "answer": 1,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q12",
+      "num": 85,
+      "type": "mcq",
+      "topic": "Practical — Dosage Forms & Routes of Administration",
+      "stem": "All of the following is dosage forms of topical route EXCEPT:",
+      "options": [
+        "Eye drops.",
+        "Mouth wash.",
+        "Ointment.",
+        "Vial."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q13",
+      "num": 86,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Advantages of the sublingual route include the following EXCEPT:",
+      "options": [
+        "Rapid onset of action.",
+        "Action can be stopped by spitting out the tablet.",
+        "Limited usefulness for treating local conditions.",
+        "Avoids hepatic pass effect."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q14",
+      "num": 87,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Which route is unsuitable for drugs with extensive hepatic first-pass metabolism?",
+      "options": [
+        "Sublingual.",
+        "Rectal.",
+        "Oral.",
+        "Inhalation."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q15",
+      "num": 88,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "All of the following regarding retention enema is correct EXCEPT:",
+      "options": [
+        "It is taken as a therapeutic procedure.",
+        "It has a small volume.",
+        "It is given under low pressure.",
+        "Its retention is about 5 minutes."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q16",
+      "num": 89,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Which of the following clinical scenarios represents a valid indication for the administration of an evacuant enema?",
+      "options": [
+        "Ulcerative colitis.",
+        "Hepatic colitis.",
+        "Pre-colonoscopy preparation.",
+        "High intracranial pressure."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q17",
+      "num": 90,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Considering drug administration via the rectal route, all of the following statements are correct EXCEPT:",
+      "options": [
+        "Fast onset.",
+        "Suitable for vomiting patients.",
+        "Suitable for diarrhea patients.",
+        "Ideal for pediatric use."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q18",
+      "num": 91,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Immunization as BCG is given by:",
+      "options": [
+        "Intradermal injection.",
+        "Subcutaneous injection.",
+        "Intramuscular injection.",
+        "Intravenous injection."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "A",
+      "answer": 0,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q19",
+      "num": 92,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "An asthmatic patient received aminophylline by rapid injection. After few minutes, he suffered from arrhythmia and hypotension. Which route was mostly used?",
+      "options": [
+        "Intradermal.",
+        "Subcutaneous.",
+        "Intramuscular.",
+        "Intravenous."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q20",
+      "num": 93,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Advantages of the intravenous route of drug administration include the following EXCEPT:",
+      "options": [
+        "Rapid onset of action.",
+        "Best in shock.",
+        "Best for large volumes.",
+        "Least in toxic reactions."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "D",
+      "answer": 3,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q21",
+      "num": 94,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Advantages of the intravenous route of drug administration include the following EXCEPT:",
+      "options": [
+        "Immediate effect.",
+        "100% bioavailability.",
+        "Low plasma concentration.",
+        "Suitable for irritant drugs."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": true,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q22",
+      "num": 95,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "The following route is used in administration of oily drugs:",
+      "options": [
+        "Sublingual.",
+        "Subcutaneous.",
+        "Intramuscular.",
+        "Intravenous."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q23",
+      "num": 96,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "A highly irritant drug in the form of an aqueous solution can be administered by:",
+      "options": [
+        "Subcutaneous injection.",
+        "Intramuscular injection.",
+        "Intravenous injection.",
+        "Intra-articular injection."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    },
+    {
+      "id": "pharma_sadd_q24",
+      "num": 97,
+      "type": "mcq",
+      "topic": "Practical — Routes of Administration",
+      "stem": "Failure to adhere to aseptic technique during I.V injection carries a significant risk of inducing which type of reaction:",
+      "options": [
+        "Anaphylaxis.",
+        "Velocity reaction.",
+        "Pyrogenic reaction.",
+        "Embolism."
+      ],
+      "optionKeys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerKey": "C",
+      "answer": 2,
+      "star": false,
+      "repeats": 1,
+      "negative": false,
+      "sourceTag": "سد الحنك - عملي الفارما.pdf",
+      "explanation": ""
+    }
+  ]
+}

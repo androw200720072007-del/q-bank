@@ -146,7 +146,7 @@
     bindChromeEvents();
 
     try {
-      const res = await fetch(`manifest.json?v=${Date.now()}`);
+      const res = await fetch(`manifest.json?t=${Date.now()}`, { cache: "no-store" });
       if (!res.ok) throw new Error("manifest.json missing");
       app.manifest = await res.json();
     } catch (e) {
@@ -158,21 +158,57 @@
       return;
     }
 
-    // Load all chapter files in parallel (gracefully skip missing legacy files)
+    // One-file-per-subject architecture: fetch exactly 1 JSON file per subject (no-store + cache-bust)
+    const ts = Date.now();
     const tasks = [];
     for (const subj of app.manifest.subjects || []) {
-      for (const ch of subj.chapters || []) {
+      if (subj.file) {
         tasks.push(
-          fetch(ch.file)
+          fetch(`${subj.file}?t=${ts}`, { cache: "no-store" })
             .then((r) => (r.ok ? r.json() : null))
             .then((json) => {
               if (!json) return;
-              const rawList = Array.isArray(json) ? json : (json.questions || []);
-              const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, ch));
-              app.banks[ch.id] = { meta: ch, subject: subj, questions: norm };
+              if (Array.isArray(json.chapters)) {
+                subj.chapters = json.chapters.map((ch) => ({
+                  id: ch.id,
+                  title: ch.title || ch.id,
+                  subtitle: ch.subtitle || "",
+                  badge: ch.badge || "",
+                  count: Array.isArray(ch.questions) ? ch.questions.length : 0,
+                  file: subj.file
+                }));
+                for (const ch of json.chapters) {
+                  const rawList = Array.isArray(ch.questions) ? ch.questions : [];
+                  if (!rawList.length) continue;
+                  const meta = { id: ch.id, title: ch.title || ch.id, subtitle: ch.subtitle || "", badge: ch.badge || "" };
+                  const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, meta));
+                  app.banks[ch.id] = { meta, subject: subj, questions: norm };
+                }
+              } else {
+                const rawList = Array.isArray(json) ? json : (json.questions || []);
+                if (!rawList.length) return;
+                const chMeta = { id: `${subj.id}_all`, title: subj.name, subtitle: `${rawList.length} Qs`, badge: "Past Exam", count: rawList.length, file: subj.file };
+                subj.chapters = [chMeta];
+                const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, chMeta));
+                app.banks[chMeta.id] = { meta: chMeta, subject: subj, questions: norm };
+              }
             })
             .catch(() => {})
         );
+      } else {
+        for (const ch of subj.chapters || []) {
+          tasks.push(
+            fetch(`${ch.file}?t=${ts}`, { cache: "no-store" })
+              .then((r) => (r.ok ? r.json() : null))
+              .then((json) => {
+                if (!json) return;
+                const rawList = Array.isArray(json) ? json : (json.questions || []);
+                const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, ch));
+                app.banks[ch.id] = { meta: ch, subject: subj, questions: norm };
+              })
+              .catch(() => {})
+          );
+        }
       }
     }
     await Promise.all(tasks);

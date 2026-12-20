@@ -3,7 +3,7 @@
   "name": "Pharmacology",
   "updated": "2026-12-20",
   "version": 7,
-  "sourceNote": "Separated into 2 clear groups inside 1 file: 285 Drive Past Exam Qs + 292 Your Uploaded Pack Qs.",
+  "sourceNote": "Audited & fixed: 578 total Qs (removed broken dup pharma_am_pre_1, split merged Q25/26 & Q49/50, fixed Q50 & Practical Q2/Q7 keys/stems, stripped OCR footer noise).",
   "chapters": [
     {
       "id": "pharma_past_ch1",
@@ -844,7 +844,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "",
+          "explanation": "Source exam typo: all listed options (A–D) are true; the word 'except' was mistakenly printed in the original exam.",
           "pastExam": true,
           "repeat": 1,
           "negative": true,
@@ -1338,7 +1338,7 @@
             },
             {
               "key": "D",
-              "text": "Fentany] GOOD LUCK LEA br Chasab dic 2bI¢ lott RO Bb 1Sb bo 7/ e) 18a 19 Cc 20 ¢C 21a 2256 23d 24d 25a 26b ALL 28 a 29d 30c 2716 A"
+              "text": "Fentany]"
             }
           ],
           "answer": null,
@@ -1462,7 +1462,7 @@
             },
             {
               "key": "D",
-              "text": "Nitrous oxide = a Ir i e. Ketamine NN . b im c i ‘ “1 : ' , = -274- ce, a i Scanned with CamScanner — ae. Raia ———— —; “a Ext a \"i Hip. i? a Medical Pharmacology (PUM-2) / Final Exam 30/5/2018 iz penal a} Second Year 5443 447 : Yy Saw penis NN"
+              "text": "Nitrous oxide = a Ir i e. Ketamine NN . b im c i ‘ “1 : ' , = -274- ce, a i"
             }
           ],
           "answer": null,
@@ -1561,7 +1561,7 @@
             },
             {
               "key": "E",
-              "text": "Hepatotoxicity 5 2 -265- Scanned with CamScanner — m"
+              "text": "Hepatotoxicity 5"
             }
           ],
           "answer": null,
@@ -1693,7 +1693,7 @@
             },
             {
               "key": "E",
-              "text": "Increases renal phosphate excretion ¢ i 5 -268- ¢ I ¢ Scanned with CamScanner % 3"
+              "text": "Increases renal phosphate excretion ¢ i 5 -268- ¢ I ¢"
             },
             {
               "key": "A",
@@ -1763,7 +1763,7 @@
             },
             {
               "key": "C",
-              "text": "Stimulates the resorption of Ca”* from bone to blood ; - © qIncreases ‘serum Ca*\" level. . Inhibition of renal tubular re-absorption of Ca’* . Good, ,uck Scanned with CamScanner"
+              "text": "Stimulates the resorption of Ca”* from bone to blood ; - © qIncreases ‘serum Ca*\" level. . Inhibition of renal tubular re-absorption of Ca’* . Good, ,uck"
             }
           ],
           "answer": null,
@@ -2088,7 +2088,7 @@
             },
             {
               "key": "E",
-              "text": "Inhibition of renal tubular re-absorption of Ca2* Good Luck Cairo University Tee? D . . Faculty of Oral and Dental Medicine Stee hoe alleaatids one he eee program: Bachelor of Dental science ty Date: 14/6/2016 Academic year: 2015-2016 Academic level: Second year a Medical Pharmacology Practical Exam Answer the following questions: (Total 30 Marks)"
+              "text": "Inhibition of renal tubular re-absorption of Ca2*"
             }
           ],
           "answer": null,
@@ -3986,7 +3986,7 @@
             },
             {
               "key": "D",
-              "text": "Antiemetic GOOD LUCK 515 : : AY) nw 5 OR \\ y oe OS RB 0p we OPogag P Ween : Tana N RXR ELL pie Se lg APF ABWNA. — WwW SREY 1 1) aaa"
+              "text": "Antiemetic"
             }
           ],
           "answer": null,
@@ -4052,7 +4052,7 @@
             },
             {
               "key": "D",
-              "text": "The addition of adrenaline to local anaesthesia. 1/6 Scanned with CamScanner TTT 6 = —— ee \\> yo ERD ss er 5/2018 Rae tt # {} aie D Medical Pharmacology (PEIM-2) / Final Exam 30/; aj ! 7) Vow pant} . Second Year #433 428 Sis ye Sak sea, 2 1!) MCQ questions: lw Select the best single answer (30 Marks; each = one mark) ie a Ta 7]"
+              "text": "The addition of adrenaline to local anaesthesia."
             }
           ],
           "answer": null,
@@ -4176,7 +4176,7 @@
             },
             {
               "key": "E",
-              "text": "It used in treatment of atropine poisoning ie -261- Scanned with CamScanner CO Sey EXCEPT: wy"
+              "text": "It used in treatment of atropine poisoning ie"
             }
           ],
           "answer": null,
@@ -4271,7 +4271,7 @@
             },
             {
               "key": "C",
-              "text": "The advantages of combined-intravenous sedation ( benzodiazepine + F centrally acting analgesic ). ; -254- 1 cis — Scanned with CamScanner - SF ee as ID) MCQ questions: Mark the correct answer: (Each: Mark) t"
+              "text": "The advantages of combined-intravenous sedation ( benzodiazepine + F centrally acting analgesic ). ; -254- 1 cis —"
             }
           ],
           "answer": null,
@@ -4732,42 +4732,9 @@
     {
       "id": "pharma_past_ch3",
       "title": "Past Exams — Ch. 3 — Antimicrobial Chemotherapy",
-      "subtitle": "149 Qs (100 officially answered + 49 OCR Self-Grade)",
+      "subtitle": "148 Qs (99 officially answered + 49 OCR Self-Grade)",
       "badge": "Past Exams",
       "questions": [
-        {
-          "id": "pharma_am_pre_1",
-          "chapterId": "pharma_past_ch3",
-          "chapterTitle": "Past Exams — Ch. 3 — Antimicrobial Chemotherapy",
-          "topic": "Pre-Midyear Past Exam",
-          "type": "mcq",
-          "stem": "Ampicillin is acid-resistant (acid-stable).",
-          "options": [
-            {
-              "key": "B",
-              "text": "Penicillins can pass BBB in case of meningitis only."
-            },
-            {
-              "key": "C",
-              "text": "Most penicillins are excreted in urine by active tubular secretion."
-            },
-            {
-              "key": "D",
-              "text": "Benzathine penicillin is acid-sensitive, given by IM injection."
-            },
-            {
-              "key": "E",
-              "text": "All of the above."
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "Pharma Pre-Midyear Exam (Drive)",
-          "examTag": "Pre-Midyear"
-        },
         {
           "id": "pharma_am_pre_2",
           "chapterId": "pharma_past_ch3",
@@ -7146,7 +7113,7 @@
             }
           ],
           "answer": "E",
-          "explanation": "",
+          "explanation": "Source exam typo: all listed options (A–D) are true; the word 'except' was mistakenly printed in the original exam.",
           "pastExam": true,
           "repeat": 1,
           "negative": true,
@@ -8421,7 +8388,7 @@
             },
             {
               "key": "D",
-              "text": "Pulmonary fibrosis camsconner"
+              "text": "Pulmonary fibrosis"
             }
           ],
           "answer": null,
@@ -8838,7 +8805,7 @@
             },
             {
               "key": "E",
-              "text": "Tetracycline 316 Scanned with CamScanner — Vv = : —— . 5G * BS ‘inal Exam 30/5/2018 re ae +) Medical Pharmacology (PIM-2) / Final ©? iz a H i eer fy 7; F \\ NATE 4 ee Syst eae 74 Second Year 5443 44 Se! re a opolat axols SS ee “2 icillin to reduce te . P woe ath 2 cillin to re LY]"
+              "text": "Tetracycline"
             }
           ],
           "answer": null,
@@ -8995,7 +8962,7 @@
             },
             {
               "key": "E",
-              "text": "Dihydrofolic acid reductase. / f & a - & a & 5 ‘ § -262- \\ —————— Scanned with CamScanner © » as J 11. Sulbactam is added to Ampicillin to prevent its inactivation by: F a. Gastric acidity “f . » b. Hepatic enzymes 3 c. Intestinal enzymes"
+              "text": "Dihydrofolic acid reductase. / f & a - & a & 5 ‘ § -262- \\ ——————"
             }
           ],
           "answer": null,
@@ -9135,7 +9102,7 @@
             },
             {
               "key": "E",
-              "text": "Co-Trimoxazole \\ SS xf Z XG St / 4 -267- Scanned with CamScanner Ee Q"
+              "text": "Co-Trimoxazole \\ SS xf Z XG St /"
             }
           ],
           "answer": null,
@@ -9382,7 +9349,7 @@
             },
             {
               "key": "E",
-              "text": "Hyperacidity é. Su -256- C ee Scanned with CamScanner a a @ 1a: \"t SS 13) A 40-year old woman on routine warfarin therapy. Her prothrombin \"> time became prolonged to 4 times than normal. To stop the action of i warfarin, we can use: oe a. Heparin : 3 b. Protamin sulphate “2 of Vitamin K"
+              "text": "Hyperacidity é. Su -256- C ee"
             },
             {
               "key": "D",
@@ -9452,7 +9419,7 @@
             },
             {
               "key": "E",
-              "text": "Tetracyclines = Some ‘ -258- Coe . - Lee a ad Scanned with CamScanner aor lt iii @"
+              "text": "Tetracyclines = Some ‘ -258- Coe . - Lee a ad"
             }
           ],
           "answer": null,
@@ -9744,7 +9711,7 @@
             },
             {
               "key": "E",
-              "text": "Liquid paraffin Good Luck , Ee. h ‘versl es) Cairo University a D t . . Faculty of Oral and Dental Medicine sae Time alleen Pharmacology program: Bachelor of Dental science wy Date: 14/62016 Academic year: 2015/2016 Academic level: Second year Course title: Medical Pharmacology : Final Medical Pharmacolo Exam Answer the following questions: (Total Marks: 75 Marks) 1) Short Essay questions : (45 Marks)"
+              "text": "Liquid paraffin"
             }
           ],
           "answer": null,
@@ -10065,7 +10032,7 @@
     {
       "id": "pharma_local_ch1",
       "title": "Your Pack — Ch. 1 — General Pharmacology (PK & PD)",
-      "subtitle": "97 Qs (Your uploaded pack — separate from Past Exams)",
+      "subtitle": "99 Qs (Your uploaded pack — separate from Past Exams)",
       "badge": "Your Pack",
       "questions": [
         {
@@ -10793,7 +10760,37 @@
           "num": 25,
           "type": "mcq",
           "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
-          "stem": "Unionized drugs pass the blood brain barrier because: a- Large particle size. b- Fat solubility. c- Water solubility. d- Binding to plasma protein. 26 The binding of the drug to plasma protein leads to an increase in:",
+          "stem": "Unionized drugs pass the blood brain barrier because:",
+          "options": [
+            "Large particle size.",
+            "Fat solubility.",
+            "Water solubility.",
+            "Binding to plasma protein."
+          ],
+          "optionKeys": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerKey": "B",
+          "answer": 1,
+          "star": false,
+          "repeats": 1,
+          "negative": false,
+          "sourceTag": "اسئلة فارما.pdf",
+          "explanation": "",
+          "chapterId": "pharma_local_ch1",
+          "chapterTitle": "Your Pack — Ch. 1 — General Pharmacology (PK & PD)",
+          "pastExam": false,
+          "source": "Your Uploaded Pack"
+        },
+        {
+          "id": "pharma_gen_q26",
+          "num": 26,
+          "type": "mcq",
+          "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+          "stem": "The binding of the drug to plasma protein leads to an increase in:",
           "options": [
             "Excretion.",
             "Plasma half-life.",
@@ -11483,7 +11480,37 @@
           "num": 49,
           "type": "mcq",
           "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
-          "stem": "Which of the following conditions doesn’t cause phenytoin toxicity: a- Rifampicin treatment. b- Liver disease. c- Malnutrition. d- Hypoalbuminemia. 50 Choose the correct statement:",
+          "stem": "Which of the following conditions doesn't cause phenytoin toxicity:",
+          "options": [
+            "Rifampicin treatment.",
+            "Liver disease.",
+            "Malnutrition.",
+            "Hypoalbuminemia."
+          ],
+          "optionKeys": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "answerKey": "A",
+          "answer": 0,
+          "star": false,
+          "repeats": 1,
+          "negative": true,
+          "sourceTag": "اسئلة فارما.pdf",
+          "explanation": "",
+          "chapterId": "pharma_local_ch1",
+          "chapterTitle": "Your Pack — Ch. 1 — General Pharmacology (PK & PD)",
+          "pastExam": false,
+          "source": "Your Uploaded Pack"
+        },
+        {
+          "id": "pharma_gen_q50",
+          "num": 50,
+          "type": "mcq",
+          "topic": "General Pharmacology — Pharmacokinetics & Pharmacodynamics",
+          "stem": "Choose the correct statement:",
           "options": [
             "Patients with hypoalbuminemia should receive higher doses of drugs as phenytoin.",
             "Giving aspirin and warfarin concomitantly requires lowering the dose of warfarin.",
@@ -11496,13 +11523,13 @@
             "C",
             "D"
           ],
-          "answerKey": "A",
-          "answer": 0,
+          "answerKey": "B",
+          "answer": 1,
           "star": false,
           "repeats": 1,
           "negative": false,
           "sourceTag": "اسئلة فارما.pdf",
-          "explanation": "",
+          "explanation": "Fixed answer key (was A from Q49). Aspirin displaces warfarin from plasma proteins, increasing free warfarin and requiring a lower dose.",
           "chapterId": "pharma_local_ch1",
           "chapterTitle": "Your Pack — Ch. 1 — General Pharmacology (PK & PD)",
           "pastExam": false,
@@ -12306,13 +12333,13 @@
             "C",
             "D"
           ],
-          "answerKey": "C",
-          "answer": 2,
+          "answerKey": "B",
+          "answer": 1,
           "star": false,
           "repeats": 1,
           "negative": false,
           "sourceTag": "سد الحنك - عملي الفارما.pdf",
-          "explanation": "",
+          "explanation": "Fixed answer key (was C). Syrup is a sweetened aqueous solution; tincture is an alcoholic/hydroalcoholic extract (source typo wrote 'sweated' for 'sweetened').",
           "chapterId": "pharma_local_ch1",
           "chapterTitle": "Your Pack — Ch. 1 — General Pharmacology (PK & PD)",
           "pastExam": false,
@@ -12443,7 +12470,7 @@
           "num": 80,
           "type": "mcq",
           "topic": "Practical — Dosage Forms & Routes of Administration",
-          "stem": "Advantages of the oral route of drug administration include the following:",
+          "stem": "Advantages of the oral route of drug administration include the following EXCEPT:",
           "options": [
             "Most convenient.",
             "Most economical.",
@@ -12460,9 +12487,9 @@
           "answer": 3,
           "star": false,
           "repeats": 1,
-          "negative": false,
+          "negative": true,
           "sourceTag": "سد الحنك - عملي الفارما.pdf",
-          "explanation": "",
+          "explanation": "Added missing 'EXCEPT:' to match the intended answer D (oral route is NOT the best route in emergencies).",
           "chapterId": "pharma_local_ch1",
           "chapterTitle": "Your Pack — Ch. 1 — General Pharmacology (PK & PD)",
           "pastExam": false,

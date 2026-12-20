@@ -1,88 +1,92 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-20",
   "terms": [
-    { "id": "term1", "name": "Term 1", "nameAr": "الترم الأول" },
-    { "id": "term2", "name": "Term 2", "nameAr": "الترم الثاني" }
+    { "id": "term1", "name": "Term 1" },
+    { "id": "term2", "name": "Term 2" }
   ],
   "subjects": [
     {
       "id": "pathology",
       "term": "term1",
       "name": "General Pathology",
-      "nameAr": "الباثولوجي",
-      "color": "#be123c",
-      "soft": "rgba(190,18,60,0.12)",
+      "color": "#f43f5e",
       "icon": "🔬",
-      "note": "الأسئلة الجديدة فقط (مستبعد منها الكتاب المطبوع)",
+      "note": "Unprinted new questions only (excludes printed Ch. 3 173 MCQs & Ch. 1–2 baseline book).",
       "chapters": [
-        { "id": "path_ch1", "title": "Ch. 1 — Cell Injury", "titleAr": "الأسئلة الجديدة غير المطبوعة", "file": "data/demo_starter.json", "readyNote": "جاهز للرفع: 48 MCQ + Cases" },
-        { "id": "path_ch2", "title": "Ch. 2 — Accumulations & Depositions", "titleAr": "الأسئلة الجديدة غير المطبوعة", "file": null, "readyNote": "جاهز للرفع: 37 MCQ + Cases" },
-        { "id": "path_ch3", "title": "Ch. 3 — Inflammation (New Only)", "titleAr": "الأسئلة الجديدة (0 تكرار مع المطبوع)", "file": null, "readyNote": "جاهز للرفع: 89 MCQ + 39 T/F + 18 Written" },
-        { "id": "path_ch4", "title": "Ch. 4 — Healing & Repair", "titleAr": "بانتظار التجميع", "file": null, "readyNote": "" },
-        { "id": "path_ch5", "title": "Ch. 5 — Disorders of Blood Flow", "titleAr": "بانتظار التجميع", "file": null, "readyNote": "" },
-        { "id": "path_ch6", "title": "Ch. 6–8 — Growth, Neoplasia & Infections", "titleAr": "بانتظار التجميع", "file": null, "readyNote": "" }
+        { "id": "path_ch1", "title": "Ch. 1 — Cell Injury", "file": "data/demo_starter.json", "readyNote": "Ready to load: 48 MCQs & Cases" },
+        { "id": "path_ch2", "title": "Ch. 2 — Accumulations & Depositions", "file": null, "readyNote": "Ready to load: 37 MCQs & Cases" },
+        { "id": "path_ch3", "title": "Ch. 3 — Inflammation (New Only)", "file": null, "readyNote": "Ready to load: 89 MCQs, 39 T/F, 18 Written" },
+        { "id": "path_ch4", "title": "Ch. 4 — Healing & Repair", "file": null, "readyNote": "Pool staged for compilation" },
+        { "id": "path_ch5", "title": "Ch. 5 — Disorders of Blood Flow", "file": null, "readyNote": "Pool staged for compilation" },
+        { "id": "path_ch6", "title": "Ch. 6–8 — Growth, Neoplasia & Infections", "file": null, "readyNote": "Pool staged for compilation" }
       ]
     },
     {
       "id": "medicine",
       "term": "term1",
       "name": "Internal Medicine",
-      "nameAr": "الباطنة (مديسن)",
-      "color": "#1e40af",
-      "soft": "rgba(30,64,175,0.12)",
+      "color": "#3b82f6",
       "icon": "🩺",
-      "note": "Term 1 (Cardio → Chest → GIT → Neuro)",
+      "note": "Term 1 ordered strictly: Cardiology → Chest → GIT → Neurology.",
       "chapters": [
-        { "id": "med_cardio", "title": "Ch. 1 — Cardiology", "titleAr": "القلب والأوعية", "file": null, "readyNote": "جاهز: 299 في Master v5 + 213 بشري" },
-        { "id": "med_chest", "title": "Ch. 2 — Chest & Pulmonology", "titleAr": "الصدر والتنفس", "file": null, "readyNote": "جاهز: 152 في Master v5" },
-        { "id": "med_git", "title": "Ch. 3 — GIT & Hepatology", "titleAr": "الجهاز الهضمي والكبد", "file": null, "readyNote": "جاهز: 201 في Master v5" },
-        { "id": "med_neuro", "title": "Ch. 4 — Neurology", "titleAr": "الأعصاب", "file": null, "readyNote": "جاهز: 102 في Master v5" }
+        { "id": "med_cardio", "title": "Ch. 1 — Cardiology", "file": null, "readyNote": "Master v5: 299 Qs + Telegram Cardio: 213 Qs" },
+        { "id": "med_chest", "title": "Ch. 2 — Chest & Pulmonology", "file": null, "readyNote": "Master v5: 152 Qs" },
+        { "id": "med_git", "title": "Ch. 3 — GIT & Hepatology", "file": null, "readyNote": "Master v5: 201 Qs" },
+        { "id": "med_neuro", "title": "Ch. 4 — Neurology", "file": null, "readyNote": "Master v5: 102 Qs" }
       ]
     },
     {
       "id": "materials",
       "term": "term1",
       "name": "Dental Materials",
-      "nameAr": "مواد الأسنان",
-      "color": "#0f766e",
-      "soft": "rgba(15,118,110,0.12)",
+      "color": "#14b8a6",
       "icon": "🦷",
-      "note": "Applied Ch.1–2 (بدون Agar-Agar و Plaster of Paris) + Basics Ch.3–4",
+      "note": "Applied Ch. 1–2 (excludes Agar-Agar & Plaster of Paris) + Basics Ch. 3–4.",
       "chapters": [
-        { "id": "mat_app1", "title": "Applied Ch. 1 — Impression Materials", "titleAr": "مواد الطبع", "file": null, "readyNote": "جاهز: 214 سؤال موثق" },
-        { "id": "mat_app2", "title": "Applied Ch. 2 — Model & Die (Gypsum)", "titleAr": "الجبس والموديلات", "file": null, "readyNote": "جاهز: 134 سؤال موثق" },
-        { "id": "mat_bas3", "title": "Basics Ch. 3 — Mechanical Properties", "titleAr": "الخواص الميكانيكية", "file": null, "readyNote": "" },
-        { "id": "mat_bas4", "title": "Basics Ch. 4 — Adhesion & Bonding", "titleAr": "الالتصاق", "file": null, "readyNote": "" }
+        { "id": "mat_app1", "title": "Applied Ch. 1 — Impression Materials", "file": null, "readyNote": "Verified: 214 Qs" },
+        { "id": "mat_app2", "title": "Applied Ch. 2 — Model & Die (Gypsum)", "file": null, "readyNote": "Verified: 134 Qs" },
+        { "id": "mat_bas3", "title": "Basics Ch. 3 — Mechanical Properties", "file": null, "readyNote": "Prior quiz set available" },
+        { "id": "mat_bas4", "title": "Basics Ch. 4 — Adhesion & Bonding", "file": null, "readyNote": "Compiled: 85 Qs" }
       ]
     },
     {
       "id": "micro",
       "term": "term1",
       "name": "Microbiology",
-      "nameAr": "الميكروبيولوجي",
-      "color": "#7c3aed",
-      "soft": "rgba(124,58,237,0.12)",
+      "color": "#a78bfa",
       "icon": "🦠",
-      "note": "General Bacteriology + Immunology + Practical",
+      "note": "General Bacteriology, Immunology & Term 1 Practical Lab.",
       "chapters": [
-        { "id": "mic_bact", "title": "Theory Ch. 1–8 — General Bacteriology", "titleAr": "بكتريولوجي عام", "file": null, "readyNote": "" },
-        { "id": "mic_imm", "title": "Theory Ch. 9–15 — Immunology", "titleAr": "المناعة", "file": null, "readyNote": "" },
-        { "id": "mic_prac", "title": "Practical Ch. 1–3 — Lab & Staining", "titleAr": "العملي", "file": null, "readyNote": "" }
+        { "id": "mic_bact", "title": "Theory Ch. 1–8 — General Bacteriology", "file": null, "readyNote": "Ready for JSON upload" },
+        { "id": "mic_imm", "title": "Theory Ch. 9–15 — Immunology", "file": null, "readyNote": "Ready for JSON upload" },
+        { "id": "mic_prac", "title": "Practical Ch. 1–3 — Lab & Staining", "file": null, "readyNote": "Ready for JSON upload" }
       ]
     },
     {
       "id": "pharma",
       "term": "term1",
       "name": "Pharmacology",
-      "nameAr": "الفارماكولوجي",
-      "color": "#b45309",
-      "soft": "rgba(180,83,9,0.12)",
+      "color": "#f59e0b",
       "icon": "💊",
-      "note": "مجهزة لرفع أسئلة الفارما غير المطبوعة أول بأول",
+      "note": "Unprinted Midterm & Term 1 pharmacology sets.",
       "chapters": [
-        { "id": "ph_ans", "title": "ANS — Sympathetic & Parasympathetic", "titleAr": "الجهاز العصبي الذاتي", "file": null, "readyNote": "" },
-        { "id": "ph_abx", "title": "Antimicrobials", "titleAr": "المضادات الحيوية", "file": null, "readyNote": "" }
+        { "id": "ph_ans", "title": "ANS — Sympathetic & Parasympathetic", "file": null, "readyNote": "Ready for JSON upload" },
+        { "id": "ph_abx", "title": "Antimicrobials", "file": null, "readyNote": "Ready for JSON upload" }
+      ]
+    },
+    {
+      "id": "oral_histology",
+      "term": "term1",
+      "name": "Oral Histology",
+      "color": "#ec4899",
+      "icon": "🧬",
+      "note": "Tooth development, Enamel, Dentin, Pulp, Periodontium & Oral Mucosa.",
+      "chapters": [
+        { "id": "oh_ch1", "title": "Ch. 1 — Tooth Development", "file": null, "readyNote": "Ready for JSON upload" },
+        { "id": "oh_ch2", "title": "Ch. 2 — Enamel", "file": null, "readyNote": "Ready for JSON upload" },
+        { "id": "oh_ch3", "title": "Ch. 3 — Dentin & Pulp", "file": null, "readyNote": "Ready for JSON upload" },
+        { "id": "oh_ch4", "title": "Ch. 4 — Periodontium & Oral Mucosa", "file": null, "readyNote": "Ready for JSON upload" }
       ]
     }
   ]

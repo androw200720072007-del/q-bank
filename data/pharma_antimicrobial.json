@@ -1,0 +1,3801 @@
+[
+  {
+    "id": "pharma_antimicrobial_as2_1",
+    "num": 1,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The mechanism of antibacterial action of penicillin includes all EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prevention of translocation step of protein synthesis."
+      },
+      {
+        "key": "B",
+        "text": "Binding to specific penicillin binding protein."
+      },
+      {
+        "key": "C",
+        "text": "Inhibits last step of cell wall synthesis."
+      },
+      {
+        "key": "D",
+        "text": "Activation of autolysin enzymes."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_2",
+    "num": 2,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are correct about penicillins EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Safe in pregnancy despite crossing placenta."
+      },
+      {
+        "key": "B",
+        "text": "Cannot cross BBB during treatment of meningitis."
+      },
+      {
+        "key": "C",
+        "text": "Probenecid can prolong their duration of action."
+      },
+      {
+        "key": "D",
+        "text": "Amoxicillin is used to prevent SBE patients with heart disease."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_3",
+    "num": 3,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is an advantage of benzyl penicillin use:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Water soluble used i.v. in emergency."
+      },
+      {
+        "key": "B",
+        "text": "Short duration of action."
+      },
+      {
+        "key": "C",
+        "text": "Destroyed by gastric acidity."
+      },
+      {
+        "key": "D",
+        "text": "Narrow spectrum."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_4",
+    "num": 4,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "An advantage of amoxicillin over ampicillin is that it:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Is more acid stable."
+      },
+      {
+        "key": "B",
+        "text": "Has a broader spectrum."
+      },
+      {
+        "key": "C",
+        "text": "Does not cause allergies."
+      },
+      {
+        "key": "D",
+        "text": "Has better absorption."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_5",
+    "num": 5,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The duration of penicillin action can be prolonged by co-administration of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Probenecid."
+      },
+      {
+        "key": "B",
+        "text": "Streptomycin."
+      },
+      {
+        "key": "C",
+        "text": "Epinephrine."
+      },
+      {
+        "key": "D",
+        "text": "Ephedrine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_6",
+    "num": 6,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the following can be a side effect of Penicillin EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diarrhea."
+      },
+      {
+        "key": "B",
+        "text": "Acute interstitial nephritis."
+      },
+      {
+        "key": "C",
+        "text": "Platelet dysfunction."
+      },
+      {
+        "key": "D",
+        "text": "Ototoxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_7",
+    "num": 7,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Probenecid potentiates penicillin activity as probenecid:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Has a direct bactericidal effect."
+      },
+      {
+        "key": "B",
+        "text": "Decreases renal excretion of penicillin G."
+      },
+      {
+        "key": "C",
+        "text": "Decreases hepatic metabolism of penicillin G."
+      },
+      {
+        "key": "D",
+        "text": "Inactivates bacterial ß-lactamase enzymes."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_8",
+    "num": 8,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The long-acting penicillin applied for chemoprophylaxis of rheumatic fever as a monthly injection is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Procaine penicillin."
+      },
+      {
+        "key": "B",
+        "text": "Benzathine penicillin."
+      },
+      {
+        "key": "C",
+        "text": "Benzyl penicillin."
+      },
+      {
+        "key": "D",
+        "text": "Fortified procaine penicillin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_9",
+    "num": 9,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following is a broad spectrum penicillin that can be given orally:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penicillin G."
+      },
+      {
+        "key": "B",
+        "text": "Benzathine penicillin."
+      },
+      {
+        "key": "C",
+        "text": "Amoxicillin."
+      },
+      {
+        "key": "D",
+        "text": "Imipenem."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_10",
+    "num": 10,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs must be given orally before tooth extraction to prevent the incidence of subacute bacterial endocarditis:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amoxicillin."
+      },
+      {
+        "key": "B",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "C",
+        "text": "Ciprofloxacin."
+      },
+      {
+        "key": "D",
+        "text": "Co-Trimoxazole."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_11",
+    "num": 11,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following antimicrobial agents are contraindicated in pregnancy EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chloramphenicol because of grey baby syndrome."
+      },
+      {
+        "key": "B",
+        "text": "Sulfonamides because of the risk of kernicterus."
+      },
+      {
+        "key": "C",
+        "text": "Quinolones because of damage of growing cartilage."
+      },
+      {
+        "key": "D",
+        "text": "Penicillin because of auditory toxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_12",
+    "num": 12,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "There is a chance of cross allergy between penicillins and:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cephalosporins."
+      },
+      {
+        "key": "B",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "C",
+        "text": "Tetracycline."
+      },
+      {
+        "key": "D",
+        "text": "Ciprofloxacin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_13",
+    "num": 13,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following are broad spectrum antibacterial antibiotics EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Benzyl penicillin G."
+      },
+      {
+        "key": "B",
+        "text": "Third generation cephalosporins such as cefotaxime."
+      },
+      {
+        "key": "C",
+        "text": "Carbapenems such as meropenem."
+      },
+      {
+        "key": "D",
+        "text": "Tetracycline."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_14",
+    "num": 14,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "An agent that is beta-lactamase inhibitor but has no anti-bacterial activity by itself is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Imipenem."
+      },
+      {
+        "key": "B",
+        "text": "Clavulenic acid."
+      },
+      {
+        "key": "C",
+        "text": "Monobactams."
+      },
+      {
+        "key": "D",
+        "text": "Ceftriaxone."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_15",
+    "num": 15,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Sulbactam is added to ampicillin because sulbactam:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increases oral bioavailability of ampicillin."
+      },
+      {
+        "key": "B",
+        "text": "Decreases renal excretion of ampicillin."
+      },
+      {
+        "key": "C",
+        "text": "Protects ampicillin from inactivation by the hepatic microsomal enzymes."
+      },
+      {
+        "key": "D",
+        "text": "Protects ampicillin from inactivation by the ß-lactamase enzymes."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_16",
+    "num": 16,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The mechanism of antibacterial action of Cephalosporins involves:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Binding to 30S subunit of bacterial ribosome."
+      },
+      {
+        "key": "B",
+        "text": "DNA gyrase inhibition."
+      },
+      {
+        "key": "C",
+        "text": "Cell wall synthesis inhibition."
+      },
+      {
+        "key": "D",
+        "text": "Folate antagonism."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_17",
+    "num": 17,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Nephrotoxicity of cephalosporin is potentiated by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Penicillin."
+      },
+      {
+        "key": "B",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "C",
+        "text": "Tetracycline."
+      },
+      {
+        "key": "D",
+        "text": "Gentamicin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_18",
+    "num": 18,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is the correct statement about Imipenem and meropenem:",
+    "options": [
+      {
+        "key": "A",
+        "text": "May cause ototoxicity."
+      },
+      {
+        "key": "B",
+        "text": "May cause seizures."
+      },
+      {
+        "key": "C",
+        "text": "Inhibits synthesis of bacterial protein."
+      },
+      {
+        "key": "D",
+        "text": "Is a narrow spectrum antibiotic."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_19",
+    "num": 19,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following statements about imipenem-cilastatin are true EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It inhibits DNA gyrase enzyme."
+      },
+      {
+        "key": "B",
+        "text": "It is active against many Gram positive and Gram negative bacteria."
+      },
+      {
+        "key": "C",
+        "text": "It resists beta lactamases."
+      },
+      {
+        "key": "D",
+        "text": "Its cilastatin part is a dipeptidase inhibitor ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_20",
+    "num": 20,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Cilastatin is added to imipenem to protect it from:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gastric acidity."
+      },
+      {
+        "key": "B",
+        "text": "Hepatic enzymes."
+      },
+      {
+        "key": "C",
+        "text": "Renal dipeptidase enzyme."
+      },
+      {
+        "key": "D",
+        "text": "B lactamase enzyme."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_21",
+    "num": 21,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Side effects of vancomycin include all the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Red man syndrome."
+      },
+      {
+        "key": "B",
+        "text": "Nephrotoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Ototoxicity."
+      },
+      {
+        "key": "D",
+        "text": "Gray baby syndrome."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_22",
+    "num": 22,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Clostridium difficile infection is treated by which of the following:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Clindamycin."
+      },
+      {
+        "key": "B",
+        "text": "Vancomycin."
+      },
+      {
+        "key": "C",
+        "text": "Gentamycin."
+      },
+      {
+        "key": "D",
+        "text": "Vibramycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_23",
+    "num": 23,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Blood and sputum cultures taken in a critically ill -26year-old woman indicate the presence of MRSA Which of the following drugs is most likely to be effective in treating this infection:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amoxicillin."
+      },
+      {
+        "key": "B",
+        "text": "Clindamycin."
+      },
+      {
+        "key": "C",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "D",
+        "text": "Vancomycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_24",
+    "num": 24,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A serious adverse effect of rapid infusion of vancomycin is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ototoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Diarrehea."
+      },
+      {
+        "key": "C",
+        "text": "Red man syndrome."
+      },
+      {
+        "key": "D",
+        "text": "Aplastic anemia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_25",
+    "num": 25,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Vancomycin can be used orally in treatment of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Systemic MRSA infection."
+      },
+      {
+        "key": "B",
+        "text": "Pneumonia."
+      },
+      {
+        "key": "C",
+        "text": "Meningitis."
+      },
+      {
+        "key": "D",
+        "text": "Pseudomembranous enterocolitis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_26",
+    "num": 26,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the followings are inhibitors of cell wall synthesis EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vancomycin."
+      },
+      {
+        "key": "B",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "C",
+        "text": "Imipenem."
+      },
+      {
+        "key": "D",
+        "text": "Penicillin G."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_27",
+    "num": 27,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following antimicrobial is associated with Fanconi syndrome if used after expiry date:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oxytetracycline."
+      },
+      {
+        "key": "B",
+        "text": "Co-trimoxazole."
+      },
+      {
+        "key": "C",
+        "text": "Cephadroxil."
+      },
+      {
+        "key": "D",
+        "text": "Ethambutol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_28",
+    "num": 28,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are true about tetracycline EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Broad spectrum, bacteriostatic antibiotic."
+      },
+      {
+        "key": "B",
+        "text": "Concentrated in bone & teeth leading to deformities."
+      },
+      {
+        "key": "C",
+        "text": "Can cause nephrotoxicity specially if used after the expiry date."
+      },
+      {
+        "key": "D",
+        "text": "Should be taken with milk to relieve gastric irritation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_29",
+    "num": 29,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The absorption of the following antibiotic is decreased by milk and Ca:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carbapenems."
+      },
+      {
+        "key": "B",
+        "text": "Tetracyclines."
+      },
+      {
+        "key": "C",
+        "text": "Aminoglycosides."
+      },
+      {
+        "key": "D",
+        "text": "Cephalosporins."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_30",
+    "num": 30,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Discoloration and hypoplasia of the teeth occur in children with the administration of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Clarithromycin."
+      },
+      {
+        "key": "B",
+        "text": "Streptomycin."
+      },
+      {
+        "key": "C",
+        "text": "Tetracycline."
+      },
+      {
+        "key": "D",
+        "text": "Ciprofloxacin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_31",
+    "num": 31,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following antibiotic does not need dose readjustment in renal patients:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Doxycycline."
+      },
+      {
+        "key": "B",
+        "text": "Ciprofloxacin."
+      },
+      {
+        "key": "C",
+        "text": "Gentamicin."
+      },
+      {
+        "key": "D",
+        "text": "Oxytetracycline."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_32",
+    "num": 32,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All are true about chloramphenicol EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Broad spectrum - Bectericidal effect."
+      },
+      {
+        "key": "B",
+        "text": "Affect Gram +ve only - Bactericidal effect."
+      },
+      {
+        "key": "C",
+        "text": "Affect Gram -ve only - Bactericidal effect."
+      },
+      {
+        "key": "D",
+        "text": "Broad spectrum - Bactericidal effect."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_33",
+    "num": 33,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Chloramphenicol may produce:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aplastic anemia."
+      },
+      {
+        "key": "B",
+        "text": "Hepatotoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Interstitial nephritis."
+      },
+      {
+        "key": "D",
+        "text": "Pulmonary fibrosis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_34",
+    "num": 34,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following drug is a broad spectrum antibiotic binds to 50s subunit:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "B",
+        "text": "Vancomycin."
+      },
+      {
+        "key": "C",
+        "text": "Streptomycin."
+      },
+      {
+        "key": "D",
+        "text": "Imipenem."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_35",
+    "num": 35,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The specific side effect of chloramphenicol in neonates is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yellow discoloration of the teeth."
+      },
+      {
+        "key": "B",
+        "text": "Ototoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Gray baby syndrome."
+      },
+      {
+        "key": "D",
+        "text": "Gum hyperplasia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_36",
+    "num": 36,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Chloramphenicol has the following unwanted effects:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nephrotoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Bone marrow depression."
+      },
+      {
+        "key": "C",
+        "text": "Hepatotoxicity."
+      },
+      {
+        "key": "D",
+        "text": "Ototoxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_37",
+    "num": 37,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A premature 28 days-old infant presented with vomiting, dehydration and gray colored skin. He had a history of having accidentally received an antibiotic before admission. Which antibiotic is responsible for the condition:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "B",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "C",
+        "text": "Gentamycin."
+      },
+      {
+        "key": "D",
+        "text": "Tetracycline."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_38",
+    "num": 38,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the following are bactericidal EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amikacin."
+      },
+      {
+        "key": "B",
+        "text": "Ampicillin."
+      },
+      {
+        "key": "C",
+        "text": "Cefoperazone."
+      },
+      {
+        "key": "D",
+        "text": "Chloramphenicol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_39",
+    "num": 39,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Each of the following antibacterial drug is paired with a possible adverse reaction EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rifampicin → Red discoloration of urine."
+      },
+      {
+        "key": "B",
+        "text": "Vancomycin → Red man syndrome."
+      },
+      {
+        "key": "C",
+        "text": "Erythromycin → Gray baby syndrome."
+      },
+      {
+        "key": "D",
+        "text": "Penicillin → Hypersensitivity reaction."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_40",
+    "num": 40,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following are aminoglycoside antibiotics EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gentamycin."
+      },
+      {
+        "key": "B",
+        "text": "Azithromycin."
+      },
+      {
+        "key": "C",
+        "text": "Streptomycin."
+      },
+      {
+        "key": "D",
+        "text": "Amikacin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_41",
+    "num": 41,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is correct about gentamycin:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is a bacteriostatic aminoglycoside."
+      },
+      {
+        "key": "B",
+        "text": "It activates autolysins leads to lysis of bacterial cell wall."
+      },
+      {
+        "key": "C",
+        "text": "It has high oral bioavailability."
+      },
+      {
+        "key": "D",
+        "text": "It may be used in prophylaxis of infective endocarditis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_42",
+    "num": 42,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which statement about Aminoglycosides is accurate:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bacteriostatic."
+      },
+      {
+        "key": "B",
+        "text": "bind to 50s subunit of bacterial ribosome."
+      },
+      {
+        "key": "C",
+        "text": "Nephrotoxicity is an important side effect."
+      },
+      {
+        "key": "D",
+        "text": "Well absorbed orally."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_43",
+    "num": 43,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following antibiotic binds to sites on the 30S subunit of bacterial ribosome → production of defective bacterial proteins:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Streptomycin."
+      },
+      {
+        "key": "B",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "C",
+        "text": "Clindamycin."
+      },
+      {
+        "key": "D",
+        "text": "Azithromycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_44",
+    "num": 44,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following drug interaction with aminoglycoside antibiotics is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Synergistic effect with neuromuscular blockers."
+      },
+      {
+        "key": "B",
+        "text": "Increased ototoxicity if combined with salicylates in large doses."
+      },
+      {
+        "key": "C",
+        "text": "Furosemide prevents the nephrotoxicity of aminoglycosides."
+      },
+      {
+        "key": "D",
+        "text": "Synergistic effect with penicillins, provided they are not mixed in the same container ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_45",
+    "num": 45,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following antibiotics demonstrate a bactericidal effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "B",
+        "text": "Aminoglycoside."
+      },
+      {
+        "key": "C",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "D",
+        "text": "Clindamycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_46",
+    "num": 46,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following drugs are effective against anaerobic infections EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Third generation cephalosporins such as ceftriaxone."
+      },
+      {
+        "key": "B",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "C",
+        "text": "Aminoglycosides such as gentamicin."
+      },
+      {
+        "key": "D",
+        "text": "Clindamycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_47",
+    "num": 47,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Aminoglycosides may produce all of the following side effects EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ototoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Nephrotoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Crystalluria."
+      },
+      {
+        "key": "D",
+        "text": "Neuromuscular blockade."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_48",
+    "num": 48,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Gentamicin may produce the following adverse effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Significant hepatotoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Significant cardiotoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Significant dermal toxicity."
+      },
+      {
+        "key": "D",
+        "text": "Significant nephrotoxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_49",
+    "num": 49,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Streptomycin has the following unwanted effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cardiotoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Hepatotoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Neuritis."
+      },
+      {
+        "key": "D",
+        "text": "Ototoxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_50",
+    "num": 50,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Select the antibiotic not preferred in patients with renal insufficiency:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ampicillin."
+      },
+      {
+        "key": "B",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "C",
+        "text": "Amikacin."
+      },
+      {
+        "key": "D",
+        "text": "Erythromycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_51",
+    "num": 51,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Concurrent use of an aminoglycoside antibiotic with vancomycin increases the risk of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hepatotoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Respiratory failure."
+      },
+      {
+        "key": "C",
+        "text": "Nephrotoxicity."
+      },
+      {
+        "key": "D",
+        "text": "Blurred vision."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_52",
+    "num": 52,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following antibiotic demonstrates a bacteriostatic effect?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carbenicillin."
+      },
+      {
+        "key": "B",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "C",
+        "text": "Gentamycin."
+      },
+      {
+        "key": "D",
+        "text": "Cefepime."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_53",
+    "num": 53,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding erythromycin, the following statement is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It inhibits cell wall synthesis."
+      },
+      {
+        "key": "B",
+        "text": "It is the drug of choice in treatment of whooping cough in children."
+      },
+      {
+        "key": "C",
+        "text": "It is used in sexually transmitted diseases in pregnant females."
+      },
+      {
+        "key": "D",
+        "text": "It increases plasma level of theophylline."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_54",
+    "num": 54,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Clarithromycin is classified as:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aminoglycoside."
+      },
+      {
+        "key": "B",
+        "text": "Cephalosporin."
+      },
+      {
+        "key": "C",
+        "text": "Macrolide antibiotic."
+      },
+      {
+        "key": "D",
+        "text": "Beta lactam antibiotic."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_55",
+    "num": 55,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A patient develops antibiotic-associated pseudomembranous colitis (AAPMC) in response to drug therapy. Which of the following was the most likely cause of this severe problem?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amoxicillin."
+      },
+      {
+        "key": "B",
+        "text": "Azithromycin."
+      },
+      {
+        "key": "C",
+        "text": "Clindamycin."
+      },
+      {
+        "key": "D",
+        "text": "Metronidazole."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_56",
+    "num": 56,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Clindamycin is characterized by the followings EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inhibit protein synthesis."
+      },
+      {
+        "key": "B",
+        "text": "Bactericidal."
+      },
+      {
+        "key": "C",
+        "text": "used in bone and teeth infections."
+      },
+      {
+        "key": "D",
+        "text": "Can result in fatal pseudomembranous colitis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_57",
+    "num": 57,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following antibiotics are Ototoxic EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Streptomycin."
+      },
+      {
+        "key": "B",
+        "text": "Vancomycin."
+      },
+      {
+        "key": "C",
+        "text": "Clindamycin."
+      },
+      {
+        "key": "D",
+        "text": "Azithromycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_58",
+    "num": 58,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A 20 year girl has a history of rheumatic heart valve disease and she is allergic to penicillin. Which of the following drugs must be given to this patient before tooth extraction to prevent the incidence of SBE:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Chloramphenicol."
+      },
+      {
+        "key": "B",
+        "text": "Ciprofloxacin."
+      },
+      {
+        "key": "C",
+        "text": "Amoxicillin."
+      },
+      {
+        "key": "D",
+        "text": "Clindamycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_59",
+    "num": 59,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The antibacterial activity of the following antibiotic is through inhibition of DNA gyrase (Topoisomerase enzymes):",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vancomycin."
+      },
+      {
+        "key": "B",
+        "text": "Clavulanic acid."
+      },
+      {
+        "key": "C",
+        "text": "Quinolones."
+      },
+      {
+        "key": "D",
+        "text": "Aminoglycosides."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_60",
+    "num": 60,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The mechanism of action of quinolones antimicrobials is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "They prevent bacterial cell wall synthesis."
+      },
+      {
+        "key": "B",
+        "text": "They inhibit bacterial DNA gyrase."
+      },
+      {
+        "key": "C",
+        "text": "They have folate antagonistic action."
+      },
+      {
+        "key": "D",
+        "text": "They prevent bacterial protein synthesis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_61",
+    "num": 61,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Quinolones can produce the following side effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Arthropathy."
+      },
+      {
+        "key": "B",
+        "text": "Red man syndrome."
+      },
+      {
+        "key": "C",
+        "text": "Bone deformity."
+      },
+      {
+        "key": "D",
+        "text": "Nephrotoxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_62",
+    "num": 62,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A first generation quinolone used in the treatment of UTI:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nalidixic acid."
+      },
+      {
+        "key": "B",
+        "text": "Ciprofloxacin."
+      },
+      {
+        "key": "C",
+        "text": "Moxifloxacin."
+      },
+      {
+        "key": "D",
+        "text": "Trovafloxacin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_63",
+    "num": 63,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following quinolone agents is only used as urinary antiseptic:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nalidixic acid."
+      },
+      {
+        "key": "B",
+        "text": "Travofloxacin."
+      },
+      {
+        "key": "C",
+        "text": "Levofloxacin."
+      },
+      {
+        "key": "D",
+        "text": "Clindamycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_64",
+    "num": 64,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is INCORRECT regarding Quinolones:",
+    "options": [
+      {
+        "key": "A",
+        "text": "They enter the bacterial cell by passive diffusion."
+      },
+      {
+        "key": "B",
+        "text": "Safe in children."
+      },
+      {
+        "key": "C",
+        "text": "They inhibit bacterial DNA gyrase."
+      },
+      {
+        "key": "D",
+        "text": "They inhibit bacterial nucleic acid synthesis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_65",
+    "num": 65,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following antimicrobial is contraindicated during pregnancy as it may induce damage of growing cartilage as adverse effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Piperacillin."
+      },
+      {
+        "key": "B",
+        "text": "Meropenem."
+      },
+      {
+        "key": "C",
+        "text": "Levofloxacin."
+      },
+      {
+        "key": "D",
+        "text": "Sulphacetamide."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_66",
+    "num": 66,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The antibacterial activity of the following antibiotic is through inhibition of nucleic acid synthesis:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vancomycin."
+      },
+      {
+        "key": "B",
+        "text": "Gentamycin."
+      },
+      {
+        "key": "C",
+        "text": "Ciprofloxacin."
+      },
+      {
+        "key": "D",
+        "text": "Demeclocycline."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_67",
+    "num": 67,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following is a poorly absorbed sulfonamide that is used in treatment of ulcerative colitis:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sulphadiazine."
+      },
+      {
+        "key": "B",
+        "text": "Sulphasalazine."
+      },
+      {
+        "key": "C",
+        "text": "Sulphamethoxazole."
+      },
+      {
+        "key": "D",
+        "text": "Sulphacetamide"
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_68",
+    "num": 68,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Indicate the sulphonamide which is suitable for topical use in the eye:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sulfadiazine."
+      },
+      {
+        "key": "B",
+        "text": "Sulfadoxine."
+      },
+      {
+        "key": "C",
+        "text": "Sulfamoxole."
+      },
+      {
+        "key": "D",
+        "text": "Sulfacetamide."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_69",
+    "num": 69,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Silver sulfadiazine, one of sulfonamides can be used in which of the following conditions:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Topical application for prophylaxis of infection in burn cases."
+      },
+      {
+        "key": "B",
+        "text": "Topical application for prophylaxis of infection in recurrent abscess."
+      },
+      {
+        "key": "C",
+        "text": "Orally against pneumocystis carinii in AIDS patients."
+      },
+      {
+        "key": "D",
+        "text": "Orally in candidiasis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_70",
+    "num": 70,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Hemolytic anemia induced by sulfonamides is related to:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glucode-6-phosphate dehydrogenase deficiency."
+      },
+      {
+        "key": "B",
+        "text": "Inhibition of carbonic anhydrase enzyme."
+      },
+      {
+        "key": "C",
+        "text": "Denaturation of hemoglobin."
+      },
+      {
+        "key": "D",
+        "text": "Circulating antibodies."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_71",
+    "num": 71,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "One month old baby admitted to hospital-after 2 days of sulphonamide treatment for respiratory tract infection. He was manifested by fever and lack of reflexes. He was diagnosed as a kernicterus. which of the following kinetic properties of sulphonamide can lead to this case:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is hepatic microsomal inducer ."
+      },
+      {
+        "key": "B",
+        "text": "Its metabolism depends on hepatic metabolism that is defective in this child."
+      },
+      {
+        "key": "C",
+        "text": "It can displace other compounds from its protein binding sites."
+      },
+      {
+        "key": "D",
+        "text": "It is concentrated in macrophages."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_72",
+    "num": 72,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Sulphonamides inhibit bacterial nucleic acid synthesis through:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inhibition of topoisomerase II enzyme."
+      },
+      {
+        "key": "B",
+        "text": "Inhibition of DNA-dependent RNA polymerase enzyme."
+      },
+      {
+        "key": "C",
+        "text": "Compete with para-aminobenzoic acid (PABA)."
+      },
+      {
+        "key": "D",
+        "text": "Compete with microtubules polymerization."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_73",
+    "num": 73,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Sulfonamides have the following side effects EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ototoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Allergy."
+      },
+      {
+        "key": "C",
+        "text": "Kernicterus."
+      },
+      {
+        "key": "D",
+        "text": "Crystalluria."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_74",
+    "num": 74,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The mechanism of action of sulphonamides antimicrobials is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "They prevent bacterial wall synthesis."
+      },
+      {
+        "key": "B",
+        "text": "They increase bacterial cell membrane permeability."
+      },
+      {
+        "key": "C",
+        "text": "They inhibit bacterial DNA gyrase."
+      },
+      {
+        "key": "D",
+        "text": "They have folate antagonistic action."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_75",
+    "num": 75,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Crystalluria associated with sulphonamide can be avoided by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Decrease fluid intake."
+      },
+      {
+        "key": "B",
+        "text": "Alkalinization of urine."
+      },
+      {
+        "key": "C",
+        "text": "Combination of vitamin C."
+      },
+      {
+        "key": "D",
+        "text": "Increasing dose."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_76",
+    "num": 76,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Mechanism of Trimethoprim action is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "They compete with PABA."
+      },
+      {
+        "key": "B",
+        "text": "inhibition of DNA dependent RNA polymerase enzyme."
+      },
+      {
+        "key": "C",
+        "text": "Inhibition of dihydropteroate synthase."
+      },
+      {
+        "key": "D",
+        "text": "Inhibition of dihydrofolate reductase."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_77",
+    "num": 77,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding Co-Trimoxazole, Which of the following is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is bacteriostatic antimicrobial."
+      },
+      {
+        "key": "B",
+        "text": "It produces sequential block of folic acid biosynthesis."
+      },
+      {
+        "key": "C",
+        "text": "It is a combination of trimethoprim and sulphamethoxazole."
+      },
+      {
+        "key": "D",
+        "text": "It may cause megaloblastic anemia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_78",
+    "num": 78,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Rifampicin produces its antibacterial activity through inhibition of bacterial:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cell wall synthesis."
+      },
+      {
+        "key": "B",
+        "text": "Protein synthesis."
+      },
+      {
+        "key": "C",
+        "text": "DNA-dependent RNA polymerase."
+      },
+      {
+        "key": "D",
+        "text": "Dihydrofolic acid reductase."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_79",
+    "num": 79,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which one of the following about metronidazole is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Produces disulfiram like effect with alcohol."
+      },
+      {
+        "key": "B",
+        "text": "Contraindicated in anaerobic bacterial infections."
+      },
+      {
+        "key": "C",
+        "text": "Effective in treatment of acute ulcerative gingivitis."
+      },
+      {
+        "key": "D",
+        "text": "Metallic taste, nausea, vomiting ate common side effects."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_80",
+    "num": 80,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "An antimicrobial can be used as alternative to penicillin in patients with acute dental infections and may produce metallic taste as an adverse effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Co-Trimoxazole."
+      },
+      {
+        "key": "B",
+        "text": "Metronidazole."
+      },
+      {
+        "key": "C",
+        "text": "Rifampicin."
+      },
+      {
+        "key": "D",
+        "text": "Clarithromycin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_81",
+    "num": 81,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A 43 year old woman manifested by acute pericoronitis, She gave history of penicillin allergy. Which of the following can be used:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rifampicin."
+      },
+      {
+        "key": "B",
+        "text": "Linezolides."
+      },
+      {
+        "key": "C",
+        "text": "Sodium Fusidate."
+      },
+      {
+        "key": "D",
+        "text": "Metronidazole."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_82",
+    "num": 82,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-viral drugs act by inhibiting Neuraminidase:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oseltamivir ."
+      },
+      {
+        "key": "B",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "C",
+        "text": "Lamivudine."
+      },
+      {
+        "key": "D",
+        "text": "Amantadine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_83",
+    "num": 83,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A Nucleoside analogue that is used in treatment of HIV:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Enfuvirtide."
+      },
+      {
+        "key": "B",
+        "text": "Indinavir ."
+      },
+      {
+        "key": "C",
+        "text": "Zidovudine."
+      },
+      {
+        "key": "D",
+        "text": "Nevirapine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_84",
+    "num": 84,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following is a DAA used in treatment of hepatitis C virus by being a potent inhibitor for HCV phosphoprotein (NS5A protein):",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amantadine."
+      },
+      {
+        "key": "B",
+        "text": "Oseltamivir ."
+      },
+      {
+        "key": "C",
+        "text": "Lamivudine."
+      },
+      {
+        "key": "D",
+        "text": "Ledipasvir ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_85",
+    "num": 85,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The drug used in combination with interferon in treatment of HCV:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "B",
+        "text": "Amantadine."
+      },
+      {
+        "key": "C",
+        "text": "Ribavirin."
+      },
+      {
+        "key": "D",
+        "text": "Osetamivir ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_86",
+    "num": 86,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-viral drugs act by inhibiting DNA polymerase:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oseltamivir ."
+      },
+      {
+        "key": "B",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "C",
+        "text": "Lamivudine."
+      },
+      {
+        "key": "D",
+        "text": "Amantadine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_87",
+    "num": 87,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-viral drugs act by inhibiting reverse transcriptase enzyme:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oseltamivir ."
+      },
+      {
+        "key": "B",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "C",
+        "text": "Lamivudine."
+      },
+      {
+        "key": "D",
+        "text": "Amantadine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_88",
+    "num": 88,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-viral drugs act by inhibiting protease enzyme:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amantadine."
+      },
+      {
+        "key": "B",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "C",
+        "text": "Indinavir ."
+      },
+      {
+        "key": "D",
+        "text": "Sofosbuvir ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_89",
+    "num": 89,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-viral drugs used in treatment of herpes virus:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oseltamivir ."
+      },
+      {
+        "key": "B",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "C",
+        "text": "Lamivudine."
+      },
+      {
+        "key": "D",
+        "text": "Amantadine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_90",
+    "num": 90,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-viral drugs used in treatment of hepatitis B and HIV:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Oseltamivir ."
+      },
+      {
+        "key": "B",
+        "text": "Acyclovir ."
+      },
+      {
+        "key": "C",
+        "text": "Lamivudine."
+      },
+      {
+        "key": "D",
+        "text": "Amantadine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_91",
+    "num": 91,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Amantadine is used for treatment of influenza A, its mechanism of action:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inhibition of viral penetration and uncoating."
+      },
+      {
+        "key": "B",
+        "text": "Inhibition of viral replication."
+      },
+      {
+        "key": "C",
+        "text": "Inhibition of release of new viruses from host cells."
+      },
+      {
+        "key": "D",
+        "text": "Inhibition of viral protease enzyme."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_92",
+    "num": 92,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the following antifungal drugs inhibit ergosterol synthesis EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fluconazole."
+      },
+      {
+        "key": "B",
+        "text": "Itraconazole."
+      },
+      {
+        "key": "C",
+        "text": "Nystatin."
+      },
+      {
+        "key": "D",
+        "text": "Terbinafine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_93",
+    "num": 93,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Mechanism of action of Amphotericin B:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inhibition of RNA and DNA synthesis through its metabolite."
+      },
+      {
+        "key": "B",
+        "text": "Reduction of ergosterol synthesis by inhibition of cytochrome P450 enzymes."
+      },
+      {
+        "key": "C",
+        "text": "Binds to ergosterol and alters the permeability of the fungal cell membrane."
+      },
+      {
+        "key": "D",
+        "text": "Inhibition of nucleoside reverse transcriptase enzyme."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_94",
+    "num": 94,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "What is the mechanism of action of Azoles group of antifungal drugs:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Inhibition of RNA and DNA synthesis through its metabolite."
+      },
+      {
+        "key": "B",
+        "text": "Reduction of ergosterol synthesis by inhibition of cytochrome P450 enzymes."
+      },
+      {
+        "key": "C",
+        "text": "Binds to ergosterol and alters the permeability of the fungal cell membrane."
+      },
+      {
+        "key": "D",
+        "text": "Inhibition of nucleoside reverse transcriptase enzyme."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_95",
+    "num": 95,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Azole antifungal used topical only:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fluconazole."
+      },
+      {
+        "key": "B",
+        "text": "Itraconazole."
+      },
+      {
+        "key": "C",
+        "text": "Clotrimazole."
+      },
+      {
+        "key": "D",
+        "text": "Ketoconazole."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_96",
+    "num": 96,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Amphotericin B has the following characters EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Broad spectrum anti-fungal."
+      },
+      {
+        "key": "B",
+        "text": "Fungicidal."
+      },
+      {
+        "key": "C",
+        "text": "Given orally."
+      },
+      {
+        "key": "D",
+        "text": "May cause Nephrotoxicity and Hepatotoxicity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_97",
+    "num": 97,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Immediate reactions related to Amphotericin B infusion include the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypertension."
+      },
+      {
+        "key": "B",
+        "text": "Fever ."
+      },
+      {
+        "key": "C",
+        "text": "Muscle cramps."
+      },
+      {
+        "key": "D",
+        "text": "Chills."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_98",
+    "num": 98,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are adverse effects of Amphotericin B EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nephrotoxicity."
+      },
+      {
+        "key": "B",
+        "text": "Hepatotoxicity."
+      },
+      {
+        "key": "C",
+        "text": "Anemia."
+      },
+      {
+        "key": "D",
+        "text": "Cardiac arrhythmia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_99",
+    "num": 99,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following anti-fungal drugs used oral in treatment of mucocutaneous infections:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Terbinafine."
+      },
+      {
+        "key": "B",
+        "text": "Amphotericin B."
+      },
+      {
+        "key": "C",
+        "text": "Clotrimazole."
+      },
+      {
+        "key": "D",
+        "text": "Nystatin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_as2_100",
+    "num": 100,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are fungicidal EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Amphotericin B."
+      },
+      {
+        "key": "B",
+        "text": "Fluconazole."
+      },
+      {
+        "key": "C",
+        "text": "Terbinafine."
+      },
+      {
+        "key": "D",
+        "text": "Griseofulvin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_1",
+    "num": 101,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "A 24-year-old patient suffers from facial swelling and fever because he took a drug that works on the cell wall. What is this drug?",
+    "options": [],
+    "answer": null,
+    "answerText": "Penicillin.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_2",
+    "num": 102,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "A patient with penicillin allergy should avoid?",
+    "options": [],
+    "answer": null,
+    "answerText": "Cephalosporins ;  Carbapenems But can take Monobactam.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_3",
+    "num": 103,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Tetracycline causes what?",
+    "options": [],
+    "answer": null,
+    "answerText": "Tooth abnormalities.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_4",
+    "num": 104,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Tetracycline taken with milk causes what?",
+    "options": [],
+    "answer": null,
+    "answerText": "Calcium chelation reducing absorption.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_5",
+    "num": 105,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Drug that acts on gram-negative bacilli and causes hearing loss?",
+    "options": [],
+    "answer": null,
+    "answerText": "Gentamicin.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_6",
+    "num": 106,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Drugs that act on 30S ribosomal proteins and are bactericidal?",
+    "options": [],
+    "answer": null,
+    "answerText": "Aminoglycosides.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_7",
+    "num": 107,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Quinolones cause damage to what?",
+    "options": [],
+    "answer": null,
+    "answerText": "Damage to growing cartilage.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_8",
+    "num": 108,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Quinolones inhibit which enzyme?",
+    "options": [],
+    "answer": null,
+    "answerText": "Topoisomerase II & IV (DNA gyrase).",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_9",
+    "num": 109,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Metronidazole acts on which bacteria?",
+    "options": [],
+    "answer": null,
+    "answerText": "Anaerobic bacteria.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_10",
+    "num": 110,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Metronidazole causes?",
+    "options": [],
+    "answer": null,
+    "answerText": "Metallic taste.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_11",
+    "num": 111,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "What can be used in penicillin allergy?",
+    "options": [],
+    "answer": null,
+    "answerText": "Metronidazole.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_12",
+    "num": 112,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Acyclovir treats?",
+    "options": [],
+    "answer": null,
+    "answerText": "Herpes simplex and Herpes zoster.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_13",
+    "num": 113,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Why do patients put Nystatin for a long time?",
+    "options": [],
+    "answer": null,
+    "answerText": "To prolong duration.",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_abqa_14",
+    "num": 114,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Short Q&A — Antibiotics",
+    "type": "written",
+    "stem": "Third generation cephalosporins?",
+    "options": [],
+    "answer": null,
+    "answerText": "A. Ceftriaxone B. Cefotaxime",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "SHORT_QA"
+    ],
+    "source": "Antibiotics_QA.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_1",
+    "num": 115,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 3 indications for combination of antibacterial agents",
+    "options": [],
+    "answer": null,
+    "answerText": "- Treatment of mixed bacterial infections (aerobic and anaerobic) as",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_2",
+    "num": 116,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 3 causes of failure of antibacterial therapy",
+    "options": [],
+    "answer": null,
+    "answerText": "- Treatment of non -bacterial diseases (misdiagnosis) as in the",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_3",
+    "num": 117,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 2 adverse effects of penicillins",
+    "options": [],
+    "answer": null,
+    "answerText": "- Hypersensitivity - Superinfection",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_4",
+    "num": 118,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 2 drugs used in treatment of Pseudomembranous colitis",
+    "options": [],
+    "answer": null,
+    "answerText": "- Metronidazole - Vancomycin",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_5",
+    "num": 119,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 2 protein synthesis used in treatment of acne:",
+    "options": [],
+    "answer": null,
+    "answerText": "- Clindamycin - Tetracycline",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_6",
+    "num": 120,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 2 adverse effects of tetracyclines",
+    "options": [],
+    "answer": null,
+    "answerText": "- Phototoxicity - Deposition in the bone",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  },
+  {
+    "id": "pharma_antimicrobial_w1_7",
+    "num": 121,
+    "chapter": "pharma_antimicrobial",
+    "chapterTitle": "Antimicrobials",
+    "topic": "Written & Enumerate — Antimicrobials",
+    "type": "written",
+    "stem": "Enumerate 3 adverse effects of aminoglycoside",
+    "options": [],
+    "answer": null,
+    "answerText": "- Ototoxicity - Nephrotoxicit",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "WRITTEN"
+    ],
+    "source": "اسئلة فارما-1.pdf"
+  }
+]

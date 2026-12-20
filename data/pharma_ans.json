@@ -1,0 +1,2518 @@
+[
+  {
+    "id": "pharma_ans_as2_1",
+    "num": 1,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a direct parasympathomimetic:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Physostigmine."
+      },
+      {
+        "key": "B",
+        "text": "Methacholine."
+      },
+      {
+        "key": "C",
+        "text": "Neostigmine."
+      },
+      {
+        "key": "D",
+        "text": "Organophosphorus compounds."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_2",
+    "num": 2,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are choline esters EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carbachol."
+      },
+      {
+        "key": "B",
+        "text": "Pilocarpine."
+      },
+      {
+        "key": "C",
+        "text": "Methacholine."
+      },
+      {
+        "key": "D",
+        "text": "Bethanechol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_3",
+    "num": 3,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are acetylcholine actions EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bronchoconstriction."
+      },
+      {
+        "key": "B",
+        "text": "Bradycardia."
+      },
+      {
+        "key": "C",
+        "text": "Stimulates contraction of urinary bladder wall."
+      },
+      {
+        "key": "D",
+        "text": "Decreases lacrimation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_4",
+    "num": 4,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Muscarinic actions of acetylcholine include the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bradycardia."
+      },
+      {
+        "key": "B",
+        "text": "Bronchodilatation."
+      },
+      {
+        "key": "C",
+        "text": "Miosis."
+      },
+      {
+        "key": "D",
+        "text": "Erection in males."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_5",
+    "num": 5,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following can be produced by muscarinic receptors agonist EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increased sweating."
+      },
+      {
+        "key": "B",
+        "text": "Bronchospasm."
+      },
+      {
+        "key": "C",
+        "text": "Mydriasis."
+      },
+      {
+        "key": "D",
+        "text": "Bradycardia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_6",
+    "num": 6,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs is a direct parasympathomimetic that is hydrolyzed by both true and pseudo cholinesterases:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acetylcholine."
+      },
+      {
+        "key": "B",
+        "text": "Physostigmine."
+      },
+      {
+        "key": "C",
+        "text": "Pilocarpine."
+      },
+      {
+        "key": "D",
+        "text": "Carbachol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_7",
+    "num": 7,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following choline ester drugs has both muscarinic and nicotinic actions and resist hydrolysis by choline esterase enzymes:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acetyl choline."
+      },
+      {
+        "key": "B",
+        "text": "Bethanechol."
+      },
+      {
+        "key": "C",
+        "text": "Methacholine."
+      },
+      {
+        "key": "D",
+        "text": "Carbachol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_8",
+    "num": 8,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are correct regarding methacholine EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is a choline ester ."
+      },
+      {
+        "key": "B",
+        "text": "It has muscarinic and nicotinic activity."
+      },
+      {
+        "key": "C",
+        "text": "It is used in treatment of peripheral vascular disease."
+      },
+      {
+        "key": "D",
+        "text": "It is not used IV ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_9",
+    "num": 9,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a therapeutic indication of bethanechol:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alzheimer’s dementia."
+      },
+      {
+        "key": "B",
+        "text": "Glaucoma."
+      },
+      {
+        "key": "C",
+        "text": "Atropine toxicity."
+      },
+      {
+        "key": "D",
+        "text": "Paralytic ileus."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_10",
+    "num": 10,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs are most commonly used in urine retention and considered as direct acting cholinomimetic:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nicotine."
+      },
+      {
+        "key": "B",
+        "text": "Bethanechol."
+      },
+      {
+        "key": "C",
+        "text": "Scopolamine."
+      },
+      {
+        "key": "D",
+        "text": "Pralidoxime."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_11",
+    "num": 11,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Carbachol is used clinically to:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Promote growth of hair ."
+      },
+      {
+        "key": "B",
+        "text": "Diaphoretic in fever ."
+      },
+      {
+        "key": "C",
+        "text": "Decrease the intraocular pressure in glaucoma."
+      },
+      {
+        "key": "D",
+        "text": "Sialagogue in dryness of mouth."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_12",
+    "num": 12,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Choline esters are used in treatment of the following conditions EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Post-operative urine retention."
+      },
+      {
+        "key": "B",
+        "text": "Paralytic ileus."
+      },
+      {
+        "key": "C",
+        "text": "Glaucoma."
+      },
+      {
+        "key": "D",
+        "text": "Bradycardia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_13",
+    "num": 13,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are correct regarding Pilocarpine EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is a tertiary amine."
+      },
+      {
+        "key": "B",
+        "text": "It is not metabolized by choline esterase enzyme."
+      },
+      {
+        "key": "C",
+        "text": "It Produces miosis with upper eye lid twitches."
+      },
+      {
+        "key": "D",
+        "text": "It is used in treatment of dry mouth."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_14",
+    "num": 14,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a therapeutic use of Pilocarpine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dryness of mouth."
+      },
+      {
+        "key": "B",
+        "text": "Paralytic ileus."
+      },
+      {
+        "key": "C",
+        "text": "Treatment of parkinsonism."
+      },
+      {
+        "key": "D",
+        "text": "Fundus examination as a mydriatic eye drops."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_15",
+    "num": 15,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs is used in treatment of eye and mouth dryness:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adrenaline."
+      },
+      {
+        "key": "B",
+        "text": "Propranolol."
+      },
+      {
+        "key": "C",
+        "text": "Pilocarpine."
+      },
+      {
+        "key": "D",
+        "text": "Atropine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_16",
+    "num": 16,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs is a suitable option for constricting the pupil:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pilocarpine."
+      },
+      {
+        "key": "B",
+        "text": "Hyoscine."
+      },
+      {
+        "key": "C",
+        "text": "Atropine."
+      },
+      {
+        "key": "D",
+        "text": "Edrophonium."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_17",
+    "num": 17,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a reversible anticholinesterase that can pass BBB:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Neostigmine."
+      },
+      {
+        "key": "B",
+        "text": "Physostigmine."
+      },
+      {
+        "key": "C",
+        "text": "Pyridostigmine."
+      },
+      {
+        "key": "D",
+        "text": "Edrophonium."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_18",
+    "num": 18,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Neostigmine is preferred over Physostigmine for treating Myasthenia gravis because of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is better absorbed orally."
+      },
+      {
+        "key": "B",
+        "text": "It has longer duration of action."
+      },
+      {
+        "key": "C",
+        "text": "It penetrates blood brain barrier ."
+      },
+      {
+        "key": "D",
+        "text": "It has additional direct agonistic action on nicotinic receptors at the muscle endplate."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_19",
+    "num": 19,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a characteristic of neostigmine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It acts as a muscarinic receptor antagonist."
+      },
+      {
+        "key": "B",
+        "text": "It is a tertiary amine and can cross BBB."
+      },
+      {
+        "key": "C",
+        "text": "It is preceded by atropine to block muscarinic effects."
+      },
+      {
+        "key": "D",
+        "text": "It is a direct acting cholinomimetic."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_20",
+    "num": 20,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following are side effects of Neostigmine EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Diarrhea."
+      },
+      {
+        "key": "B",
+        "text": "Convulsion."
+      },
+      {
+        "key": "C",
+        "text": "Bradycardia."
+      },
+      {
+        "key": "D",
+        "text": "Muscle twitches."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_21",
+    "num": 21,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "From the side effects of Neostigmine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tachycardia."
+      },
+      {
+        "key": "B",
+        "text": "Hypertension."
+      },
+      {
+        "key": "C",
+        "text": "Bronchospasm."
+      },
+      {
+        "key": "D",
+        "text": "Constipation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_22",
+    "num": 22,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is INCORRECT regarding Physostigmine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is indirect parasympathomimetic."
+      },
+      {
+        "key": "B",
+        "text": "It potentiates endogenous acetylcholine."
+      },
+      {
+        "key": "C",
+        "text": "It inhibits the choline esterase enzyme."
+      },
+      {
+        "key": "D",
+        "text": "It cannot pass the blood brain barrier ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_23",
+    "num": 23,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following drug is used in diagnosis and treatment of Myasthenia gravis:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Echothiophate."
+      },
+      {
+        "key": "B",
+        "text": "Methacholine."
+      },
+      {
+        "key": "C",
+        "text": "Neostigmine."
+      },
+      {
+        "key": "D",
+        "text": "Physostigmine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_24",
+    "num": 24,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following drugs are used in treatment of glaucoma EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carbachol."
+      },
+      {
+        "key": "B",
+        "text": "Pilocarpine."
+      },
+      {
+        "key": "C",
+        "text": "Physostigmine."
+      },
+      {
+        "key": "D",
+        "text": "Acetyl choline."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_25",
+    "num": 25,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following drug is mostly used as an antidote for atropine poisoning:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Epinephrine."
+      },
+      {
+        "key": "B",
+        "text": "Neostigmine."
+      },
+      {
+        "key": "C",
+        "text": "Antazoline."
+      },
+      {
+        "key": "D",
+        "text": "Scopolamine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_26",
+    "num": 26,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding Parasympathomimetics, The following statement is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Physostigmine acts through accumulation of endogenous acetylcholine."
+      },
+      {
+        "key": "B",
+        "text": "Pilocarpine stimulates directly the muscarinic receptors."
+      },
+      {
+        "key": "C",
+        "text": "Neostigmine is used in treatment of Myasthenia gravis."
+      },
+      {
+        "key": "D",
+        "text": "Methacholine is used in treatment of bronchial asthma."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_27",
+    "num": 27,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Each of the following parasympathomimetic drugs is correctly matched with an appropriate pharmacological action EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Methacholine → Vasodilation of peripheral blood vessels."
+      },
+      {
+        "key": "B",
+        "text": "Bethanechol → Increased intraocular pressure."
+      },
+      {
+        "key": "C",
+        "text": "Pilocarpine → Increased sweat secretion."
+      },
+      {
+        "key": "D",
+        "text": "Neostigmine → Stimulation of skeletal muscles."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_28",
+    "num": 28,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Atropine is used clinically in all the following conditions EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pre-anesthetic medication."
+      },
+      {
+        "key": "B",
+        "text": "Organic phosphate poisoning."
+      },
+      {
+        "key": "C",
+        "text": "Intestinal colic."
+      },
+      {
+        "key": "D",
+        "text": "Xerostomia (Dry mouth)."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_29",
+    "num": 29,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Atropine is used as pre-anesthetic medication as it produces all the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It Decreases salivary secretion."
+      },
+      {
+        "key": "B",
+        "text": "It Increases gut motility."
+      },
+      {
+        "key": "C",
+        "text": "It stimulates respiratory center ."
+      },
+      {
+        "key": "D",
+        "text": "It protects heart from vagal action."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_30",
+    "num": 30,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Atropine produces all the following actions:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Miosis, → IOP and Cyclospasm."
+      },
+      {
+        "key": "B",
+        "text": "Mydriasis, → IOP and Cycloplegia."
+      },
+      {
+        "key": "C",
+        "text": "Miosis, → IOP and Cycloplegia."
+      },
+      {
+        "key": "D",
+        "text": "Mydriasis, → IOP and Cyclospasm."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_31",
+    "num": 31,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following are therapeutic uses for atropine EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Urine retention."
+      },
+      {
+        "key": "B",
+        "text": "Organophosphate poisoning."
+      },
+      {
+        "key": "C",
+        "text": "Heart block."
+      },
+      {
+        "key": "D",
+        "text": "Diarrhea."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_32",
+    "num": 32,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a pharmacological effect of atropine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increased salivation."
+      },
+      {
+        "key": "B",
+        "text": "Miosis."
+      },
+      {
+        "key": "C",
+        "text": "Tachycardia."
+      },
+      {
+        "key": "D",
+        "text": "Increased gastric secretion."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_33",
+    "num": 33,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Atropine produces all the following on eye EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increase intraocular pressure."
+      },
+      {
+        "key": "B",
+        "text": "Cycloplegia."
+      },
+      {
+        "key": "C",
+        "text": "Passive mydriasis."
+      },
+      {
+        "key": "D",
+        "text": "Effects end after 10-7 hours."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_34",
+    "num": 34,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Atropine is used in the treatment of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ventricular tachycardia."
+      },
+      {
+        "key": "B",
+        "text": "Acute parathion poisoning."
+      },
+      {
+        "key": "C",
+        "text": "Open angle glaucoma."
+      },
+      {
+        "key": "D",
+        "text": "Postoperative retention of urine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_35",
+    "num": 35,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is the main use of atropine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glaucoma."
+      },
+      {
+        "key": "B",
+        "text": "Urine retention."
+      },
+      {
+        "key": "C",
+        "text": "Vasovagal attack."
+      },
+      {
+        "key": "D",
+        "text": "Tachycardia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_36",
+    "num": 36,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is the main use of atropine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glaucoma."
+      },
+      {
+        "key": "B",
+        "text": "Urine retention."
+      },
+      {
+        "key": "C",
+        "text": "Intestinal colic."
+      },
+      {
+        "key": "D",
+        "text": "Tachycardia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_37",
+    "num": 37,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The cardiovascular effects of atropine include:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tachycardia with an increase in blood pressure."
+      },
+      {
+        "key": "B",
+        "text": "Tachycardia with no change in blood pressure."
+      },
+      {
+        "key": "C",
+        "text": "Bradycardia with no change in blood pressure."
+      },
+      {
+        "key": "D",
+        "text": "Bradycardia with decrease in blood pressure."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_38",
+    "num": 38,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Atropine produces the following action:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Miosis and eye lid twitches."
+      },
+      {
+        "key": "B",
+        "text": "Profuse salivary secretions."
+      },
+      {
+        "key": "C",
+        "text": "Bronchospasm and watery bronchial secretions."
+      },
+      {
+        "key": "D",
+        "text": "Cutaneous flushing especially in children."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_39",
+    "num": 39,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Cholinergic blockers as atropine is contraindicated in:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glaucoma."
+      },
+      {
+        "key": "B",
+        "text": "Hypotension."
+      },
+      {
+        "key": "C",
+        "text": "Asthma."
+      },
+      {
+        "key": "D",
+        "text": "Organophosphorus poisoning."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_40",
+    "num": 40,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "An old male patient known to have benign prostatic hypertrophy complained recently from recurrent intestinal colic. A certain drug was prescribed but unfortunately it led to acute urine retention. Which of the following drugs could be the prescribed drug:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atropine."
+      },
+      {
+        "key": "B",
+        "text": "Neostigmine."
+      },
+      {
+        "key": "C",
+        "text": "Propranolol."
+      },
+      {
+        "key": "D",
+        "text": "Carbachol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_41",
+    "num": 41,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Hyoscine is used as pre-anesthetic medication as it produces all the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Antisecretory effect."
+      },
+      {
+        "key": "B",
+        "text": "CNS stimulation."
+      },
+      {
+        "key": "C",
+        "text": "Amnesia."
+      },
+      {
+        "key": "D",
+        "text": "Antiemetic."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_42",
+    "num": 42,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Hyoscine is better pre-anesthetic medication than atropine as:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is a weak anti-secretory."
+      },
+      {
+        "key": "B",
+        "text": "It is a weak antiemetic."
+      },
+      {
+        "key": "C",
+        "text": "It is less CNS depressant."
+      },
+      {
+        "key": "D",
+        "text": "It doesn›t cause tachycardia."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_43",
+    "num": 43,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Each of the following types of receptors is appropriately matched with the response resulting from its stimulation EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alpha 1 receptors → Generalized vasoconstriction."
+      },
+      {
+        "key": "B",
+        "text": "Beta 1 receptors → Increased renin secretion."
+      },
+      {
+        "key": "C",
+        "text": "Beta 2 receptors → contraction of dilator pupillae muscle."
+      },
+      {
+        "key": "D",
+        "text": "Beta 1 receptors → Cardiac stimulation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_44",
+    "num": 44,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following uses of adrenaline are related to alpha stimulant effect of adrenaline EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prolong the action of local anesthetic agent."
+      },
+      {
+        "key": "B",
+        "text": "Arrest bleeding in epistaxis."
+      },
+      {
+        "key": "C",
+        "text": "Eye decongestant."
+      },
+      {
+        "key": "D",
+        "text": "Increase cardiac contractility in cardiac arrest."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_45",
+    "num": 45,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Adrenaline leads to serious ventricular arrhythmia if taken by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subcutaneous injection."
+      },
+      {
+        "key": "B",
+        "text": "Intradermal injection."
+      },
+      {
+        "key": "C",
+        "text": "I.V . route."
+      },
+      {
+        "key": "D",
+        "text": "Orally."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_46",
+    "num": 46,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is not a therapeutic use of adrenaline:",
+    "options": [
+      {
+        "key": "A",
+        "text": "To prolong the action of local anesthetics."
+      },
+      {
+        "key": "B",
+        "text": "To restore cardiac activity in cardiac arrest."
+      },
+      {
+        "key": "C",
+        "text": "To treat anaphylactic shock."
+      },
+      {
+        "key": "D",
+        "text": "To relieve variant angina."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_47",
+    "num": 47,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Adrenaline can produce all the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypertension."
+      },
+      {
+        "key": "B",
+        "text": "Bradycardia."
+      },
+      {
+        "key": "C",
+        "text": "Vasoconstriction of skin blood vessels."
+      },
+      {
+        "key": "D",
+        "text": "Contraction of urinary sphincters."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_48",
+    "num": 48,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A 7 year old boy is brought to the emergency department after being stung by a bee and the patient is having great difficulty in breathing. Epinephrine is administered immediately by inhalation. His symptoms improved, as the molecules of epinephrine bind to:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Beta 1 receptors in bronchial smooth muscle."
+      },
+      {
+        "key": "B",
+        "text": "Beta 2 receptors in bronchial smooth muscle."
+      },
+      {
+        "key": "C",
+        "text": "Beta 3 receptors in bronchial smooth muscle."
+      },
+      {
+        "key": "D",
+        "text": "Alpha 2 receptors in bronchial smooth muscle."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_49",
+    "num": 49,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Adrenaline antagonizes the action of histamine by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Physiological antagonism."
+      },
+      {
+        "key": "B",
+        "text": "Physical antagonism."
+      },
+      {
+        "key": "C",
+        "text": "Competitive antagonism."
+      },
+      {
+        "key": "D",
+        "text": "Non-Competitive antagonism."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_50",
+    "num": 50,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Adrenaline combination with local anesthetics has the following effects EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduces the absorption of local anesthetic."
+      },
+      {
+        "key": "B",
+        "text": "Increases the duration of its local anesthetic activity."
+      },
+      {
+        "key": "C",
+        "text": "Decreases the toxicity of the local anesthetic."
+      },
+      {
+        "key": "D",
+        "text": "Increases blood flow to the injection area."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_51",
+    "num": 51,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Adrenaline injected with a local anesthesia because it:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduces local toxicity of the local anasthesia."
+      },
+      {
+        "key": "B",
+        "text": "Reduces systemic toxicity of the local anasthesia."
+      },
+      {
+        "key": "C",
+        "text": "Shortens the duration of local anesthesia."
+      },
+      {
+        "key": "D",
+        "text": "Makes the injection less painful."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_52",
+    "num": 52,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Concerning the pharmacodynamics of adrenaline, Choose the correct statement:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is an indirect sympathomimetic."
+      },
+      {
+        "key": "B",
+        "text": "It stimulates beta receptors selectively."
+      },
+      {
+        "key": "C",
+        "text": "It stimulates alpha receptors selectively."
+      },
+      {
+        "key": "D",
+        "text": "It stimulates all adrenergic receptors (Alpha and Beta) directly."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_53",
+    "num": 53,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Side effect of adrenaline that is related to its alpha receptor action is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tachycardia."
+      },
+      {
+        "key": "B",
+        "text": "Hypertension."
+      },
+      {
+        "key": "C",
+        "text": "Arrhythmia."
+      },
+      {
+        "key": "D",
+        "text": "Angina."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_54",
+    "num": 54,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Adrenaline is contraindicated in:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cardiac arrest."
+      },
+      {
+        "key": "B",
+        "text": "Acute bronchial asthma."
+      },
+      {
+        "key": "C",
+        "text": "Anaphylactic shock."
+      },
+      {
+        "key": "D",
+        "text": "Hypertension."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_55",
+    "num": 55,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following are contraindications to the use of adrenaline EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "With local anesthesia around fingers and toes."
+      },
+      {
+        "key": "B",
+        "text": "Arrhythmia."
+      },
+      {
+        "key": "C",
+        "text": "Bronchial asthma."
+      },
+      {
+        "key": "D",
+        "text": "Hypertension."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_56",
+    "num": 56,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Noradrenaline is used in treatment of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anxiety."
+      },
+      {
+        "key": "B",
+        "text": "Allergy."
+      },
+      {
+        "key": "C",
+        "text": "Heart block."
+      },
+      {
+        "key": "D",
+        "text": "Hypotension."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_57",
+    "num": 57,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is →-adrenergic agonists and would be expected to have the strongest potency at the →-receptor:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acetyl choline."
+      },
+      {
+        "key": "B",
+        "text": "Phenylephrine."
+      },
+      {
+        "key": "C",
+        "text": "Isoprenaline."
+      },
+      {
+        "key": "D",
+        "text": "Norepinephrine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_58",
+    "num": 58,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is considered a pharmacological action of phenylephrine:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Blocks muscarinic receptors."
+      },
+      {
+        "key": "B",
+        "text": "Increase blood pressure."
+      },
+      {
+        "key": "C",
+        "text": "Blocks Beta receptors."
+      },
+      {
+        "key": "D",
+        "text": "Increase heart rate."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_59",
+    "num": 59,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs selectively stimulates B2 adrenoceptors:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adrenaline."
+      },
+      {
+        "key": "B",
+        "text": "Noradrenaline."
+      },
+      {
+        "key": "C",
+        "text": "Isoprenaline."
+      },
+      {
+        "key": "D",
+        "text": "Salbutamol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_60",
+    "num": 60,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Salbutamol is used to treat:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Angina pectoris."
+      },
+      {
+        "key": "B",
+        "text": "Bronchial asthma."
+      },
+      {
+        "key": "C",
+        "text": "Hypertension."
+      },
+      {
+        "key": "D",
+        "text": "Cardiac arrhythmias."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_61",
+    "num": 61,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Beta 2 adrenergic agonist can produce:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bronchoconstriction."
+      },
+      {
+        "key": "B",
+        "text": "Bradycardia."
+      },
+      {
+        "key": "C",
+        "text": "Activation of mast cells."
+      },
+      {
+        "key": "D",
+        "text": "Tremors of skeletal muscles."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_62",
+    "num": 62,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a selective →1 blocker:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Yohimbine."
+      },
+      {
+        "key": "B",
+        "text": "Prazosin."
+      },
+      {
+        "key": "C",
+        "text": "Propranolol."
+      },
+      {
+        "key": "D",
+        "text": "Dopamine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_63",
+    "num": 63,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drugs is direct stimulant of B1 and B2 adrenoceptors:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Noradrenaline."
+      },
+      {
+        "key": "B",
+        "text": "Isoprenaline."
+      },
+      {
+        "key": "C",
+        "text": "Salbutamol."
+      },
+      {
+        "key": "D",
+        "text": "Amphetamine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_64",
+    "num": 64,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the beta blockers has a cardio selective →1 agonist activity:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atenolol."
+      },
+      {
+        "key": "B",
+        "text": "Propranolol."
+      },
+      {
+        "key": "C",
+        "text": "Labetalol."
+      },
+      {
+        "key": "D",
+        "text": "Carvedilol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_65",
+    "num": 65,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Beta adrenoreceptor blockers can be used as anti-hypertensive drugs as it can decrease all of the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Heart rate."
+      },
+      {
+        "key": "B",
+        "text": "Cardiac contractility."
+      },
+      {
+        "key": "C",
+        "text": "Blood volume."
+      },
+      {
+        "key": "D",
+        "text": "Renin release."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_66",
+    "num": 66,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Propranolol is used in treatment of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Arrhythmias."
+      },
+      {
+        "key": "B",
+        "text": "Hypotension."
+      },
+      {
+        "key": "C",
+        "text": "Bronchial asthma."
+      },
+      {
+        "key": "D",
+        "text": "Variant angina."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_67",
+    "num": 67,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All the following contribute to the mechanism of action of the anti-hypertensive action of propranolol EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Direct vasodilation."
+      },
+      {
+        "key": "B",
+        "text": "Decreased renin release from the kidney."
+      },
+      {
+        "key": "C",
+        "text": "Reduced cardiac output."
+      },
+      {
+        "key": "D",
+        "text": "Less noradrenaline release from sympathetic nerve endings."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_68",
+    "num": 68,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Propranolol can be used in treatment of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypertension."
+      },
+      {
+        "key": "B",
+        "text": "Heart block."
+      },
+      {
+        "key": "C",
+        "text": "Bradycardia."
+      },
+      {
+        "key": "D",
+        "text": "Peripheral vascular disease."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_69",
+    "num": 69,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a therapeutic use of propranolol:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prophylaxis of angina pectoris."
+      },
+      {
+        "key": "B",
+        "text": "Diabetes mellitus."
+      },
+      {
+        "key": "C",
+        "text": "Bronchial asthma."
+      },
+      {
+        "key": "D",
+        "text": "Acute heart failure."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_70",
+    "num": 70,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Propranolol has the following pharmacological effect on the heart:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increased contractility."
+      },
+      {
+        "key": "B",
+        "text": "Decreased heart rate."
+      },
+      {
+        "key": "C",
+        "text": "Increased excitability."
+      },
+      {
+        "key": "D",
+        "text": "Increased work of the heart."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_71",
+    "num": 71,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following are adverse effects of beta blockers EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bronchospasm."
+      },
+      {
+        "key": "B",
+        "text": "Cold extremities."
+      },
+      {
+        "key": "C",
+        "text": "Anxiety."
+      },
+      {
+        "key": "D",
+        "text": "Hypotension."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_72",
+    "num": 72,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a side effect of propranolol:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Arrhythmia."
+      },
+      {
+        "key": "B",
+        "text": "Heart block."
+      },
+      {
+        "key": "C",
+        "text": "Migraine."
+      },
+      {
+        "key": "D",
+        "text": "Glaucoma."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_73",
+    "num": 73,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Beta blockers are contraindicated in:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hypertension."
+      },
+      {
+        "key": "B",
+        "text": "Thyrotoxicosis."
+      },
+      {
+        "key": "C",
+        "text": "Variant angina."
+      },
+      {
+        "key": "D",
+        "text": "Glaucoma."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_ans_as2_74",
+    "num": 74,
+    "chapter": "pharma_ans",
+    "chapterTitle": "Autonomic Nervous System (ANS)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following drug is not preferred in diabetes mellitus and masks the signs of hypoglycemia:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Salbutamol."
+      },
+      {
+        "key": "B",
+        "text": "Propranolol."
+      },
+      {
+        "key": "C",
+        "text": "Prazocin."
+      },
+      {
+        "key": "D",
+        "text": "Nifedipine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  }
+]

@@ -1,0 +1,3320 @@
+[
+  {
+    "id": "pharma_general_as2_1",
+    "num": 1,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Comparing simple diffusion with active transport, active transport:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Occurs along concentration gradient."
+      },
+      {
+        "key": "B",
+        "text": "Depends on lipid solubility."
+      },
+      {
+        "key": "C",
+        "text": "Requires energy."
+      },
+      {
+        "key": "D",
+        "text": "Does not need a carrier ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_2",
+    "num": 2,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the following regarding facilitated diffusion are correct EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It involves large molecular drugs."
+      },
+      {
+        "key": "B",
+        "text": "It helps drugs to pass through lipid membranes."
+      },
+      {
+        "key": "C",
+        "text": "It occurs against concentration gradient."
+      },
+      {
+        "key": "D",
+        "text": "It is carrier mediated transfer ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_3",
+    "num": 3,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Active transport differs from simple diffusion in following:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Carrier is involved."
+      },
+      {
+        "key": "B",
+        "text": "Energy is required."
+      },
+      {
+        "key": "C",
+        "text": "It is against concentration gradient."
+      },
+      {
+        "key": "D",
+        "text": "All of the above."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_4",
+    "num": 4,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A process that involves invagination of a part of the cell membrane to form small vesicle to help absorption of macromolecules:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Filtration."
+      },
+      {
+        "key": "B",
+        "text": "Pinocytosis."
+      },
+      {
+        "key": "C",
+        "text": "Passive diffusion."
+      },
+      {
+        "key": "D",
+        "text": "Active transport."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_5",
+    "num": 5,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is INCORRECT concerning diffusion of drugs across cell membranes:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Acidification of urine increase excretion of weakly acidic drugs."
+      },
+      {
+        "key": "B",
+        "text": "Most drugs cross cell Membranes primarily by passive diffusion."
+      },
+      {
+        "key": "C",
+        "text": "Diffusion depends on lipid-solubility."
+      },
+      {
+        "key": "D",
+        "text": "Drugs can cross cell membrane mainly in non-ionized form."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_6",
+    "num": 6,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding factors related to the drugs that affect drug absorption:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ferrous iron is better absorbed than ferric iron."
+      },
+      {
+        "key": "B",
+        "text": "The more water solubility the faster the rate of absorption."
+      },
+      {
+        "key": "C",
+        "text": "Organic compounds are better absorbed than inorganic compound."
+      },
+      {
+        "key": "D",
+        "text": "Suspensions are more easily absorbed than aqueous solutions."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_7",
+    "num": 7,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following sentence is true regarding the absorption of drugs:",
+    "options": [
+      {
+        "key": "A",
+        "text": "The prokinetic drugs slow the absorption of paracetamol."
+      },
+      {
+        "key": "B",
+        "text": "Hepatic first pass effect increases the oral bioavailability."
+      },
+      {
+        "key": "C",
+        "text": "Non-ionized drugs are better absorbed than ionized drugs."
+      },
+      {
+        "key": "D",
+        "text": "Absorption of inhaled drugs from lung is limited."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_8",
+    "num": 8,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding oral absorption of drugs, which of the following is CORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetracycline increases calcium absorption."
+      },
+      {
+        "key": "B",
+        "text": "Cholestyramine increases drug absorption."
+      },
+      {
+        "key": "C",
+        "text": "Grape fruit juice decreases methotrexate absorption."
+      },
+      {
+        "key": "D",
+        "text": "Tea decreases iron absorption."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_9",
+    "num": 9,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding oral absorption of drugs, which of the following is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetracyclines increase calcium absorption."
+      },
+      {
+        "key": "B",
+        "text": "Cholestyramine decreases absorption of drugs."
+      },
+      {
+        "key": "C",
+        "text": "Intrinsic factor from stomach is essential for Vit B12 absorption."
+      },
+      {
+        "key": "D",
+        "text": "Acidic drugs are better absorbed in stomach."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_10",
+    "num": 10,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Grape fruit juice enhances oral drug efficacy through:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Displace it from plasma protein."
+      },
+      {
+        "key": "B",
+        "text": "Inhibition of gut P glycoprotein."
+      },
+      {
+        "key": "C",
+        "text": "Inhibition of its hepatic metabolism."
+      },
+      {
+        "key": "D",
+        "text": "Decrease its renal excretion."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_11",
+    "num": 11,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Verapamil enhances the cytotoxic action of methotrexate as verapamil:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increases gut motility."
+      },
+      {
+        "key": "B",
+        "text": "Increases gastric acidity."
+      },
+      {
+        "key": "C",
+        "text": "Inhibits gut metabolizing enzymes."
+      },
+      {
+        "key": "D",
+        "text": "Inhibits P-glycoprotein transporters."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_12",
+    "num": 12,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "First pass effect of a drug means: a- Transfer of the drug from administration site to blood.",
+    "options": [
+      {
+        "key": "B",
+        "text": "Passage of the drug from blood to intracellular fluid."
+      },
+      {
+        "key": "C",
+        "text": "Metabolism of the drug by Phase I metabolism."
+      },
+      {
+        "key": "D",
+        "text": "Metabolism of the drug before reaching systemic circulation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_13",
+    "num": 13,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "To overcome the hepatic first pass effect, we must:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Decrease the dose of the drug."
+      },
+      {
+        "key": "B",
+        "text": "Use the intravenous route of administration."
+      },
+      {
+        "key": "C",
+        "text": "Give the drug by the oral route."
+      },
+      {
+        "key": "D",
+        "text": "Give the drug with food intake."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_14",
+    "num": 14,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "First pass metabolism:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Includes drugs given by sublingual route."
+      },
+      {
+        "key": "B",
+        "text": "Occur after systemic distribution of the drug."
+      },
+      {
+        "key": "C",
+        "text": "Can be overcome by increase the dose of the drug."
+      },
+      {
+        "key": "D",
+        "text": "Kidney is the main site of it."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_15",
+    "num": 15,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "First pass effect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leads to prolonged duration of drug action."
+      },
+      {
+        "key": "B",
+        "text": "Decreases bioavailability."
+      },
+      {
+        "key": "C",
+        "text": "Is low for nitroglycerin."
+      },
+      {
+        "key": "D",
+        "text": "Is high for intravenous injection."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_16",
+    "num": 16,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "A drug’s bioavailability refers to:",
+    "options": [
+      {
+        "key": "A",
+        "text": "The amount of drug that reaches its target tissue."
+      },
+      {
+        "key": "B",
+        "text": "The fraction of the drug that reaches the systemic circulation in unchanged form."
+      },
+      {
+        "key": "C",
+        "text": "The total amount of drug absorbed into the blood."
+      },
+      {
+        "key": "D",
+        "text": "The rate at which the drug is eliminated from the body."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_17",
+    "num": 17,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Concerning bioavailability, which of the following is CORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is the amount of changed drug reaching the systemic circulation."
+      },
+      {
+        "key": "B",
+        "text": "It usually reaches %100 after the oral route."
+      },
+      {
+        "key": "C",
+        "text": "It is high for drugs undergoing extensive first pass metabolism."
+      },
+      {
+        "key": "D",
+        "text": "It may be altered by pharmaceutical formulation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_18",
+    "num": 18,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is INCORRECT regarding bioavailability:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Usually less than %100 after oral route."
+      },
+      {
+        "key": "B",
+        "text": "It is higher for drugs undergoing extensive first pass hepatic metabolism."
+      },
+      {
+        "key": "C",
+        "text": "May be altered by pharmaceutical formulation."
+      },
+      {
+        "key": "D",
+        "text": "The PH of the absorption medium can affect it."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_19",
+    "num": 19,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "As regards patterns of drug distribution:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Large molecular weight hydrophilic drugs are distributed intravascular ."
+      },
+      {
+        "key": "B",
+        "text": "Small molecular weight lipophilic drugs are distributed in all water body compartments."
+      },
+      {
+        "key": "C",
+        "text": "Low molecular weight hydrophilic drugs are distributed in the extracellular compartment."
+      },
+      {
+        "key": "D",
+        "text": "All of the above."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_20",
+    "num": 20,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Heparin follows one compartment model for drug distribution as it:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Has high molecular weight."
+      },
+      {
+        "key": "B",
+        "text": "Is highly bound to plasma proteins."
+      },
+      {
+        "key": "C",
+        "text": "Is hydrophobic."
+      },
+      {
+        "key": "D",
+        "text": "Concentrated in thyroid gland."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_21",
+    "num": 21,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following is True about an ionized drug with large molecular weight:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Can pass to CNS."
+      },
+      {
+        "key": "B",
+        "text": "Is distributed all over the body."
+      },
+      {
+        "key": "C",
+        "text": "Is removed easily by dialysis."
+      },
+      {
+        "key": "D",
+        "text": "Large loading dose should be needed to reach desired concentration."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_22",
+    "num": 22,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Volume of distribution is useful in calculation of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Maintenance dose."
+      },
+      {
+        "key": "B",
+        "text": "Loading dose."
+      },
+      {
+        "key": "C",
+        "text": "Bioavailability."
+      },
+      {
+        "key": "D",
+        "text": "Half-life."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_23",
+    "num": 23,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Distribution of drugs to specific tissues:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Is independent of blood flow to the organ."
+      },
+      {
+        "key": "B",
+        "text": "Is independent of the solubility of the drug in that tissue."
+      },
+      {
+        "key": "C",
+        "text": "Depends on the unbound drug concentration gradient."
+      },
+      {
+        "key": "D",
+        "text": "Is increased for drugs that are strongly bound to plasma proteins."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_24",
+    "num": 24,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The highly ionized drug:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Can pass easily to the brain."
+      },
+      {
+        "key": "B",
+        "text": "Can pass easily through cell membrane."
+      },
+      {
+        "key": "C",
+        "text": "Has no C.N.S. action."
+      },
+      {
+        "key": "D",
+        "text": "Is poorly excreted in urine."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_25",
+    "num": 25,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Unionized drugs pass the blood brain barrier because: a- Large particle size. b- Fat solubility. c- Water solubility. d- Binding to plasma protein. 26 The binding of the drug to plasma protein leads to an increase in:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excretion."
+      },
+      {
+        "key": "B",
+        "text": "Plasma half-life."
+      },
+      {
+        "key": "C",
+        "text": "Distribution."
+      },
+      {
+        "key": "D",
+        "text": "Metabolism."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_26",
+    "num": 26,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Drug bound to plasma protein is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pharmacologically active."
+      },
+      {
+        "key": "B",
+        "text": "Diffusible through capillaries."
+      },
+      {
+        "key": "C",
+        "text": "Excreted by glomeruli filtration."
+      },
+      {
+        "key": "D",
+        "text": "A reservoir from which free drug can be dissociated."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_27",
+    "num": 27,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following applies to binding of drugs to plasma proteins:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Is increased with hypoalbuminemia."
+      },
+      {
+        "key": "B",
+        "text": "Increased binding leads to increased toxicity."
+      },
+      {
+        "key": "C",
+        "text": "Salicylates are poorly bound to plasma proteins."
+      },
+      {
+        "key": "D",
+        "text": "Bound drugs persist in the body longer than less bound fraction."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_28",
+    "num": 28,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is correct regarding passage of drugs across blood brain barrier:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ionized drugs pass easily to the central nervous system."
+      },
+      {
+        "key": "B",
+        "text": "Inflammation decreases blood brain barrier permeability."
+      },
+      {
+        "key": "C",
+        "text": "Penicillin can pass inflamed meninges."
+      },
+      {
+        "key": "D",
+        "text": "Drugs bound to plasma protein can pass blood brain barrier ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_29",
+    "num": 29,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following is WRONG about passage of drugs to CNS:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Is higher when the drug is non-ionized."
+      },
+      {
+        "key": "B",
+        "text": "Increases in meningitis."
+      },
+      {
+        "key": "C",
+        "text": "Tertiary amines can easily penetrate."
+      },
+      {
+        "key": "D",
+        "text": "Quaternary amines have high incidence of CNS side effects."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_30",
+    "num": 30,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the following statements about excretion of drugs in breast milk are correct EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Almost all drugs are detectable in breast milk."
+      },
+      {
+        "key": "B",
+        "text": "Basic drugs are not excreted in breast milk."
+      },
+      {
+        "key": "C",
+        "text": "Lipophilic drugs are concentrated in breast milk due to its high lipid content."
+      },
+      {
+        "key": "D",
+        "text": "Some drugs excreted in breast milk may harm the suckling baby."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_31",
+    "num": 31,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following regarding passage of drugs is INCORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lipid non-ionized drugs can pass the blood brain barrier ."
+      },
+      {
+        "key": "B",
+        "text": "Penicillin can pass inflamed meninges."
+      },
+      {
+        "key": "C",
+        "text": "Morphine can pass the placental barrier and cause neonatal asphyxia."
+      },
+      {
+        "key": "D",
+        "text": "Acidic drugs are ionized and accumulated in breast milk."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_32",
+    "num": 32,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Choose the correct statement:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetracyclines are safe during pregnancy."
+      },
+      {
+        "key": "B",
+        "text": "Morphine is contraindicated during labor because it may cause neonatal asphyxia."
+      },
+      {
+        "key": "C",
+        "text": "In cases of meningitis, the permeability of BBB decreases."
+      },
+      {
+        "key": "D",
+        "text": "Sulphonamides are safe in neonates."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_33",
+    "num": 33,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Alkalization of urine hastens the excretion of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Weakly basic drugs."
+      },
+      {
+        "key": "B",
+        "text": "Weakly acidic drugs."
+      },
+      {
+        "key": "C",
+        "text": "Strong electrolytes."
+      },
+      {
+        "key": "D",
+        "text": "Nonpolar drugs."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_34",
+    "num": 34,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The following is WRONG about weak acids:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excretion increases in alkaline urine."
+      },
+      {
+        "key": "B",
+        "text": "Absorption is better in stomach."
+      },
+      {
+        "key": "C",
+        "text": "Absorption is better in intestine."
+      },
+      {
+        "key": "D",
+        "text": "Acidification of urine decreases their excretion."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_35",
+    "num": 35,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Excretion of aspirin is increased by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ascorbic acid."
+      },
+      {
+        "key": "B",
+        "text": "K acetate."
+      },
+      {
+        "key": "C",
+        "text": "Na citrate."
+      },
+      {
+        "key": "D",
+        "text": "Na bicarbonate."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_36",
+    "num": 36,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "An example of ion trapping is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Excretion of basic drugs in breast milk."
+      },
+      {
+        "key": "B",
+        "text": "Excretion of aspirin after urine acidification."
+      },
+      {
+        "key": "C",
+        "text": "Excretion of basic drugs in urine after intake of NaHCO3."
+      },
+      {
+        "key": "D",
+        "text": "Secretion of bile acids into bile."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_37",
+    "num": 37,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Non synthetic reactions include the followings EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glucuronide conjugation."
+      },
+      {
+        "key": "B",
+        "text": "Reduction."
+      },
+      {
+        "key": "C",
+        "text": "Oxidation."
+      },
+      {
+        "key": "D",
+        "text": "Hydrolysis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_38",
+    "num": 38,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "All of the following are possible consequences of phase I (non-synthetic) EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Production of a pharmacologically inactive metabolite."
+      },
+      {
+        "key": "B",
+        "text": "Conversion of one pharmacologically active to another active substance."
+      },
+      {
+        "key": "C",
+        "text": "Conversion of a pharmacologically inactive to an active substance."
+      },
+      {
+        "key": "D",
+        "text": "Combination of a drug with an endogenous substance."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_39",
+    "num": 39,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Synthetic reactions are:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Called as phase II reactions."
+      },
+      {
+        "key": "B",
+        "text": "Reduction."
+      },
+      {
+        "key": "C",
+        "text": "Oxidation."
+      },
+      {
+        "key": "D",
+        "text": "Hydrolysis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_40",
+    "num": 40,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding biotransformation of most of the drugs:",
+    "options": [
+      {
+        "key": "A",
+        "text": "The general aim is to convert active lipid soluble drugs into inactive water-soluble metabolites."
+      },
+      {
+        "key": "B",
+        "text": "Phase I metabolism includes conjugation with glucuronic acid."
+      },
+      {
+        "key": "C",
+        "text": "Always leads to inactivation of drugs."
+      },
+      {
+        "key": "D",
+        "text": "Phase II metabolism includes hydrolysis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_41",
+    "num": 41,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Choose the wrong statement regarding drug metabolism:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Phase I reactions include oxidation, reduction, or hydrolysis."
+      },
+      {
+        "key": "B",
+        "text": "Phase II conjugation reactions always lead to drug inactivation."
+      },
+      {
+        "key": "C",
+        "text": "Prodrugs are drugs that are inactive and are activated by metabolic reactions."
+      },
+      {
+        "key": "D",
+        "text": "Isoniazid is acetylated then undergoes hydrolysis."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_42",
+    "num": 42,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Microsomal oxidation undergo to the drug which is more:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lipid soluble."
+      },
+      {
+        "key": "B",
+        "text": "Water soluble."
+      },
+      {
+        "key": "C",
+        "text": "Low molecular weight."
+      },
+      {
+        "key": "D",
+        "text": "High molecular weight."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_43",
+    "num": 43,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following drug metabolizing reactions is entirely non-microsomal:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glucuronide conjugation."
+      },
+      {
+        "key": "B",
+        "text": "Acetylation."
+      },
+      {
+        "key": "C",
+        "text": "Oxidation."
+      },
+      {
+        "key": "D",
+        "text": "Reduction."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_44",
+    "num": 44,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Cimetidine is one of the best examples of a drug that inhibits the P 450 system. That means it inhibits the ......... of some drugs:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Absorption."
+      },
+      {
+        "key": "B",
+        "text": "Metabolism."
+      },
+      {
+        "key": "C",
+        "text": "Distribution."
+      },
+      {
+        "key": "D",
+        "text": "Excretion."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_45",
+    "num": 45,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following statements is WRONG about metabolism:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Impaired in premature babies."
+      },
+      {
+        "key": "B",
+        "text": "May convert an active drug into an active metabolite."
+      },
+      {
+        "key": "C",
+        "text": "Converts lipid soluble drugs into more polar compounds."
+      },
+      {
+        "key": "D",
+        "text": "Androgen inhibits drug metabolism."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_46",
+    "num": 46,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a hepatic microsomal enzyme inducer:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Estrogen."
+      },
+      {
+        "key": "B",
+        "text": "Phynytoin."
+      },
+      {
+        "key": "C",
+        "text": "Quinolones."
+      },
+      {
+        "key": "D",
+        "text": "Chloramphenicol."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_47",
+    "num": 47,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a hepatic microsomal enzyme inhibitor:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Erythromycin."
+      },
+      {
+        "key": "B",
+        "text": "Phenobarbitone."
+      },
+      {
+        "key": "C",
+        "text": "Phenytoin."
+      },
+      {
+        "key": "D",
+        "text": "Rifampicin."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_48",
+    "num": 48,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following conditions doesn’t cause phenytoin toxicity: a- Rifampicin treatment. b- Liver disease. c- Malnutrition. d- Hypoalbuminemia. 50 Choose the correct statement:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Patients with hypoalbuminemia should receive higher doses of drugs as phenytoin."
+      },
+      {
+        "key": "B",
+        "text": "Giving aspirin and warfarin concomitantly requires lowering the dose of warfarin."
+      },
+      {
+        "key": "C",
+        "text": "The dose of drugs should be lower in smokers than in non-smokers."
+      },
+      {
+        "key": "D",
+        "text": "As a general rule → females should receive larger doses of drugs than males."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_49",
+    "num": 49,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Drugs may act by all of the following mechanisms EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Binding to plasma proteins."
+      },
+      {
+        "key": "B",
+        "text": "Binding to specific receptors."
+      },
+      {
+        "key": "C",
+        "text": "Changing the permeability of the cell membrane to specific ions."
+      },
+      {
+        "key": "D",
+        "text": "Acting on specific enzymes."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_50",
+    "num": 50,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "NaHCO3 (Antacid) + HCl (Gastric acid) in treatment of hyperacidity, this mechanism of action:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Physical."
+      },
+      {
+        "key": "B",
+        "text": "Chemical."
+      },
+      {
+        "key": "C",
+        "text": "Inhibition of enzyme."
+      },
+      {
+        "key": "D",
+        "text": "Interference with cell division."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_51",
+    "num": 51,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The mechanism of action of NaHCO 3 in the treatment of pepticulcers is called:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adsorption."
+      },
+      {
+        "key": "B",
+        "text": "Osmosis."
+      },
+      {
+        "key": "C",
+        "text": "Chelation."
+      },
+      {
+        "key": "D",
+        "text": "Neutralization."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_52",
+    "num": 52,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following is a tyrosine kinase linked receptor:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Muscarinic cholinergic receptor ."
+      },
+      {
+        "key": "B",
+        "text": "Nicotinic cholinergic receptor ."
+      },
+      {
+        "key": "C",
+        "text": "Glucocorticoid receptor ."
+      },
+      {
+        "key": "D",
+        "text": "Insulin receptor ."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_53",
+    "num": 53,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The phrase «ability to bind to a receptor» fits the definition of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Affinity."
+      },
+      {
+        "key": "B",
+        "text": "Antagonist."
+      },
+      {
+        "key": "C",
+        "text": "Agonist."
+      },
+      {
+        "key": "D",
+        "text": "Efficacy."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_54",
+    "num": 54,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Drugs acting as «agonists» are characterized by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Having the ability to bind and fit onto specific receptors."
+      },
+      {
+        "key": "B",
+        "text": "Having the ability to elicit a response."
+      },
+      {
+        "key": "C",
+        "text": "Having a rapid rate of association and dissociation to and from the receptor ."
+      },
+      {
+        "key": "D",
+        "text": "All of the above."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_55",
+    "num": 55,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Partial agonist is characterized by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Having no affinity."
+      },
+      {
+        "key": "B",
+        "text": "Having no efficacy."
+      },
+      {
+        "key": "C",
+        "text": "Having a rapid dissociation from the receptor ."
+      },
+      {
+        "key": "D",
+        "text": "Stimulating and blocking receptors."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_56",
+    "num": 56,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Antagonists have all the following characters EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "They have affinity."
+      },
+      {
+        "key": "B",
+        "text": "They have efficacy."
+      },
+      {
+        "key": "C",
+        "text": "They have slow dissociation from the receptor"
+      },
+      {
+        "key": "D",
+        "text": "They may be competitive or non-competitive."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_57",
+    "num": 57,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "In presence of competitive antagonist:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Maximum response of agonist can never be achieved."
+      },
+      {
+        "key": "B",
+        "text": "Maximum response can be achieved by increasing the dose of the agonist."
+      },
+      {
+        "key": "C",
+        "text": "Maximum response can be achieved only if the antagonist is having intrinsic activity."
+      },
+      {
+        "key": "D",
+        "text": "None of the above."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_58",
+    "num": 58,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Regarding a competitive antagonist, The statement which is CORRECT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It causes parallel shift to the right of dose-response curve for agonist."
+      },
+      {
+        "key": "B",
+        "text": "It causes non-parallel shift in the dose-response curve."
+      },
+      {
+        "key": "C",
+        "text": "It decreases the maximal effect obtained by the agonist."
+      },
+      {
+        "key": "D",
+        "text": "High dose of the agonist cannot overcome its effect."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_59",
+    "num": 59,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Non-competitive antagonists have the following criteria except:",
+    "options": [
+      {
+        "key": "A",
+        "text": "May be reversible or irreversible."
+      },
+      {
+        "key": "B",
+        "text": "Cannot be displaced from the receptor by increasing the dose of the agonist."
+      },
+      {
+        "key": "C",
+        "text": "Cause non-parallel shift to the right of the dose-response curve of the agonist."
+      },
+      {
+        "key": "D",
+        "text": "All of the above."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_60",
+    "num": 60,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "The effect of the reversible non-competitive antagonist can be ended by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increase the concentration of the agonist."
+      },
+      {
+        "key": "B",
+        "text": "Metabolism of the antagonist."
+      },
+      {
+        "key": "C",
+        "text": "Increase the receptor sensitivity."
+      },
+      {
+        "key": "D",
+        "text": "Re-synthesis of new receptors."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_61",
+    "num": 61,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Down regulation of receptors can occur as a consequence of:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continuous use of agonists."
+      },
+      {
+        "key": "B",
+        "text": "Chronic use of CNS depressants."
+      },
+      {
+        "key": "C",
+        "text": "Continuous use of antagonists."
+      },
+      {
+        "key": "D",
+        "text": "Denervation."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_62",
+    "num": 62,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Abnormal unpredictable response due to antigen antibody reaction is termed:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Idiosyncrasy."
+      },
+      {
+        "key": "B",
+        "text": "Hypersensitivity."
+      },
+      {
+        "key": "C",
+        "text": "Teratogenicity."
+      },
+      {
+        "key": "D",
+        "text": "Iatrogenic."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_63",
+    "num": 63,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Unpredictable abnormal response to usual dose of a drug due to genetic defect:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Idiosyncracy."
+      },
+      {
+        "key": "B",
+        "text": "Teratogenicity."
+      },
+      {
+        "key": "C",
+        "text": "Supersensitivity."
+      },
+      {
+        "key": "D",
+        "text": "Tolerance."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_64",
+    "num": 64,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Drug allergy is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Not dose dependent."
+      },
+      {
+        "key": "B",
+        "text": "Due to genetic variation."
+      },
+      {
+        "key": "C",
+        "text": "Occurs in all patient."
+      },
+      {
+        "key": "D",
+        "text": "Occurs with the first exposure to the drug."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_65",
+    "num": 65,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Aspirin induced hemolytic anemia in G-6-PD deficiency is termed:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Teratogenicity."
+      },
+      {
+        "key": "B",
+        "text": "Drug dependence."
+      },
+      {
+        "key": "C",
+        "text": "Idiosyncrasy."
+      },
+      {
+        "key": "D",
+        "text": "Hypersensitivity."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_66",
+    "num": 66,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Failure of responsiveness to usual dose of a drug is called:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Idiosyncracy."
+      },
+      {
+        "key": "B",
+        "text": "Teratogenicity."
+      },
+      {
+        "key": "C",
+        "text": "Supersensitivity."
+      },
+      {
+        "key": "D",
+        "text": "Tolerance."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_67",
+    "num": 67,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Cytotoxicity of a drug is a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Predictable adverse effect."
+      },
+      {
+        "key": "B",
+        "text": "Unpredictable adverse effect."
+      },
+      {
+        "key": "C",
+        "text": "Delayed adverse effect."
+      },
+      {
+        "key": "D",
+        "text": "End of use adverse effect."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_68",
+    "num": 68,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Tolerance and dependence for a drug is considered as:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Predictable adverse effect."
+      },
+      {
+        "key": "B",
+        "text": "Unpredictable adverse effect."
+      },
+      {
+        "key": "C",
+        "text": "Chronic adverse effect."
+      },
+      {
+        "key": "D",
+        "text": "Delayed adverse effect."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_69",
+    "num": 69,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Acquired tolerance is characterized by all of the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It does not affect all actions of the drug."
+      },
+      {
+        "key": "B",
+        "text": "It is variable from one drug to another ."
+      },
+      {
+        "key": "C",
+        "text": "It affects toxic dose of the drug while the therapeutic dose is not affected."
+      },
+      {
+        "key": "D",
+        "text": "It may be due to change in the kinetics or dynamics of the drug."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_70",
+    "num": 70,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Which of the following statements best describes the term “Teratogenicity”:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abnormal response due to antigen-antibody reaction."
+      },
+      {
+        "key": "B",
+        "text": "Drug-induced disease."
+      },
+      {
+        "key": "C",
+        "text": "The ability of a drug to cause fetal malformation."
+      },
+      {
+        "key": "D",
+        "text": "Increased response to the normal dose of a drug."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_71",
+    "num": 71,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Iatrogenic diseases are produced by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bacterial microorganisms."
+      },
+      {
+        "key": "B",
+        "text": "Drugs prescribed by doctors."
+      },
+      {
+        "key": "C",
+        "text": "Old age."
+      },
+      {
+        "key": "D",
+        "text": "Blocking certain receptors."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_72",
+    "num": 72,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "What does «Placebo» mean:",
+    "options": [
+      {
+        "key": "A",
+        "text": "active metabolite of the drug."
+      },
+      {
+        "key": "B",
+        "text": "prodrug."
+      },
+      {
+        "key": "C",
+        "text": "Inert substance excludes psychological response."
+      },
+      {
+        "key": "D",
+        "text": "Exaggerated response of drug."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_as2_73",
+    "num": 73,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "اسئلة فارما.pdf",
+    "type": "mcq",
+    "stem": "Prodrug term means:",
+    "options": [
+      {
+        "key": "A",
+        "text": "The drug that prevent absorption of other drugs."
+      },
+      {
+        "key": "B",
+        "text": "Inactive drug that converted to active one by metabolism."
+      },
+      {
+        "key": "C",
+        "text": "Drug that converted to toxic product."
+      },
+      {
+        "key": "D",
+        "text": "Drug that inhibits metabolism of other drugs."
+      }
+    ],
+    "answer": null,
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY"
+    ],
+    "source": "اسئلة فارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_1",
+    "num": 74,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "The following oral dosage form is the most suitable for acid-labile drugs:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prolonged-release tablets."
+      },
+      {
+        "key": "B",
+        "text": "Sustained-release tablets."
+      },
+      {
+        "key": "C",
+        "text": "Enteric-coated capsules."
+      },
+      {
+        "key": "D",
+        "text": "Soft gelatin capsules."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_2",
+    "num": 75,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "Choose the True statement:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Elixir: aqueous solution of the drug."
+      },
+      {
+        "key": "B",
+        "text": "Syrup: sweated aqueous solution of the drug."
+      },
+      {
+        "key": "C",
+        "text": "Tincture: sweated hydroalcoholic solution."
+      },
+      {
+        "key": "D",
+        "text": "Suspension: soluble solid suspended in water."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_3",
+    "num": 76,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "All of the following are aqueous preparations EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Suspension."
+      },
+      {
+        "key": "B",
+        "text": "Elixir."
+      },
+      {
+        "key": "C",
+        "text": "Emulsion."
+      },
+      {
+        "key": "D",
+        "text": "Syrup."
+      }
+    ],
+    "answer": "B",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_4",
+    "num": 77,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "All of the following are dosage forms given orally EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Syrup."
+      },
+      {
+        "key": "B",
+        "text": "Elixir."
+      },
+      {
+        "key": "C",
+        "text": "Pellet"
+      },
+      {
+        "key": "D",
+        "text": "Suspension"
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_6",
+    "num": 78,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "Regarding modified-release preparations, all are correct EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Extends drug absorption time."
+      },
+      {
+        "key": "B",
+        "text": "Improves patient compliance."
+      },
+      {
+        "key": "C",
+        "text": "Rapid release from tablet or capsule."
+      },
+      {
+        "key": "D",
+        "text": "Reduces dosing frequency."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_7",
+    "num": 79,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "All of the following are disadvantages of oral EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Delayed onset."
+      },
+      {
+        "key": "B",
+        "text": "Variable bioavailability."
+      },
+      {
+        "key": "C",
+        "text": "Not suitable for lipophilic drugs."
+      },
+      {
+        "key": "D",
+        "text": "Not suitable during emergencies."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_12",
+    "num": 80,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "Advantages of the oral route of drug administration include the following:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Most convenient."
+      },
+      {
+        "key": "B",
+        "text": "Most economical."
+      },
+      {
+        "key": "C",
+        "text": "Easiest route."
+      },
+      {
+        "key": "D",
+        "text": "Best route in emergency"
+      }
+    ],
+    "answer": "D",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_20",
+    "num": 81,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "A disadvantage of the inhalation route is:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapid onset."
+      },
+      {
+        "key": "B",
+        "text": "Low bioavailability."
+      },
+      {
+        "key": "C",
+        "text": "Inaccurate dosing."
+      },
+      {
+        "key": "D",
+        "text": "Bypassing gut/hepatic first pass effect."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_21",
+    "num": 82,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "All of the following is dosage forms of inhalational route EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gas."
+      },
+      {
+        "key": "B",
+        "text": "Aerosol."
+      },
+      {
+        "key": "C",
+        "text": "Syrup."
+      },
+      {
+        "key": "D",
+        "text": "Powder."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_22",
+    "num": 83,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "An aqueous liquid applied to skin/mucous membranes without rubbing is a:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lotion."
+      },
+      {
+        "key": "B",
+        "text": "Dusting powder."
+      },
+      {
+        "key": "C",
+        "text": "Ointment."
+      },
+      {
+        "key": "D",
+        "text": "Cream."
+      }
+    ],
+    "answer": "A",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_23",
+    "num": 84,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "Emulsions of oil and water used topically:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ointment."
+      },
+      {
+        "key": "B",
+        "text": "Cream."
+      },
+      {
+        "key": "C",
+        "text": "Lotion."
+      },
+      {
+        "key": "D",
+        "text": "Dusting powder."
+      }
+    ],
+    "answer": "B",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_24",
+    "num": 85,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Dosage Forms & Routes of Administration",
+    "type": "mcq",
+    "stem": "All of the following is dosage forms of topical route EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Eye drops."
+      },
+      {
+        "key": "B",
+        "text": "Mouth wash."
+      },
+      {
+        "key": "C",
+        "text": "Ointment."
+      },
+      {
+        "key": "D",
+        "text": "Vial."
+      }
+    ],
+    "answer": "D",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_5",
+    "num": 86,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Advantages of the sublingual route include the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapid onset of action."
+      },
+      {
+        "key": "B",
+        "text": "Action can be stopped by spitting out the tablet."
+      },
+      {
+        "key": "C",
+        "text": "Limited usefulness for treating local conditions."
+      },
+      {
+        "key": "D",
+        "text": "Avoids hepatic pass effect."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_8",
+    "num": 87,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Which route is unsuitable for drugs with extensive hepatic first-pass metabolism?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sublingual."
+      },
+      {
+        "key": "B",
+        "text": "Rectal."
+      },
+      {
+        "key": "C",
+        "text": "Oral."
+      },
+      {
+        "key": "D",
+        "text": "Inhalation."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_9",
+    "num": 88,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "All of the following regarding retention enema is correct EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "It is taken as a therapeutic procedure."
+      },
+      {
+        "key": "B",
+        "text": "It has a small volume."
+      },
+      {
+        "key": "C",
+        "text": "It is given under low pressure."
+      },
+      {
+        "key": "D",
+        "text": "Its retention is about 5 minutes."
+      }
+    ],
+    "answer": "D",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_10",
+    "num": 89,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Which of the following clinical scenarios represents a valid indication for the administration of an evacuant enema?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ulcerative colitis."
+      },
+      {
+        "key": "B",
+        "text": "Hepatic colitis."
+      },
+      {
+        "key": "C",
+        "text": "Pre-colonoscopy preparation."
+      },
+      {
+        "key": "D",
+        "text": "High intracranial pressure."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_11",
+    "num": 90,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Considering drug administration via the rectal route, all of the following statements are correct EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fast onset."
+      },
+      {
+        "key": "B",
+        "text": "Suitable for vomiting patients."
+      },
+      {
+        "key": "C",
+        "text": "Suitable for diarrhea patients."
+      },
+      {
+        "key": "D",
+        "text": "Ideal for pediatric use."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_13",
+    "num": 91,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Immunization as BCG is given by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Intradermal injection."
+      },
+      {
+        "key": "B",
+        "text": "Subcutaneous injection."
+      },
+      {
+        "key": "C",
+        "text": "Intramuscular injection."
+      },
+      {
+        "key": "D",
+        "text": "Intravenous injection."
+      }
+    ],
+    "answer": "A",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_14",
+    "num": 92,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "An asthmatic patient received aminophylline by rapid injection. After few minutes, he suffered from arrhythmia and hypotension. Which route was mostly used?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Intradermal."
+      },
+      {
+        "key": "B",
+        "text": "Subcutaneous."
+      },
+      {
+        "key": "C",
+        "text": "Intramuscular."
+      },
+      {
+        "key": "D",
+        "text": "Intravenous."
+      }
+    ],
+    "answer": "D",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_15",
+    "num": 93,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Advantages of the intravenous route of drug administration include the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rapid onset of action."
+      },
+      {
+        "key": "B",
+        "text": "Best in shock."
+      },
+      {
+        "key": "C",
+        "text": "Best for large volumes."
+      },
+      {
+        "key": "D",
+        "text": "Least in toxic reactions."
+      }
+    ],
+    "answer": "D",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_16",
+    "num": 94,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Advantages of the intravenous route of drug administration include the following EXCEPT:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Immediate effect."
+      },
+      {
+        "key": "B",
+        "text": "100% bioavailability."
+      },
+      {
+        "key": "C",
+        "text": "Low plasma concentration."
+      },
+      {
+        "key": "D",
+        "text": "Suitable for irritant drugs."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_17",
+    "num": 95,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "The following route is used in administration of oily drugs:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sublingual."
+      },
+      {
+        "key": "B",
+        "text": "Subcutaneous."
+      },
+      {
+        "key": "C",
+        "text": "Intramuscular."
+      },
+      {
+        "key": "D",
+        "text": "Intravenous."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_18",
+    "num": 96,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "A highly irritant drug in the form of an aqueous solution can be administered by:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subcutaneous injection."
+      },
+      {
+        "key": "B",
+        "text": "Intramuscular injection."
+      },
+      {
+        "key": "C",
+        "text": "Intravenous injection."
+      },
+      {
+        "key": "D",
+        "text": "Intra-articular injection."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  },
+  {
+    "id": "pharma_general_sadd_19",
+    "num": 97,
+    "chapter": "pharma_general",
+    "chapterTitle": "General Pharmacology (PK & PD)",
+    "topic": "Practical — Routes of Administration",
+    "type": "mcq",
+    "stem": "Failure to adhere to aseptic technique during I.V injection carries a significant risk of inducing which type of reaction:",
+    "options": [
+      {
+        "key": "A",
+        "text": "Anaphylaxis."
+      },
+      {
+        "key": "B",
+        "text": "Velocity reaction."
+      },
+      {
+        "key": "C",
+        "text": "Pyrogenic reaction."
+      },
+      {
+        "key": "D",
+        "text": "Embolism."
+      }
+    ],
+    "answer": "C",
+    "pastExam": false,
+    "repeatCount": 1,
+    "tags": [
+      "LOCAL_ONLY",
+      "PRACTICAL_ROUTES"
+    ],
+    "source": "سد الحنك - عملي الفارما.pdf"
+  }
+]

@@ -1,120 +1,47 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-20",
-  "terms": [
+  "version": "pharma-local-only-v1",
+  "generatedAt": "2026-12-20",
+  "title": "Pharmacology QBank Hub (Local Folder Only)",
+  "totalQuestions": 292,
+  "chapters": [
     {
-      "id": "term1",
-      "name": "Term 1"
+      "id": "pharma_general",
+      "subject": "Pharmacology",
+      "title": "General Pharmacology (PK & PD)",
+      "shortTitle": "General (PK/PD)",
+      "file": "data/pharma_general.json",
+      "count": 97,
+      "pastExamCount": 0,
+      "repeatCount": 0,
+      "verifiedCount": 24
     },
     {
-      "id": "term2",
-      "name": "Term 2"
+      "id": "pharma_ans",
+      "subject": "Pharmacology",
+      "title": "Autonomic Nervous System (ANS)",
+      "shortTitle": "Autonomic (ANS)",
+      "file": "data/pharma_ans.json",
+      "count": 74,
+      "pastExamCount": 0,
+      "repeatCount": 0,
+      "verifiedCount": 0
+    },
+    {
+      "id": "pharma_antimicrobial",
+      "subject": "Pharmacology",
+      "title": "Antimicrobials",
+      "shortTitle": "Antimicrobials",
+      "file": "data/pharma_antimicrobial.json",
+      "count": 121,
+      "pastExamCount": 0,
+      "repeatCount": 0,
+      "verifiedCount": 0
     }
   ],
-  "subjects": [
-    {
-      "id": "pathology",
-      "term": "term1",
-      "name": "General Pathology",
-      "color": "#f43f5e",
-      "icon": "🔬",
-      "note": "UNPRINTED ONLY — Ch.1–2 New (151 MCQs) + Ch.3 Inflammation New (88 MCQs & 39 T/F) with Verified Answer Keys.",
-      "chapters": [
-        {
-          "id": "path_ch1_new",
-          "title": "Ch. 1 — Cell Injury (New Only)",
-          "file": "data/path_ch1_new.json",
-          "readyNote": "62 NEW MCQs • Verified AK"
-        },
-        {
-          "id": "path_ch2_new",
-          "title": "Ch. 2 — Accumulation & Deposition (New Only)",
-          "file": "data/path_ch2_new.json",
-          "readyNote": "89 NEW MCQs • Verified AK"
-        },
-        {
-          "id": "path_ch3_new",
-          "title": "Ch. 3 — Inflammation (New Only)",
-          "file": "data/path_ch3_new.json",
-          "readyNote": "88 MCQs + 39 T/F • Verified AK"
-        }
-      ]
-    },
-    {
-      "id": "medicine",
-      "term": "term1",
-      "name": "Internal Medicine",
-      "color": "#3b82f6",
-      "icon": "🩺",
-      "note": "UNPRINTED ONLY — 510 MCQs from Internal_Medicine_Term1_MED422_Compact_QBank.pdf (509 Verified AK; 39 printed duplicates removed). ★ Green = Sacred Midterm PDF.",
-      "chapters": [
-        {
-          "id": "med_cardio",
-          "title": "Ch. 1 — Cardiology (Term 1)",
-          "file": "data/med_cardio.json",
-          "readyNote": "123 NEW MCQs (31 ★ Green) • 123 Verified AK"
-        },
-        {
-          "id": "med_chest",
-          "title": "Ch. 2 — Chest & Pulmonology (Term 1)",
-          "file": "data/med_chest.json",
-          "readyNote": "83 NEW MCQs (22 ★ Green) • 82 Verified AK"
-        },
-        {
-          "id": "med_git",
-          "title": "Ch. 3 — GIT & Hepatology (Term 1)",
-          "file": "data/med_git.json",
-          "readyNote": "121 NEW MCQs (35 ★ Green) • 121 Verified AK"
-        },
-        {
-          "id": "med_neuro",
-          "title": "Ch. 4 — Neurology (Term 1)",
-          "file": "data/med_neuro.json",
-          "readyNote": "52 NEW MCQs (22 ★ Green) • 52 Verified AK"
-        },
-        {
-          "id": "med_appendix",
-          "title": "Ch. 5 — Appendix (Term 2 / Other)",
-          "file": "data/med_appendix.json",
-          "readyNote": "131 NEW MCQs (131 ★ Green) • 131 Verified AK"
-        }
-      ]
-    },
-    {
-      "id": "dental_materials",
-      "term": "term1",
-      "name": "Dental Materials",
-      "color": "#06b6d4",
-      "icon": "🦷",
-      "note": "Basics Ch. 1–7 are in your printed 288-page book. Ready for unprinted Applied Ch. 1–2.",
-      "chapters": []
-    },
-    {
-      "id": "microbiology",
-      "term": "term1",
-      "name": "Microbiology",
-      "color": "#10b981",
-      "icon": "🦠",
-      "note": "Current 536 QBank is in your printed 288-page book (excluded to avoid duplicates).",
-      "chapters": []
-    },
-    {
-      "id": "pharma",
-      "term": "term1",
-      "name": "Pharmacology",
-      "color": "#f59e0b",
-      "icon": "💊",
-      "note": "Current 632 QBank is in your printed 288-page book (excluded to avoid duplicates).",
-      "chapters": []
-    },
-    {
-      "id": "oral_histology",
-      "term": "term1",
-      "name": "Oral Histology",
-      "color": "#a855f7",
-      "icon": "🧬",
-      "note": "Current 637 QBank is in your printed 288-page book (ready for new additions).",
-      "chapters": []
-    }
+  "sources": [
+    "اسئلة فارما.pdf (Local Folder)",
+    "سد الحنك - عملي الفارما.pdf (Local Folder)",
+    "Antibiotics_QA.pdf (Local Folder)",
+    "اسئلة فارما-1.pdf (Local Folder)"
   ]
 }

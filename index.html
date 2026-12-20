@@ -1,656 +1,2096 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pharmacology QBank Hub — 3 Core Chapters</title>
-  <style>
-    :root {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-2: #1e293b;
-      --border: #334155;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.14);
-      --gold: #fbbf24;
-      --gold-soft: rgba(251, 191, 36, 0.15);
-      --green: #22c55e;
-      --green-soft: rgba(34, 197, 94, 0.16);
-      --red: #ef4444;
-      --red-soft: rgba(239, 68, 68, 0.16);
-      --purple: #a78bfa;
-      --purple-soft: rgba(167, 139, 250, 0.15);
-    }
-    html[data-theme="light"] {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --surface-2: #f1f5f9;
-      --border: #cbd5e1;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #0284c7;
-      --accent-soft: rgba(2, 132, 199, 0.10);
-      --gold: #b45309;
-      --gold-soft: rgba(245, 158, 11, 0.16);
-      --green: #15803d;
-      --green-soft: rgba(34, 197, 94, 0.14);
-      --red: #b91c1c;
-      --red-soft: rgba(239, 68, 68, 0.12);
-      --purple: #6d28d9;
-      --purple-soft: rgba(139, 92, 246, 0.12);
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 18px 0;
-      backdrop-filter: blur(8px);
-    }
-    .topbar {
-      max-width: 980px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .brand-dot {
-      width: 10px; height: 10px; border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 12px var(--accent);
-    }
-    .brand h1 {
-      font-size: 1.05rem;
-      margin: 0;
-      font-weight: 700;
-    }
-    .brand small {
-      color: var(--muted);
-      font-size: 0.78rem;
-    }
-    .actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    button.icon-btn {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 6px 10px;
-      cursor: pointer;
-      font-size: 0.82rem;
-      transition: all 0.15s ease;
-    }
-    button.icon-btn:hover { border-color: var(--accent); }
-    .tabs {
-      max-width: 980px;
-      margin: 10px auto 0;
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .tab {
-      background: transparent;
-      color: var(--muted);
-      border: none;
-      border-bottom: 2px solid transparent;
-      padding: 9px 14px;
-      cursor: pointer;
-      font-weight: 600;
-      font-size: 0.88rem;
-      white-space: nowrap;
-      transition: all 0.2s ease;
-    }
-    .tab:hover { color: var(--text); }
-    .tab.active {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-    .tab .count {
-      background: var(--surface-2);
-      color: var(--muted);
-      font-size: 0.72rem;
-      padding: 1px 6px;
-      border-radius: 999px;
-      margin-left: 6px;
-    }
-    .tab.active .count {
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-    main {
-      max-width: 980px;
-      margin: 16px auto 60px;
-      padding: 0 16px;
-    }
-    .stats-bar {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-    .stat {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px 14px;
-    }
-    .stat .label { font-size: 0.74rem; color: var(--muted); }
-    .stat .val { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
-    .stat .val.green { color: var(--green); }
-    .stat .val.red { color: var(--red); }
-    .stat .val.gold { color: var(--gold); }
-    .controls {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      margin-bottom: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .pill {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 5px 12px;
-      font-size: 0.8rem;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .pill:hover { border-color: var(--accent); }
-    .pill.active {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border-color: var(--accent);
-      font-weight: 600;
-    }
-    .pill.gold.active {
-      background: var(--gold-soft);
-      color: var(--gold);
-      border-color: var(--gold);
-    }
-    .search-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    input[type="search"] {
-      flex: 1;
-      min-width: 200px;
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
-      font-size: 0.88rem;
-      outline: none;
-    }
-    input[type="search"]:focus { border-color: var(--accent); }
-    .q-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px 18px;
-      margin-bottom: 12px;
-      transition: border-color 0.2s ease;
-    }
-    .q-card.past-exam { border-left: 4px solid var(--gold); }
-    .q-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 10px;
-      font-size: 0.75rem;
-    }
-    .badge {
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .badge.num { background: var(--surface-2); color: var(--muted); }
-    .badge.topic { background: var(--accent-soft); color: var(--accent); }
-    .badge.past { background: var(--gold-soft); color: var(--gold); }
-    .badge.rep { background: var(--purple-soft); color: var(--purple); }
-    .badge.newlocal { background: var(--green-soft); color: var(--green); }
-    .q-stem {
-      font-size: 0.98rem;
-      font-weight: 600;
-      margin: 0 0 12px;
-    }
-    .neg-kw { color: var(--red); text-decoration: underline; }
-    .options {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .opt {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 9px 12px;
-      cursor: pointer;
-      text-align: left;
-      color: var(--text);
-      font-size: 0.9rem;
-      transition: all 0.15s ease;
-    }
-    .opt:hover:not(:disabled) { border-color: var(--accent); }
-    .opt .key {
-      font-weight: 700;
-      min-width: 22px;
-      color: var(--accent);
-    }
-    .opt.correct {
-      background: var(--green-soft);
-      border-color: var(--green);
-    }
-    .opt.wrong {
-      background: var(--red-soft);
-      border-color: var(--red);
-    }
-    .opt.selected-unkeyed {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-    }
-    .answer-box {
-      margin-top: 10px;
-      background: var(--surface-2);
-      border-left: 3px solid var(--green);
-      border-radius: 8px;
-      padding: 10px 12px;
-      font-size: 0.88rem;
-    }
-    .self-grade-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-top: 10px;
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-    .btn-sm {
-      padding: 5px 11px;
-      border-radius: 7px;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--text);
-      cursor: pointer;
-      font-size: 0.8rem;
-      font-weight: 600;
-    }
-    .btn-sm.ok.active { background: var(--green-soft); border-color: var(--green); color: var(--green); }
-    .btn-sm.bad.active { background: var(--red-soft); border-color: var(--red); color: var(--red); }
-    .q-src {
-      margin-top: 10px;
-      font-size: 0.72rem;
-      color: var(--muted);
-    }
-    .empty {
-      text-align: center;
-      padding: 40px 16px;
-      color: var(--muted);
-      background: var(--surface);
-      border: 1px dashed var(--border);
-      border-radius: 14px;
-    }
-    .load-more {
-      display: block;
-      margin: 18px auto 0;
-      padding: 10px 22px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      font-weight: 700;
-      cursor: pointer;
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>QBank Hub — Unprinted Dental QBank</title>
+<style>
+  :root {
+    --bg: #070b14;
+    --bg-grad: radial-gradient(circle at 12% 0%, rgba(56, 189, 248, 0.11), transparent 36%),
+               radial-gradient(circle at 88% 8%, rgba(139, 92, 246, 0.10), transparent 38%),
+               radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.06), transparent 40%);
+    --surface: rgba(15, 23, 42, 0.82);
+    --surface-solid: #0f172a;
+    --surface-2: rgba(30, 41, 59, 0.65);
+    --surface-hover: rgba(51, 65, 85, 0.55);
+    --border: rgba(148, 163, 184, 0.14);
+    --border-strong: rgba(148, 163, 184, 0.28);
+    --text: #f8fafc;
+    --text-muted: #94a3b8;
+    --text-dim: #64748b;
+    --primary: #3b82f6;
+    --primary-hover: #60a5fa;
+    --primary-soft: rgba(59, 130, 246, 0.14);
+    --primary-text: #93c5fd;
+    --success: #10b981;
+    --success-soft: rgba(16, 185, 129, 0.14);
+    --danger: #f43f5e;
+    --danger-soft: rgba(244, 63, 94, 0.14);
+    --warning: #f59e0b;
+    --warning-soft: rgba(245, 158, 11, 0.14);
+    --purple: #a78bfa;
+    --purple-soft: rgba(167, 139, 250, 0.14);
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.42);
+    --shadow-glow: 0 0 0 1px rgba(59, 130, 246, 0.35), 0 12px 32px rgba(37, 99, 235, 0.18);
+    --radius: 16px;
+    --radius-sm: 11px;
+  }
+
+  [data-theme="light"] {
+    --bg: #f1f5f9;
+    --bg-grad: radial-gradient(circle at 12% 0%, rgba(59, 130, 246, 0.08), transparent 36%),
+               radial-gradient(circle at 88% 8%, rgba(139, 92, 246, 0.07), transparent 38%);
+    --surface: rgba(255, 255, 255, 0.92);
+    --surface-solid: #ffffff;
+    --surface-2: #f8fafc;
+    --surface-hover: #e2e8f0;
+    --border: rgba(15, 23, 42, 0.10);
+    --border-strong: rgba(15, 23, 42, 0.20);
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-dim: #64748b;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --primary-soft: rgba(37, 99, 235, 0.10);
+    --primary-text: #1d4ed8;
+    --success: #059669;
+    --success-soft: rgba(5, 150, 105, 0.10);
+    --danger: #e11d48;
+    --danger-soft: rgba(225, 29, 72, 0.10);
+    --warning: #d97706;
+    --warning-soft: rgba(217, 119, 6, 0.10);
+    --purple: #7c3aed;
+    --purple-soft: rgba(124, 58, 237, 0.10);
+    --shadow-sm: 0 1px 4px rgba(15, 23, 42, 0.06);
+    --shadow: 0 10px 26px rgba(15, 23, 42, 0.09);
+    --shadow-glow: 0 0 0 1px rgba(37, 99, 235, 0.25), 0 12px 28px rgba(37, 99, 235, 0.12);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; min-height: 100%; }
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg);
+    background-image: var(--bg-grad);
+    background-attachment: fixed;
+    color: var(--text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .hidden { display: none !important; }
+
+  /* Animations */
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(14px) scale(0.985); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .view-enter { animation: fadeSlideUp 0.28s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .stagger { opacity: 0; animation: fadeSlideUp 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+  /* Top Header & Subject Ribbon */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    background: color-mix(in srgb, var(--bg) 78%, transparent);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 12px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .brand-mark {
+    width: 36px; height: 36px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 16px;
+    box-shadow: 0 4px 16px rgba(59, 130, 246, 0.38);
+    flex-shrink: 0;
+  }
+  .brand-name { font-weight: 800; font-size: 15.5px; letter-spacing: -0.02em; line-height: 1.15; }
+  .brand-sub { font-size: 11px; color: var(--text-muted); font-weight: 500; }
+
+  .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 4px;
+    border-radius: 12px;
+    overflow-x: auto;
+    max-width: 100%;
+  }
+  .nav-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 13px;
+    border-radius: 9px;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    white-space: nowrap;
+    font-family: inherit;
+  }
+  .nav-pill:hover { color: var(--text); background: var(--surface-hover); }
+  .nav-pill.active {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.35);
+  }
+  .nav-pill .badge {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    color: inherit;
+  }
+  .nav-pill:not(.active) .badge.danger {
+    background: var(--danger-soft);
+    color: var(--danger);
+  }
+  .nav-pill:not(.active) .badge.warn {
+    background: var(--warning-soft);
+    color: var(--warning);
+  }
+
+  .topbar-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+  /* Always-Visible 6-Subject Bar with Smooth Transitions */
+  .subject-ribbon-wrap {
+    border-top: 1px solid var(--border);
+    background: color-mix(in srgb, var(--surface-solid) 45%, transparent);
+  }
+  .subject-ribbon {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 9px 22px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .subject-ribbon::-webkit-scrollbar { display: none; }
+  .sub-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 13px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+                background 0.2s ease,
+                border-color 0.2s ease,
+                color 0.2s ease,
+                box-shadow 0.2s ease;
+    white-space: nowrap;
+    font-family: inherit;
+    flex-shrink: 0;
+  }
+  .sub-tab:hover {
+    transform: translateY(-2px);
+    color: var(--text);
+    border-color: var(--border-strong);
+    background: var(--surface-hover);
+  }
+  .sub-tab.active {
+    color: #fff;
+    border-color: var(--accent, var(--primary));
+    background: color-mix(in srgb, var(--accent, var(--primary)) 22%, var(--surface-solid));
+    box-shadow: 0 0 0 1px var(--accent, var(--primary)), 0 6px 18px color-mix(in srgb, var(--accent, var(--primary)) 28%, transparent);
+    transform: translateY(-1px);
+  }
+  .sub-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--accent, var(--primary));
+    box-shadow: 0 0 8px var(--accent, var(--primary));
+    flex-shrink: 0;
+  }
+  .sub-count {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.16);
+    color: var(--text-muted);
+  }
+  .sub-tab.active .sub-count {
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+  }
+
+  /* Container */
+  .container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 24px 22px 60px;
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    font-family: inherit;
+    white-space: nowrap;
+  }
+  .btn:active:not(:disabled) { transform: scale(0.97); }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.30);
+  }
+  .btn-primary:hover:not(:disabled) { background: var(--primary-hover); transform: translateY(-1px); }
+  .btn-secondary {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--border);
+  }
+  .btn-secondary:hover:not(:disabled) { background: var(--surface-hover); border-color: var(--border-strong); }
+  .btn-success { background: var(--success); color: #fff; }
+  .btn-success:hover:not(:disabled) { filter: brightness(1.08); }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-danger-soft { background: var(--danger-soft); color: var(--danger); border-color: rgba(244,63,94,0.22); }
+  .btn-danger-soft:hover:not(:disabled) { background: rgba(244,63,94,0.22); }
+  .btn-warning-soft { background: var(--warning-soft); color: var(--warning); border-color: rgba(245,158,11,0.25); }
+  .btn-ghost { background: transparent; color: var(--text-muted); padding: 7px 10px; }
+  .btn-ghost:hover { background: var(--surface-hover); color: var(--text); }
+  .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 8px; }
+  .icon-btn {
+    width: 34px; height: 34px; padding: 0;
+    border-radius: 9px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    display: inline-flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    transition: all 0.16s;
+  }
+  .icon-btn:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 24px 26px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, rgba(30, 58, 138, 0.55) 0%, rgba(15, 23, 42, 0.92) 55%, rgba(88, 28, 135, 0.42) 100%);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  [data-theme="light"] .hero {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 70%, #4c1d95 100%);
+    color: #fff;
+  }
+  .hero h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: #fff; }
+  .hero p { margin: 0; font-size: 13.5px; color: rgba(226, 232, 240, 0.86); max-width: 620px; }
+  .hero-actions { display: flex; gap: 9px; flex-wrap: wrap; }
+
+  .demo-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    background: var(--warning-soft);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    font-size: 12.5px;
+  }
+
+  /* Stats */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  .stat-card:hover { transform: translateY(-2px); border-color: var(--border-strong); }
+  .stat-label { font-size: 11.5px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .stat-val { font-size: 28px; font-weight: 800; letter-spacing: -0.03em; margin-top: 4px; line-height: 1.1; }
+  .stat-sub { font-size: 11.5px; color: var(--text-dim); margin-top: 4px; }
+
+  /* 6-Subject Grid */
+  .subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .subject-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    cursor: pointer;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.22s ease,
+                box-shadow 0.22s ease;
+  }
+  .subject-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--accent, var(--primary));
+    opacity: 0.85;
+  }
+  .subject-card:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--accent, var(--primary)) 55%, var(--border));
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35), 0 0 24px color-mix(in srgb, var(--accent, var(--primary)) 18%, transparent);
+  }
+  .subject-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .sub-icon {
+    width: 42px; height: 42px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    background: color-mix(in srgb, var(--accent, var(--primary)) 16%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent, var(--primary)) 32%, transparent);
+    flex-shrink: 0;
+  }
+  .sub-title { font-size: 16px; font-weight: 800; letter-spacing: -0.015em; }
+  .sub-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+  .sub-note { font-size: 12px; color: var(--text-dim); line-height: 1.45; }
+
+  .progress-track {
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.14);
+    overflow: hidden;
+    display: flex;
+  }
+  .prog-ok { background: var(--success); height: 100%; transition: width 0.35s ease; }
+  .prog-bad { background: var(--danger); height: 100%; transition: width 0.35s ease; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .chip.ok { background: var(--success-soft); color: var(--success); border-color: rgba(16,185,129,0.22); }
+  .chip.bad { background: var(--danger-soft); color: var(--danger); border-color: rgba(244,63,94,0.22); }
+  .chip.warn { background: var(--warning-soft); color: var(--warning); border-color: rgba(245,158,11,0.22); }
+  .chip.info { background: var(--primary-soft); color: var(--primary-text); border-color: rgba(59,130,246,0.22); }
+  .chip.purple { background: var(--purple-soft); color: var(--purple); border-color: rgba(167,139,250,0.22); }
+
+  /* Chapter List */
+  .chapter-list { display: flex; flex-direction: column; gap: 10px; }
+  .chapter-row {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 15px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    transition: border-color 0.18s ease, transform 0.18s ease;
+  }
+  .chapter-row:hover { border-color: var(--border-strong); transform: translateX(3px); }
+  .chapter-info { flex: 1; min-width: 240px; }
+  .chapter-title { font-weight: 700; font-size: 14.5px; }
+  .chapter-meta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+  .chapter-actions { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+
+  /* Quiz Player */
+  .quiz-wrap { max-width: 820px; margin: 0 auto; }
+  .quiz-top {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 13px 18px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .quiz-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 26px;
+    box-shadow: var(--shadow);
+  }
+  .q-stem {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin: 16px 0 20px;
+  }
+  .option-list { display: flex; flex-direction: column; gap: 10px; }
+  .option-btn {
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 14.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    font-family: inherit;
+  }
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+    transform: translateX(3px);
+  }
+  .option-key {
+    width: 27px; height: 27px;
+    border-radius: 8px;
+    background: var(--surface-solid);
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 12px;
+    color: var(--text-muted);
+    flex-shrink: 0;
+  }
+  .option-btn.selected { border-color: var(--primary); background: var(--primary-soft); }
+  .option-btn.correct { border-color: var(--success); background: var(--success-soft); }
+  .option-btn.correct .option-key { background: var(--success); color: #fff; border-color: var(--success); }
+  .option-btn.wrong { border-color: var(--danger); background: var(--danger-soft); }
+  .option-btn.wrong .option-key { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  .exp-box {
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--primary-soft);
+    border-left: 3px solid var(--primary);
+    font-size: 13.5px;
+    color: var(--text);
+    animation: fadeIn 0.2s ease;
+  }
+  .written-box {
+    margin-top: 12px;
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+  }
+  .q-footer {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .q-dots { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .q-dot {
+    width: 31px; height: 31px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-muted);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.14s;
+  }
+  .q-dot.current { border-color: var(--primary); color: var(--primary-text); box-shadow: 0 0 0 2px var(--primary-soft); }
+  .q-dot.ok { background: var(--success-soft); color: var(--success); border-color: var(--success); }
+  .q-dot.bad { background: var(--danger-soft); color: var(--danger); border-color: var(--danger); }
+
+  /* Forms & Tables */
+  .input, .select, .textarea {
+    background: var(--surface-solid);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .input:focus, .select:focus, .textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+  }
+  .textarea { width: 100%; min-height: 140px; resize: vertical; }
+  .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 13px; }
+  .field label { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 11px 13px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); font-weight: 700; background: var(--surface-2); }
+
+  /* Modal & Toast */
+  .modal-backdrop {
+    position: fixed; inset: 0;
+    background: rgba(2, 6, 23, 0.72);
+    backdrop-filter: blur(6px);
+    display: flex; align-items: center; justify-content: center;
+    padding: 16px;
+    z-index: 60;
+    animation: fadeIn 0.16s ease;
+  }
+  .modal {
+    background: var(--surface-solid);
+    border: 1px solid var(--border-strong);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: var(--shadow);
+    padding: 22px;
+    animation: fadeSlideUp 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+  .modal-title { font-size: 16.5px; font-weight: 800; margin: 0; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+
+  .toast-wrap {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 80;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .toast {
+    background: #1e293b;
+    color: #fff;
+    border: 1px solid rgba(148,163,184,0.22);
+    padding: 11px 16px;
+    border-radius: 11px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: var(--shadow);
+    animation: fadeSlideUp 0.2s ease;
+  }
+  .toast.ok { background: #065f46; border-color: rgba(16,185,129,0.4); }
+  .toast.err { background: #881337; border-color: rgba(244,63,94,0.4); }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .subjects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .topbar-inner, .subject-ribbon, .container { padding-left: 14px; padding-right: 14px; }
+    .subjects-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .stat-val { font-size: 22px; }
+    .hero { padding: 18px; }
+    .hero h1 { font-size: 19px; }
+    .quiz-card { padding: 18px; }
+    .btn-label-hide-sm { display: none; }
+  }
+</style>
 </head>
 <body>
-  <header>
-    <div class="topbar">
-      <div class="brand">
-        <div class="brand-dot"></div>
-        <div>
-          <h1>Pharmacology QBank Hub</h1>
-          <small id="subtitle">Loading chapters...</small>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand" id="brandHome">
+      <div class="brand-mark">Q</div>
+      <div>
+        <div class="brand-name">QBank Hub</div>
+        <div class="brand-sub">Unprinted Dental QBank • 6 Subjects</div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <button class="nav-pill active" data-view="dashboard">Overview</button>
+      <button class="nav-pill" data-view="mistakes">Mistakes <span id="navWrongCount" class="badge danger">0</span></button>
+      <button class="nav-pill" data-view="bookmarks">Saved <span id="navBookmarkCount" class="badge warn">0</span></button>
+      <button class="nav-pill" data-view="history">History</button>
+      <button class="nav-pill" data-view="import">Import</button>
+    </nav>
+
+    <div class="topbar-right">
+      <button id="quickAddBtn" class="btn btn-secondary btn-sm">+ Add Q</button>
+      <button id="quickBackupBtn" class="btn btn-primary btn-sm"><span class="btn-label-hide-sm">Backup</span> ↓</button>
+      <button id="themeToggleBtn" class="icon-btn" title="Toggle Dark / Light Mode" aria-label="Toggle Theme">☾</button>
+    </div>
+  </div>
+
+  <!-- All 6 Subjects Always Visible with Smooth Hover/Active Transitions -->
+  <div class="subject-ribbon-wrap">
+    <div id="subjectRibbon" class="subject-ribbon"></div>
+  </div>
+</header>
+
+<main id="appView" class="container"></main>
+
+<div id="modalRoot"></div>
+<div id="toastWrap" class="toast-wrap"></div>
+
+<script>
+(() => {
+  const STORAGE_KEY = 'andro_qbank_hub_v1';
+
+  const DEFAULT_SUBJECTS = [
+    {
+      id: 'pathology',
+      term: 'term1',
+      name: 'General Pathology',
+      color: '#f43f5e',
+      icon: '🔬',
+      note: 'Unprinted new questions only (excludes printed Ch. 3 173 MCQs & Ch. 1–2 baseline book).',
+      chapters: [
+        { id: 'path_ch1', title: 'Ch. 1 — Cell Injury', readyNote: 'Ready to load: 48 MCQs & Cases' },
+        { id: 'path_ch2', title: 'Ch. 2 — Accumulations & Depositions', readyNote: 'Ready to load: 37 MCQs & Cases' },
+        { id: 'path_ch3', title: 'Ch. 3 — Inflammation (New Only)', readyNote: 'Ready to load: 89 MCQs, 39 T/F, 18 Written' },
+        { id: 'path_ch4', title: 'Ch. 4 — Healing & Repair', readyNote: 'Pool staged for compilation' },
+        { id: 'path_ch5', title: 'Ch. 5 — Disorders of Blood Flow', readyNote: 'Pool staged for compilation' },
+        { id: 'path_ch6', title: 'Ch. 6–8 — Growth, Neoplasia & Infections', readyNote: 'Pool staged for compilation' }
+      ]
+    },
+    {
+      id: 'medicine',
+      term: 'term1',
+      name: 'Internal Medicine',
+      color: '#3b82f6',
+      icon: '🩺',
+      note: 'Term 1 ordered strictly: Cardiology → Chest → GIT → Neurology.',
+      chapters: [
+        { id: 'med_cardio', title: 'Ch. 1 — Cardiology', readyNote: 'Master v5: 299 Qs + Telegram Cardio: 213 Qs' },
+        { id: 'med_chest', title: 'Ch. 2 — Chest & Pulmonology', readyNote: 'Master v5: 152 Qs' },
+        { id: 'med_git', title: 'Ch. 3 — GIT & Hepatology', readyNote: 'Master v5: 201 Qs' },
+        { id: 'med_neuro', title: 'Ch. 4 — Neurology', readyNote: 'Master v5: 102 Qs' }
+      ]
+    },
+    {
+      id: 'materials',
+      term: 'term1',
+      name: 'Dental Materials',
+      color: '#14b8a6',
+      icon: '🦷',
+      note: 'Applied Ch. 1–2 (excludes Agar-Agar & Plaster of Paris) + Basics Ch. 3–4.',
+      chapters: [
+        { id: 'mat_app1', title: 'Applied Ch. 1 — Impression Materials', readyNote: 'Verified: 214 Qs' },
+        { id: 'mat_app2', title: 'Applied Ch. 2 — Model & Die (Gypsum)', readyNote: 'Verified: 134 Qs' },
+        { id: 'mat_bas3', title: 'Basics Ch. 3 — Mechanical Properties', readyNote: 'Prior quiz set available' },
+        { id: 'mat_bas4', title: 'Basics Ch. 4 — Adhesion & Bonding', readyNote: 'Compiled: 85 Qs' }
+      ]
+    },
+    {
+      id: 'micro',
+      term: 'term1',
+      name: 'Microbiology',
+      color: '#a78bfa',
+      icon: '🦠',
+      note: 'General Bacteriology, Immunology & Term 1 Practical Lab.',
+      chapters: [
+        { id: 'mic_bact', title: 'Theory Ch. 1–8 — General Bacteriology', readyNote: 'Ready for JSON upload' },
+        { id: 'mic_imm', title: 'Theory Ch. 9–15 — Immunology', readyNote: 'Ready for JSON upload' },
+        { id: 'mic_prac', title: 'Practical Ch. 1–3 — Lab & Staining', readyNote: 'Ready for JSON upload' }
+      ]
+    },
+    {
+      id: 'pharma',
+      term: 'term1',
+      name: 'Pharmacology',
+      color: '#f59e0b',
+      icon: '💊',
+      note: 'Unprinted Midterm & Term 1 pharmacology sets.',
+      chapters: [
+        { id: 'ph_ans', title: 'ANS — Sympathetic & Parasympathetic', readyNote: 'Ready for JSON upload' },
+        { id: 'ph_abx', title: 'Antimicrobials', readyNote: 'Ready for JSON upload' }
+      ]
+    },
+    {
+      id: 'oral_histology',
+      term: 'term1',
+      name: 'Oral Histology',
+      color: '#ec4899',
+      icon: '🧬',
+      note: 'Tooth development, Enamel, Dentin, Pulp, Periodontium & Oral Mucosa.',
+      chapters: [
+        { id: 'oh_ch1', title: 'Ch. 1 — Tooth Development', readyNote: 'Ready for JSON upload' },
+        { id: 'oh_ch2', title: 'Ch. 2 — Enamel', readyNote: 'Ready for JSON upload' },
+        { id: 'oh_ch3', title: 'Ch. 3 — Dentin & Pulp', readyNote: 'Ready for JSON upload' },
+        { id: 'oh_ch4', title: 'Ch. 4 — Periodontium & Oral Mucosa', readyNote: 'Ready for JSON upload' }
+      ]
+    }
+  ];
+
+  const DEMO_QUESTIONS = [
+    {
+      id: 'demo_1',
+      subjectId: 'pathology',
+      chapterId: 'path_ch1',
+      type: 'mcq',
+      stem: '[DEMO] Which feature distinguishes necrosis from apoptosis on light microscopy?',
+      options: ['Cell shrinkage', 'Intact plasma membrane', 'Adjacent acute inflammation', 'Formation of apoptotic bodies'],
+      answer: 2,
+      explanation: 'Demo item to test the quiz player, Mistakes Lab, and Fresh Retry mode. Clear demo questions anytime from Import.',
+      tags: ['DEMO', 'UNPRINTED'],
+      priority: 'PY',
+      repeat: 1,
+      isDemo: true
+    },
+    {
+      id: 'demo_2',
+      subjectId: 'medicine',
+      chapterId: 'med_cardio',
+      type: 'mcq',
+      stem: '[DEMO] Which diagnostic test confirms valvular vegetations in suspected infective endocarditis?',
+      options: ['Resting ECG', 'Echocardiography', 'Chest X-ray', 'Peak flow meter'],
+      answer: 1,
+      explanation: 'Demo Cardiology item to test Fresh Attempt mode (solves cleanly without spoiling previous answers).',
+      tags: ['DEMO', 'UNPRINTED'],
+      priority: 'PY',
+      repeat: 3,
+      isDemo: true
+    },
+    {
+      id: 'demo_3',
+      subjectId: 'oral_histology',
+      chapterId: 'oh_ch2',
+      type: 'tf',
+      stem: '[DEMO] Ameloblasts produce enamel and are derived from the ectoderm (oral epithelium).',
+      options: ['True', 'False'],
+      answer: 0,
+      explanation: 'Demo Oral Histology True/False question.',
+      tags: ['DEMO'],
+      priority: 'DR',
+      repeat: 1,
+      isDemo: true
+    },
+    {
+      id: 'demo_4',
+      subjectId: 'materials',
+      chapterId: 'mat_app2',
+      type: 'written',
+      stem: '[DEMO] State how increasing the water/powder (W/P) ratio affects the setting time and compressive strength of dental gypsum.',
+      modelAnswer: 'Higher W/P ratio increases setting time and porosity, while decreasing compressive strength and setting expansion.',
+      explanation: 'Written questions use self-grading so they join your Unsolved / Wrong tracking seamlessly.',
+      tags: ['DEMO'],
+      priority: 'MQ',
+      repeat: 1,
+      isDemo: true
+    }
+  ];
+
+  function createEmptyState() {
+    return {
+      version: 2,
+      theme: 'dark',
+      subjects: JSON.parse(JSON.stringify(DEFAULT_SUBJECTS)),
+      questions: JSON.parse(JSON.stringify(DEMO_QUESTIONS)),
+      progress: {},
+      sessions: []
+    };
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return createEmptyState();
+      const parsed = JSON.parse(raw);
+      if (!parsed || !Array.isArray(parsed.subjects) || !Array.isArray(parsed.questions)) {
+        return createEmptyState();
+      }
+      // Ensure Oral Histology exists even when upgrading from v1 localStorage
+      if (!parsed.subjects.some(s => s.id === 'oral_histology')) {
+        const oh = DEFAULT_SUBJECTS.find(s => s.id === 'oral_histology');
+        parsed.subjects.push(JSON.parse(JSON.stringify(oh)));
+      }
+      // Upgrade default theme to dark on v1 -> v2 upgrade
+      if (!parsed.version || parsed.version < 2) {
+        parsed.theme = 'dark';
+        parsed.version = 2;
+      }
+      parsed.progress = parsed.progress || {};
+      parsed.sessions = Array.isArray(parsed.sessions) ? parsed.sessions : [];
+      return parsed;
+    } catch (e) {
+      return createEmptyState();
+    }
+  }
+
+  function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  let state = loadState();
+  let currentView = 'dashboard';
+  let activeSubjectId = null;
+  let quiz = null;
+  let quizTimerHandle = null;
+
+  function applyTheme() {
+    const t = state.theme === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+    const btn = document.getElementById('themeToggleBtn');
+    if (btn) btn.textContent = t === 'dark' ? '☀' : '☾';
+  }
+  applyTheme();
+
+  // Helpers
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+  const getProg = (qId) => state.progress[qId] || { status: 'unsolved', lastChosen: null, wrongCount: 0, correctCount: 0, bookmarked: false, note: '', attempts: [] };
+  const ensureProg = (qId) => {
+    if (!state.progress[qId]) {
+      state.progress[qId] = { status: 'unsolved', lastChosen: null, wrongCount: 0, correctCount: 0, bookmarked: false, note: '', attempts: [] };
+    }
+    return state.progress[qId];
+  };
+  const uid = (p = 'id') => `${p}_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+
+  function toast(msg, kind = '') {
+    const wrap = document.getElementById('toastWrap');
+    const el = document.createElement('div');
+    el.className = `toast ${kind}`;
+    el.textContent = msg;
+    wrap.appendChild(el);
+    setTimeout(() => el.remove(), 3000);
+  }
+
+  function computeStats(questions) {
+    let total = questions.length, solved = 0, correct = 0, wrong = 0, unsolved = 0, bookmarked = 0;
+    for (const q of questions) {
+      const p = getProg(q.id);
+      if (p.bookmarked) bookmarked++;
+      if (p.status === 'correct') { solved++; correct++; }
+      else if (p.status === 'wrong') { solved++; wrong++; }
+      else unsolved++;
+    }
+    return { total, solved, correct, wrong, unsolved, bookmarked, accuracy: solved ? Math.round((correct / solved) * 100) : 0 };
+  }
+
+  function stopTimer() {
+    if (quizTimerHandle) { clearInterval(quizTimerHandle); quizTimerHandle = null; }
+  }
+
+  function formatSec(sec) {
+    return `${String(Math.floor(sec / 60)).padStart(2,'0')}:${String(sec % 60).padStart(2,'0')}`;
+  }
+
+  function updateHeader() {
+    const st = computeStats(state.questions);
+    document.getElementById('navWrongCount').textContent = st.wrong;
+    document.getElementById('navBookmarkCount').textContent = st.bookmarked;
+
+    document.querySelectorAll('.nav-pill').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.view === currentView);
+    });
+
+    const ribbon = document.getElementById('subjectRibbon');
+    ribbon.innerHTML = state.subjects.map(s => {
+      const cnt = state.questions.filter(q => q.subjectId === s.id).length;
+      const isAct = currentView === 'subject-detail' && activeSubjectId === s.id;
+      return `
+        <button class="sub-tab ${isAct ? 'active' : ''}" style="--accent:${esc(s.color)};" data-ribbon-sub="${esc(s.id)}">
+          <span class="sub-dot"></span>
+          <span>${esc(s.name)}</span>
+          <span class="sub-count">${cnt}</span>
+        </button>
+      `;
+    }).join('');
+    ribbon.querySelectorAll('[data-ribbon-sub]').forEach(btn => {
+      btn.addEventListener('click', () => navigate('subject-detail', btn.dataset.ribbonSub));
+    });
+  }
+
+  function navigate(view, subjectId = null) {
+    if (view !== 'quiz') stopTimer();
+    currentView = view;
+    if (subjectId !== null) activeSubjectId = subjectId;
+    render();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function openModal(title, bodyHtml, actionsHtml = '', onBind = null) {
+    const root = document.getElementById('modalRoot');
+    root.innerHTML = `
+      <div class="modal-backdrop" id="modalBackdrop">
+        <div class="modal" role="dialog" aria-modal="true">
+          <div class="modal-head">
+            <h3 class="modal-title">${esc(title)}</h3>
+            <button class="icon-btn" id="modalCloseBtn" style="width:30px;height:30px;">✕</button>
+          </div>
+          <div>${bodyHtml}</div>
+          ${actionsHtml ? `<div class="modal-actions">${actionsHtml}</div>` : ''}
         </div>
       </div>
-      <div class="actions">
-        <button class="icon-btn" id="themeBtn" title="Toggle Dark/Light Mode">☀ Light</button>
-        <button class="icon-btn" id="shuffleBtn" title="Shuffle visible questions">⇄ Shuffle</button>
-        <button class="icon-btn" id="resetBtn" title="Reset answers for current chapter">↺ Fresh Retry</button>
-      </div>
-    </div>
-    <div class="tabs" id="chapterTabs"></div>
-  </header>
+    `;
+    const close = () => { root.innerHTML = ''; };
+    document.getElementById('modalCloseBtn').addEventListener('click', close);
+    document.getElementById('modalBackdrop').addEventListener('click', (e) => { if (e.target.id === 'modalBackdrop') close(); });
+    if (onBind) onBind(close);
+  }
 
-  <main>
-    <div class="stats-bar" id="statsBar"></div>
-
-    <div class="controls">
-      <div class="filters" id="filterPills">
-        <button class="pill active" data-filter="all">All Questions</button>
-        <button class="pill gold" data-filter="past">★ Past Exam (امتحانات سابقة)</button>
-        <button class="pill" data-filter="repeat">×2+ Repeated</button>
-        <button class="pill" data-filter="newlocal">New from Local Files</button>
-        <button class="pill" data-filter="written">Written / Matching</button>
-        <button class="pill" data-filter="unanswered">Unanswered</button>
-        <button class="pill" data-filter="mistakes">Mistakes Lab</button>
-      </div>
-      <div class="search-row">
-        <input type="search" id="searchInput" placeholder="Search question text, drug name, or topic..." />
-      </div>
-    </div>
-
-    <div id="questionsContainer"></div>
-    <button class="load-more" id="loadMoreBtn" style="display:none">Load More Questions</button>
-  </main>
-
-  <script>
-    const STORE_KEY = "pharma_qbank_hub_v1";
-    const THEME_KEY = "pharma_qbank_theme";
-
-    let manifest = null;
-    let activeChapterId = null;
-    let chapterCache = {};
-    let state = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
-    let currentFilter = "all";
-    let searchTerm = "";
-    let shuffledOrder = null;
-    let visibleLimit = 60;
-
-    function saveState() {
-      localStorage.setItem(STORE_KEY, JSON.stringify(state));
-    }
-
-    function applyTheme(theme) {
-      document.documentElement.setAttribute("data-theme", theme);
-      localStorage.setItem(THEME_KEY, theme);
-      document.getElementById("themeBtn").textContent = theme === "dark" ? "☀ Light" : "☾ Dark";
-    }
-    applyTheme(localStorage.getItem(THEME_KEY) || "dark");
-
-    document.getElementById("themeBtn").addEventListener("click", () => {
-      const cur = document.documentElement.getAttribute("data-theme");
-      applyTheme(cur === "dark" ? "light" : "dark");
+  function recordAttempt(qId, chosen, isCorrect) {
+    const p = ensureProg(qId);
+    p.status = isCorrect ? 'correct' : 'wrong';
+    p.lastChosen = chosen;
+    if (isCorrect) p.correctCount = (p.correctCount || 0) + 1;
+    else p.wrongCount = (p.wrongCount || 0) + 1;
+    p.attempts = p.attempts || [];
+    p.attempts.push({
+      sessionId: quiz ? quiz.id : 'single',
+      mode: quiz ? (quiz.fresh ? 'fresh' : quiz.mode) : 'normal',
+      chosen,
+      isCorrect,
+      ts: new Date().toISOString()
     });
+    saveState();
+    updateHeader();
+  }
 
-    function highlightNegative(text) {
-      return text
-        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-        .replace(/\b(EXCEPT|NOT|FALSE|INCORRECT|WRONG)\b/gi, '<span class="neg-kw">$1</span>');
-    }
-
-    async function loadManifest() {
-      const res = await fetch("manifest.json?v=" + Date.now());
-      manifest = await res.json();
-      document.getElementById("subtitle").textContent =
-        `${manifest.totalQuestions} Real Extracted Questions • Zero Generated`;
-      renderTabs();
-      activeChapterId = manifest.chapters[0].id;
-      await selectChapter(activeChapterId);
-    }
-
-    function renderTabs() {
-      const el = document.getElementById("chapterTabs");
-      el.innerHTML = "";
-      manifest.chapters.forEach(ch => {
-        const btn = document.createElement("button");
-        btn.className = "tab" + (ch.id === activeChapterId ? " active" : "");
-        btn.innerHTML = `${ch.shortTitle}<span class="count">${ch.count}</span>`;
-        btn.onclick = () => selectChapter(ch.id);
-        el.appendChild(btn);
-      });
-    }
-
-    async function selectChapter(cid) {
-      activeChapterId = cid;
-      shuffledOrder = null;
-      visibleLimit = 60;
-      renderTabs();
-      const ch = manifest.chapters.find(c => c.id === cid);
-      if (!chapterCache[cid]) {
-        const res = await fetch(ch.file + "?v=" + Date.now());
-        chapterCache[cid] = await res.json();
-      }
-      render();
-    }
-
-    function getFiltered() {
-      let list = [...(chapterCache[activeChapterId] || [])];
-      if (shuffledOrder) {
-        const map = new Map(list.map(q => [q.id, q]));
-        list = shuffledOrder.map(id => map.get(id)).filter(Boolean);
-      }
-      if (currentFilter === "past") list = list.filter(q => q.pastExam);
-      else if (currentFilter === "repeat") list = list.filter(q => (q.repeatCount || 1) >= 2);
-      else if (currentFilter === "newlocal") list = list.filter(q => (q.tags || []).includes("NEW_LOCAL"));
-      else if (currentFilter === "written") list = list.filter(q => q.type === "written");
-      else if (currentFilter === "unanswered") list = list.filter(q => !state[q.id]);
-      else if (currentFilter === "mistakes") list = list.filter(q => state[q.id]?.result === "wrong");
-
-      if (searchTerm) {
-        const s = searchTerm.toLowerCase();
-        list = list.filter(q =>
-          (q.stem || "").toLowerCase().includes(s) ||
-          (q.topic || "").toLowerCase().includes(s) ||
-          (q.options || []).some(o => (o.text || "").toLowerCase().includes(s))
-        );
-      }
-      return list;
-    }
-
-    function renderStats() {
-      const qs = chapterCache[activeChapterId] || [];
-      let answered = 0, correct = 0, wrong = 0, past = 0;
-      qs.forEach(q => {
-        if (q.pastExam) past++;
-        const st = state[q.id];
-        if (st) {
-          answered++;
-          if (st.result === "correct") correct++;
-          if (st.result === "wrong") wrong++;
-        }
-      });
-      document.getElementById("statsBar").innerHTML = `
-        <div class="stat"><div class="label">Total in Chapter</div><div class="val">${qs.length}</div></div>
-        <div class="stat"><div class="label">★ Past Exam</div><div class="val gold">${past}</div></div>
-        <div class="stat"><div class="label">Answered</div><div class="val">${answered}</div></div>
-        <div class="stat"><div class="label">Correct</div><div class="val green">${correct}</div></div>
-        <div class="stat"><div class="label">Mistakes Lab</div><div class="val red">${wrong}</div></div>
-      `;
-    }
-
-    function render() {
-      renderStats();
-      const filtered = getFiltered();
-      const box = document.getElementById("questionsContainer");
-      const loadMoreBtn = document.getElementById("loadMoreBtn");
-      if (filtered.length === 0) {
-        box.innerHTML = `<div class="empty">No questions match this filter or search.</div>`;
-        loadMoreBtn.style.display = "none";
-        return;
-      }
-      const slice = filtered.slice(0, visibleLimit);
-      box.innerHTML = "";
-      slice.forEach((q, idx) => {
-        const st = state[q.id] || {};
-        const card = document.createElement("div");
-        card.className = "q-card" + (q.pastExam ? " past-exam" : "");
-
-        const badges = [];
-        badges.push(`<span class="badge num">#${q.num || idx + 1}</span>`);
-        if (q.topic) badges.push(`<span class="badge topic">${q.topic}</span>`);
-        if (q.pastExam) badges.push(`<span class="badge past">★ Past Exam • مهمة امتحانات سابقة</span>`);
-        if ((q.repeatCount || 1) >= 2) badges.push(`<span class="badge rep">×${q.repeatCount} Repeated</span>`);
-        if ((q.tags || []).includes("NEW_LOCAL")) badges.push(`<span class="badge newlocal">New Local Source</span>`);
-
-        let bodyHtml = "";
-        if (q.type === "written") {
-          const shown = !!st.revealed;
-          bodyHtml = `
-            <button class="btn-sm" data-action="reveal" data-id="${q.id}">${shown ? "Hide Answer" : "Show Answer"}</button>
-            ${shown ? `<div class="answer-box"><strong>Answer:</strong> ${highlightNegative(q.answerText || "")}</div>` : ""}
-            <div class="self-grade-row">
-              <span>Self-grade:</span>
-              <button class="btn-sm ok ${st.result === "correct" ? "active" : ""}" data-grade="correct" data-id="${q.id}">✓ Got It Right</button>
-              <button class="btn-sm bad ${st.result === "wrong" ? "active" : ""}" data-grade="wrong" data-id="${q.id}">✗ Missed It</button>
-            </div>
-          `;
-        } else {
-          const hasKey = !!q.answer;
-          const optsHtml = (q.options || []).map(o => {
-            let cls = "opt";
-            if (st.selected) {
-              if (hasKey) {
-                if (o.key === q.answer) cls += " correct";
-                else if (o.key === st.selected && o.key !== q.answer) cls += " wrong";
-              } else if (o.key === st.selected) {
-                cls += " selected-unkeyed";
-              }
-            }
-            return `<button class="${cls}" data-opt="${o.key}" data-id="${q.id}">
-              <span class="key">${o.key}.</span><span>${highlightNegative(o.text)}</span>
-            </button>`;
-          }).join("");
-          bodyHtml = `<div class="options">${optsHtml}</div>`;
-          if (!hasKey && st.selected) {
-            bodyHtml += `
-              <div class="self-grade-row">
-                <span>Source PDF has no printed key — self-grade:</span>
-                <button class="btn-sm ok ${st.result === "correct" ? "active" : ""}" data-grade="correct" data-id="${q.id}">✓ Got It Right</button>
-                <button class="btn-sm bad ${st.result === "wrong" ? "active" : ""}" data-grade="wrong" data-id="${q.id}">✗ Missed It</button>
-              </div>
-            `;
-          }
-        }
-
-        card.innerHTML = `
-          <div class="q-meta">${badges.join("")}</div>
-          <p class="q-stem">${highlightNegative(q.stem)}</p>
-          ${bodyHtml}
-          <div class="q-src">Source: ${q.source || "Pharmacology QBank"}</div>
-        `;
-        box.appendChild(card);
-      });
-
-      if (filtered.length > visibleLimit) {
-        loadMoreBtn.style.display = "block";
-        loadMoreBtn.textContent = `Load More (${filtered.length - visibleLimit} remaining)`;
-      } else {
-        loadMoreBtn.style.display = "none";
-      }
-    }
-
-    document.getElementById("questionsContainer").addEventListener("click", e => {
-      const optBtn = e.target.closest("[data-opt]");
-      if (optBtn) {
-        const id = optBtn.dataset.id;
-        const key = optBtn.dataset.opt;
-        const q = (chapterCache[activeChapterId] || []).find(x => x.id === id);
-        if (!q) return;
-        const result = q.answer ? (key === q.answer ? "correct" : "wrong") : (state[id]?.result || null);
-        state[id] = { ...(state[id] || {}), selected: key, result };
-        saveState();
-        render();
-        return;
-      }
-      const gradeBtn = e.target.closest("[data-grade]");
-      if (gradeBtn) {
-        const id = gradeBtn.dataset.id;
-        const g = gradeBtn.dataset.grade;
-        state[id] = { ...(state[id] || {}), result: g };
-        saveState();
-        render();
-        return;
-      }
-      const revBtn = e.target.closest("[data-action='reveal']");
-      if (revBtn) {
-        const id = revBtn.dataset.id;
-        state[id] = { ...(state[id] || {}), revealed: !state[id]?.revealed };
-        saveState();
-        render();
-      }
-    });
-
-    document.getElementById("filterPills").addEventListener("click", e => {
-      const pill = e.target.closest(".pill");
-      if (!pill) return;
-      document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
-      pill.classList.add("active");
-      currentFilter = pill.dataset.filter;
-      visibleLimit = 60;
-      render();
-    });
-
-    document.getElementById("searchInput").addEventListener("input", e => {
-      searchTerm = e.target.value.trim();
-      visibleLimit = 60;
-      render();
-    });
-
-    document.getElementById("shuffleBtn").addEventListener("click", () => {
-      const ids = (chapterCache[activeChapterId] || []).map(q => q.id);
+  function startQuiz({ title, questionIds, mode = 'normal', fresh = false, instantFeedback = true, shuffle = false, timerSec = 0 }) {
+    let ids = [...questionIds];
+    if (!ids.length) { toast('No questions match this filter yet.', 'err'); return; }
+    if (shuffle) {
       for (let i = ids.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [ids[i], ids[j]] = [ids[j], ids[i]];
       }
-      shuffledOrder = ids;
-      render();
+    }
+    quiz = {
+      id: uid('sess'),
+      title, questionIds: ids, mode, fresh, instantFeedback,
+      idx: 0, responses: {}, startedAt: new Date().toISOString(),
+      secondsLeft: timerSec, finished: false
+    };
+    stopTimer();
+    if (timerSec > 0) {
+      quizTimerHandle = setInterval(() => {
+        if (!quiz || quiz.finished) { stopTimer(); return; }
+        quiz.secondsLeft = Math.max(0, quiz.secondsLeft - 1);
+        const el = document.getElementById('quizTimerVal');
+        if (el) el.textContent = formatSec(quiz.secondsLeft);
+        if (quiz.secondsLeft === 0) { stopTimer(); finishQuiz(); }
+      }, 1000);
+    }
+    navigate('quiz');
+  }
+
+  function finishQuiz() {
+    if (!quiz) return;
+    stopTimer();
+    quiz.finished = true;
+    let right = 0, wrong = 0, skipped = 0;
+    for (const qId of quiz.questionIds) {
+      const r = quiz.responses[qId];
+      if (!r) skipped++;
+      else {
+        if (!quiz.instantFeedback) recordAttempt(qId, r.chosen, r.isCorrect);
+        if (r.isCorrect) right++; else wrong++;
+      }
+    }
+    state.sessions.unshift({
+      id: quiz.id,
+      title: quiz.title,
+      mode: quiz.fresh ? 'Fresh Attempt' : (quiz.mode === 'retry-wrong' ? 'Mistake Retry' : 'Practice'),
+      total: quiz.questionIds.length,
+      right, wrong, skipped,
+      ts: new Date().toISOString()
+    });
+    if (state.sessions.length > 60) state.sessions.length = 60;
+    saveState();
+    updateHeader();
+    render();
+  }
+
+  function openLaunchModal(title, baseQuestions) {
+    const st = computeStats(baseQuestions);
+    const body = `
+      <div class="chips" style="margin-bottom:16px;">
+        <span class="chip">All: ${st.total}</span>
+        <span class="chip info">Unsolved: ${st.unsolved}</span>
+        <span class="chip bad">Wrong: ${st.wrong}</span>
+        <span class="chip ok">Correct: ${st.correct}</span>
+        <span class="chip warn">Saved: ${st.bookmarked}</span>
+      </div>
+      <div class="field">
+        <label>Question Scope</label>
+        <select id="launchScope" class="select">
+          <option value="all">All Questions (${st.total})</option>
+          <option value="unsolved" ${st.unsolved > 0 ? 'selected' : ''}>Unsolved Only (${st.unsolved})</option>
+          <option value="wrong">Wrong Only (${st.wrong})</option>
+          <option value="bookmarked">Saved / Bookmarked Only (${st.bookmarked})</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Session Options</label>
+        <label style="display:flex;align-items:center;gap:8px;font-weight:500;color:var(--text);cursor:pointer;">
+          <input type="checkbox" id="launchFresh" checked />
+          <span><strong>Fresh Attempt</strong> — hide previous choices & record a new attempt without erasing mistake history</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;font-weight:500;color:var(--text);cursor:pointer;margin-top:6px;">
+          <input type="checkbox" id="launchInstant" checked />
+          <span>Instant feedback after each question</span>
+        </label>
+        <label style="display:flex;align-items:center;gap:8px;font-weight:500;color:var(--text);cursor:pointer;margin-top:6px;">
+          <input type="checkbox" id="launchShuffle" />
+          <span>Shuffle question order</span>
+        </label>
+      </div>
+      <div class="field">
+        <label>Optional Timer (minutes, 0 = untimed)</label>
+        <input type="number" id="launchTimer" class="input" min="0" max="180" value="0" style="max-width:140px;" />
+      </div>
+    `;
+    openModal(`Start Session — ${title}`, body,
+      `<button class="btn btn-secondary" id="launchCancel">Cancel</button>
+       <button class="btn btn-primary" id="launchStart">Start Quiz</button>`,
+      (close) => {
+        document.getElementById('launchCancel').addEventListener('click', close);
+        document.getElementById('launchStart').addEventListener('click', () => {
+          const scope = document.getElementById('launchScope').value;
+          const fresh = document.getElementById('launchFresh').checked;
+          const instant = document.getElementById('launchInstant').checked;
+          const shuffle = document.getElementById('launchShuffle').checked;
+          const mins = Math.max(0, parseInt(document.getElementById('launchTimer').value || '0', 10) || 0);
+          const filtered = baseQuestions.filter(q => {
+            const p = getProg(q.id);
+            if (scope === 'unsolved') return p.status === 'unsolved';
+            if (scope === 'wrong') return p.status === 'wrong';
+            if (scope === 'bookmarked') return p.bookmarked;
+            return true;
+          });
+          close();
+          startQuiz({
+            title,
+            questionIds: filtered.map(q => q.id),
+            mode: scope === 'wrong' ? 'retry-wrong' : (scope === 'unsolved' ? 'unsolved' : (scope === 'bookmarked' ? 'bookmark' : 'normal')),
+            fresh, instantFeedback: instant, shuffle, timerSec: mins * 60
+          });
+        });
+      }
+    );
+  }
+
+  // Views
+  function renderDashboard() {
+    const st = computeStats(state.questions);
+    const demoCount = state.questions.filter(q => q.isDemo).length;
+    const demoBar = demoCount ? `
+      <div class="demo-bar">
+        <div><strong>Starter Demo:</strong> ${demoCount} sample items are loaded so you can test Fresh Retry & Mistakes tracking immediately.</div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-warning-soft btn-sm" id="btnTryDemo">Try Demo</button>
+          <button class="btn btn-secondary btn-sm" id="btnClearDemo">Clear Demo</button>
+        </div>
+      </div>
+    ` : '';
+
+    const cards = state.subjects.map((s, idx) => {
+      const qs = state.questions.filter(q => q.subjectId === s.id);
+      const ss = computeStats(qs);
+      const okW = ss.total ? (ss.correct / ss.total) * 100 : 0;
+      const badW = ss.total ? (ss.wrong / ss.total) * 100 : 0;
+      return `
+        <div class="subject-card stagger" style="--accent:${esc(s.color)};animation-delay:${idx * 55}ms;" data-open-subject="${esc(s.id)}">
+          <div class="subject-top">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <div class="sub-icon">${esc(s.icon)}</div>
+              <div>
+                <div class="sub-title">${esc(s.name)}</div>
+                <div class="sub-meta">${s.chapters.length} chapters</div>
+              </div>
+            </div>
+            <span class="chip">${ss.total} Qs</span>
+          </div>
+          <div class="sub-note">${esc(s.note || '')}</div>
+          <div class="progress-track">
+            <div class="prog-ok" style="width:${okW}%"></div>
+            <div class="prog-bad" style="width:${badW}%"></div>
+          </div>
+          <div class="chips">
+            <span class="chip info">Unsolved: ${ss.unsolved}</span>
+            <span class="chip ok">Correct: ${ss.correct}</span>
+            <span class="chip bad">Wrong: ${ss.wrong}</span>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:auto;">
+            <button class="btn btn-primary btn-sm" style="flex:1;" data-open-subject="${esc(s.id)}">Open Chapters</button>
+            <button class="btn btn-secondary btn-sm" data-launch-subject="${esc(s.id)}" ${ss.total === 0 ? 'disabled' : ''}>Practice</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    return `
+      <div class="view-enter">
+        <div class="hero">
+          <div>
+            <h1>Your Unprinted QBank Command Center</h1>
+            <p>All 6 subjects in one place. Every answer, mistake, bookmark, and fresh retry is saved automatically so you can drill weak chapters cleanly across both terms.</p>
+          </div>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="heroRetryWrong" ${st.wrong === 0 ? 'disabled' : ''}>Retry Mistakes (${st.wrong})</button>
+            <button class="btn btn-secondary" id="heroImport">Import JSON</button>
+          </div>
+        </div>
+
+        ${demoBar}
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Total Loaded</div>
+            <div class="stat-val">${st.total}</div>
+            <div class="stat-sub">Across ${state.subjects.length} subjects</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Unsolved</div>
+            <div class="stat-val" style="color:var(--primary-text);">${st.unsolved}</div>
+            <div class="stat-sub">Ready to practice</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Active Mistakes</div>
+            <div class="stat-val" style="color:var(--danger);">${st.wrong}</div>
+            <div class="stat-sub">Tracked in Mistakes Lab</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Accuracy</div>
+            <div class="stat-val" style="color:var(--success);">${st.accuracy}%</div>
+            <div class="stat-sub">${st.correct} / ${st.solved} solved right</div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
+          <h2 style="margin:0;font-size:17px;font-weight:800;letter-spacing:-0.015em;">All Subjects (${state.subjects.length})</h2>
+          <button class="btn btn-secondary btn-sm" id="addSubjectBtn">+ Add Subject</button>
+        </div>
+
+        <div class="subjects-grid">${cards}</div>
+      </div>
+    `;
+  }
+
+  function renderSubjectDetail() {
+    const s = state.subjects.find(x => x.id === activeSubjectId);
+    if (!s) { navigate('dashboard'); return ''; }
+    const subQs = state.questions.filter(q => q.subjectId === s.id);
+    const st = computeStats(subQs);
+
+    const rows = s.chapters.map((ch, idx) => {
+      const qs = subQs.filter(q => q.chapterId === ch.id);
+      const cst = computeStats(qs);
+      const okW = cst.total ? (cst.correct / cst.total) * 100 : 0;
+      const badW = cst.total ? (cst.wrong / cst.total) * 100 : 0;
+      return `
+        <div class="chapter-row stagger" style="animation-delay:${idx * 45}ms;">
+          <div class="chapter-info">
+            <div class="chapter-title">${esc(ch.title)}</div>
+            <div class="chapter-meta">${ch.readyNote ? esc(ch.readyNote) : 'No questions loaded yet — upload JSON when ready.'}</div>
+            <div class="progress-track" style="margin-top:9px;max-width:360px;">
+              <div class="prog-ok" style="width:${okW}%"></div>
+              <div class="prog-bad" style="width:${badW}%"></div>
+            </div>
+            <div class="chips" style="margin-top:8px;">
+              <span class="chip">All: ${cst.total}</span>
+              <span class="chip info">Unsolved: ${cst.unsolved}</span>
+              <span class="chip bad">Wrong: ${cst.wrong}</span>
+              <span class="chip ok">Correct: ${cst.correct}</span>
+            </div>
+          </div>
+          <div class="chapter-actions">
+            <button class="btn btn-primary btn-sm" data-launch-ch="${esc(ch.id)}" ${cst.total === 0 ? 'disabled' : ''}>Start / Fresh</button>
+            <button class="btn btn-danger-soft btn-sm" data-retry-ch="${esc(ch.id)}" ${cst.wrong === 0 ? 'disabled' : ''}>Mistakes (${cst.wrong})</button>
+            <button class="btn btn-secondary btn-sm" data-reset-ch="${esc(ch.id)}" ${cst.solved === 0 ? 'disabled' : ''}>Reset</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    return `
+      <div class="view-enter">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
+          <button class="btn btn-secondary btn-sm" id="backHome">← All Subjects</button>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-secondary btn-sm" id="addChapterBtn">+ Add Chapter</button>
+            <button class="btn btn-primary btn-sm" data-launch-subject="${esc(s.id)}" ${st.total === 0 ? 'disabled' : ''}>Practice Full Subject (${st.total})</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:16px;border-left:4px solid ${esc(s.color)};--accent:${esc(s.color)};">
+          <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+            <div class="sub-icon" style="width:48px;height:48px;font-size:24px;">${esc(s.icon)}</div>
+            <div style="flex:1;min-width:200px;">
+              <h2 style="margin:0 0 3px;font-size:20px;font-weight:800;">${esc(s.name)}</h2>
+              <div style="font-size:12.5px;color:var(--text-muted);">${esc(s.note || '')}</div>
+            </div>
+            <div class="chips">
+              <span class="chip info">Unsolved: ${st.unsolved}</span>
+              <span class="chip bad">Wrong: ${st.wrong}</span>
+              <span class="chip ok">Accuracy: ${st.accuracy}%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-list">${rows}</div>
+      </div>
+    `;
+  }
+
+  function renderMistakes() {
+    const wrongQs = state.questions.filter(q => getProg(q.id).status === 'wrong');
+    const histQs = state.questions.filter(q => (getProg(q.id).wrongCount || 0) > 0 && getProg(q.id).status !== 'wrong');
+    return `
+      <div class="view-enter">
+        <div class="card" style="margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+          <div>
+            <h2 style="margin:0 0 4px;font-size:18px;font-weight:800;">Mistakes Lab (${wrongQs.length})</h2>
+            <div style="font-size:12.5px;color:var(--text-muted);">Every question you miss lands here automatically. Hit <strong>Fresh Retry</strong> to solve them clean without seeing your old wrong choice.</div>
+          </div>
+          <button class="btn btn-danger" id="btnRetryAllWrong" ${wrongQs.length === 0 ? 'disabled' : ''}>Fresh Retry All (${wrongQs.length})</button>
+        </div>
+
+        ${wrongQs.length === 0 ? `
+          <div class="card" style="text-align:center;padding:44px 18px;color:var(--text-muted);">
+            <div style="font-size:32px;margin-bottom:8px;">✓</div>
+            <div style="font-weight:700;color:var(--text);">No active mistakes</div>
+            <div style="font-size:12.5px;margin-top:4px;">Questions you answer incorrectly will appear here automatically.</div>
+          </div>
+        ` : `
+          <div class="card table-wrap">
+            <table>
+              <thead><tr><th>Question</th><th>Subject / Chapter</th><th>Missed</th><th>Action</th></tr></thead>
+              <tbody>
+                ${wrongQs.map(q => {
+                  const p = getProg(q.id);
+                  const sub = state.subjects.find(s => s.id === q.subjectId);
+                  const ch = sub ? sub.chapters.find(c => c.id === q.chapterId) : null;
+                  return `
+                    <tr>
+                      <td style="min-width:260px;">${esc(q.stem)}</td>
+                      <td>${esc(sub ? sub.name : q.subjectId)}<div style="font-size:11px;color:var(--text-muted);">${esc(ch ? ch.title : '')}</div></td>
+                      <td><span class="chip bad">×${p.wrongCount || 1}</span></td>
+                      <td>
+                        <div style="display:flex;gap:6px;">
+                          <button class="btn btn-primary btn-sm" data-solve-one="${esc(q.id)}">Fresh Retry</button>
+                          <button class="btn btn-secondary btn-sm" data-master-one="${esc(q.id)}">Mark Mastered</button>
+                        </div>
+                      </td>
+                    </tr>
+                  `;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        `}
+
+        ${histQs.length > 0 ? `
+          <div class="card" style="margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <div>
+              <strong>Previously Missed — Now Mastered (${histQs.length})</strong>
+              <div style="font-size:12px;color:var(--text-muted);">You got these wrong earlier and later solved them right.</div>
+            </div>
+            <button class="btn btn-secondary btn-sm" id="btnRetryHistoricWrong">Re-test Fresh</button>
+          </div>
+        ` : ''}
+      </div>
+    `;
+  }
+
+  function renderBookmarks() {
+    const bqs = state.questions.filter(q => getProg(q.id).bookmarked);
+    return `
+      <div class="view-enter">
+        <div class="card" style="margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h2 style="margin:0 0 4px;font-size:18px;font-weight:800;">Saved for Review (${bqs.length})</h2>
+            <div style="font-size:12.5px;color:var(--text-muted);">Bookmark tough or high-yield questions for rapid exam-night review.</div>
+          </div>
+          <button class="btn btn-primary" id="btnSolveBookmarks" ${bqs.length === 0 ? 'disabled' : ''}>Practice Saved (${bqs.length})</button>
+        </div>
+        ${bqs.length === 0 ? `
+          <div class="card" style="text-align:center;padding:42px;color:var(--text-muted);">No bookmarked questions yet.</div>
+        ` : `
+          <div class="chapter-list">
+            ${bqs.map(q => {
+              const p = getProg(q.id);
+              const sub = state.subjects.find(s => s.id === q.subjectId);
+              return `
+                <div class="chapter-row">
+                  <div class="chapter-info">
+                    <div style="font-weight:600;font-size:14px;">${esc(q.stem)}</div>
+                    <div class="chapter-meta">${esc(sub ? sub.name : '')} ${p.note ? `• Note: ${esc(p.note)}` : ''}</div>
+                  </div>
+                  <div class="chapter-actions">
+                    <button class="btn btn-primary btn-sm" data-solve-one="${esc(q.id)}">Solve</button>
+                    <button class="btn btn-secondary btn-sm" data-unbookmark="${esc(q.id)}">Remove</button>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `}
+      </div>
+    `;
+  }
+
+  function renderHistory() {
+    if (!state.sessions.length) {
+      return `<div class="view-enter"><div class="card" style="text-align:center;padding:44px;color:var(--text-muted);">No completed sessions yet. Finish a quiz session and it will be logged here.</div></div>`;
+    }
+    return `
+      <div class="view-enter">
+        <div class="card table-wrap">
+          <h2 style="margin:0 0 14px;font-size:18px;font-weight:800;">Session History</h2>
+          <table>
+            <thead><tr><th>Session</th><th>Mode</th><th>Score</th><th>Date</th></tr></thead>
+            <tbody>
+              ${state.sessions.map(s => {
+                const dt = new Date(s.ts);
+                const pct = s.total ? Math.round((s.right / s.total) * 100) : 0;
+                return `
+                  <tr>
+                    <td><strong>${esc(s.title)}</strong></td>
+                    <td><span class="chip purple">${esc(s.mode)}</span></td>
+                    <td><span class="chip ok">${s.right} right</span> <span class="chip bad">${s.wrong} wrong</span> <span class="chip">${pct}%</span></td>
+                    <td style="font-size:12px;color:var(--text-muted);">${dt.toLocaleDateString()} ${dt.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'})}</td>
+                  </tr>
+                `;
+              }).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderImport() {
+    const subOpts = state.subjects.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
+    return `
+      <div class="view-enter">
+        <div class="card" style="margin-bottom:16px;">
+          <h2 style="margin:0 0 6px;font-size:17px;font-weight:800;">1. Import Questions (JSON)</h2>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-bottom:14px;">Drop or paste any chapter JSON file to merge new questions without overwriting your saved progress. Duplicate stems are skipped automatically.</div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;">
+            <div class="field"><label>Default Subject</label><select id="impSubject" class="select">${subOpts}</select></div>
+            <div class="field"><label>Default Chapter</label><select id="impChapter" class="select"></select></div>
+          </div>
+          <div class="field">
+            <label>Upload JSON File or Paste Below</label>
+            <input type="file" id="impFile" accept=".json,application/json" class="input" style="margin-bottom:8px;" />
+            <textarea id="impJsonText" class="textarea" placeholder='[{"stem":"Question text?","options":["A","B","C","D"],"answer":1,"explanation":"Why B is correct","priority":"PY"}]'></textarea>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-primary" id="btnDoImport">Import Questions</button>
+            <button class="btn btn-secondary" id="btnClearDemo2">Clear Demo Items</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin:0 0 6px;font-size:17px;font-weight:800;">2. Progress Backup & Restore</h2>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-bottom:14px;">Export all subjects, questions, answers, mistakes, bookmarks, and notes into one backup file to move between devices anytime.</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            <button class="btn btn-success" id="btnExportBackup">Download Full Backup (.json)</button>
+            <label class="btn btn-secondary" style="cursor:pointer;">
+              Restore Backup
+              <input type="file" id="restoreBackupFile" accept=".json,application/json" class="hidden" />
+            </label>
+            <button class="btn btn-danger-soft" id="btnResetAllProgress">Reset All Progress</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderQuiz() {
+    if (!quiz) { navigate('dashboard'); return ''; }
+    if (quiz.finished) {
+      let right = 0, wrong = 0, skipped = 0;
+      const wrongIds = [];
+      for (const id of quiz.questionIds) {
+        const r = quiz.responses[id];
+        if (!r) skipped++;
+        else if (r.isCorrect) right++;
+        else { wrong++; wrongIds.push(id); }
+      }
+      const pct = quiz.questionIds.length ? Math.round((right / quiz.questionIds.length) * 100) : 0;
+      return `
+        <div class="quiz-wrap view-enter">
+          <div class="card" style="text-align:center;padding:38px 22px;">
+            <div style="font-size:44px;font-weight:800;letter-spacing:-0.04em;color:${pct>=75?'var(--success)':(pct>=50?'var(--warning)':'var(--danger)')};">${pct}%</div>
+            <h2 style="margin:6px 0 14px;font-size:19px;">Session Complete — ${esc(quiz.title)}</h2>
+            <div class="chips" style="justify-content:center;margin-bottom:20px;">
+              <span class="chip ok">Correct: ${right}</span>
+              <span class="chip bad">Wrong: ${wrong}</span>
+              <span class="chip">Skipped: ${skipped}</span>
+            </div>
+            <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+              ${wrongIds.length ? `<button class="btn btn-danger" id="resRetryWrong">Fresh Retry Wrong (${wrongIds.length})</button>` : ''}
+              <button class="btn btn-primary" id="resRestartFresh">Restart Full Fresh</button>
+              <button class="btn btn-secondary" id="resHome">Back to Overview</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    const q = state.questions.find(x => x.id === quiz.questionIds[quiz.idx]);
+    if (!q) return '';
+    const p = getProg(q.id);
+    const resp = quiz.responses[q.id] || null;
+    const answered = !!resp;
+    const showFeedback = answered && quiz.instantFeedback;
+    const keys = ['A', 'B', 'C', 'D', 'E', 'F'];
+
+    let bodyHtml = '';
+    if (q.type === 'written') {
+      const revealed = resp && resp.revealed;
+      bodyHtml = `
+        <div class="written-box">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+            <strong>Written Question (Self-Graded)</strong>
+            ${!revealed ? `<button class="btn btn-primary btn-sm" id="btnRevealWritten">Show Model Answer</button>` : ''}
+          </div>
+          ${revealed ? `
+            <div style="margin-top:12px;padding:12px;background:var(--surface-solid);border-radius:9px;border:1px solid var(--border);font-size:14px;">
+              ${esc(q.modelAnswer || q.explanation || 'No model answer stored.')}
+            </div>
+            ${!answered ? `
+              <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;">
+                <button class="btn btn-success btn-sm" id="btnSelfCorrect">I Got It Right ✓</button>
+                <button class="btn btn-danger btn-sm" id="btnSelfWrong">Missed It (Add to Mistakes) ✕</button>
+              </div>
+            ` : `
+              <div style="margin-top:10px;">
+                <span class="chip ${resp.isCorrect ? 'ok' : 'bad'}">${resp.isCorrect ? 'Marked Correct ✓' : 'Marked Wrong — Added to Mistakes Lab'}</span>
+              </div>
+            `}
+          ` : ''}
+        </div>
+      `;
+    } else {
+      const noAK = (typeof q.answer !== 'number' || q.answer < 0);
+      bodyHtml = `<div class="option-list">` + (q.options || []).map((opt, i) => {
+        let cls = 'option-btn';
+        if (answered) {
+          if (noAK) {
+            if (i === resp.chosen) cls += (resp.graded ? (resp.isCorrect ? ' correct' : ' wrong') : ' selected');
+          } else if (showFeedback) {
+            if (i === q.answer) cls += ' correct';
+            else if (i === resp.chosen && !resp.isCorrect) cls += ' wrong';
+          } else if (i === resp.chosen) cls += ' selected';
+        }
+        return `
+          <button class="${cls}" data-opt="${i}" ${(showFeedback && !noAK) || (resp && resp.graded) ? 'disabled' : ''}>
+            <span class="option-key">${keys[i] || i+1}</span>
+            <span>${esc(opt)}</span>
+          </button>
+        `;
+      }).join('') + `</div>`;
+      if (noAK) {
+        bodyHtml += `
+          <div class="written-box" style="margin-top:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+              <span style="font-size:12.5px;color:var(--text-muted);">No embedded answer key in source sheet — pick your choice, check the sheet, then grade yourself:</span>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="btn btn-success btn-sm" id="btnSelfCorrect" ${resp && resp.graded ? 'disabled' : ''}>Got It Right ✓</button>
+                <button class="btn btn-danger btn-sm" id="btnSelfWrong" ${resp && resp.graded ? 'disabled' : ''}>Missed It (Add to Mistakes) ✕</button>
+              </div>
+            </div>
+            ${q.explanation ? `<div style="margin-top:8px;font-size:12px;color:var(--text-dim);">${esc(q.explanation)}</div>` : ''}
+          </div>
+        `;
+      }
+    }
+
+    const expHtml = (showFeedback && q.explanation && q.type !== 'written')
+      ? `<div class="exp-box"><strong>Explanation:</strong> ${esc(q.explanation)}</div>` : '';
+
+    return `
+      <div class="quiz-wrap view-enter">
+        <div class="quiz-top">
+          <div class="chips">
+            <span class="chip info">Q ${quiz.idx + 1} / ${quiz.questionIds.length}</span>
+            ${quiz.fresh ? `<span class="chip purple">Fresh Attempt</span>` : ''}
+            ${p.wrongCount > 0 ? `<span class="chip bad">Missed ×${p.wrongCount} before</span>` : ''}
+            ${quiz.secondsLeft > 0 ? `<span class="chip warn">⏱ <span id="quizTimerVal">${formatSec(quiz.secondsLeft)}</span></span>` : ''}
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn btn-secondary btn-sm" id="btnFinishQuiz">Finish</button>
+            <button class="btn btn-ghost btn-sm" id="btnExitQuiz">Exit</button>
+          </div>
+        </div>
+
+        <div class="quiz-card">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <div class="chips">
+              ${q.priority ? `<span class="chip ${q.priority==='PY'?'bad':(q.priority==='DR'?'warn':'')}">${esc(q.priority)}</span>` : ''}
+              ${q.repeat > 1 ? `<span class="chip">×${q.repeat}</span>` : ''}
+              ${(q.tags || []).map(t => `<span class="chip info">${esc(t)}</span>`).join('')}
+            </div>
+            <button class="btn btn-sm ${p.bookmarked ? 'btn-warning-soft' : 'btn-secondary'}" id="btnToggleBookmark">
+              ${p.bookmarked ? '★ Saved' : '☆ Save'}
+            </button>
+          </div>
+
+          <div class="q-stem">${esc(q.stem)}</div>
+          ${bodyHtml}
+          ${expHtml}
+
+          <div style="margin-top:16px;">
+            <label style="font-size:11.5px;font-weight:600;color:var(--text-muted);display:block;margin-bottom:5px;">Personal Note (auto-saved)</label>
+            <input type="text" id="qNoteInput" class="input" style="width:100%;" value="${esc(p.note || '')}" placeholder="Write a quick exam reminder..." />
+          </div>
+
+          <div class="q-footer">
+            <button class="btn btn-secondary btn-sm" id="btnPrevQ" ${quiz.idx === 0 ? 'disabled' : ''}>← Previous</button>
+            <span style="font-size:11.5px;color:var(--text-dim);">Keys: A–D select • Enter next</span>
+            <button class="btn btn-primary btn-sm" id="btnNextQ">${quiz.idx === quiz.questionIds.length - 1 ? 'Finish & Score' : 'Next →'}</button>
+          </div>
+        </div>
+
+        <div class="q-dots">
+          ${quiz.questionIds.map((id, i) => {
+            const r = quiz.responses[id];
+            let dc = 'q-dot';
+            if (i === quiz.idx) dc += ' current';
+            if (r && quiz.instantFeedback) dc += (r.isCorrect ? ' ok' : ' bad');
+            return `<button class="${dc}" data-jump="${i}">${i + 1}</button>`;
+          }).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  function render() {
+    updateHeader();
+    const container = document.getElementById('appView');
+    if (currentView === 'dashboard') container.innerHTML = renderDashboard();
+    else if (currentView === 'subject-detail') container.innerHTML = renderSubjectDetail();
+    else if (currentView === 'mistakes') container.innerHTML = renderMistakes();
+    else if (currentView === 'bookmarks') container.innerHTML = renderBookmarks();
+    else if (currentView === 'history') container.innerHTML = renderHistory();
+    else if (currentView === 'import') container.innerHTML = renderImport();
+    else if (currentView === 'quiz') container.innerHTML = renderQuiz();
+    bindEvents();
+  }
+
+  function bindEvents() {
+    const on = (id, ev, fn) => { const el = document.getElementById(id); if (el) el.addEventListener(ev, fn); };
+
+    document.querySelectorAll('[data-open-subject]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        if (e.target.closest('[data-launch-subject]')) return;
+        navigate('subject-detail', el.dataset.openSubject);
+      });
+    });
+    document.querySelectorAll('[data-launch-subject]').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const s = state.subjects.find(x => x.id === btn.dataset.launchSubject);
+        openLaunchModal(s.name, state.questions.filter(q => q.subjectId === s.id));
+      });
+    });
+    document.querySelectorAll('[data-launch-ch]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const s = state.subjects.find(x => x.id === activeSubjectId);
+        const ch = s.chapters.find(c => c.id === btn.dataset.launchCh);
+        openLaunchModal(ch.title, state.questions.filter(q => q.chapterId === ch.id));
+      });
+    });
+    document.querySelectorAll('[data-retry-ch]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const s = state.subjects.find(x => x.id === activeSubjectId);
+        const ch = s.chapters.find(c => c.id === btn.dataset.retryCh);
+        const qs = state.questions.filter(q => q.chapterId === ch.id && getProg(q.id).status === 'wrong');
+        startQuiz({ title: `Mistakes: ${ch.title}`, questionIds: qs.map(q => q.id), mode: 'retry-wrong', fresh: true, instantFeedback: true });
+      });
+    });
+    document.querySelectorAll('[data-reset-ch]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const chId = btn.dataset.resetCh;
+        openModal('Reset Chapter Status',
+          `<p style="font-size:13.5px;color:var(--text-muted);">Choose <strong>Soft Reset</strong> to mark all items Unsolved for a fresh pass while keeping your mistake history, or <strong>Hard Reset</strong> to wipe history too.</p>`,
+          `<button class="btn btn-secondary" id="rsCancel">Cancel</button>
+           <button class="btn btn-primary" id="rsSoft">Soft Reset</button>
+           <button class="btn btn-danger" id="rsHard">Hard Reset</button>`,
+          (close) => {
+            document.getElementById('rsCancel').addEventListener('click', close);
+            document.getElementById('rsSoft').addEventListener('click', () => {
+              state.questions.filter(q => q.chapterId === chId).forEach(q => {
+                const p = ensureProg(q.id); p.status = 'unsolved'; p.lastChosen = null;
+              });
+              saveState(); close(); toast('Chapter reset for a fresh attempt ✓', 'ok'); render();
+            });
+            document.getElementById('rsHard').addEventListener('click', () => {
+              state.questions.filter(q => q.chapterId === chId).forEach(q => { delete state.progress[q.id]; });
+              saveState(); close(); toast('Chapter history wiped', 'ok'); render();
+            });
+          }
+        );
+      });
     });
 
-    document.getElementById("resetBtn").addEventListener("click", () => {
-      if (!confirm("Clear saved answers for this chapter only?")) return;
-      (chapterCache[activeChapterId] || []).forEach(q => delete state[q.id]);
-      saveState();
-      render();
+    on('backHome', 'click', () => navigate('dashboard'));
+    on('btnTryDemo', 'click', () => openLaunchModal('Demo Starter', state.questions.filter(q => q.isDemo)));
+    on('btnClearDemo', 'click', clearDemoQuestions);
+    on('btnClearDemo2', 'click', clearDemoQuestions);
+    on('heroImport', 'click', () => navigate('import'));
+    on('heroRetryWrong', 'click', () => {
+      const w = state.questions.filter(q => getProg(q.id).status === 'wrong');
+      startQuiz({ title: 'All Mistakes — Fresh Retry', questionIds: w.map(q => q.id), mode: 'retry-wrong', fresh: true, instantFeedback: true });
+    });
+    on('addSubjectBtn', 'click', openAddSubjectModal);
+    on('addChapterBtn', 'click', openAddChapterModal);
+
+    // Mistakes & Bookmarks
+    on('btnRetryAllWrong', 'click', () => {
+      const w = state.questions.filter(q => getProg(q.id).status === 'wrong');
+      startQuiz({ title: 'Mistakes Lab — Fresh Retry', questionIds: w.map(q => q.id), mode: 'retry-wrong', fresh: true, instantFeedback: true });
+    });
+    on('btnRetryHistoricWrong', 'click', () => {
+      const qs = state.questions.filter(q => (getProg(q.id).wrongCount || 0) > 0 && getProg(q.id).status !== 'wrong');
+      startQuiz({ title: 'Previously Missed Review', questionIds: qs.map(q => q.id), mode: 'retry-wrong', fresh: true, instantFeedback: true });
+    });
+    on('btnSolveBookmarks', 'click', () => {
+      const qs = state.questions.filter(q => getProg(q.id).bookmarked);
+      startQuiz({ title: 'Saved Questions', questionIds: qs.map(q => q.id), mode: 'bookmark', fresh: true, instantFeedback: true });
+    });
+    document.querySelectorAll('[data-solve-one]').forEach(btn => {
+      btn.addEventListener('click', () => startQuiz({ title: 'Fresh Retry', questionIds: [btn.dataset.solveOne], fresh: true, instantFeedback: true }));
+    });
+    document.querySelectorAll('[data-master-one]').forEach(btn => {
+      btn.addEventListener('click', () => { ensureProg(btn.dataset.masterOne).status = 'correct'; saveState(); toast('Marked as mastered ✓', 'ok'); render(); });
+    });
+    document.querySelectorAll('[data-unbookmark]').forEach(btn => {
+      btn.addEventListener('click', () => { ensureProg(btn.dataset.unbookmark).bookmarked = false; saveState(); render(); });
     });
 
-    document.getElementById("loadMoreBtn").addEventListener("click", () => {
-      visibleLimit += 60;
-      render();
+    // Import
+    const impSub = document.getElementById('impSubject');
+    const impCh = document.getElementById('impChapter');
+    if (impSub && impCh) {
+      const fillCh = () => {
+        const s = state.subjects.find(x => x.id === impSub.value);
+        impCh.innerHTML = s ? s.chapters.map(c => `<option value="${esc(c.id)}">${esc(c.title)}</option>`).join('') : '';
+      };
+      fillCh();
+      impSub.addEventListener('change', fillCh);
+    }
+    const impFile = document.getElementById('impFile');
+    if (impFile) {
+      impFile.addEventListener('change', (e) => {
+        const f = e.target.files[0]; if (!f) return;
+        const r = new FileReader();
+        r.onload = () => { document.getElementById('impJsonText').value = r.result; toast('File loaded — click Import Questions', 'ok'); };
+        r.readAsText(f);
+      });
+    }
+    on('btnDoImport', 'click', handleJsonImport);
+    on('btnExportBackup', 'click', exportBackup);
+    const restoreFile = document.getElementById('restoreBackupFile');
+    if (restoreFile) restoreFile.addEventListener('change', handleRestoreBackup);
+    on('btnResetAllProgress', 'click', () => {
+      openModal('Reset All Progress?', '<p style="font-size:13.5px;color:var(--text-muted);">Clears all saved answers, mistakes, and session logs while keeping all subjects and questions intact.</p>',
+        `<button class="btn btn-secondary" id="raCancel">Cancel</button><button class="btn btn-danger" id="raYes">Reset Progress</button>`,
+        (close) => {
+          document.getElementById('raCancel').addEventListener('click', close);
+          document.getElementById('raYes').addEventListener('click', () => { state.progress = {}; state.sessions = []; saveState(); close(); toast('Progress cleared', 'ok'); render(); });
+        }
+      );
     });
 
-    loadManifest();
-  </script>
+    // Quiz
+    if (currentView === 'quiz' && quiz) {
+      if (quiz.finished) {
+        on('resHome', 'click', () => { quiz = null; navigate('dashboard'); });
+        on('resRestartFresh', 'click', () => startQuiz({ title: quiz.title, questionIds: quiz.questionIds, fresh: true, instantFeedback: true }));
+        on('resRetryWrong', 'click', () => {
+          const w = quiz.questionIds.filter(id => quiz.responses[id] && !quiz.responses[id].isCorrect);
+          startQuiz({ title: `Mistakes: ${quiz.title}`, questionIds: w, mode: 'retry-wrong', fresh: true, instantFeedback: true });
+        });
+        return;
+      }
+      const q = state.questions.find(x => x.id === quiz.questionIds[quiz.idx]);
+      document.querySelectorAll('[data-opt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const chosen = parseInt(btn.dataset.opt, 10);
+          const noAK = (typeof q.answer !== 'number' || q.answer < 0);
+          if (noAK) {
+            quiz.responses[q.id] = { chosen, isCorrect: null, graded: false, revealed: true };
+          } else {
+            const isCorrect = chosen === q.answer;
+            quiz.responses[q.id] = { chosen, isCorrect, graded: true, revealed: true };
+            if (quiz.instantFeedback) recordAttempt(q.id, chosen, isCorrect);
+          }
+          render();
+        });
+      });
+      on('btnRevealWritten', 'click', () => {
+        quiz.responses[q.id] = quiz.responses[q.id] || { chosen: null, isCorrect: null, revealed: true };
+        quiz.responses[q.id].revealed = true;
+        render();
+      });
+      on('btnSelfCorrect', 'click', () => {
+        const prev = quiz.responses[q.id] || {};
+        quiz.responses[q.id] = { chosen: prev.chosen !== undefined ? prev.chosen : 'self_ok', isCorrect: true, graded: true, revealed: true };
+        if (quiz.instantFeedback) recordAttempt(q.id, quiz.responses[q.id].chosen, true);
+        render();
+      });
+      on('btnSelfWrong', 'click', () => {
+        const prev = quiz.responses[q.id] || {};
+        quiz.responses[q.id] = { chosen: prev.chosen !== undefined ? prev.chosen : 'self_bad', isCorrect: false, graded: true, revealed: true };
+        if (quiz.instantFeedback) recordAttempt(q.id, quiz.responses[q.id].chosen, false);
+        render();
+      });
+      on('btnToggleBookmark', 'click', () => {
+        const p = ensureProg(q.id); p.bookmarked = !p.bookmarked; saveState(); render();
+      });
+      const noteEl = document.getElementById('qNoteInput');
+      if (noteEl) noteEl.addEventListener('input', () => { ensureProg(q.id).note = noteEl.value; saveState(); });
+      on('btnPrevQ', 'click', () => { if (quiz.idx > 0) { quiz.idx--; render(); } });
+      on('btnNextQ', 'click', () => { if (quiz.idx < quiz.questionIds.length - 1) { quiz.idx++; render(); } else finishQuiz(); });
+      on('btnFinishQuiz', 'click', finishQuiz);
+      on('btnExitQuiz', 'click', () => { stopTimer(); quiz = null; navigate('dashboard'); });
+      document.querySelectorAll('[data-jump]').forEach(dot => {
+        dot.addEventListener('click', () => { quiz.idx = parseInt(dot.dataset.jump, 10); render(); });
+      });
+    }
+  }
+
+  function clearDemoQuestions() {
+    const before = state.questions.length;
+    const demoIds = new Set(state.questions.filter(q => q.isDemo).map(q => q.id));
+    state.questions = state.questions.filter(q => !q.isDemo);
+    demoIds.forEach(id => delete state.progress[id]);
+    saveState();
+    toast(`Removed ${before - state.questions.length} demo items`, 'ok');
+    render();
+  }
+
+  function handleJsonImport() {
+    const txt = (document.getElementById('impJsonText').value || '').trim();
+    if (!txt) { toast('Paste JSON or upload a file first', 'err'); return; }
+    let parsed;
+    try { parsed = JSON.parse(txt); } catch (e) { toast('Invalid JSON syntax', 'err'); return; }
+    const list = Array.isArray(parsed) ? parsed : (parsed.questions || []);
+    if (!Array.isArray(list) || !list.length) { toast('No questions found in JSON', 'err'); return; }
+    const defSub = document.getElementById('impSubject').value;
+    const defCh = document.getElementById('impChapter').value;
+    const seen = new Set(state.questions.map(q => (q.stem || '').trim().toLowerCase()));
+    let added = 0, skipped = 0;
+    for (const item of list) {
+      const stem = (item.stem || item.question || '').trim();
+      if (!stem) continue;
+      if (seen.has(stem.toLowerCase())) { skipped++; continue; }
+      seen.add(stem.toLowerCase());
+      const qType = item.type || (Array.isArray(item.options) && item.options.length === 2 ? 'tf' : (Array.isArray(item.options) && item.options.length > 0 ? 'mcq' : 'written'));
+      state.questions.push({
+        id: item.id || uid('q'),
+        subjectId: item.subjectId || defSub,
+        chapterId: item.chapterId || defCh,
+        type: qType, stem,
+        options: Array.isArray(item.options) ? item.options : (qType === 'tf' ? ['True', 'False'] : []),
+        answer: typeof item.answer === 'number' ? item.answer : 0,
+        modelAnswer: item.modelAnswer || '',
+        explanation: item.explanation || '',
+        tags: Array.isArray(item.tags) ? item.tags : ['UNPRINTED'],
+        priority: item.priority || '',
+        repeat: item.repeat || 1
+      });
+      added++;
+    }
+    saveState();
+    toast(`Imported ${added} new questions (${skipped} duplicates skipped)`, 'ok');
+    document.getElementById('impJsonText').value = '';
+    render();
+  }
+
+  function exportBackup() {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `QBank_Hub_Backup_${new Date().toISOString().slice(0,10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    toast('Backup downloaded ✓', 'ok');
+  }
+
+  function handleRestoreBackup(e) {
+    const f = e.target.files[0]; if (!f) return;
+    const r = new FileReader();
+    r.onload = () => {
+      try {
+        const data = JSON.parse(r.result);
+        if (!Array.isArray(data.subjects) || !Array.isArray(data.questions)) throw new Error('bad');
+        state = data; saveState(); applyTheme();
+        toast('Backup restored ✓', 'ok'); navigate('dashboard');
+      } catch (err) { toast('Invalid backup file', 'err'); }
+    };
+    r.readAsText(f);
+  }
+
+  function openAddSubjectModal() {
+    openModal('Add New Subject',
+      `<div class="field"><label>Subject Name</label><input id="nsName" class="input" placeholder="e.g. Oral Pathology" /></div>
+       <div class="field"><label>Icon</label><input id="nsIcon" class="input" value="📘" style="max-width:90px;" /></div>`,
+      `<button class="btn btn-secondary" id="nsCancel">Cancel</button><button class="btn btn-primary" id="nsSave">Add Subject</button>`,
+      (close) => {
+        document.getElementById('nsCancel').addEventListener('click', close);
+        document.getElementById('nsSave').addEventListener('click', () => {
+          const name = document.getElementById('nsName').value.trim();
+          if (!name) { toast('Enter a subject name', 'err'); return; }
+          const palette = ['#06b6d4', '#84cc16', '#f97316', '#8b5cf6', '#ef4444'];
+          state.subjects.push({
+            id: uid('sub'), term: 'term1', name,
+            color: palette[state.subjects.length % palette.length],
+            icon: document.getElementById('nsIcon').value.trim() || '📘',
+            note: 'Custom subject',
+            chapters: [{ id: uid('ch'), title: 'Ch. 1 — General', readyNote: '' }]
+          });
+          saveState(); close(); toast('Subject added ✓', 'ok'); render();
+        });
+      }
+    );
+  }
+
+  function openAddChapterModal() {
+    const s = state.subjects.find(x => x.id === activeSubjectId);
+    if (!s) return;
+    openModal(`Add Chapter — ${s.name}`,
+      `<div class="field"><label>Chapter Title</label><input id="ncTitle" class="input" placeholder="e.g. Ch. 5 — Cementum" /></div>`,
+      `<button class="btn btn-secondary" id="ncCancel">Cancel</button><button class="btn btn-primary" id="ncSave">Add Chapter</button>`,
+      (close) => {
+        document.getElementById('ncCancel').addEventListener('click', close);
+        document.getElementById('ncSave').addEventListener('click', () => {
+          const title = document.getElementById('ncTitle').value.trim();
+          if (!title) { toast('Enter a chapter title', 'err'); return; }
+          s.chapters.push({ id: uid('ch'), title, readyNote: '' });
+          saveState(); close(); toast('Chapter added ✓', 'ok'); render();
+        });
+      }
+    );
+  }
+
+  function openQuickAddQuestionModal() {
+    const subOpts = state.subjects.map(s => `<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('');
+    openModal('Quick Add Question',
+      `<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <div class="field"><label>Subject</label><select id="qaSub" class="select">${subOpts}</select></div>
+        <div class="field"><label>Chapter</label><select id="qaCh" class="select"></select></div>
+      </div>
+      <div class="field"><label>Question Stem</label><textarea id="qaStem" class="textarea" style="min-height:80px;" placeholder="Enter question..."></textarea></div>
+      <div class="field"><label>Options (one per line; leave empty for written)</label><textarea id="qaOpts" class="textarea" style="min-height:86px;" placeholder="Option A&#10;Option B&#10;Option C&#10;Option D"></textarea></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <div class="field"><label>Correct Option # (1 = first)</label><input id="qaAns" type="number" min="1" max="6" value="1" class="input" /></div>
+        <div class="field"><label>Priority</label><select id="qaPrio" class="select"><option value="">—</option><option value="PY">PY</option><option value="DR">DR</option><option value="MQ">MQ</option></select></div>
+      </div>
+      <div class="field"><label>Explanation / Model Answer</label><input id="qaExp" class="input" placeholder="Optional explanation..." /></div>`,
+      `<button class="btn btn-secondary" id="qaCancel">Cancel</button><button class="btn btn-primary" id="qaSave">Save Question</button>`,
+      (close) => {
+        const subEl = document.getElementById('qaSub'), chEl = document.getElementById('qaCh');
+        const sync = () => {
+          const s = state.subjects.find(x => x.id === subEl.value);
+          chEl.innerHTML = s ? s.chapters.map(c => `<option value="${esc(c.id)}">${esc(c.title)}</option>`).join('') : '';
+        };
+        sync(); subEl.addEventListener('change', sync);
+        document.getElementById('qaCancel').addEventListener('click', close);
+        document.getElementById('qaSave').addEventListener('click', () => {
+          const stem = document.getElementById('qaStem').value.trim();
+          if (!stem) { toast('Enter a question stem', 'err'); return; }
+          const opts = document.getElementById('qaOpts').value.split('\n').map(x => x.trim()).filter(Boolean);
+          const qType = opts.length === 0 ? 'written' : (opts.length === 2 ? 'tf' : 'mcq');
+          state.questions.push({
+            id: uid('q'), subjectId: subEl.value, chapterId: chEl.value, type: qType, stem, options: opts,
+            answer: Math.max(0, (parseInt(document.getElementById('qaAns').value, 10) || 1) - 1),
+            modelAnswer: qType === 'written' ? document.getElementById('qaExp').value.trim() : '',
+            explanation: document.getElementById('qaExp').value.trim(),
+            tags: ['UNPRINTED'], priority: document.getElementById('qaPrio').value, repeat: 1
+          });
+          saveState(); close(); toast('Question saved ✓', 'ok'); render();
+        });
+      }
+    );
+  }
+
+  // Global Listeners
+  document.getElementById('brandHome').addEventListener('click', () => navigate('dashboard'));
+  document.querySelectorAll('.nav-pill').forEach(btn => btn.addEventListener('click', () => navigate(btn.dataset.view)));
+  document.getElementById('themeToggleBtn').addEventListener('click', () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(); saveState();
+  });
+  document.getElementById('quickAddBtn').addEventListener('click', openQuickAddQuestionModal);
+  document.getElementById('quickBackupBtn').addEventListener('click', exportBackup);
+
+  document.addEventListener('keydown', (e) => {
+    if (currentView !== 'quiz' || !quiz || quiz.finished) return;
+    if (e.target && ['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)) return;
+    const map = { 'a':0, '1':0, 'b':1, '2':1, 'c':2, '3':2, 'd':3, '4':3 };
+    const k = e.key.toLowerCase();
+    if (k in map) {
+      const btn = document.querySelector(`[data-opt="${map[k]}"]`);
+      if (btn && !btn.disabled) btn.click();
+    } else if (k === 'enter') {
+      const n = document.getElementById('btnNextQ');
+      if (n) n.click();
+    }
+  });
+
+  // GitHub Pages Auto-Loader: fetches manifest.json + data/*.json automatically without wiping progress
+  async function syncFromManifest() {
+    try {
+      const res = await fetch('./manifest.json?v=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) return;
+      const manifest = await res.json();
+      if (!manifest || !Array.isArray(manifest.subjects)) return;
+
+      for (const ms of manifest.subjects) {
+        let ex = state.subjects.find(x => x.id === ms.id);
+        if (!ex) { state.subjects.push(JSON.parse(JSON.stringify(ms))); }
+        else {
+          if (ms.name) ex.name = ms.name;
+          if (ms.color) ex.color = ms.color;
+          if (ms.note) ex.note = ms.note;
+          for (const mc of (ms.chapters || [])) {
+            let exCh = ex.chapters.find(c => c.id === mc.id);
+            if (!exCh) ex.chapters.push(JSON.parse(JSON.stringify(mc)));
+            else { exCh.file = mc.file || exCh.file || null; if (mc.readyNote !== undefined) exCh.readyNote = mc.readyNote; }
+          }
+        }
+      }
+
+      const seenIds = new Set(state.questions.map(q => q.id));
+      const seenStems = new Set(state.questions.map(q => (q.stem || '').trim().toLowerCase()));
+      let added = 0;
+
+      for (const ms of manifest.subjects) {
+        for (const mc of (ms.chapters || [])) {
+          if (!mc.file) continue;
+          try {
+            const qr = await fetch('./' + mc.file.replace(/^\.\//, '') + '?v=' + Date.now(), { cache: 'no-store' });
+            if (!qr.ok) continue;
+            const data = await qr.json();
+            const list = Array.isArray(data) ? data : (data.questions || []);
+            for (const item of list) {
+              const stem = (item.stem || item.question || '').trim();
+              if (!stem) continue;
+              const qid = item.id || ('gh_' + ms.id + '_' + mc.id + '_' + stem.slice(0, 24).replace(/\W+/g, '_'));
+              if (seenIds.has(qid) || seenStems.has(stem.toLowerCase())) continue;
+              seenIds.add(qid); seenStems.add(stem.toLowerCase());
+              const qType = item.type || (Array.isArray(item.options) && item.options.length === 2 ? 'tf' : (Array.isArray(item.options) && item.options.length > 0 ? 'mcq' : 'written'));
+              state.questions.push({
+                id: qid, subjectId: item.subjectId || ms.id, chapterId: item.chapterId || mc.id,
+                type: qType, stem,
+                options: Array.isArray(item.options) ? item.options : (qType === 'tf' ? ['True', 'False'] : []),
+                answer: typeof item.answer === 'number' ? item.answer : 0,
+                modelAnswer: item.modelAnswer || '',
+                explanation: item.explanation || '',
+                tags: Array.isArray(item.tags) ? item.tags : ['UNPRINTED'],
+                priority: item.priority || '', repeat: item.repeat || 1,
+                isDemo: !!item.isDemo
+              });
+              added++;
+            }
+          } catch (_) {}
+        }
+      }
+      if (added > 0) { const realCount = state.questions.filter(q => !q.isDemo).length; if (realCount > 0) { const dIds = new Set(state.questions.filter(q => q.isDemo).map(q => q.id)); state.questions = state.questions.filter(q => !q.isDemo); dIds.forEach(id => delete state.progress[id]); } saveState(); toast(`Loaded ${added} real questions from GitHub ✓`, 'ok'); }
+      render();
+    } catch (_) {}
+  }
+
+  render();
+  syncFromManifest();
+})();
+</script>
 </body>
 </html>

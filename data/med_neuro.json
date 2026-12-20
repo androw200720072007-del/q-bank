@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "med_med_neuro_q367",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Dental cause of facial palsy include all of the following except:",
+    "options": [
+      "Mal directed injection of local anesthesia",
+      "Prolonged instrumentation",
+      "Rarely after extraction of impacted wisdom teeth",
+      "During root canal"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q367 • Cranial Nerves & Facial Pain · Exam Sheet p.6 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q368",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) Hypertensive encephalopathy ★ Q368 Coma & Syncope · Exam Sheet p.6 · Q4 Regarding the definition of syncope, which statement is correct?",
+    "options": [
+      "Transient sensory loss",
+      "Transient cardiac pain",
+      "Transient motor deficit",
+      "Transient loss of consciousness"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q368",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q369",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) During root canal ★ Q369 Headache · Exam Sheet p.7 · Q8 A 35 year old female complaining of severe headache with photophobia precipitated by stress, what is your diagnosis?",
+    "options": [
+      "Tension headache",
+      "Cluster headache",
+      "Migraine headache",
+      "Sinusitis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q369",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q370",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "A 55 year old male complaining of sharp stabbing episodic pain in the cheek, lips and gums on one side of the face, which of the following could explain his condition?",
+    "options": [
+      "Temporal arteritis",
+      "Trigeminal neuralgia",
+      "Temporomandibular joint dysfunction",
+      "Cluster headache"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q370 • Cranial Nerves & Facial Pain · Exam Sheet p.7 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q371",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following is a cause of syncope?",
+    "options": [
+      "Hypoglycemia",
+      "Epilepsy",
+      "Neurocardiogenic (vasovagal)",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q371 • Coma & Syncope · Cairo Univ Jan 2022 ·  (p.17)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q372",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The presence of tongue deviation suggests damage to cranial nerve:",
+    "options": [
+      "V",
+      "XI",
+      "XII",
+      "VIII"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q372 • Cranial Nerves & Facial Pain · Oral Sheet ·  (p.21)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q373",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following is not a symptom of raised intracranial tension?",
+    "options": [
+      "Blurring of vision",
+      "Headache",
+      "Non-projectile vomiting",
+      "Convulsions"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q373 • Neurological Emergencies · Bank  (p.28)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q374",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following can cause facial pain without abnormal signs?",
+    "options": [
+      "Trigeminal neuralgia",
+      "Glossopharyngeal neuralgia",
+      "Depression",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q374 • Cranial Nerves & Facial Pain · Bank  (p.31)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q375",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The presence of dysphagia suggests damage to cranial nerves:",
+    "options": [
+      "V and VII",
+      "IX and X",
+      "VII and XI",
+      "III and VI"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q375 • Cranial Nerves & Facial Pain · Bank  (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q376",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Trigeminal nerve impairment produces the following symptoms:",
+    "options": [
+      "Paralysis in half of the face",
+      "Pain paroxysm in half of the face",
+      "Disturbance of swallowing",
+      "Ache in half of the head"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q376 • Cranial Nerves & Facial Pain · Bank  (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q377",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The presence of Bell's palsy suggests damage to the following cranial nerve:",
+    "options": [
+      "Facial",
+      "Optic",
+      "Olfactory",
+      "Vestibular"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q377 • Cranial Nerves & Facial Pain · Bank  (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q378",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The typical signs of the facial nerve damage are the following EXCEPT:",
+    "options": [
+      "Bell's sign",
+      "Paresis of the tongue",
+      "Inability of the patient to show his teeth",
+      "Obliterated nasolabial folds"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q378 • Cranial Nerves & Facial Pain · Bank  (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q379",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The following symptoms are the most common in trigeminal nerve lesion EXCEPT:",
+    "options": [
+      "Sensory disturbance in the face",
+      "Weakness of muscles of the face",
+      "Disturbance of mastication",
+      "Depressed corneal reflex"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q379 • Cranial Nerves & Facial Pain · Bank  (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q380",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) Obliterated nasolabial folds ★ Q380 Coma & Syncope · Bank Q47 (p.26) Which of the following is a cause of syncope?",
+    "options": [
+      "Hypoglycemia",
+      "Neurocardiogenic (vasovagal)",
+      "Epilepsy",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q380",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q381",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Analgesics act by presynaptic inhibition of neurotransmitter release are:",
+    "options": [
+      "NSAIDs",
+      "Paracetamol",
+      "Opioids",
+      "Topical anesthetics"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q381 • Pain & Pharmacology · Year 2 Sheet p.40 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q382",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Burning mouth syndrome is an example of:",
+    "options": [
+      "Neurogenic pain",
+      "Psychogenic pain",
+      "Somatic pain",
+      "Visceral pain"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q382 • Cranial Nerves & Facial Pain · Sheet p.38 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q383",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) Topical anesthetics ★ Q383 Headache · Green Book p.48 · Q10 Trigger factors for migraine headache include:",
+    "options": [
+      "Stress",
+      "Anemia",
+      "Hypertension",
+      "Smoking"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q383",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q384",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) Visceral pain ★ Q384 Coma & Syncope · Green Book p.48 · Q11 About syncope which statement is true?",
+    "options": [
+      "Transient loss of consciousness",
+      "Postural",
+      "Following rapid tachycardia",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q384",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q385",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Motor branch of trigeminal nerve supplies all of the following except:",
+    "options": [
+      "Muscles of mastication",
+      "Ant belly of digastric",
+      "Mylohyoid",
+      "Muscle of face expression"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q385 • Cranial Nerves & Facial Pain · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q386",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "In UMN facial paralysis all of the following is true except:",
+    "options": [
+      "Obliteration of the naso-labial fold",
+      "Accumulation of food behind the cheek",
+      "Inability to close the eye",
+      "Inability to blow the cheek"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q386 • Cranial Nerves & Facial Pain · Green Book p.52 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q387",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) Muscle of face expression ★ Q387 Headache · Green Book p.52 · Q40 A student presents with migraine headache. Which of the following is rarely seen in this patient?",
+    "options": [
+      "Visual disturbance",
+      "Unilateral headache",
+      "Aura",
+      "Pain with mastication"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q387",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q388",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "d) Inability to blow the cheek ★ Q388 Headache · Green Book p.52 · Q41 A 52 year old complains of headache with severe burning pain behind RT eye associated with lacrimation. What is the most probable diagnosis?",
+    "options": [
+      "Cluster headache",
+      "Migraine",
+      "Trigeminal neuralgia",
+      "Tension headache"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q388",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q389",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following suggest an upper motor neuron lesion?",
+    "options": [
+      "Hypotonia",
+      "Hyporeflexia",
+      "Negative Babinski sign",
+      "Hyperreflexia"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q389 • UMN signs · MED-422 PY · Motor Weakness  · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q390",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following suggest a lower motor neuron lesion?",
+    "options": [
+      "Sustained clonus",
+      "Hypotonia",
+      "Hyper- reflexia",
+      "Hypertonia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q390 • LMN vs UMN signs · MED-422 PY · Motor Weakness · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q391",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The combination of pupil asymmetry and double vision is most likely due to:",
+    "options": [
+      "Fifth cranial nerve palsy",
+      "Third cranial nerve palsy",
+      "First cranial nerve palsy",
+      "Eighth cranial nerve palsy"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q391 • CN III palsy · MED-422 PY · Motor Weakness  · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q392",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The three divisions of trigeminal nerve include:",
+    "options": [
+      "Ocular, palatine and lingual nerves",
+      "Ophthalmic, palatine and lingual nerves",
+      "Ophthalmic, maxillary and mandibular nerves",
+      "Frontal, maxillary and mandibular nerves"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q392 • CN V divisions · MED-422 PY · Motor Weakness · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q393",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The surest sign of pyramidal tract affection is:",
+    "options": [
+      "Hypertonia",
+      "Hyperreflexia",
+      "Presence of pathological reflexes",
+      "Clonus"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q393 • Pyramidal tract sign · MED-422 PY · Motor Weakness · 196 Slides, 195 Slides, 194 | Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q394",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following is a manifestation of upper motor neuron lesion (UMNL):",
+    "options": [
+      "Marked wasting of muscles",
+      "Hyporeflexia",
+      "Flaccidity",
+      "Weakness of progravity muscles"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q394 • UMN signs · MED-422 PY · Motor Weakness · 195 2nd EOR, 195 Slides, 194 Slides • ⚠ Flagged in PDF key (raw: D)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q395",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "70-year-old man presented with acute left sided hemiplegia with difficulty in speaking over the last 2 hours. He has history of longstanding uncontrolled diabetes mellitus, hypertension and coronary artery disease. The most probable cause of his problem is:",
+    "options": [
+      "Trauma.",
+      "Infection.",
+      "Ischemic stroke.",
+      "Embolic stroke."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q395 • Acute stroke · MED-422 PY · Motor Weakness · 195 Slides, 194 Slides • ⚠ Flagged in PDF key (raw: C)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q396",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "50-year-old lady presented at ER with right sided hemiplegia and hemihypothesia. On examination: • She couldn't close her left eye properly. • Her mouth was deviated to the right side. • The nasolabial fold was absent on the left side. Where is the level of injury in this lady?",
+    "options": [
+      "Brain",
+      "Brainstem",
+      "Spinal cord",
+      "Peripheral nerves"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q396 • Crossed hemiplegia · MED-422 PY · Motor Weakness · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q397",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following suggest an upper rather than a lower motor neuron lesion:",
+    "options": [
+      "Fasiculation.",
+      "Hypertonia.",
+      "Hypotonia.",
+      "Hyporeflexia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q397 • UMN vs LMN signs · MED-422 PY · Motor Weakness · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q398",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "One of the following is not of the features of lower motor neuron lesion :",
+    "options": [
+      "Positive babinski sign",
+      "Hypotonia",
+      "Hyporeflexia",
+      "Early muscle atrophy and wasting"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q398 • LMN vs UMN signs · MED-422 PY · Motor Weakness · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q399",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "One of the following is not feature of upper motor neuron lesion:",
+    "options": [
+      "Hypertonia",
+      "Loss of pain and temperature sensation",
+      "Clasp knife spasticity",
+      "Hyperreflexia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q399 • UMN signs · MED-422 PY · Motor Weakness  · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q400",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "An old patient presented in emergency room with history of weakness of right side of the body of rapid onset. The most helpful first line investigation for management of this patient:",
+    "options": [
+      "Electroencephalography",
+      "Cerebrospinal fluid examination",
+      "Computerized tomography brain scan",
+      "Fasting lipid profile"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q400 • Stroke investigation · MED-422 PY · Motor Weakness · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q401",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "At which GCS score do we need to intubate patients:",
+    "options": [
+      "10 or below",
+      "3 or below",
+      "9 or below",
+      "8 or below"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q401 • GCS intubation cutoff · MED-422 PY · DCL/Syncope · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q402",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "which of the following is an extra-cranial cause for coma ?",
+    "options": [
+      "Head trauma",
+      "Hepatic coma",
+      "Stroke",
+      "Meningitis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q402 • Coma etiology · MED-422 PY · DCL/Syncope  · 196 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q403",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Least scale on Glasgow Coma Scale is:",
+    "options": [
+      "Zero",
+      "One",
+      "Two",
+      "three"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q403 • GCS minimum score · MED-422 PY · DCL/Syncope · 196 Slides, 195 Slides, | 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q404",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "In managing a comatose patient; what should you do first?",
+    "options": [
+      "Perform lumbar puncture",
+      "Stabilize airway, breathing, and circulation",
+      "Conduct a CT scan",
+      "Assess Glasgow Coma Scale"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q404 • Coma management · MED-422 PY · DCL/Syncope · 195 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q405",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "A 58- year- old female presents to ER with disturbed conscious level, her daughter states that she has diabetes on insulin therapy, the immediate next step is:",
+    "options": [
+      "Send her for urgent CT brain.",
+      "Immediate ECG.",
+      "Measure serum electrolytes.",
+      "Measure blood sugar."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q405 • Coma glucose check · MED-422 PY · DCL/Syncope · 195 1st EOR, 194 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q406",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "34-year-old male patient suddenly loss of conscious, with sternum pressure he opened his eyes, its termed:",
+    "options": [
+      "Coma",
+      "Stupor",
+      "Delirium",
+      "dementia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q406 • Consciousness level · MED-422 PY · DCL/Syncope · 195 Slides, 194 Slides • ⚠ Flagged in PDF key (raw: B)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q407",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "45-year-old male patient presented with deep coma, on shouting him he opened his eye with inappropriate words and localized to the pain:",
+    "options": [
+      "11",
+      "3",
+      "10",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q407 • GCS calculation · MED-422 PY · DCL/Syncope · 195 Slides, 194 Slides • ⚠ Flagged in PDF key (raw: A)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q408",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following cause sign of lateralization:",
+    "options": [
+      "Hepatic Encephalopathy.",
+      "Renal failure.",
+      "DKA",
+      "Stroke"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q408 • Lateralizing signs · MED-422 PY · DCL/Syncope · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q409",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Why is glucose measurement critical in a comatose patient?",
+    "options": [
+      "It detects metabolic alkalosis",
+      "It rules out hypoxia",
+      "It identifies hypoglycemia as a reversible cause",
+      "It evaluates electrolyte imbalance"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q409 • Coma glucose check · MED-422 PY · DCL/Syncope · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q410",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "Which of the following suggests lateralizing neurological signs?",
+    "options": [
+      "Bilateral extensor plantar response",
+      "Unequal pupils",
+      "Hypotension",
+      "Central cyanosis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q410 • Lateralizing signs · MED-422 PY · DCL/Syncope · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q411",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "A major cause of disturbed conscious level is:",
+    "options": [
+      "Hypoglycemia.",
+      "Hyperglycemia.",
+      "Hypercalcemia.",
+      "Hypernatremia."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q411 • Coma etiology · MED-422 PY · DCL/Syncope  · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q412",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "In unconscious patient one of the following is incorrect :",
+    "options": [
+      "Glasgow coma scale is done to diagnose the cause of coma",
+      "Glasgow coma scale is done for initial assessment and following the progression of the change in conscious level",
+      "Odor of breath may give a clue for the cause of disturbed conscious level",
+      "Pin point pupils are present in pontine hemorrhage"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q412 • GCS purpose · MED-422 PY · DCL/Syncope  · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q413",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "In comatose patient one of the following is not a sign of lateralization:",
+    "options": [
+      "Unequal pupils",
+      "Facial asymmetry",
+      "Tone and deep reflexes asymmetry",
+      "Neck rigidity"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q413 • Lateralizing signs · MED-422 PY · DCL/Syncope · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q414",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The following conditions could be the underlying cause of coma:",
+    "options": [
+      "Brain tumor",
+      "Cerebral hemorrhage",
+      "Liver cell failure",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q414 • Coma etiology · MED-422 PY · DCL/Syncope  · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q415",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The initial investigation needed for a case presenting by disturbed level of consciousness with signs of lateralization is:",
+    "options": [
+      "Computerized tomography scan brain.",
+      "Toxicology screen",
+      "Arterial blood gases",
+      "Liver function tests"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q415 • Coma investigation · MED-422 PY · DCL/Syncope · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q416",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The Glascow coma scale evaluates all the following except:",
+    "options": [
+      "Vital signs",
+      "Motor response",
+      "Verbal response",
+      "Eye opening"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q416 • GCS components · MED-422 PY · DCL/Syncope · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q417",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "In evaluating a patient presenting with disturbed level of consciousness the following ii essential:",
+    "options": [
+      "BIood glucose level",
+      "Kidney function tests",
+      "Liver function tests",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q417 • Coma workup · MED-422 PY · DCL/Syncope  · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_neuro_q418",
+    "subjectId": "medicine",
+    "chapterId": "med_neuro",
+    "type": "mcq",
+    "stem": "The differential diagnosis of altered states of consciousness includes the following:",
+    "options": [
+      "Intoxications",
+      "Metabolic disturbances",
+      "Hypertensive encephalopathy",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q418 • Coma differential · MED-422 PY · DCL/Syncope · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  }
+]

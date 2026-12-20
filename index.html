@@ -1556,21 +1556,38 @@
         </div>
       `;
     } else {
+      const noAK = (typeof q.answer !== 'number' || q.answer < 0);
       bodyHtml = `<div class="option-list">` + (q.options || []).map((opt, i) => {
         let cls = 'option-btn';
         if (answered) {
-          if (showFeedback) {
+          if (noAK) {
+            if (i === resp.chosen) cls += (resp.graded ? (resp.isCorrect ? ' correct' : ' wrong') : ' selected');
+          } else if (showFeedback) {
             if (i === q.answer) cls += ' correct';
             else if (i === resp.chosen && !resp.isCorrect) cls += ' wrong';
           } else if (i === resp.chosen) cls += ' selected';
         }
         return `
-          <button class="${cls}" data-opt="${i}" ${showFeedback ? 'disabled' : ''}>
+          <button class="${cls}" data-opt="${i}" ${(showFeedback && !noAK) || (resp && resp.graded) ? 'disabled' : ''}>
             <span class="option-key">${keys[i] || i+1}</span>
             <span>${esc(opt)}</span>
           </button>
         `;
       }).join('') + `</div>`;
+      if (noAK) {
+        bodyHtml += `
+          <div class="written-box" style="margin-top:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+              <span style="font-size:12.5px;color:var(--text-muted);">No embedded answer key in source sheet — pick your choice, check the sheet, then grade yourself:</span>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="btn btn-success btn-sm" id="btnSelfCorrect" ${resp && resp.graded ? 'disabled' : ''}>Got It Right ✓</button>
+                <button class="btn btn-danger btn-sm" id="btnSelfWrong" ${resp && resp.graded ? 'disabled' : ''}>Missed It (Add to Mistakes) ✕</button>
+              </div>
+            </div>
+            ${q.explanation ? `<div style="margin-top:8px;font-size:12px;color:var(--text-dim);">${esc(q.explanation)}</div>` : ''}
+          </div>
+        `;
+      }
     }
 
     const expHtml = (showFeedback && q.explanation && q.type !== 'written')
@@ -1785,9 +1802,14 @@
       document.querySelectorAll('[data-opt]').forEach(btn => {
         btn.addEventListener('click', () => {
           const chosen = parseInt(btn.dataset.opt, 10);
-          const isCorrect = chosen === q.answer;
-          quiz.responses[q.id] = { chosen, isCorrect, revealed: true };
-          if (quiz.instantFeedback) recordAttempt(q.id, chosen, isCorrect);
+          const noAK = (typeof q.answer !== 'number' || q.answer < 0);
+          if (noAK) {
+            quiz.responses[q.id] = { chosen, isCorrect: null, graded: false, revealed: true };
+          } else {
+            const isCorrect = chosen === q.answer;
+            quiz.responses[q.id] = { chosen, isCorrect, graded: true, revealed: true };
+            if (quiz.instantFeedback) recordAttempt(q.id, chosen, isCorrect);
+          }
           render();
         });
       });
@@ -1797,13 +1819,15 @@
         render();
       });
       on('btnSelfCorrect', 'click', () => {
-        quiz.responses[q.id] = { chosen: 'self_ok', isCorrect: true, revealed: true };
-        if (quiz.instantFeedback) recordAttempt(q.id, 'self_ok', true);
+        const prev = quiz.responses[q.id] || {};
+        quiz.responses[q.id] = { chosen: prev.chosen !== undefined ? prev.chosen : 'self_ok', isCorrect: true, graded: true, revealed: true };
+        if (quiz.instantFeedback) recordAttempt(q.id, quiz.responses[q.id].chosen, true);
         render();
       });
       on('btnSelfWrong', 'click', () => {
-        quiz.responses[q.id] = { chosen: 'self_bad', isCorrect: false, revealed: true };
-        if (quiz.instantFeedback) recordAttempt(q.id, 'self_bad', false);
+        const prev = quiz.responses[q.id] || {};
+        quiz.responses[q.id] = { chosen: prev.chosen !== undefined ? prev.chosen : 'self_bad', isCorrect: false, graded: true, revealed: true };
+        if (quiz.instantFeedback) recordAttempt(q.id, quiz.responses[q.id].chosen, false);
         render();
       });
       on('btnToggleBookmark', 'click', () => {
@@ -2059,7 +2083,7 @@
           } catch (_) {}
         }
       }
-      if (added > 0) { saveState(); toast(`Synced ${added} new question(s) from GitHub ✓`, 'ok'); }
+      if (added > 0) { const realCount = state.questions.filter(q => !q.isDemo).length; if (realCount > 0) { const dIds = new Set(state.questions.filter(q => q.isDemo).map(q => q.id)); state.questions = state.questions.filter(q => !q.isDemo); dIds.forEach(id => delete state.progress[id]); } saveState(); toast(`Loaded ${added} real questions from GitHub ✓`, 'ok'); }
       render();
     } catch (_) {}
   }

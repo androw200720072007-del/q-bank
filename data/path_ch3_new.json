@@ -1,0 +1,2606 @@
+[
+  {
+    "id": "path3new_1",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "If the following features of the acute inflammatory reaction were placed in chronological order, which would come first?",
+    "options": [
+      "Arteriolar dilatation",
+      "Blood flow slows",
+      "Emigration of leukocytes from blood vessels",
+      "Momentary vasoconstriction",
+      "Protein-rich fluid escape out of blood vessels"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q1) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_2",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Increased permeability of vascular endothelium in acute inflammation is mainly due to:",
+    "options": [
+      "Cytoplasmic pinocytic vesicles",
+      "Gaps in endothelial junctions",
+      "Gaps in basement membrane",
+      "Increased number of lysosomes"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q2) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_3",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "An exudate is the result of:",
+    "options": [
+      "Decreased osmotic pressure in tissue spaces",
+      "Increased capillary permeability",
+      "Decreased capillary hydrostatic pressure",
+      "All of the above",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q3) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_4",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The most important changes in acute inflammation are:",
+    "options": [
+      "Metabolic changes",
+      "Vascular changes",
+      "Environmental changes",
+      "All of the above",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q4) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_5",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The inflammatory exudate clots on standing because of its high content of:",
+    "options": [
+      "Prostaglandins",
+      "Growth factors",
+      "Cytokines",
+      "Fibrinogen",
+      "Inflammatory cells"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q5) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_6",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Functions of inflammatory exudate include all of the following EXCEPT:",
+    "options": [
+      "Killing the organism",
+      "Helping infection to spread",
+      "Bringing antibodies to area of inflammation",
+      "Neutralization of bacterial toxins mation (New Questions QBank) 39 True/False • 8 Matching Sets • 15 Complete • 18 Written |"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q6) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_7",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Which is FALSE about the flare reaction in acute inflammation?",
+    "options": [
+      "Caused by vasodilation",
+      "Mediated by cellular chemical mediators",
+      "Diagnostic for chronic inflammation",
+      "Results in redness and hotness"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q7) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_8",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 35-year-old man has had increasing dyspnea for the past 24 hours. A chest radiograph shows large, bilateral pleural effusions. Thoracentesis yields 500 mL of slightly cloudy yellow fluid from the right pleural cavity. Cytologic examination of the fluid shows many neutrophils, but no lymphocytes or RBCs. Which of the following mechanisms contributes most to the accumulation of the fluid in the pleural space?",
+    "options": [
+      "Arteriolar vasoconstriction",
+      "Neutrophil release of lysosomes",
+      "Endothelial contraction",
+      "Inhibition of platelet adherence",
+      "Lymphatic obstruction"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q8) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_9",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Which of the following is NOT a type of leukocyte?",
+    "options": [
+      "Neutrophil",
+      "Monocyte",
+      "Rouleaux",
+      "Eosinophil"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q9) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_10",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The following are pathological features of acute inflammation EXCEPT:",
+    "options": [
+      "Neutrophils",
+      "Vasodilatation",
+      "Macrophages",
+      "Fibrin",
+      "Fibrosis"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q10) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_11",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "What is the name of the phenomenon mediated by the selectin family?",
+    "options": [
+      "Chemotaxis",
+      "Pavementing",
+      "Emigration",
+      "Rolling"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q11) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_12",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The process by which leukocytes leave the axial stream and arrange themselves at the periphery of the blood vessels is called:",
+    "options": [
+      "Anaphylaxis",
+      "Chemotaxis",
+      "Margination",
+      "Phagocytosis",
+      "Complement fixation"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q12) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_13",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Active movement of PMNs along a concentration gradient is known as:",
+    "options": [
+      "Passive diffusion",
+      "Chemotaxis",
+      "Facilitated diffusion",
+      "Diapedesis"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q13) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_14",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "All of the following are chemotactic factors EXCEPT:",
+    "options": [
+      "Bacterial products",
+      "Leukotriene B4",
+      "Complement C5a",
+      "Integrins"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q14) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_15",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The process by which the cytoplasm of PMNs surrounds bacteria and encloses them into an invagination of the cell membrane for engulfment and degradation is:",
+    "options": [
+      "Phagolysosome",
+      "Diapedesis",
+      "Margination",
+      "Phagocytosis",
+      "Pavementing"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q15) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_16",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Phagocytosis means:",
+    "options": [
+      "Ingestion of foreign material by RBCs",
+      "Production of phagocytic cells",
+      "Ingestion of foreign material by phagocytic leukocytes",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q16) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_17",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Digestion of foreign material by a neutrophil or macrophage during phagocytosis is mainly due to:",
+    "options": [
+      "Complement",
+      "Kinins",
+      "Thrombin",
+      "Lysosomal enzymes and ROS",
+      "Histamine"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q17) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_18",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 62-year-old woman presents with a 3-day history of progressively worsening productive cough, fever, chills, and signs of toxicity. Sputum culture is positive for Streptococcus pneumoniae. An intra-alveolar exudate filling the alveoli of the involved portion of the lung is present. Which of the following types of inflammatory cells is most likely a prominent feature of this exudate?",
+    "options": [
+      "Basophils",
+      "Eosinophils",
+      "Lymphocytes",
+      "Mast cells",
+      "Neutrophils"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q18) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_19",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 3-year-old boy and other male relatives have a history of multiple recurrent infections, including Aspergillus, Staphylococcus, Serratia, Nocardia, and Pseudomonas species. Physical examination shows generalized tender lymphadenopathy. Laboratory findings show normal numbers of morphologically normal circulating WBCs. This child's increased susceptibility to infection is most likely caused by a defect in which step of the inflammatory response?",
+    "options": [
+      "Activation of macrophages by interferon-gamma",
+      "Oxygen-dependent killing (ROS) of bacteria by neutrophils",
+      "Firm adhesion between leukocytes and endothelial cells",
+      "Synthesis of lysozyme in neutrophil granules",
+      "Opsonization of bacteria by immunoglobulins"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q19) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_20",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Which of the following characterizes acute inflammation?",
+    "options": [
+      "Excess neutrophils",
+      "Narrow arteries",
+      "Painless swelling",
+      "Long duration"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q20) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_21",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A patient who is feverish for 3 days and has leukocytosis (due to neutrophils) may have one of the following:",
+    "options": [
+      "Abscess",
+      "Urticaria",
+      "Bilharzia",
+      "Tuberculosis"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q21) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_22",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Signs of acute inflammation are explained by:",
+    "options": [
+      "Presence of bacteria",
+      "Vascular phenomenon",
+      "Patient's immune response",
+      "All of the above",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q22) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_23",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 10-year-old child developed a sore throat and fever over 24 hours. Physical examination shows pharyngeal erythema and swelling. Laboratory findings include leukocytosis. The child is given acetylsalicylic acid (aspirin). Which of the following features of the inflammatory response is most affected by this drug?",
+    "options": [
+      "Vasodilation",
+      "Chemotaxis",
+      "Phagocytosis",
+      "Emigration of leukocytes",
+      "Release of leukocytes from bone marrow"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q23) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_24",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 6-year-old child has a history of recurrent infections with pyogenic bacteria, including Staphylococcus aureus and Streptococcus pneumoniae. The infections are accompanied by a neutrophilic leukocytosis. Microscopic examination of a biopsy specimen obtained from an area of soft tissue necrosis shows microbial organisms, but very few neutrophils. An analysis of neutrophil function shows a defect in rolling. This child's increased susceptibility to infection is most likely caused by a defect in which of the following molecules?",
+    "options": [
+      "Selectins",
+      "Integrins",
+      "Leukotriene B4",
+      "Complement C3b",
+      "NADPH oxidase"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q24) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_25",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 12-month-old boy with a 6-month history of repeated infections has had a fever and cough for the past 3 days. A Gram stain of sputum shows many gram- positive cocci in chains. CBC shows neutrophilia. Laboratory studies show that the patient's neutrophils phagocytose and kill organisms normally in the presence of normal human serum, but not in his own serum. The neutrophils migrate normally in a chemotaxis assay. Which of the following is the most likely cause of the child's increased susceptibility to infection?",
+    "options": [
+      "Deficiency of integrins",
+      "Neutrophil microtubular protein defect",
+      "Immunoglobulin deficiency",
+      "Defective neutrophil generation of hydrogen peroxide",
+      "Deficiency of selectins"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q25) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_26",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 5-year-old boy has a history of recurrent infections with gram-positive bacteria, including Staphylococcus aureus. Genetic testing shows a defect leading to a lack of beta-2 integrin production. Which of the following abnormalities of neutrophil function is most likely responsible for these clinical symptoms?",
+    "options": [
+      "Normal neutrophil rolling but inadequate sticking on cytokine-activated endothelial cells",
+      "Failure of neutrophils to migrate to the site of infection after leaving the vasculature",
+      "Reduced respiratory burst in neutrophils after phagocytosis of bacteria",
+      "Diminished phagocytosis of bacteria opsonized with IgG",
+      "Failure to generate hydroxy-halide radicals (HOCl-)"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q26) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_27",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "An experiment introduces bacteria into a perfused tissue preparation. Leukocytes leave the vasculature and migrate to the site of bacterial inoculation. The movement of these leukocytes is most likely to be mediated by which of the following substances?",
+    "options": [
+      "Bradykinin",
+      "Chemokines",
+      "Histamine",
+      "Prostaglandins",
+      "Complement C3a"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q27) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_28",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 53-year-old woman has had a high fever and cough productive of yellowish sputum for the past 2 days. On auscultation of the chest, crackles are audible in both lung bases. A chest radiograph shows bilateral patchy pulmonary infiltrates and fluid in the right pleural cavity. Thoracentesis yields 500 mL of cloudy yellow fluid. Which of the following inflammatory cell types is most likely to be seen in greatly increased numbers in a sputum specimen?",
+    "options": [
+      "Macrophages",
+      "Neutrophils",
+      "Mast cells",
+      "Small lymphocytes",
+      "Langhans giant cells"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q28) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_29",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 41-year-old man has had a severe headache for 2 days and now has a temperature of 39.2 C. Lumbar puncture yields cerebrospinal fluid with a WBC count of 910/mm3 (94% neutrophils and 6% lymphocytes). Which of the following substances is the most likely mediator for the fever observed in this patient?",
+    "options": [
+      "Bradykinin",
+      "Leukotriene B4",
+      "Histamine",
+      "Nitric oxide",
+      "Tumor necrosis factor"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q29) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_30",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A small sliver of wood becomes embedded in the finger of a 25-year-old man. Over the next 3 days, the area around the sliver becomes red, swollen, and tender, and neutrophils migrate into the injured tissue. Expression of which of the following substances on endothelial cells is most instrumental in promoting this inflammatory reaction?",
+    "options": [
+      "Interferon gamma",
+      "Hageman factor",
+      "Lysozyme",
+      "E-selectin",
+      "Prostacyclin"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q30) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_31",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 35-year-old woman presents with a 5-day history of a painful sore on her back. Physical examination reveals a 1-cm abscess over her left shoulder. Biopsy of the lesion shows vasodilation and leukocyte margination. What mediates initial adhesions of segmented neutrophils to endothelial cells in this skin lesion?",
+    "options": [
+      "Cadherin",
+      "Entactin",
+      "Integrin",
+      "Laminin",
+      "Selectin"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q31) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_32",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 22-year-old woman nursing her newborn develops a tender erythematous area around the nipple of her left breast. A thick, yellow fluid drains from an open fissure. Examination of this breast fluid under the light microscope will most likely reveal an abundance of which of the following inflammatory cells?",
+    "options": [
+      "Lymphocytes",
+      "Eosinophils",
+      "Mast cells",
+      "Neutrophils",
+      "Plasma cells Suppurative)"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q32) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_33",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A clinical study is performed of patients with pharyngeal infections. The most typical clinical course averages 3 days from the time of onset until the patient sees the physician. Most of these patients experience fever and chills. On physical examination, the most common findings include swelling, erythema, and pharyngeal purulent exudate. Which of the following types of inflammation did these patients most likely have?",
+    "options": [
+      "Granulomatous",
+      "Acute",
+      "Gangrenous",
+      "Resolving",
+      "Chronic"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q33) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 2
+  },
+  {
+    "id": "path3new_34",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 16-year-old boy presents with a 24-hour history of severe abdominal pain, nausea, vomiting, and fever. The pain is mainly at the right lower quadrant of the abdomen. The leukocyte count is elevated. Surgery is performed. Which of the following describes the expected findings at the affected site?",
+    "options": [
+      "Acute suppurative inflammation",
+      "Carcinoma",
+      "Fibrosis",
+      "Granulation tissue",
+      "Granulomas"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q34) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_35",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The most important cells in acute suppurative inflammation are:",
+    "options": [
+      "Neutrophils",
+      "Plasma cells",
+      "Lymphocytes",
+      "All of the above",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q35) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_36",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Pus is characterized by the following EXCEPT:",
+    "options": [
+      "Thick consistency",
+      "Clots on standing",
+      "Presence of bacteria",
+      "Presence of red blood cells"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q36) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 2
+  },
+  {
+    "id": "path3new_37",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "An abscess is:",
+    "options": [
+      "Diffuse suppurative inflammation",
+      "Localized suppurative inflammation",
+      "Non-suppurative inflammation",
+      "An initially chronic type of inflammation"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q37) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_38",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "An acute abscess is characterized by:",
+    "options": [
+      "Localized collection of acute inflammatory cells",
+      "Localized collection of chronic inflammatory cells",
+      "No macrophages",
+      "Central congestion"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q38) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_39",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Abscess is a localized suppurative inflammation because:",
+    "options": [
+      "The patient has a good immune response",
+      "The organism produces coagulase enzyme which localizes infection",
+      "Both A and B",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q39) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_40",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The abscess is lined by:",
+    "options": [
+      "Hyperemic zone",
+      "Fibrous wall",
+      "Pyogenic membrane",
+      "Necrotic tissue"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q40) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_41",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Which of the following zones in the abscess is called pyogenic membrane?",
+    "options": [
+      "Central necrotic area",
+      "Mid zone containing pus",
+      "Peripheral zone of granulation tissue",
+      "The surrounding healthy tissue"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q41) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_42",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The cause of liquefactive necrosis in a pyogenic abscess is:",
+    "options": [
+      "Bacterial toxins",
+      "Arterial thrombosis by an embolus",
+      "Lysosomal enzymes from dead neutrophils",
+      "Cell-mediated immune reaction"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q42) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_43",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Complications of an abscess include:",
+    "options": [
+      "Fistula",
+      "Ulcer",
+      "Keloid",
+      "Toxemia",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q43) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_44",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Chronic abscess shows all the following EXCEPT:",
+    "options": [
+      "Central pus",
+      "Endarteritis obliterans",
+      "Thin irregular wall",
+      "Well-defined cavity",
+      "Fibrous tissue wall"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q44) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_45",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 90-year-old woman complaining of fever and cough for 2 days. Staphylococcus aureus was cultured from her sputum. Two weeks after antibiotic therapy, fever was still persistent. Chest radiograph revealed 3 cm rounded densities in the right lower lobe with air- fluid level. Which of the following is the best description for this outcome of pneumonia?",
+    "options": [
+      "Hypertrophic scar",
+      "Abscess formation",
+      "Regeneration",
+      "Bronchogenic carcinoma",
+      "Progression to chronic inflammation"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q45) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_46",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A feverish patient complained of difficulty of breathing. Chest X-ray showed a localized cavity with fluid in the right upper lobe of lung. CBC showed neutrophilia. What is the most likely diagnosis?",
+    "options": [
+      "Lobar pneumonia",
+      "Catarrhal bronchitis",
+      "Lung abscess",
+      "Diphtheria"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q46) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_47",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A man was stabbed in his lower abdomen. After a month he complained that urine comes from the rectum. What is the most probable event that occurred?",
+    "options": [
+      "Ulcer",
+      "Sinus",
+      "Fistula",
+      "Keloid"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q47) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_48",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A feverish patient has a painful red swollen part in his back that oozes opaque yellowish fluid at multiple sites. What is the probable diagnosis?",
+    "options": [
+      "Burn",
+      "Cellulitis",
+      "Carbuncle",
+      "Allergy"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q48) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_49",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A diabetic patient with fever for 2 days and red, swollen, hot anterior skin of the thigh should be treated rapidly to prevent:",
+    "options": [
+      "Sinus",
+      "Chronicity",
+      "Spread",
+      "Fistula"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q49) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_50",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Staphylococcus aureus can produce the following suppurative inflammation:",
+    "options": [
+      "Cellulitis",
+      "Meningitis",
+      "Appendicitis",
+      "Carbuncle"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q50) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_51",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "What is an example of fibrinous inflammation?",
+    "options": [
+      "Serous pleural effusion",
+      "Bread and butter pericarditis",
+      "Acute bacterial meningitis",
+      "Tuberculoma"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q51) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_52",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Bread and butter appearance is characteristic of:",
+    "options": [
+      "Rheumatic pericarditis",
+      "Rheumatic myocarditis",
+      "Rheumatic endocarditis",
+      "Rheumatic valvular endocarditis"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q52) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_53",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Fibrin is present in excess in:",
+    "options": [
+      "Lobar pneumonia",
+      "Diphtheria",
+      "Abscess",
+      "Catarrhal rhinitis"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q53) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 2
+  },
+  {
+    "id": "path3new_54",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The membrane in pseudomembranous inflammation contains the following EXCEPT:",
+    "options": [
+      "Plasma cells",
+      "Bacteria",
+      "Necrotic cells",
+      "Fibrin threads",
+      "Red blood corpuscles"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q54) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 2
+  },
+  {
+    "id": "path3new_55",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A patient developed diarrhea with blood in stool, abdominal pain, and high fever after eating at a restaurant. Stool analysis showed RBCs, PMNLs, and Shigella bacteria. Which type of inflammation is suspected?",
+    "options": [
+      "Catarrhal",
+      "Suppurative",
+      "Pseudomembranous",
+      "Allergic"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q55) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_56",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 70-year-old woman has had worsening shortness of breath for the past week and a temperature of 38.3 C. Thoracentesis yields 800 mL of cloudy yellow fluid from the left pleural cavity with a WBC count of 2500/mm3 (98% neutrophils, 2% lymphocytes) and gram- positive cocci in clusters. Which of the following terms best describes the process occurring in the left pleural cavity?",
+    "options": [
+      "Abscess",
+      "Chronic inflammation",
+      "Edema",
+      "Fibrinous inflammation",
+      "Purulent exudate",
+      "Serous effusion"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q56) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_57",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 30-year-old woman with a congenital ventricular septal defect has had a persistent temperature of 38.6 C and headache for 3 weeks. A head CT scan shows an enhancing 3-cm, ring-like lesion in the right parietal lobe. Which of the following actions by inflammatory cells most likely produces this CT finding?",
+    "options": [
+      "Formation of nitric oxide by macrophages",
+      "Production of interferon-gamma by lymphocytes",
+      "Formation of transforming growth factor-beta by macrophages",
+      "Generation of prostaglandin by endothelium",
+      "Release of lysosomal enzymes from neutrophils"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q57) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_58",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 20-year-old, sexually active woman experiences lower abdominal pain of 24 hours' duration with marked left lower quadrant tenderness and temperature of 37.9 C. CBC shows WBC 29,000/mm3 with 75% segmented neutrophils and 6% bands. Laparotomy reveals a distended, fluid-filled, reddened left fallopian tube about to rupture. Which of the following is most likely to be seen on microscopic examination of the excised fallopian tube?",
+    "options": [
+      "Fibroblastic proliferation",
+      "Langhans giant cells",
+      "Liquefactive necrosis",
+      "Mononuclear infiltrates",
+      "Squamous metaplasia"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q58) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_59",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 5-year-old child reaches up to the stove and touches a pot of boiling soup. Within several hours, there is marked erythema of the skin of the fingers on the right hand, and small blisters appear on the finger pads. Which of the following terms best describes this process?",
+    "options": [
+      "Fibrinous inflammation",
+      "Purulent inflammation",
+      "Serous inflammation",
+      "Ulceration",
+      "Granulomatous inflammation"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q59) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_60",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 45-year-old man has had a fever and cough productive of sputum. Chest radiograph shows a right pleural effusion, and thoracentesis yields cloudy fluid with 15,500 leukocytes/uL, 98% of which are neutrophils. Which of the following terms best describes his pleural process?",
+    "options": [
+      "Serous inflammation",
+      "Purulent inflammation",
+      "Fibrinous inflammation",
+      "Chronic inflammation",
+      "Granulomatous inflammation"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q60) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_61",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 37-year-old man has had nausea and vomiting for 5 weeks and one episode of hematemesis yesterday. Upper GI endoscopy shows a 1.5-cm diameter lesion in the gastric antrum with loss of the epithelial surface. These findings are most typical for which of the following pathologic processes?",
+    "options": [
+      "Abscess",
+      "Serositis",
+      "Granuloma",
+      "Gangrene",
+      "Ulcer"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q61) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_63",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Which of the following is a suppurative inflammation?",
+    "options": [
+      "Carbuncle",
+      "Diphtheria",
+      "Common cold",
+      "Serofibrinous inflammation of the pleura"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q63) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_64",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Chemical mediators of inflammation include all of the following EXCEPT:",
+    "options": [
+      "Growth factors",
+      "Vasoactive amines",
+      "Lysosomal enzymes",
+      "Cytokines",
+      "Prostaglandins"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q64) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_65",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "The chemical mediators in acute inflammation are responsible for:",
+    "options": [
+      "Localization of infection",
+      "Increased vascular permeability",
+      "Coating of bacteria",
+      "All of the above",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q65) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_66",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 5-year-old child presented with sore throat and fever, diagnosed clinically as acute tonsillitis. The pain experienced by this patient is predominantly the result of which of the following chemical mediators?",
+    "options": [
+      "Complement",
+      "Fibrinolysins",
+      "Histamine",
+      "IL-1 & TNF",
+      "Prostaglandins"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q66) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_67",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A woman who is allergic to cats visits a neighbor who has several cats. During the visit, she inhales cat dander, and within minutes, she develops nasal congestion with abundant nasal secretions. Which of the following substances is most likely to produce these findings?",
+    "options": [
+      "Bradykinin",
+      "Complement C5a",
+      "Histamine",
+      "Interleukin-1",
+      "Tumor necrosis factor"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q67) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_68",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "TNF is responsible for:",
+    "options": [
+      "Redness and hotness",
+      "Leukocytosis",
+      "Pain and fever",
+      "Fever and leukocyte activation"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q68) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_69",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "All the following mediators can cause fever EXCEPT:",
+    "options": [
+      "Prostaglandins",
+      "Interleukin-1",
+      "Histamine",
+      "Tumor necrosis factor"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q69) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_70",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "In a 6-month randomized trial, one group of patients receives a cyclooxygenase-2 (COX-2) inhibitor and a control group does not. Laboratory measurements show no significant differences in WBC count, platelet count, hemoglobin, or creatinine. Which of the following subjective findings was most likely reported by the group receiving the drug?",
+    "options": [
+      "Ankle swelling",
+      "Increased bouts of asthma",
+      "Easy bruisability",
+      "Reduced urticaria",
+      "Increased febrile episodes",
+      "Reduced arthritis pain"
+    ],
+    "answer": 5,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q70) — Verified Answer: F",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_71",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "An experiment isolates peripheral blood cells into a culture medium. After interferon-gamma is added, the cells are incubated, and a cell-free supernatant is added to a second culture containing Escherichia coli. Which of the following cell types is the most likely source of the observed bactericidal activity against E. coli?",
+    "options": [
+      "Basophil",
+      "B lymphocyte",
+      "CD4 lymphocyte",
+      "CD8 lymphocyte",
+      "Macrophage",
+      "Neutrophil"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q71) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_72",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Within minutes following a bee sting, a 37-year-old man develops marked respiratory stridor with dyspnea, wheezing, and swelling and erythema of his arms and legs. An injection of epinephrine reverses these events within minutes. Which of the following chemical mediators is most important in the pathogenesis of this man's condition?",
+    "options": [
+      "Bradykinin",
+      "Complement C5a",
+      "Nitric oxide",
+      "Tumor necrosis factor",
+      "Histamine"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q72) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_73",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 15-year-old girl has had episodes of sneezing with watery eyes and runny nose for the past 2 weeks, with red, swollen nasal mucosal surfaces each spring and summer when pollen is high. Her symptoms are most likely mediated by the release of which of the following chemical mediators?",
+    "options": [
+      "Complement C3b",
+      "Platelet-activating factor (PAF)",
+      "Tumor necrosis factor (TNF)",
+      "Histamine",
+      "Immunoglobulin G"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q73) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_74",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 22-year-old man develops marked right lower quadrant abdominal pain with rebound tenderness. Laparoscopic surgery reveals a swollen, erythematous appendix partly covered by yellowish exudate, with numerous neutrophils on microscopy. The pain experienced by this patient is predominantly the result of which of the following two chemical mediators?",
+    "options": [
+      "Complement C3b and IgG",
+      "Interleukin-1 and tumor necrosis factor",
+      "Histamine and serotonin",
+      "Prostaglandin and bradykinin",
+      "Leukotriene and HPETE"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q74) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_75",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Which of the following mediators of inflammation facilitates chemotaxis, cytolysis, and opsonization at the site of inflammation?",
+    "options": [
+      "Complement proteins",
+      "Defensins",
+      "Kallikrein",
+      "Kinins",
+      "Prostaglandins"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q75) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_76",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "In acute inflammation, TNF enhances:",
+    "options": [
+      "Redness and hotness",
+      "Expression of adhesion molecules on endothelium and inflammatory cells",
+      "Increase of vascular permeability",
+      "Pain"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q76) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_77",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 36-year-old man has had mid-epigastric abdominal pain for the past 3 months. An upper gastrointestinal endoscopy shows a 2-cm, sharply demarcated, shallow ulceration of the gastric antrum. A biopsy specimen of the ulcer base shows angiogenesis, fibrosis, and mononuclear cell infiltrates with lymphocytes, macrophages, and plasma cells. Which of the following terms best describes this pathologic process?",
+    "options": [
+      "Acute inflammation",
+      "Serous inflammation",
+      "Granulomatous inflammation",
+      "Fibrinous inflammation",
+      "Chronic inflammation"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q77) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_78",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 53-year-old male complained of repeated cystitis for 3 years. Urinary bladder examination by endoscope and biopsy from the bladder wall showed collections of macrophages, lymphocytes, and eosinophils. What is the most probable type of inflammation?",
+    "options": [
+      "Acute suppurative",
+      "Chronic",
+      "Acute parasitic",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q78) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_79",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Endarteritis obliterans means:",
+    "options": [
+      "Arteries are end arteries",
+      "Obliteration of lumen by an embolus",
+      "Thick-walled arteries with narrow lumen",
+      "Obliteration of the lumen of end arteries"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q79) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_80",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 40-year-old woman had laparoscopic surgery 3 months ago. Now she has a small 0.5 cm nodule beneath the skin of the incision site that was sutured. Which of the following cell types is most likely to be most characteristic of the inflammatory response in this situation?",
+    "options": [
+      "Mast cell",
+      "Eosinophil",
+      "Giant cell",
+      "Neutrophil",
+      "Plasma cell"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q80) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_81",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A collection of activated macrophages with lymphocytes and giant cells is called:",
+    "options": [
+      "Acute inflammation",
+      "Granulation tissue",
+      "Granuloma",
+      "Keloid"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q81) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_82",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Granuloma contains the following EXCEPT:",
+    "options": [
+      "Necrosis",
+      "Lymphocytes",
+      "Polymorphs",
+      "Collagen fibers",
+      "Endarteritis obliterans"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q82) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_83",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 43-year-old man has had a cough and fever for the past 2 months. A chest radiograph shows bilateral nodular densities, some with calcification, located mainly in the upper lobes of the lungs. Which of the following chemical mediators is most important in the pathogenesis of this lesion?",
+    "options": [
+      "Complement C5a",
+      "Interferon-gamma",
+      "Bradykinin",
+      "Nitric oxide",
+      "Prostaglandin"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q83) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_84",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 65-year-old man complained of dyspnea and cough of 1 year duration. Lung X-ray revealed multiple nodular lesions. Blood tests showed high ESR and elevated CRP. Lung biopsy showed nodular collections of lymphocytes, macrophages, multinucleated giant cells, and caseation necrosis. What is the most probable lung pathology in this case?",
+    "options": [
+      "Asbestosis",
+      "Bilharziasis",
+      "Sarcoidosis",
+      "Tuberculosis"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q84) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_85",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Infectious granuloma includes all of the following EXCEPT:",
+    "options": [
+      "Tuberculosis",
+      "Bilharziasis",
+      "Silicosis",
+      "Leprosy"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q85) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_86",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "Sarcoidosis is:",
+    "options": [
+      "A malignant tumor with high incidence of lymph node metastasis",
+      "A type of chronic inflammation with granuloma formation",
+      "A type of acute non-suppurative inflammation",
+      "A disease caused by circulation of highly virulent bacteria and their toxins in blood"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q86) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_87",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 9-year-old boy has had a chronic cough and fever for the past month. Chest radiograph shows hilar lymphadenopathy and bilateral pulmonary nodular interstitial infiltrates, and sputum contains acid-fast bacilli. A transbronchial biopsy shows granulomatous inflammation with Langhans giant cells. Which of the following mediators is most likely to contribute to giant cell formation?",
+    "options": [
+      "Tumor necrosis factor",
+      "Complement C3b",
+      "Leukotriene B4",
+      "Interferon-gamma",
+      "Interleukin-1"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q87) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_88",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "One month after an appendectomy, a 25-year-old woman palpates a small nodule beneath the skin at the site of the healed right lower quadrant incision. Microscopic examination shows macrophages, collagen, a few small lymphocytes, multinucleated giant cells, and polarizable, refractile material. Which of the following complications of the surgery best accounts for these findings?",
+    "options": [
+      "Chronic inflammation",
+      "Abscess formation",
+      "Suture granuloma",
+      "Ulceration",
+      "Edema"
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q88) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_89",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "A 56-year-old man has had increasing dyspnea for 6 years after chronic exposure to silica dust. A chest X- ray shows increased interstitial markings and 1 to 3 cm solid parenchymal nodules. His pulmonary problems are most likely mediated through which of the following inflammatory processes?",
+    "options": [
+      "Neutrophilic infiltrates producing leukotrienes",
+      "Foreign body giant cell formation",
+      "Plasma cell synthesis of immunoglobulins",
+      "Mast cell histamine release",
+      "Macrophage elaboration of cytokines"
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.3 New QBank (Q89) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED",
+      "PAST_EXAM"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_1",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Inflammation can occur in dead tissue.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q1) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_2",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Acute inflammation is characterized by gradual onset and short duration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q2) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_3",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Transudate is the fluid of inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q3) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_4",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] The protein content of exudates is less than 3 gm/dl.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q4) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_5",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] In acute inflammation, dilatation of the blood vessels is due to direct action of histamine on the vascular wall.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q5) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_6",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Macrophages are derived from blood monocytes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q6) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_7",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Following phagocytosis, the organisms are killed by lysosomal enzymes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q7) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_8",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Phagocytosis in acute inflammation is carried on primarily by macrophages.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q8) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_9",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Chemotaxis involves release of opsonins.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q9) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_10",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] PMNs encounter and recognize a bacterium as foreign by the pseudopods extending from them.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q10) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_11",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Plasma cell is the most characteristic cell of acute inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q11) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_12",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Pus clots on standing because of destruction of its contents by proteolytic enzymes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q12) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_13",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Abscess is a diffuse suppurative inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q13) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_14",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Regarding suppurative inflammation, a circumscribed collection of neutrophils with necrotic cellular debris is called an abscess.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q14) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_15",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Acute abscess is surrounded by a smooth whitish thick wall.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q15) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_16",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Chronic abscess contains pus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q16) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_17",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] If the abscess is evacuated, it will rupture at the point of least mechanical resistance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q17) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_18",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] A localized defect that results from the sloughing of necrotic inflammatory tissue from the surface of an organ is a fistula.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q18) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_19",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Sinus is a blind-ended tract opening to the surface and discharging pus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q19) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_20",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Cellulitis is caused by Staphylococcus aureus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q20) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_21",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Septicemia means the presence of septic emboli in the blood.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q21) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_22",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Septic thrombophlebitis causes pyemic abscess.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q22) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_23",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Systemic pyemia is the formation of multiple abscesses in organs supplied by systemic circulation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q23) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_24",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Serous inflammation is considered to be the most severe form of inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q24) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_25",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Lobar pneumonia is a diffuse fibrinous inflammation of the lung.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q25) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_26",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Diphtheria infection is an example of fibrinous inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q26) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_27",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Cheilitis is inflammation of the salivary gland.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q27) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_28",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Neutrophils are most commonly seen in chronic inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q28) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_29",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Fibrin is a protein formed by fibroblasts during the process of fibrosis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q29) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_30",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Granulomatous chronic inflammation is characterized by diffuse infiltration of lymphocytes, plasma cells, and macrophages.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q30) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_31",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Granuloma is a type of chronic non-specific inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q31) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_32",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Granulomatous reactions are mediated by macrophages and T-lymphocytes that accumulate at the site of injury, forming nodules.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q32) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_33",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Granulomas destroy tissue and tend to persist for a long time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q33) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_34",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Granulomas formed of epithelioid cells and giant cells are diagnostic of tuberculosis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q34) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_35",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Langhans giant cells of TB granuloma have many nuclei arranged in the center of the cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q35) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_36",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Central caseous necrosis is rare in all granulomatous diseases EXCEPT tuberculosis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q36) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_37",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Fungal infections cannot result in granulomas.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q37) — Verified Answer: False",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_38",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] It is not uncommon to find leukocytes in inflammatory exudate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q38) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path3new_tf_39",
+    "subjectId": "pathology",
+    "chapterId": "path_ch3_new",
+    "type": "mcq",
+    "stem": "[True / False] Coagulase is an enzyme responsible for localization of inflammation (such as in staphylococcal abscess).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.3 New QBank T/F (Q39) — Verified Answer: True",
+    "tags": [
+      "UNPRINTED",
+      "TF"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  }
+]

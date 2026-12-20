@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "path1new_1",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "All of the followings are characteristics of disease, EXCEPT:",
+    "options": [
+      "Epidemiology (incidence).",
+      "Etiology (cause).",
+      "Pathogenesis (mechanism).",
+      "Treatment."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q1) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_2",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Pathogenesis of disease means:  ×2",
+    "options": [
+      "The cause of the disease.",
+      "The epidemiology of the disease.",
+      "The structural changes that occur at the tissue due to disease.",
+      "The mechanism by which the disease is produced."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q2) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_4",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "An irritant acting on a tissue may cause: ×2",
+    "options": [
+      "Degeneration.",
+      "Necrosis.",
+      "Inflammation.",
+      "All of the above."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q4) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_5",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "One of the following is NOT a reversible change in a cell:",
+    "options": [
+      "Atrophy.",
+      "Necrosis.",
+      "Steatosis.",
+      "Hydropic change."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q5) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_6",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following is an irreversible cell injury?  ×3",
+    "options": [
+      "Fatty change.",
+      "Ballooning of cells.",
+      "Necrosis.",
+      "Hydropic change."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q6) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_7",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "The following cell injury is NOT reversible:",
+    "options": [
+      "Cloudy swelling.",
+      "Liquefactive necrosis.",
+      "Hydropic degeneration.",
+      "Fatty change. y Complete Question Bank s + 3 T/F, 1 Matching & 14 Written Questions imes across Drive sources | Curriculum Audit: 100% answerable"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q7) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_11",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Reversible cell injury is characterized by:",
+    "options": [
+      "Nuclear changes as pyknosis and karyorrhexis.",
+      "Pathological calcification.",
+      "Formation of apoptotic bodies.",
+      "Accumulation of sodium and water inside the cell.",
+      "None of the above."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q11) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_12",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 56-year-old man recovered from a myocardial infarction after his myocardium was entirely \"saved\" by immediate thrombolytic therapy. If it had been possible to examine microscopic sections of his heart during his ischemic episode, which of the following would be the most likely cellular change to be found?",
+    "options": [
+      "Karyolysis.",
+      "Karyorrhexis.",
+      "Pyknosis.",
+      "Swelling of the endoplasmic reticulum."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q12) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_13",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 56-year-old man dies 24 hours after the onset of substernal chest pain radiating down his left arm to the ulnar aspect of his fingertips. Which of the following morphologic myocardial findings is an indicator of irreversible injury?",
+    "options": [
+      "Cell blebs.",
+      "Depletion of glycogen.",
+      "Mitochondrial swelling.",
+      "Myelin figures.",
+      "Pyknotic nuclei."
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.1 QBank (Q13) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_14",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Changes that occur in cellular adaptation include the following EXCEPT:",
+    "options": [
+      "Hypertrophy.",
+      "Atrophy.",
+      "Dysplasia.",
+      "Metaplasia."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q14) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_16",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Causes of hypoxia include all of the following EXCEPT:",
+    "options": [
+      "Anemia.",
+      "Carbon monoxide poisoning.",
+      "Vitamin deficiency.",
+      "Ischemia."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q16) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_17",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Mitochondrial affection in cell injury will result in:",
+    "options": [
+      "Increased activity of sodium pump leading to accumulation of sodium inside cell.",
+      "Decreased activity of sodium pump leading to accumulation of sodium inside cell.",
+      "Increased activity of sodium pump leading to accumulation of sodium outside the cell.",
+      "Decreased activity of sodium pump leading to accumulation of sodium outside the cell."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q17) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_20",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A tissue preparation is experimentally subjected to a hypoxic environment. The cells in this tissue begin to swell, chromatin begins to clump in the nucleus, ATPases are activated, and ATP production decreases. Which of the following ions released from mitochondria leads to these findings and to eventual cell death?",
+    "options": [
+      "Ca2+",
+      "Cl-",
+      "HCO3-",
+      "K+",
+      "Na+"
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q20) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_23",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following is NOT true regarding reactive oxygen species? ×2",
+    "options": [
+      "They are highly reactive molecules.",
+      "Normally produced in small amounts during respiration.",
+      "Vitamin E and Hydrogen peroxide include important antioxidants.",
+      "Play a major role in reperfusion injury."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q23) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_26",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 50-year-old woman suffers an acute myocardial infarction. Thrombolytic therapy is administered, but the degree of myocardial injury may increase because of which of the following cellular abnormalities?",
+    "options": [
+      "Reduced protein synthesis.",
+      "Increased free radical formation.",
+      "Decreased intracellular pH from anaerobic glycolysis.",
+      "Mitochondrial swelling."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q26) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_28",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which one of the following is similar to hydropic degeneration?",
+    "options": [
+      "Cloudy swelling.",
+      "Fatty degeneration.",
+      "Mucoid degeneration.",
+      "Hyaline degeneration."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q28) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_29",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "As regard cloudy swelling, it is:",
+    "options": [
+      "Due to decreased activity of sodium pump.",
+      "Irreversible cell injury.",
+      "Latest change.",
+      "Characterized by cellular shrinkage."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q29) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_31",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "The cytoplasm in cloudy swelling appears:",
+    "options": [
+      "Finely granular.",
+      "Coarsely granular.",
+      "Vacuolated.",
+      "Foamy."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q31) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_32",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Cloudy swelling commonly affects:",
+    "options": [
+      "Parenchymatous cells.",
+      "Mucous membranes.",
+      "Muscle cells.",
+      "All of the above.",
+      "None of the above."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q32) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_33",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "As regard hydropic change, it is:",
+    "options": [
+      "Due to increased activity of sodium pump.",
+      "Irreversible cell injury.",
+      "Earliest change.",
+      "Characterized by pale vacuolar cytoplasm."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q33) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_35",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A patient had a biopsy from an ulcer in his mouth. Under the microscope, cells were swollen & rounded (ballooning), cytoplasm was vacuolated with evidence of viral infection (Herpes). Type of cell change?",
+    "options": [
+      "Reversible injury.",
+      "Irreversible injury.",
+      "Adaptation.",
+      "Inflammation."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q35) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_36",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "As regard necrosis, it is:",
+    "options": [
+      "Less common type of cell death.",
+      "Irreversible cell injury.",
+      "Involving individual cells.",
+      "Characterized by intact cell membranes."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q36) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_37",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Necrosis is defined as:",
+    "options": [
+      "Death of cells in dead body.",
+      "Programmed cell death.",
+      "Death of cells in living body.",
+      "Reversible cell injury.",
+      "None of the above."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q37) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_38",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "To describe dead tissue as necrotic, it must:",
+    "options": [
+      "Be pale by naked eye.",
+      "Be infected.",
+      "Be part of living tissue.",
+      "Have undergone putrefaction.",
+      "Involve the skin and S.C. tissue."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q38) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_39",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Autolysis means:",
+    "options": [
+      "Necrosis with putrefaction.",
+      "Dissolution of dead cell by its own digestive enzymes.",
+      "Reversible cell injury.",
+      "Dissolution of dead cell by bacteria.",
+      "None of the above."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q39) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_40",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Cell membrane is disrupted in one of the following cell changes:",
+    "options": [
+      "Steatosis.",
+      "Apoptosis.",
+      "Hypertrophy.",
+      "Necrosis."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q40) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_41",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Irreversible cell injury is evident by light microscope by:",
+    "options": [
+      "Swelling of the cytoplasm.",
+      "Stretching of the cell membrane.",
+      "Vacuolation of the cytoplasm.",
+      "Fragmentation of the nucleus.",
+      "Swelling of the mitochondria."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q41) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_42",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Processes underlying basic morphologic changes in necrosis include:",
+    "options": [
+      "Denaturation of proteins.",
+      "Enzymatic digestion of organelles and other cytosolic components.",
+      "Both A & B. D. Neither A & B."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q42) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_46",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Karyorrhexis means:  ×8",
+    "options": [
+      "Swelling of the nucleus.",
+      "Shrinkage of the nucleus.",
+      "Fragmentation of the nucleus.",
+      "Dissolving of the nucleus."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q46) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_47",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Dissolution of the nuclei in necrotic tissue is called:",
+    "options": [
+      "Pyknosis.",
+      "Karyolysis.",
+      "Karyorrhexis.",
+      "Autolysis.",
+      "None of the above."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q47) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_48",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A biopsy from an enlarged liver of an alcoholic patient showed signet ring cells, cells with pyknotic nuclei and associated inflammation. Type of cell affection?",
+    "options": [
+      "Reversible hydropic.",
+      "Reversible fatty change.",
+      "Irreversible apoptotic.",
+      "Irreversible necrotic."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q48) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_49",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following types of necrosis results in preservation of basic cellular shape permitting recognition of cell outline and architecture?",
+    "options": [
+      "Coagulative necrosis.",
+      "Liquefactive necrosis.",
+      "Caseous necrosis.",
+      "Fat necrosis.",
+      "Gangrenous necrosis."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q49) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_52",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Myocardial infarction is a type of:  ×3",
+    "options": [
+      "Liquefactive necrosis.",
+      "Coagulative necrosis.",
+      "Fat necrosis.",
+      "Caseous necrosis.",
+      "Fibrinoid necrosis."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q52) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_53",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Coagulative necrosis occurs in all of the following EXCEPT:  ×4",
+    "options": [
+      "Kidney.",
+      "Spleen.",
+      "Lung.",
+      "Central nervous system."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q53) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_55",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Liquefactive necrosis occurs in:  ×5",
+    "options": [
+      "Pulmonary tuberculosis.",
+      "Infarction in the heart.",
+      "Infarction in the spleen.",
+      "Infarction in CNS."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q55) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_58",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Necrosis of the following lesions is liquefactive type EXCEPT:  ×2",
+    "options": [
+      "Abscess.",
+      "Brain infarct.",
+      "Amoebic liver abscess.",
+      "Renal infarct. Study Notes & Mistakes Log Ch. 1: Cell Injury MCQs (after Q58)"
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q58) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_59",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "An 80-year-old man loses consciousness and is taken to the ER. Investigations show an occlusion to his left middle cerebral artery. Months later, a CT scan shows a large 5 cm cystic area in his left parietal lobe cortex. This CT finding is most likely the consequence of resolution from which of the following cellular events?",
+    "options": [
+      "Atrophy.",
+      "Liquefactive necrosis.",
+      "Coagulative necrosis.",
+      "Caseous necrosis."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q59) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_60",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 64-year-old woman presents with fever, chills, headache, neck stiffness, vomiting, and confusion. She was diagnosed with bacterial meningitis, and brain imaging demonstrates a localized abscess. Which of the following types of necrosis is most characteristic of abscess formation?  ×2",
+    "options": [
+      "Caseous.",
+      "Coagulative.",
+      "Fibrinoid.",
+      "Gangrenous.",
+      "Liquefactive."
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.1 QBank (Q60) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_63",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 29-year-old man hospitalized for AIDS is found to have pulmonary tuberculosis. Which type of necrosis is found in the granulomatous lesions (clusters of modified macrophages) characteristic of this complication?",
+    "options": [
+      "Caseous.",
+      "Coagulative.",
+      "Fibrinoid.",
+      "Gangrenous.",
+      "Liquefactive."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q63) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_66",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Caseation necrosis is caused by: ×2",
+    "options": [
+      "Hypoxia.",
+      "Bacterial toxins.",
+      "Hypersensitivity.",
+      "Chemical irritation."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q66) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_68",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Acute pancreatitis is an example of:  ×4",
+    "options": [
+      "Apoptosis.",
+      "Caseation necrosis.",
+      "Fat necrosis.",
+      "Liquefactive necrosis.",
+      "Coagulative necrosis."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q68) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_70",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 30-year-old school teacher has sudden onset of severe abdominal pain, diffuse abdominal tenderness, elevated serum lipase, and an abdominal CT showing peritoneal fluid collections and enlargement of the pancreas (acute pancreatitis). Which of the following cellular changes is most likely to accompany these findings?",
+    "options": [
+      "Coagulative necrosis.",
+      "Dry gangrene.",
+      "Fat necrosis.",
+      "Liquefactive necrosis."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q70) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_73",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following conditions is characterized by fibrinoid necrosis?",
+    "options": [
+      "Renal infarction.",
+      "Cerebral infarction.",
+      "Pulmonary T.B.",
+      "Systemic lupus erythematosus."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q73) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_74",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "The most important pathological feature of polyarteritis nodosa is arterial wall:  ×4",
+    "options": [
+      "Hyalinosis.",
+      "Elastosis.",
+      "Fibrinoid necrosis.",
+      "Hyperplastic arteriosclerosis."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q74) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_75",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "One of these types of necrosis doesn't appear grossly:",
+    "options": [
+      "Caseous.",
+      "Coagulative.",
+      "Enzymatic.",
+      "Fibrinoid.",
+      "Liquefactive."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q75) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_76",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following pairs of necrosis and its cause is correct?",
+    "options": [
+      "Leprosy / caseous necrosis.",
+      "Staph infection / liquefactive necrosis.",
+      "Cerebral infarction / fat necrosis.",
+      "Renal ischemia / apoptosis.",
+      "TB infection / coagulative necrosis. Comparison (20 Qs)"
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q76) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_79",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of these statements are true about apoptosis?  ×5",
+    "options": [
+      "Reversible cell injury.",
+      "Associated with cellular swelling.",
+      "Induces an inflammatory reaction.",
+      "Shows cellular fragmentation."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q79) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_80",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following is TRUE about apoptosis?",
+    "options": [
+      "There is inflammatory reaction.",
+      "There is cell membrane injury.",
+      "There is chromatin condensation.",
+      "Death affects group of cells.",
+      "The cause is always hypoxia or toxins."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q80) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_81",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "The following are features of apoptosis EXCEPT:",
+    "options": [
+      "It is always pathologic.",
+      "It is characterized by cellular shrinkage.",
+      "It is characterized by activation of caspases.",
+      "It is characterized by transformation of the affected cell into apoptotic bodies."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q81) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_82",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "The following are features of apoptosis EXCEPT:  ×5",
+    "options": [
+      "It is characterized by transformation of the affected cell into apoptotic bodies.",
+      "It occurs in physiological and pathological conditions.",
+      "It is controlled by bcl2 family.",
+      "It is characterized by destruction of the cell membrane."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q82) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_83",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Features of apoptosis include all the following EXCEPT:",
+    "options": [
+      "Shrinkage of cell size.",
+      "Nuclear chromatin condensation.",
+      "Formation of membrane blebs.",
+      "Inflammation."
+    ],
+    "answer": 3,
+    "explanation": "Source: Pathology Ch.1 QBank (Q83) — Verified Answer: D",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_84",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "All are true about apoptosis EXCEPT:  ×3",
+    "options": [
+      "Is associated with release of chemical mediators.",
+      "Is a form of programmed cell death.",
+      "Irreversible.",
+      "Apoptotic bodies are engulfed by phagocytes."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q84) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_85",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "All of the following are features of apoptosis EXCEPT:",
+    "options": [
+      "Cell swelling.",
+      "Formation of cytoplasmic blebs.",
+      "Lack of inflammation.",
+      "Phagocytosis of apoptotic bodies."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q85) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_86",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following is NOT seen in apoptosis?",
+    "options": [
+      "Cell shrinkage.",
+      "Pyknosis.",
+      "Inflammation.",
+      "Karyolysis."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q86) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_87",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Which of the following statements regarding apoptosis is FALSE?  ×2",
+    "options": [
+      "Destruction of cells during embryogenesis is an example of physiological apoptosis.",
+      "Apoptotic cells are enlarged & have increased eosinophilic cytoplasm.",
+      "Apoptotic cells are phagocytosed by macrophages.",
+      "Apoptotic bodies are nuclear fragments & organelles tightly packed together by cytoplasmic membrane."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q87) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_88",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "The following are features of apoptosis EXCEPT: ×2",
+    "options": [
+      "It is characterized by fragmentation of nuclear DNA.",
+      "It is characterized by formation of nuclear blebs.",
+      "It is characterized by transformation of the affected cell into apoptotic bodies.",
+      "Phagocytosis of the apoptotic bodies is common."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q88) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_89",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Regarding apoptosis, the following are true EXCEPT: ×2",
+    "options": [
+      "Chromatin condensation.",
+      "Fragmentation of DNA.",
+      "It's an active process.",
+      "Can be induced by irradiation.",
+      "Occurs only in pathological process."
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.1 QBank (Q89) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_90",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Apoptosis is differentiated from coagulative necrosis by that in apoptosis:",
+    "options": [
+      "There is inflammatory reaction.",
+      "There is cell membrane injury.",
+      "There is genetic activation.",
+      "Death affects group of cells.",
+      "The cause is always hypoxia or toxins."
+    ],
+    "answer": 2,
+    "explanation": "Source: Pathology Ch.1 QBank (Q90) — Verified Answer: C",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_92",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "On day 28 of her menstrual cycle, a 23-year-old woman experiences onset of menstrual bleeding that lasts for 6 days. She has had regular cycles for many years. Which of the following processes is most likely occurring in the endometrium just before the onset of bleeding?",
+    "options": [
+      "Apoptosis.",
+      "Caseous necrosis.",
+      "Heterophagocytosis.",
+      "Atrophy.",
+      "Liquefactive necrosis."
+    ],
+    "answer": 0,
+    "explanation": "Source: Pathology Ch.1 QBank (Q92) — Verified Answer: A",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_94",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "Apoptosis can be found in:",
+    "options": [
+      "Endometrium during menstruation.",
+      "Liver cells in viral hepatitis.",
+      "Cytotoxicity induced by T-lymphocytes.",
+      "None of the above.",
+      "All of the above."
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.1 QBank (Q94) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_95",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "All the following are examples of apoptosis EXCEPT:",
+    "options": [
+      "Menstrual endometrium.",
+      "Lactating breast.",
+      "Pathological atrophy.",
+      "Cell death in tumors.",
+      "Scar contraction."
+    ],
+    "answer": 4,
+    "explanation": "Source: Pathology Ch.1 QBank (Q95) — Verified Answer: E",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  },
+  {
+    "id": "path1new_96",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1_new",
+    "type": "mcq",
+    "stem": "A 65-year-old man has a malignant lymphoma. He is treated with a chemotherapeutic agent that results in the loss of individual neoplastic cells through fragmentation of individual cell nuclei and cytoplasm. By which of the following mechanisms has his neoplasm primarily responded to therapy?",
+    "options": [
+      "Acute inflammation.",
+      "Apoptosis.",
+      "Coagulative necrosis.",
+      "Fat necrosis.",
+      "Fibrinoid necrosis."
+    ],
+    "answer": 1,
+    "explanation": "Source: Pathology Ch.1 QBank (Q96) — Verified Answer: B",
+    "tags": [
+      "UNPRINTED"
+    ],
+    "priority": "DR",
+    "repeat": 1
+  }
+]

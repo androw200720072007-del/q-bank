@@ -1,9 +1,15 @@
 {
-  "version": 2,
+  "version": 5,
   "updatedAt": "2026-12-20",
   "terms": [
-    { "id": "term1", "name": "Term 1" },
-    { "id": "term2", "name": "Term 2" }
+    {
+      "id": "term1",
+      "name": "Term 1"
+    },
+    {
+      "id": "term2",
+      "name": "Term 2"
+    }
   ],
   "subjects": [
     {
@@ -12,14 +18,26 @@
       "name": "General Pathology",
       "color": "#f43f5e",
       "icon": "🔬",
-      "note": "Unprinted new questions only (excludes printed Ch. 3 173 MCQs & Ch. 1–2 baseline book).",
+      "note": "UNPRINTED ONLY — Ch.1–2 New (151 MCQs) + Ch.3 Inflammation New (88 MCQs & 39 T/F) with Verified Answer Keys.",
       "chapters": [
-        { "id": "path_ch1", "title": "Ch. 1 — Cell Injury", "file": "data/demo_starter.json", "readyNote": "Ready to load: 48 MCQs & Cases" },
-        { "id": "path_ch2", "title": "Ch. 2 — Accumulations & Depositions", "file": null, "readyNote": "Ready to load: 37 MCQs & Cases" },
-        { "id": "path_ch3", "title": "Ch. 3 — Inflammation (New Only)", "file": null, "readyNote": "Ready to load: 89 MCQs, 39 T/F, 18 Written" },
-        { "id": "path_ch4", "title": "Ch. 4 — Healing & Repair", "file": null, "readyNote": "Pool staged for compilation" },
-        { "id": "path_ch5", "title": "Ch. 5 — Disorders of Blood Flow", "file": null, "readyNote": "Pool staged for compilation" },
-        { "id": "path_ch6", "title": "Ch. 6–8 — Growth, Neoplasia & Infections", "file": null, "readyNote": "Pool staged for compilation" }
+        {
+          "id": "path_ch1_new",
+          "title": "Ch. 1 — Cell Injury (New Only)",
+          "file": "data/path_ch1_new.json",
+          "readyNote": "62 NEW MCQs • Verified AK"
+        },
+        {
+          "id": "path_ch2_new",
+          "title": "Ch. 2 — Accumulation & Deposition (New Only)",
+          "file": "data/path_ch2_new.json",
+          "readyNote": "89 NEW MCQs • Verified AK"
+        },
+        {
+          "id": "path_ch3_new",
+          "title": "Ch. 3 — Inflammation (New Only)",
+          "file": "data/path_ch3_new.json",
+          "readyNote": "88 MCQs + 39 T/F • Verified AK"
+        }
       ]
     },
     {
@@ -28,40 +46,57 @@
       "name": "Internal Medicine",
       "color": "#3b82f6",
       "icon": "🩺",
-      "note": "Term 1 ordered strictly: Cardiology → Chest → GIT → Neurology.",
+      "note": "UNPRINTED ONLY — 510 MCQs from Internal_Medicine_Term1_MED422_Compact_QBank.pdf (509 Verified AK; 39 printed duplicates removed). ★ Green = Sacred Midterm PDF.",
       "chapters": [
-        { "id": "med_cardio", "title": "Ch. 1 — Cardiology", "file": null, "readyNote": "Master v5: 299 Qs + Telegram Cardio: 213 Qs" },
-        { "id": "med_chest", "title": "Ch. 2 — Chest & Pulmonology", "file": null, "readyNote": "Master v5: 152 Qs" },
-        { "id": "med_git", "title": "Ch. 3 — GIT & Hepatology", "file": null, "readyNote": "Master v5: 201 Qs" },
-        { "id": "med_neuro", "title": "Ch. 4 — Neurology", "file": null, "readyNote": "Master v5: 102 Qs" }
+        {
+          "id": "med_cardio",
+          "title": "Ch. 1 — Cardiology (Term 1)",
+          "file": "data/med_cardio.json",
+          "readyNote": "123 NEW MCQs (31 ★ Green) • 123 Verified AK"
+        },
+        {
+          "id": "med_chest",
+          "title": "Ch. 2 — Chest & Pulmonology (Term 1)",
+          "file": "data/med_chest.json",
+          "readyNote": "83 NEW MCQs (22 ★ Green) • 82 Verified AK"
+        },
+        {
+          "id": "med_git",
+          "title": "Ch. 3 — GIT & Hepatology (Term 1)",
+          "file": "data/med_git.json",
+          "readyNote": "121 NEW MCQs (35 ★ Green) • 121 Verified AK"
+        },
+        {
+          "id": "med_neuro",
+          "title": "Ch. 4 — Neurology (Term 1)",
+          "file": "data/med_neuro.json",
+          "readyNote": "52 NEW MCQs (22 ★ Green) • 52 Verified AK"
+        },
+        {
+          "id": "med_appendix",
+          "title": "Ch. 5 — Appendix (Term 2 / Other)",
+          "file": "data/med_appendix.json",
+          "readyNote": "131 NEW MCQs (131 ★ Green) • 131 Verified AK"
+        }
       ]
     },
     {
-      "id": "materials",
+      "id": "dental_materials",
       "term": "term1",
       "name": "Dental Materials",
-      "color": "#14b8a6",
+      "color": "#06b6d4",
       "icon": "🦷",
-      "note": "Applied Ch. 1–2 (excludes Agar-Agar & Plaster of Paris) + Basics Ch. 3–4.",
-      "chapters": [
-        { "id": "mat_app1", "title": "Applied Ch. 1 — Impression Materials", "file": null, "readyNote": "Verified: 214 Qs" },
-        { "id": "mat_app2", "title": "Applied Ch. 2 — Model & Die (Gypsum)", "file": null, "readyNote": "Verified: 134 Qs" },
-        { "id": "mat_bas3", "title": "Basics Ch. 3 — Mechanical Properties", "file": null, "readyNote": "Prior quiz set available" },
-        { "id": "mat_bas4", "title": "Basics Ch. 4 — Adhesion & Bonding", "file": null, "readyNote": "Compiled: 85 Qs" }
-      ]
+      "note": "Basics Ch. 1–7 are in your printed 288-page book. Ready for unprinted Applied Ch. 1–2.",
+      "chapters": []
     },
     {
-      "id": "micro",
+      "id": "microbiology",
       "term": "term1",
       "name": "Microbiology",
-      "color": "#a78bfa",
+      "color": "#10b981",
       "icon": "🦠",
-      "note": "General Bacteriology, Immunology & Term 1 Practical Lab.",
-      "chapters": [
-        { "id": "mic_bact", "title": "Theory Ch. 1–8 — General Bacteriology", "file": null, "readyNote": "Ready for JSON upload" },
-        { "id": "mic_imm", "title": "Theory Ch. 9–15 — Immunology", "file": null, "readyNote": "Ready for JSON upload" },
-        { "id": "mic_prac", "title": "Practical Ch. 1–3 — Lab & Staining", "file": null, "readyNote": "Ready for JSON upload" }
-      ]
+      "note": "Current 536 QBank is in your printed 288-page book (excluded to avoid duplicates).",
+      "chapters": []
     },
     {
       "id": "pharma",
@@ -69,25 +104,17 @@
       "name": "Pharmacology",
       "color": "#f59e0b",
       "icon": "💊",
-      "note": "Unprinted Midterm & Term 1 pharmacology sets.",
-      "chapters": [
-        { "id": "ph_ans", "title": "ANS — Sympathetic & Parasympathetic", "file": null, "readyNote": "Ready for JSON upload" },
-        { "id": "ph_abx", "title": "Antimicrobials", "file": null, "readyNote": "Ready for JSON upload" }
-      ]
+      "note": "Current 632 QBank is in your printed 288-page book (excluded to avoid duplicates).",
+      "chapters": []
     },
     {
       "id": "oral_histology",
       "term": "term1",
       "name": "Oral Histology",
-      "color": "#ec4899",
+      "color": "#a855f7",
       "icon": "🧬",
-      "note": "Tooth development, Enamel, Dentin, Pulp, Periodontium & Oral Mucosa.",
-      "chapters": [
-        { "id": "oh_ch1", "title": "Ch. 1 — Tooth Development", "file": null, "readyNote": "Ready for JSON upload" },
-        { "id": "oh_ch2", "title": "Ch. 2 — Enamel", "file": null, "readyNote": "Ready for JSON upload" },
-        { "id": "oh_ch3", "title": "Ch. 3 — Dentin & Pulp", "file": null, "readyNote": "Ready for JSON upload" },
-        { "id": "oh_ch4", "title": "Ch. 4 — Periodontium & Oral Mucosa", "file": null, "readyNote": "Ready for JSON upload" }
-      ]
+      "note": "Current 637 QBank is in your printed 288-page book (ready for new additions).",
+      "chapters": []
     }
   ]
 }

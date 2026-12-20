@@ -1,0 +1,1834 @@
+[
+  {
+    "id": "med_med_chest_q148",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Bronchial asthma is characterised by:",
+    "options": [
+      "Airway hyperresponsiveness",
+      "Haemoptysis",
+      "Cough",
+      "Cyanosis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q148 • Bronchial Asthma · Midterm Dec 2020 ·  (p.1)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q149",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "xam Questions (27 MCQs) ★ Q149 COPD · Midterm Dec 2020 · Q4 (p.1) Which of the following is considered as a complication of COPD?",
+    "options": [
+      "Cor pulmonale",
+      "Arrhythmia",
+      "Infective endocarditis",
+      "Bronchitis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q149",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q150",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) Cyanosis ★ Q150 COPD · Midterm Dec 2020 · Q11 (p.1) The commonest risk factor for COPD is:",
+    "options": [
+      "Air pollution",
+      "Asthma",
+      "Chest infection",
+      "Cigarette smoking"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q150",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q151",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) Bronchitis ★ Q151 COPD · Midterm Dec 2020 · Q13 (p.2) In emphysema all the following is true except:",
+    "options": [
+      "Barrel shaped chest",
+      "Destruction of the alveoli",
+      "Cough",
+      "Excess mucus"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q151",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q152",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) Cigarette smoking ★ Q152 COPD · Midterm Dec 2020 · Q15 (p.2) Regarding the pathogenesis of chronic bronchitis which of the following is true?",
+    "options": [
+      "Increased mucus clearing",
+      "Airway destruction",
+      "Airway hyperresponsiveness",
+      "Hypertrophy of mucus secreting glands"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q152",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q154",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "TB can be transmitted by the following except:",
+    "options": [
+      "Droplet",
+      "Inhalation",
+      "Ingestion of contaminated milk",
+      "Blood transfusion"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q154 • Suppurative Lung & TB · Midterm Dec 2020 · (p.5)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q158",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which condition is a known cause of hemoptysis?",
+    "options": [
+      "Peptic ulcer",
+      "Pulmonary tuberculosis",
+      "Hepatitis C",
+      "All of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q158 • Suppurative Lung & TB · Cairo Univ Jan 2022 · (p.15)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q160",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following can cause Suppurative lung syndrome?",
+    "options": [
+      "Lung abscess",
+      "Bronchiectasis",
+      "Infected cystic lung",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q160 • Suppurative Lung & TB · Cairo Univ Jan 2022 · (p.17)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q161",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following is true about pulmonary tuberculosis?",
+    "options": [
+      "Viral disease",
+      "Airborne",
+      "Has no vaccine",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q161 • Suppurative Lung & TB · Cairo Univ Jan 2022 · (p.18)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q162",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following can cause sudden dyspnea?",
+    "options": [
+      "Pneumothorax",
+      "Emphysema",
+      "Chronic bronchitis",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q162 • Dyspnea & Emergencies · Cairo Univ Jan 2022 · (p.18)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q163",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Aspiration of oropharyngeal contents during dental care may be complicated by:",
+    "options": [
+      "Bacterial endocarditis",
+      "Bacterial pneumonia",
+      "Lymphadenopathy",
+      "All of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q163 • Suppurative Lung & TB · Oral Sheet ·  (p.21)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q164",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Hemoptysis is:",
+    "options": [
+      "Vomiting of blood",
+      "Passage of blood in urine",
+      "Coughing of blood",
+      "Black stools"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q164 • Dyspnea & Emergencies · Oral Sheet ·  (p.21)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q165",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) All of the above ★ Q165 Dyspnea & Emergencies · Bank Q8 (p.28) 13 years old healthy-looking boy developed sudden dyspnea during dental care. Which of the following can be the possible cause?",
+    "options": [
+      "Emphysema",
+      "Chronic bronchitis",
+      "Foreign body inhalation",
+      "Pneumonia"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q165",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q166",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 22-year-old man presents with fever, night sweats, weight loss and cough productive of cup full of blood. Ziehl–Neelsen stain is positive for acid-fast bacilli. What is the possible diagnosis?",
+    "options": [
+      "Bronchiectasis",
+      "Tuberculosis (TB)",
+      "Hemothorax",
+      "Bronchogenic carcinoma"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q166 • Suppurative Lung & TB · Bank (p.29)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q167",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) Pneumonia ★ Q167 Pleural & General Chest · Bank Q32 (p.29) Bilateral pleural effusion (transudate) is commonly seen in all EXCEPT:",
+    "options": [
+      "Liver cirrhosis",
+      "Nephrotic syndrome",
+      "Pulmonary tuberculosis",
+      "Congestive cardiac failure"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q167",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q168",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following is a typical manifestation of hyperventilation?",
+    "options": [
+      "Hypoxemia",
+      "Hyperphosphatemia",
+      "Tetany",
+      "Clubbing"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q168 • Dyspnea & Emergencies · Bank  (p.26)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q169",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which does not belong to the triad of symptomatic bronchial asthma?",
+    "options": [
+      "Chest pain",
+      "Dyspnea",
+      "Wheeze",
+      "Cough"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q169 • Bronchial Asthma · Bank (p.34)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q170",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) Clubbing ★ Q170 Bronchial Asthma · Bank Q72 (p.33) Patient came suffering from intraoral candidiasis; which of the following medications might be the cause?",
+    "options": [
+      "Phenobarbitals",
+      "Theophylline",
+      "Corticosteroids",
+      "Salbutamol"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q170",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q171",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following medications can be prescribed in asthmatic patients taking theophylline?",
+    "options": [
+      "Erythromycin",
+      "Phenobarbitals",
+      "Acetaminophen",
+      "NSAIDs"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q171 • Bronchial Asthma · Bank (p.33)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q172",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "What is the causative organism of TB?",
+    "options": [
+      "Mycoplasma",
+      "Mycobacteria",
+      "Treponema",
+      "Lactobacilli"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q172 • Suppurative Lung & TB · Year 2 Sheet p.40 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q173",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "All of the following are causes of dyspnea except:",
+    "options": [
+      "Heart failure",
+      "Asthma",
+      "Anxiety",
+      "Liver cirrhosis ted) (64 MCQs)"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q173 • Dyspnea & Emergencies · Sheet p.38 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q174",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "d) Lactobacilli ★ Q174 Bronchial Asthma · Sheet p.38 · Q12 Which of the following causes an asthmatic attack?",
+    "options": [
+      "Allergens",
+      "Smoking",
+      "Exercise",
+      "All of the above MED-422 PY Practice Bank (Strictly Curriculum-Audit"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q174",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q175",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "All of the following cause hemoptysis except:",
+    "options": [
+      "Pulmonary T.B.",
+      "Pleural effusion",
+      "Diabetic Ketoacidosis",
+      "Esophageal Varices"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q175 • Hemoptysis · MED-422 PY · Dyspnea/Cough  · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q176",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following is an emergency cause of dyspnea?",
+    "options": [
+      "Pneumonia",
+      "Pleural effusion",
+      "Pulmonary embolism",
+      "Anemia"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q176 • Emergency dyspnea · MED-422 PY · Dyspnea/Cough · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q177",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "All of the following are causes of chronic cough except:",
+    "options": [
+      "COPD",
+      "Chronic bronchitis",
+      "Suppurative lung disease",
+      "Acute bronchitis"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q177 • Chronic cough · MED-422 PY · Dyspnea/Cough · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q178",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Hemoptysis is:",
+    "options": [
+      "Vomiting of blood",
+      "Coughing of blood",
+      "Passage of black stool",
+      "Passage of blood with micturition"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q178 • Hemoptysis def · MED-422 PY · Dyspnea/Cough · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q179",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "All of the following are causes of life threatening dyspnea except:",
+    "options": [
+      "Pulmonary embolism",
+      "Acute bronchitis",
+      "Tension pneumothorax",
+      "Pulmonary oedema"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q179 • Life-threatening dyspnea · MED-422 PY · Dyspnea/Cough · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q180",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Chronic bronchitis most commonly present with:",
+    "options": [
+      "Stridor",
+      "Chronic cough",
+      "Hemoptysis",
+      "Chest pain"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q180 • Chronic bronchitis · MED-422 PY · Dyspnea/Cough · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q181",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Why do patients with emphysema exhibit purse- lipped breathing?",
+    "options": [
+      "Chest discomfort during breathing",
+      "Regulate lung filling",
+      "Increases airway pressure during expiration to reduce air trapping",
+      "Reflex response to severe dyspnea"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q181 • Emphysema mechanics · MED-422 PY · Dyspnea/Cough · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q182",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Pink Puffer refers to:",
+    "options": [
+      "Emphysema",
+      "Asthma",
+      "TB",
+      "Pneumonia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q182 • Emphysema phenotype · MED-422 PY · Dyspnea/Cough · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q183",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "What is the grade of dyspnea when patient told (I stop for breath after walking about 100 yards or after a few minutes on level ground) :",
+    "options": [
+      "Grade 0",
+      "Grade 2",
+      "Grade 3",
+      "Grade 4"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q183 • mMRC dyspnea grade · MED-422 PY · Dyspnea/Cough · 196 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q184",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following cause Hemoptysis:",
+    "options": [
+      "Pulmonary T.B",
+      "Pleural effusion",
+      "Diabetic ketoacidosis",
+      "Esophageal varices"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q184 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 196 Slides, 195 Slides, | 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q185",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Clubbing of fingers is a recognized sign in:",
+    "options": [
+      "COPD.",
+      "Aortic stenosis.",
+      "Cyanotic heart disease.",
+      "Rheumatic mitral stenosis."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q185 • Clubbing/COPD conflict · MED-422 PY · Dyspnea/Cough · 195 1st EOR • ⚠ Flagged in PDF key (raw: C)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q186",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Hemoptysis may occur in:",
+    "options": [
+      "Bronchitis.",
+      "Chest wall hematoma.",
+      "Fracture rib.",
+      "Right sided heart failure."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q186 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q187",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Acute dyspnea in ER setting could be:",
+    "options": [
+      "Anemia.",
+      "Pleural effusion.",
+      "Right sided heart failure.",
+      "Tension pneumothorax."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q187 • Emergency dyspnea · MED-422 PY · Dyspnea/Cough · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q188",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Clubbing of fingers is a recognized sign in:",
+    "options": [
+      "COPD.",
+      "Chronic non-specific colitis.",
+      "Primary biliary cirrhosis.",
+      "Rheumatic mitral stenosis."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q188 • Clubbing/COPD conflict · MED-422 PY · Dyspnea/Cough · 194 2nd EOR • ⚠ Flagged in PDF key (raw: A)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q189",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Hemoptysis may occur in:",
+    "options": [
+      "Anticoagulation.",
+      "Chest wall hematoma.",
+      "Fracture rib.",
+      "Herpetic neuritis."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q189 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 194 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q190",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A characteristic sign in chronic obstructive pulmonary disease:",
+    "options": [
+      "Clubbing.",
+      "Cyanosis.",
+      "Prolonged expiration.",
+      "Tremors."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q190 • COPD sign · MED-422 PY · Dyspnea/Cough  · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q191",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "60 years old heavy smoker male patient known to have COPD presents with clubbing on regular follow up visit. The most appropriate investigation to request is:",
+    "options": [
+      "Complete blood picture.",
+      "Chest X-ray.",
+      "Liver function tests.",
+      "X-ray wrist."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q191 • COPD inv / clubbing · MED-422 PY · Dyspnea/Cough · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q192",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A common cause of hemoptysis is:",
+    "options": [
+      "Bronchogenic carcinoma.",
+      "Acute bronchitis.",
+      "Anticoagulation.",
+      "Tuberculosis."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q192 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 194 1st EOR • ⚠ Flagged in PDF key (raw: B)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q193",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Frank hemoptysis could be a sign of:",
+    "options": [
+      "Chest wall hematoma.",
+      "Peptic ulcer.",
+      "Emphysema.",
+      "Small cell carcinoma."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q193 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q194",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Hemoptysis can be caused by:",
+    "options": [
+      "Bronchogenic carcinoma.",
+      "Pulmonary tuberculosis.",
+      "Pulmonary embolism.",
+      "All of the above."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q194 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q195",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Causes of rapidly developing dyspnea in few minutes to few hours include all of the following except:",
+    "options": [
+      "Acute pulmonary edema",
+      "Tension pneumothorax",
+      "Pleural effusion",
+      "Acute laryngeal obstruction"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q195 • Rapid dyspnea · MED-422 PY · Dyspnea/Cough · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q196",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Choose the correct answer:",
+    "options": [
+      "In left sided heart failure cough produces frothy, blood tinged sputum",
+      "Cough is dry in acute bronchitis",
+      "Sputum is chocolate color in bronchiectasis",
+      "Lung abscess cause cough with expectoration of large amount of purulent sputum"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q196 • Sputum / abscess · MED-422 PY · Dyspnea/Cough · 192 1st EOR • ⚠ Flagged in PDF key (raw: D)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q197",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Causes of dry cough include the following except:",
+    "options": [
+      "Viral laryngitis.",
+      "Angiotensin converting enzyme inhibitors",
+      "Bronchiectasis.",
+      "Gastro esophageal reflux disease (GERD)."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q197 • Dry vs wet cough · MED-422 PY · Dyspnea/Cough · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q198",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "In chronic lung abscess one of the following is incorrect:",
+    "options": [
+      "Cough is dry.",
+      "Sputum is large in amount.",
+      "Sputum is of bad odor.",
+      "Cough and sputum increase by lying on the opposite side of the abscess."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q198 • Lung abscess · MED-422 PY · Dyspnea/Cough · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q199",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Causes of dyspnea inculde the following except:",
+    "options": [
+      "Pneumothorax.",
+      "Acute pulmonary edema.",
+      "Right sided heart failure.",
+      "Acute bronchial asthma."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q199 • Dyspnea causes · MED-422 PY · Dyspnea/Cough · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q200",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The following could be triggering factors to acute attack of bronchial asthma:",
+    "options": [
+      "Dust.",
+      "β- blockers.",
+      "Exercise.",
+      "All of the above."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q200 • Asthma triggers · MED-422 PY · Dyspnea/Cough · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q201",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 26-year-old teacher has consulted her general practitioner for Persistent dry cough ,her complain could be due the following conditions except:",
+    "options": [
+      "Bronchial asthma.",
+      "Postnasal drip",
+      "Bronchiectasis.",
+      "Sinusitis."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q201 • Dry vs wet cough · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q202",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 72-year- old man, cigarette smoker with long standing history of cough with mucoid sputum especially in winter, presented with recent weight loss, hoarseness of voice and blood streaked sputum. The most probable diagnosis is:",
+    "options": [
+      "Gastro-esophageal reflux.",
+      "Bronchial adenoma.",
+      "Bronchial carcinoma.",
+      "Pneumonia."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q202 • Hemoptysis / CA · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q203",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The following could be triggering factors to aggravate bronchial asthma except:",
+    "options": [
+      "Chest infection.",
+      "β- blockers.",
+      "Steroid therapy.",
+      "Exercise."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q203 • Asthma triggers · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q204",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The life-threatening indicators in acute bronchial asthma include the following except:",
+    "options": [
+      "Confusion and coma.",
+      "Bradycardia.",
+      "Peak expiratory flow rate more than 70% of predicted.",
+      "Silent chest."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q204 • Status asthmaticus · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q205",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Causes of cor pulmonale include the following except:",
+    "options": [
+      "Chronic obstructive airway disease.",
+      "Pulmonary hypertension.",
+      "Aortic stenosis.",
+      "Pulmonary embolism."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q205 • Cor pulmonale · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q206",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following statement regarding hemoptysis is true?",
+    "options": [
+      "False hemoptysis is bleeding below the vocal cords.",
+      "Always due to parenchymal lung diseases.",
+      "Etiology could be detected by bronchoscopy.",
+      "Is not an alarming sign."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q206 • Hemoptysis workup · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q207",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The first step to assess a case presenting with acute dyspnea:",
+    "options": [
+      "Check the respiratory rate.",
+      "Check blood pressure.",
+      "Check pulse",
+      "Check airways patency."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q207 • Acute dyspnea 1st step · MED-422 PY · Dyspnea/Cough · 190 Slides, 189 1st | EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q208",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which does not belong to the triad of symptomatic bronchial asthma?",
+    "options": [
+      "Hemoptysis.",
+      "Dyspnea.",
+      "Cough.",
+      "Wheezes."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q208 • Asthma triad · MED-422 PY · Dyspnea/Cough  · 190 Slides, 189 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q209",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Hemoptysismay be found in the following conditions except:",
+    "options": [
+      "Tuberculosis.",
+      "Pulmonary infarction.",
+      "Mitral stenosis.",
+      "Pericarditis."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q209 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 190 Slides, 189 1st | EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q210",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Typical features of early–onset bronchial asthma include the following except:",
+    "options": [
+      "Individuals are usually atopic.",
+      "A single allergen is often identifiable.",
+      "Paroxysmal expiratory wheezes and dyspnea.",
+      "A family history of allergic disorders."
+    ],
+    "answer": -1,
+    "explanation": "PDF Q210 • Early-onset asthma · MED-422 PY · Dyspnea/Cough · 190 Slides, 189 1st | EOR • ⚠ Flagged in PDF key (raw: NONE)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK",
+      "SELF_GRADE"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q211",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "50 years old smoker presents with history of cough productive of mucoid sputum in every winter for the last two years. The most likely diagnosis is.",
+    "options": [
+      "Bronchial asthma.",
+      "Bronchiectasis.",
+      "Chronic bronchitis.",
+      "Bronchogenic carcinoma."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q211 • Chronic bronchitis · MED-422 PY · Dyspnea/Cough · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q213",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The following could be the underlying cause of persistent dry cough except:",
+    "options": [
+      "Bronchial asthma.",
+      "Reflux esophagitis.",
+      "Use of β2 agonists.",
+      "Sinusitis and postnasal drip."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q213 • Persistent dry cough · MED-422 PY · Dyspnea/Cough · 190 Slides, 189 1st | EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q215",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The features of acute severe asthma include the following except:",
+    "options": [
+      "Inability to complete a sentence in one breath",
+      "Respiration rate greater than 25 per minute",
+      "Pulse rate lesser than 70 beats per minute",
+      "Peak expiratory flow rate less than 50% of predicted."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q215 • Acute severe asthma · MED-422 PY · Dyspnea/Cough · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q216",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 50-year-old male patient presented by cough with copious purulent sputum, recurrent hemoptysis. On examination there was finger clubbing and bilateral coarse, late inspiratory crackles.What is your possible diagnosis?",
+    "options": [
+      "Bronchial adenoma.",
+      "Bronchiectasis.",
+      "Bronchial asthma.",
+      "Pleural effusion."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q216 • Bronchiectasis · MED-422 PY · Dyspnea/Cough · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q217",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 57-year-old man with a 40-pack-per-year history of smoking experiences symptoms of shortness of breath on exertion. He has bilateral wheezes on expiration and increased resonance to percussion of the chest. Pulmonary function tests confirm the diagnosis of chronic obstructive lung disease. Which of the following is the best definition of this condition?",
+    "options": [
+      "It is caused by bronchial asthma",
+      "It is preceded by chronic bronchitis",
+      "It is airflow limitation that is not fully reversible",
+      "It is due to destruction and dilatation of lung alveoli."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q217 • COPD definition · MED-422 PY · Dyspnea/Cough · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q218",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 56-year-old man is evaluated for chronic cough. It is present most of the time and is progressively getting worse over the past 3 years. With the cough he usually has white to yellow sputum that he has to expectorate. There is no history of wheezing, asthma, congestive heart failure, or acid reflux disease. He currently smokes one pack a day for the past 25 years. On examination, his chest is clear. CXR is normal and his forced expiratory volume in 1 second (FEV1) and forced vital capacity (FVC) on spirometry are normal. Following is the most likely diagnosis? Which of the",
+    "options": [
+      "Chronic obstructive pulmonary disease",
+      "Early Cor Pulmonale",
+      "Chronic bronchitis",
+      "Asthma"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q218 • Chronic bronchitis · MED-422 PY · Dyspnea/Cough · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q219",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 32-year-old man develops symptoms of wheezing, cough, and shortness of breath. He has bilateral expiratory wheezes, and the rest of the examination is normal. Further evaluation with pulmonary function tests reveals a reduced FEV1/FVC ratio that corrects with bronchodilators. Which of the following statements about a diagnosis of idiosyncratic asthma (also called nonatopic) is correct?",
+    "options": [
+      "Known antigenic stimulus",
+      "Adult onset",
+      "History of atopy",
+      "Positive skin tests"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q219 • Non-allergic asthma · MED-422 PY · Dyspnea/Cough · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q220",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 74-year-old man with a history of smoking notices blood in his chronic daily sputum production. He has no fever or chills, but has lost 5 kg in the past 6 months. On examination, he has bilateral expiratory wheezes, and his fingers are clubbed. There are no lymph nodes and the remaining examination is normal. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Small cell lung cancer",
+      "Chronic bronchitis",
+      "Pulmonary embolism",
+      "Bronchial asthma"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q220 • Hemoptysis / CA · MED-422 PY · Dyspnea/Cough · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q221",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The following are recognized causes of hemoptysis except:",
+    "options": [
+      "Tuberculosis",
+      "Bronchial asthma",
+      "Mitral stenosis",
+      "Bronchiectasis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q221 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q223",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 58-year -old male patient, known cigarette smoker for 20 years presenting to the outpatient clinic by productive cough, increasing dyspnea, leg edema, and right upper quadrant pain. The most likely diagnosis is:",
+    "options": [
+      "Left side heart failure",
+      "Cor pulmonale",
+      "Pulmonary embolism",
+      "Bronchial asthma."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q223 • Cor pulmonale · MED-422 PY · Dyspnea/Cough · 187 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q224",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Regarding bronchial asthma, the following statements are true except:",
+    "options": [
+      "Asthma is a chronic inflammatory disease of the airways that is characterized by episodes of cough, wheezing and dyspnea.",
+      "Approximately 80% of patients with asthma have an allergic tendency characterized by positive immediate hypersensitivity skin tests.",
+      "Extrinsic asthma usually occurs in in adulthood.",
+      "Consider diagnosis of asthma in patients with history of wheezing or variable dyspnea with specific triggers."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q224 • Asthma types · MED-422 PY · Dyspnea/Cough · 187 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q225",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The investigations that may be needed in a case of dyspnea include:",
+    "options": [
+      "Electrocardiography",
+      "Chest x-ray",
+      "Complete blood picture",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q225 • Dyspnea workup · MED-422 PY · Dyspnea/Cough · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q226",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which of the following is not a cause of Cor pulmonale:",
+    "options": [
+      "Pulmonary fibrosis",
+      "Primary pulmonary hypertension",
+      "Systemic hypertension",
+      "Chronic obstructive lung disease"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q226 • Cor pulmonale · MED-422 PY · Dyspnea/Cough · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q227",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Complications of chronic obstructive pulmonary disease include the following:",
+    "options": [
+      "Respiratory failure",
+      "Renal hypoxia",
+      "Repeated chest infection",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q227 • COPD complications · MED-422 PY · Dyspnea/Cough · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q228",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "A 30 year old male presented with hemoptysis, night fever, weight loss and anorexia for 3 months. The most probable diagnosis is:",
+    "options": [
+      "Pulmonary embolism",
+      "Pneumonia.",
+      "Heart failure",
+      "Tuberculosis."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q228 • Pulmonary TB · MED-422 PY · Dyspnea/Cough · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q229",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "All of the following are causes of sudden onset of dyspnea except:",
+    "options": [
+      "Acute pulmonary edema",
+      "Massive pulmonary embolism",
+      "Pneumothorax",
+      "Pulmonary fibrosis"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q229 • Sudden dyspnea · MED-422 PY · Dyspnea/Cough · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q230",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The work -up of a case of hemoptysis could include the following:",
+    "options": [
+      "Chest x-ray",
+      "Sputum analysis",
+      "Bronchoscopy",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q230 • Hemoptysis workup · MED-422 PY · Dyspnea/Cough · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q231",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Regarding bronchial asthma the following is true except:",
+    "options": [
+      "Extrinsic asthma occurs in atopic individuals",
+      "Intrinsic asthma usually starts in childhood",
+      "Viral infection triggers asthma attacks",
+      "The principle symptoms of asthma are wheezing attacks and shortness of breath"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q231 • Asthma types · MED-422 PY · Dyspnea/Cough · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q232",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Which one of the following infection is mainly responsible for exacerbation of chronic obstructive pulmonary disease in elderly?",
+    "options": [
+      "Rota virus",
+      "Mycobacterium tuberculosis",
+      "Haemophilus influenza",
+      "Staphylococcus aureus"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q232 • COPD exacerbation · MED-422 PY · Dyspnea/Cough · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q233",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The following could be a cause of dyspnea:",
+    "options": [
+      "Anemia",
+      "Left sided heart failure",
+      "Obesity",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q233 • Dyspnea causes · MED-422 PY · Dyspnea/Cough · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q234",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "the most relevant investigation in diagnosis of bronchial asthma is:",
+    "options": [
+      "Chest x-ray",
+      "Farced expiratory volume 1st second (FEV1)",
+      "Histamine provocation test",
+      "Eosinophilia >400\\cm"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q234 • Asthma gold standard · MED-422 PY · Dyspnea/Cough · 184 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q235",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Complications of chronic obstructive pulmonary disease include all of the following except:",
+    "options": [
+      "Pneumothorax",
+      "Cor-pulmonale",
+      "Secondary polycythemia",
+      "Lung fibrosis"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q235 • COPD complications · MED-422 PY · Dyspnea/Cough · 184 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q236",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Causes of hemoptysis include the following:",
+    "options": [
+      "Bronchitis",
+      "Bronchial carcinoma",
+      "Pulmonary tuberculosis",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q236 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 184 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q237",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "Causes of hemoptysis include the following except:",
+    "options": [
+      "TB",
+      "Pulmonary embolism",
+      "Pleural effusion",
+      "Mitral stenosis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q237 • Hemoptysis causes · MED-422 PY · Dyspnea/Cough · 183 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_chest_q238",
+    "subjectId": "medicine",
+    "chapterId": "med_chest",
+    "type": "mcq",
+    "stem": "The etiology of acute onset of dyspnea includes:",
+    "options": [
+      "Pulmonary embolism",
+      "Arrhythmia",
+      "Bronchial asthma",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q238 • Acute dyspnea · MED-422 PY · Dyspnea/Cough · 183 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  }
+]

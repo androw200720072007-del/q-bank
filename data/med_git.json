@@ -1,0 +1,2669 @@
+[
+  {
+    "id": "med_med_git_q239",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding hepatitis A, which of the following is correct?",
+    "options": [
+      "Has a chronic carrier state",
+      "Mortality up to 10%",
+      "Incubation period 2-6 weeks",
+      "Related to hepatitis C virus infection"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q239 • Viral Hepatitis · Exam Sheet p.6 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q244",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Each of the following is a common complication of cirrhosis except:",
+    "options": [
+      "Portal hypertension",
+      "Ascites",
+      "Congestive heart failure",
+      "Hepatic encephalopathy"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q244 • Liver Cirrhosis & Failure · Exam Sheet p.7 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q245",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following specimen contain hepatitis B in infected person?",
+    "options": [
+      "Blood",
+      "Semen",
+      "Saliva",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q245 • Viral Hepatitis · Exam Sheet p.7 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q246",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "All of the following are causes of obstructive jaundice EXCEPT:",
+    "options": [
+      "Choledocholithiasis (CBD or CHD stone)",
+      "Cancer (peri-ampullary or cholangiocarcinoma)",
+      "Congenital haemolytic anemias",
+      "Strictures after invasive procedures"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q246 • Jaundice · Cairo Univ Jan 2022 ·  (p.15)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q247",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A patient with late-stage cirrhosis develops portal hypertension. Which of the following is not a complication of advanced liver cirrhosis?",
+    "options": [
+      "Increase albumin levels",
+      "Ascites",
+      "Splenomegaly",
+      "Esophageal varices"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q247 • Liver Cirrhosis & Failure · Cairo Univ Jan 2022 · (p.16)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q248",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "While providing mouth care to a patient with late- stage cirrhosis, you note a sweet, musty slightly fecal smell to the breath. This is known as:",
+    "options": [
+      "Metallic Hepatico",
+      "Fetor Hepaticus",
+      "Hepaticoacidosis",
+      "Asterixis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q248 • Liver Cirrhosis & Failure · Cairo Univ Jan 2022 · (p.16)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q249",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding H. pylori infection, it:",
+    "options": [
+      "Causes 90% of duodenal ulcer",
+      "Causes 40% of gastric ulcer",
+      "Eradication increases ulcer recurrence",
+      "All of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q249 • Peptic Ulcer & GI Bleeding · Cairo Univ Jan 2022 · (p.16)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q250",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Complication of peptic ulcer includes:",
+    "options": [
+      "Hemorrhage",
+      "Obstruction",
+      "Perforation",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q250 • Peptic Ulcer & GI Bleeding · Cairo Univ Jan 2022 · (p.16)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q251",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is not a mode of transmission of viral hepatitis?",
+    "options": [
+      "Airborne route",
+      "Parenteral route",
+      "Sexual route",
+      "Faeco-oral route"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q251 • Viral Hepatitis · Cairo Univ Jan 2022 ·  (p.16)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q252",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is considered as a cause of ascites?",
+    "options": [
+      "Hepatic failure",
+      "Nephrotic syndrome (Hypoalbuminemia)",
+      "Right side heart failure",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q252 • Liver Cirrhosis & Failure · Cairo Univ Jan 2022 · (p.17)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q253",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Causes of liver cirrhosis:",
+    "options": [
+      "Hepatitis",
+      "Autoimmune disorders",
+      "Wilson disease",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q253 • Liver Cirrhosis & Failure · Cairo Univ Jan 2022 · (p.17)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q254",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Definition of liver cirrhosis is:",
+    "options": [
+      "Diffuse process of necrosis and fibrosis of the liver",
+      "Diffuse process of regeneration of the liver",
+      "Diffuse process of normal architecture",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q254 • Liver Cirrhosis & Failure · Cairo Univ Jan 2022 · (p.18) • ⚠ Flagged in PDF key (raw: A)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q255",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following can cause Hematemesis?",
+    "options": [
+      "Peptic ulcer",
+      "Esophageal varices",
+      "Hemorrhagic blood disease",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q255 • Peptic Ulcer & GI Bleeding · Cairo Univ Jan 2022 · (p.18)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q256",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is/are from complications of peptic ulcers?",
+    "options": [
+      "Hematemesis",
+      "Melena",
+      "Perforation",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q256 • Peptic Ulcer & GI Bleeding · Oral Sheet ·  (p.23)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q257",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following lesions can cause hematemesis?",
+    "options": [
+      "Esophageal varices",
+      "Hemolytic jaundice",
+      "Cancer rectum",
+      "Emphysema"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q257 • Peptic Ulcer & GI Bleeding · Oral Sheet ·  (p.23)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q258",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is/are features of hepatocellular failure?",
+    "options": [
+      "Flapping tremor",
+      "Fetor hepaticus",
+      "A & B",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q258 • Liver Cirrhosis & Failure · Oral Sheet ·  (p.21)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q259",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "d) Emphysema ★ Q259 Viral Hepatitis · Bank Q9 (p.28) Hepatitis C virus transmission is through:",
+    "options": [
+      "Airborne",
+      "Blood and blood products",
+      "Faeco-oral",
+      "All of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q259",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q260",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 50-year-old man presents with epigastric pain. Which of the following suggests a diagnosis of peptic ulceration?",
+    "options": [
+      "Low back pain",
+      "Relieved by food and antacids",
+      "Exacerbation with H2 blockers",
+      "Loose stool"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q260 • Peptic Ulcer & GI Bleeding · Bank  (p.30)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q261",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 23-year-old woman consults a physician because she has just learned that her husband has chronic hepatitis B infection. She is not clinically ill, but she is worried about exposure to the virus. Which of the following offers the first evidence of acute hepatitis B infection?",
+    "options": [
+      "HBcAg",
+      "Anti-HBs",
+      "HBsAg",
+      "HCV-AB"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q261 • Viral Hepatitis · Bank (p.30)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q262",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 58-year-old man presents with dysphagia for solids for the past three months. He also complains of loss of weight & appetite. He has a past medical history of heartburn for the past five years. He undergoes endoscopy and the report mentions a small tumour at the lower end of the oesophagus. What is the most likely aetiological cause for the tumour?",
+    "options": [
+      "Barrett's oesophagus",
+      "Oesophageal candidiasis",
+      "Oesophageal pouch",
+      "All of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q262 • Dysphagia & Esophagus · Bank  (p.29)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q263",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 50-year-old man with known history of chronic hepatitis C, complains of vomiting blood and he has symptoms & signs of liver cirrhosis. What is the possible cause of his condition?",
+    "options": [
+      "Gastric carcinoma",
+      "Oesophageal varices",
+      "Duodenal ulcer",
+      "Infectious gastritis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q263 • Peptic Ulcer & GI Bleeding · Bank  (p.29)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q264",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which statement is false regarding duodenal ulcer?",
+    "options": [
+      "More common in first degree relatives of duodenal ulcer patient",
+      "Increased frequency of blood group O and of the non-secretor status",
+      "H. pylori has no role",
+      "All of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q264 • Peptic Ulcer & GI Bleeding · Bank  (p.29)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q265",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "H. pylori is usually not associated with:",
+    "options": [
+      "Zollinger-Ellison syndrome",
+      "Antral gastritis",
+      "Non-ulcer dyspepsia",
+      "Peptic ulcer"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q265 • Peptic Ulcer & GI Bleeding · Bank  (p.29)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q266",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following can cause ascites?",
+    "options": [
+      "Hepatic failure",
+      "Nephrotic syndrome",
+      "Hypoalbuminemia",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q266 • Liver Cirrhosis & Failure · Bank  (p.26)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q267",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "d) Peptic ulcer ★ Q267 Jaundice · Bank Q49 (p.26) Which of the following is a cause of obstructive jaundice?",
+    "options": [
+      "Congenital haemolytic anemias",
+      "Cancer (peri-ampullary or cholangiocarcinoma)",
+      "Incompatible blood transfusion",
+      "All of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q267",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q268",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Liver cirrhosis complications include:",
+    "options": [
+      "Portal hypertension",
+      "Liver cell failure",
+      "Hematemesis",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q268 • Liver Cirrhosis & Failure · Bank  (p.26)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q269",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following are common causes of upper GI bleeding EXCEPT:",
+    "options": [
+      "Viral A hepatitis",
+      "Variceal haemorrhage",
+      "Thrombocytopenia",
+      "Peptic ulcer"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q269 • Peptic Ulcer & GI Bleeding · Bank  (p.34)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q270",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "During dental treatment of patients with liver cirrhosis, caution must be taken to avoid:",
+    "options": [
+      "Infection transfer",
+      "Bleeding",
+      "Impaired drug detoxication",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q270 • Liver Cirrhosis & Failure · Written Exam ·  (p.36)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q271",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "NSAIDs are contraindicated in peptic ulcer because it:",
+    "options": [
+      "Activates the production of prostaglandin",
+      "Inhibit the production of prostaglandin",
+      "Potentiates the production of prostaglandin",
+      "Accentuates the production of prostaglandin"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q271 • Peptic Ulcer & GI Bleeding · Year 2 Sheet p.40 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q272",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Liver cirrhosis could cause all those complications except:",
+    "options": [
+      "Ascites",
+      "Splenomegaly",
+      "Jaundice",
+      "Hemoptysis"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q272 • Liver Cirrhosis & Failure · Year 2 Sheet p.40 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q273",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "d) Accentuates the production of prostaglandin ★ Q273 Viral Hepatitis · Year 2 Sheet p.40 · Q4 Which of the following causes of viral hepatitis is a DNA virus?",
+    "options": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis E"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q273",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q274",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "d) Hemoptysis ★ Q274 Jaundice · Sheet p.38 · Q13 Hemolytic jaundice occurs due to:",
+    "options": [
+      "Liver disease",
+      "Rapid destruction of RBCs",
+      "Blood transfusion",
+      "Hemophilia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q274",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q275",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Common symptoms of jaundice include:",
+    "options": [
+      "Yellow sclera",
+      "Itching",
+      "Pale stool",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q275 • Jaundice · Sheet p.38 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q276",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 54 year old male presented with coma, he gives history of hematemesis. What is the probable cause of coma?",
+    "options": [
+      "Uremic encephalopathy",
+      "Hepatic encephalopathy",
+      "Diabetic ketoacidosis",
+      "Hypoglycemic coma ted) (88 MCQs)"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q276 • Liver Cirrhosis & Failure · Green Book p.48 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q277",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "All of the following causes dysphagia except:",
+    "options": [
+      "Mediastinal lymph nodes",
+      "Goiter",
+      "Enlarged left atrium",
+      "Cancer stomach MED-422 PY Practice Bank (Strictly Curriculum-Audit"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q277 • Dysphagia & Esophagus · Green Book p.49 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q278",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "The presentation of right hypochondrium pain may be:",
+    "options": [
+      "Diverticulitis.",
+      "Hepatitis",
+      "c) Liver cirrhosis.",
+      "Cancer colon."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q278 • Acute viral hepatitis · MED-422 PY · Abdominal Pain · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q279",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Causes of right upper quadrant abdominal pain and jaundice include all the following except:",
+    "options": [
+      "Acute virus hepatitis",
+      "Right sided heart failure",
+      "Left sided heart failure.",
+      "Liver abscess."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q279 • Jaundice/RUQ differential · MED-422 PY · Abdominal Pain · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q280",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "All of the following can predispose to peptic ulcer except:",
+    "options": [
+      "Aspirin",
+      "Non-steroidal anti-inflammatory drugs",
+      "Corticosteroids",
+      "Anti-hypertensive medications."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q280 • PUD risk factors · MED-422 PY · Abdominal Pain · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q281",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 40 -year- old lady presents with history of severe constant upper abdominal pain associated with vomiting and heartburn, the most useful investigation for this patient is:",
+    "options": [
+      "Cardiac enzymes",
+      "Electrocardiography",
+      "Gastroscopy",
+      "Serum amylase"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q281 • PUD investigation · MED-422 PY · Abdominal Pain · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q282",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 65 -year-old female presents with epigastric pain after prolonged nonsteroidal drug intake for low back pain. The most probable diagnosis is:",
+    "options": [
+      "Peptic ulcer",
+      "Small bowel obstruction",
+      "Acute cholecystitis",
+      "Pancreatitis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q282 • NSAID-induced PUD · MED-422 PY · Abdominal Pain · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q283",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 48 year old women reports an epigastric pain that become more severe with large meals and is relieved by hunger, the most likely diagnosis is:",
+    "options": [
+      "Acute pancreatitis",
+      "Acute cholycystitis",
+      "Viral hepatitis",
+      "Peptic ulceration"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q283 • PUD pain pattern · MED-422 PY · Abdominal Pain · 184 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q284",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "In chronic parenchymal liver disease, which of the following tests are likely to be decreased from normal?",
+    "options": [
+      "AST and ALT",
+      "Alkaline phosphatase",
+      "Albumin",
+      "Prothrombin time"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q284 • Synthetic function · MED-422 PY · Liver/Hepatitis · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q285",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Flapping tremors is usually a sign of:",
+    "options": [
+      "Chronic liver disease",
+      "Iron deficiency anemia",
+      "Nephrotic syndrome",
+      "Previous trauma"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q285 • Asterixis / HE · MED-422 PY · Liver/Hepatitis · 196 2nd EOR, 196 1st EOR, 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q286",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is not a factor in Child-Pugh classification?",
+    "options": [
+      "Serum bilirubin",
+      "ALT",
+      "Ascites",
+      "Hepatic encephalopathy"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q286 • Child-Pugh score · MED-422 PY · Liver/Hepatitis · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q287",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "What is the name of the condition where the liver is unable to remove toxins from the blood?",
+    "options": [
+      "Jaundice",
+      "Ascites",
+      "Hepatic encephalopathy",
+      "Portal hypertension"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q287 • Detox loss / HE · MED-422 PY · Liver/Hepatitis · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q288",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is a common complication of liver cirrhosis?",
+    "options": [
+      "Bleeding varices",
+      "Ascites",
+      "Hepatic encephalopathy",
+      "All the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q288 • Cirrhosis complications · MED-422 PY · Liver/Hepatitis · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q289",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A client with cirrhosis is at risk for developing complications. Which condition is the most serious and potentially life-threatening?",
+    "options": [
+      "Esophageal varices",
+      "Ascites",
+      "Peripheral edema",
+      "Asterixis (liver flap)"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q289 • Variceal bleed · MED-422 PY · Liver/Hepatitis · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q290",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Nurse Cynthia is providing discharge teaching to a client with chronic cirrhosis. His wife asks her to explain why there is so much emphasis on bleeding precautions. Which of the following provides the most appropriate response?",
+    "options": [
+      "\"The low protein diet will result in reduced clotting.\"",
+      "\"The increased production of bile decreases clotting factors.\"",
+      "\"The liver affected by cirrhosis is unable to produce clotting factors.\"",
+      "\"The required medications reduce clotting factors.\""
+    ],
+    "answer": 2,
+    "explanation": "PDF Q290 • Coagulopathy · MED-422 PY · Liver/Hepatitis  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q291",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A client with advanced cirrhosis of the liver is not tolerating protein well, as tested by abnormal laboratory values. Does the nurse anticipate what medications will be prescribed for the client?",
+    "options": [
+      "lactulose (Chronulac)",
+      "ethacrynic acid (Edecrin)",
+      "folic acid (Folvite)",
+      "thiamine (Vitamin B1)"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q291 • HE therapy · MED-422 PY · Liver/Hepatitis  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q292",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A patient is admitted with hepatic encephalopathy secondary to cirrhosis. Which meal option selection below should be avoided with this patient?",
+    "options": [
+      "Beef tips and broccoli rabe",
+      "Pasta noodles and bread",
+      "Cucumber sandwich with a side of grapes",
+      "Fresh salad with chopped water chestnuts"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q292 • HE diet · MED-422 PY · Liver/Hepatitis · 196 Slides, 195 Slides, 194 Slides • ⚠ Flagged in PDF key (raw: A)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q293",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Acute viral hepatitis is diffuse liver inflammation caused by specific hepatotropic viruses that have diverse modes of transmission and epidemiologies. Which of the following is the outcome of most cases of acute viral hepatitis?",
+    "options": [
+      "Chronic hepatitis",
+      "Spontaneous resolution",
+      "Acute liver failure",
+      "Teratogenesis in pregnancy:"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q293 • Acute viral hepatitis course · MED-422 PY · Liver/Hepatitis · 196 Slides, 195 Slides, | 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q294",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Hepatitis D (delta) has which unique property?",
+    "options": [
+      "Causes widespread infection in the community",
+      "Can only replicate alongside hepatitis B as a 'helper'",
+      "Can be eradicated with chemotherapy",
+      "Is resistant to Hep B vaccine"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q294 • HDV biology · MED-422 PY · Liver/Hepatitis  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q295",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "This form of Hepatitis could be passed via contaminated water or food",
+    "options": [
+      "A and E",
+      "C",
+      "B",
+      "All of these"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q295 • HAV/HEV transmission · MED-422 PY · Liver/Hepatitis · 196 Slides, 195 Slides, | 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q297",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is the most common cause of acute viral hepatitis worldwide?",
+    "options": [
+      "Hepatitis A virus (HAV)",
+      "Hepatitis B virus (HBV)",
+      "Hepatitis C virus (HCV)",
+      "Hepatitis E virus (HEV)"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q297 • Acute hepatitis epidemiology · MED-422 PY · Liver/Hepatitis · 195 2nd EOR, 195 Slides, | 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q298",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is true about hepatitis C virus (HCV)?",
+    "options": [
+      "It is commonly transmitted through the fecal-oral route.",
+      "It has a high likelihood of progressing to chronic hepatitis.",
+      "It is preventable by vaccination.",
+      "It is a DNA virus."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q298 • HCV chronicity · MED-422 PY · Liver/Hepatitis · 195 2nd EOR, 195 | Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q299",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is the most common cause of liver cirrhosis worldwide?",
+    "options": [
+      "Drug-induced",
+      "Non-alcoholic fatty liver disease (NAFLD)",
+      "Chronic hepatitis B infection",
+      "Autoimmune hepatitis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q299 • Cirrhosis etiology · MED-422 PY · Liver/Hepatitis · 195 2nd EOR, 195 Slides, | 194 Slides • ⚠ Flagged in PDF key (raw: C)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q300",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is NOT a consequence of portal hypertension in liver cirrhosis?",
+    "options": [
+      "Esophageal varices",
+      "Caput medusae",
+      "Hepatorenal syndrome",
+      "Increased production of albumin"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q300 • Portal HTN · MED-422 PY · Liver/Hepatitis  · 195 2nd EOR, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q301",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Palmar erythema may be due to:",
+    "options": [
+      "Anemia.",
+      "Alcoholism.",
+      "Vitamin B deficiency.",
+      "Peripheral cyanosis."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q301 • Cutaneous signs · MED-422 PY · Liver/Hepatitis · 195 1st EOR, 194 2nd | EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q302",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 55-year-old patient with a history of chronic alcohol use presents with jaundice, ascites, and spider angiomas. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Acute hepatitis",
+      "Liver cirrhosis",
+      "Cholecystitis",
+      "Pancreatic cancer"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q302 • Cirrhosis presentation · MED-422 PY · Liver/Hepatitis · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q303",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is a key diagnostic feature of hepatorenal syndrome?",
+    "options": [
+      "Elevated urine sodium",
+      "Normal kidney histology",
+      "High serum albumin",
+      "Increased urine output"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q303 • HRS-AKI · MED-422 PY · Liver/Hepatitis · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q304",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following laboratory findings is most characteristic of acute hepatitis?",
+    "options": [
+      "Elevated ALT and AST (ALT > AST)",
+      "Elevated alkaline phosphatase",
+      "Low bilirubin levels",
+      "Normal prothrombin time"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q304 • Acute hepatitis labs · MED-422 PY · Liver/Hepatitis · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q305",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is the mainstay of treatment for acute viral hepatitis?",
+    "options": [
+      "Antiviral therapy for all cases",
+      "Supportive care and symptom management",
+      "Immediate liver transplantation",
+      "High-dose corticosteroids"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q305 • Acute hepatitis tx · MED-422 PY · Liver/Hepatitis · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q306",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is a key feature of fulminant hepatitis?",
+    "options": [
+      "Gradual onset of symptoms over months",
+      "Coagulopathy and hepatic encephalopathy",
+      "Normal liver function tests",
+      "Absence of jaundice"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q306 • Fulminant hepatitis · MED-422 PY · Liver/Hepatitis · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q307",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is true about hepatitis A virus (HAV)?",
+    "options": [
+      "It commonly leads to chronic hepatitis.",
+      "It is an RNA virus.",
+      "It is primarily transmitted through blood transfusion.",
+      "It requires antiviral therapy for treatment."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q307 • HAV features · MED-422 PY · Liver/Hepatitis  · 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q308",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "The presentation of fever, jaundice, right hypochondrium pain and markedly elevated hepatic transaminases may diagnose:",
+    "options": [
+      "Cholecystitis.",
+      "Hepatitis",
+      "c) Liver cirrhosis.",
+      "Hepatic carcinoma."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q308 • Acute HAV vignette · MED-422 PY · Liver/Hepatitis · 194 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q309",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A -21year- male presented to out-patient clinic with fever, jaundice, right hypochondrium pain and markedly elevated hepatic transaminases. The most appropriate diagnostic investigation is:",
+    "options": [
+      "AFP.",
+      "CA 19-9.",
+      "HAV IgM.",
+      "HCV antibody."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q309 • Acute HAV diagnosis · MED-422 PY · Liver/Hepatitis · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q310",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Liver cirrhosis is caused by:",
+    "options": [
+      "Hepatitis",
+      "b) Hepatitis",
+      "c) Herpes simplex.",
+      "Hepatitis E."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q310 • Cirrhosis etiology · MED-422 PY · Liver/Hepatitis · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q311",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "One of the following is not a cause of liver cirrhosis:",
+    "options": [
+      "Hepatitis virus B",
+      "Hepatitis virus C",
+      "Hepatitis virus A",
+      "Alcoholism"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q311 • Cirrhosis etiology · MED-422 PY · Liver/Hepatitis · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q312",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "One of the following is not a feature of liver cell failure:",
+    "options": [
+      "Jaundice",
+      "Palmer erythema",
+      "Ascites",
+      "Pallor"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q312 • Liver failure signs · MED-422 PY · Liver/Hepatitis · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q313",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding ascites one of the following is incorrect:",
+    "options": [
+      "Ascites is a sign of liver cell failure.",
+      "Ascites precox occurs in mitral stenosis.",
+      "Ascites is a sign of right sided heart failure.",
+      "Nephrotic syndrome is one of the causes of ascites."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q313 • Ascites differential · MED-422 PY · Liver/Hepatitis · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q314",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which one of the following does Not cause liver enlargement?",
+    "options": [
+      "Congestive heart failure",
+      "Hemochromatosis",
+      "Helicobacter pylori infection",
+      "Hepatitis C virus infection"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q314 • Hepatomegaly causes · MED-422 PY · Liver/Hepatitis · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q315",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Hepatomegaly could be a sign of the following:",
+    "options": [
+      "Congestive heart failure",
+      "Fatty liver disease",
+      "Biliary obstruction",
+      "All the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q315 • Hepatomegaly causes · MED-422 PY · Liver/Hepatitis · 190 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q316",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Poor prognostic factors in liver cirrhosis including the following except:",
+    "options": [
+      "Encephalopathy.",
+      "High serum albumin levels.",
+      "Prolonged prothrombin time.",
+      "Low serum sodium less than 120 mmol/l."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q316 • Cirrhosis prognosis · MED-422 PY · Liver/Hepatitis · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q317",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding ascites the following statements are false except:",
+    "options": [
+      "Ascites indicate compensated chronic liver disease.",
+      "The development of ascites is a good prognostic sign in chronic liver disease.",
+      "One of the mechanism of ascites formation in liver cirrhosis is hypoalbuminemia with decrease oncotic pressure.",
+      "Restricting sodium intake is not mandatory ."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q317 • Ascites mechanism · MED-422 PY · Liver/Hepatitis · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q318",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Hepatic encephalopathymay be precipitated by all except:",
+    "options": [
+      "Constipation",
+      "Infection.",
+      "Low protein intake.",
+      "Diuretic therapy."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q318 • HE precipitants · MED-422 PY · Liver/Hepatitis · 190 Slides, 187 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q319",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 25-year-old previously healthy female presented to the outpatient clinic with fever, anorexia, vomiting ,the condition was associated with right hypochondrial pain, she noticed dark colored urine. On examination she was jaundiced with right hypochondrial tenderness and temperature of 38ᵒC. Her liver enzymeswere markedly elevated with a serum bilirubin of 4 mg/dl. The most probable diagnosis is:",
+    "options": [
+      "Acute Hepatitis",
+      "b) Acute pancreatitis.",
+      "Cancer head of pancreas.",
+      "Liver cirrhosis."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q319 • Acute HAV vignette · MED-422 PY · Liver/Hepatitis · 190 Slides, 189 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q320",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding liver cirrhosis the following is false except:",
+    "options": [
+      "Diffuse process.",
+      "Synonym to fibrosis.",
+      "Always compensated.",
+      "Needs no follow up."
+    ],
+    "answer": 0,
+    "explanation": "PDF Q320 • Cirrhosis definition · MED-422 PY · Liver/Hepatitis · 190 Slides, 189 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q321",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Clinical poor prognostic indicators in liver cirrhosis include the following except:",
+    "options": [
+      "Persistent jaundice.",
+      "Failure to respond to therapy.",
+      "Hypertension.",
+      "Neuropsychiatric complication."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q321 • Cirrhosis prognosis · MED-422 PY · Liver/Hepatitis · 190 Slides, 189 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q322",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following clinical signs does not form part of chronic liver disease?",
+    "options": [
+      "Palmer erythema.",
+      "Spider naevi.",
+      "Koilonychia.",
+      "Jaundice."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q322 • CLD cutaneous signs · MED-422 PY · Liver/Hepatitis · 190 Slides, 187 2nd | EOR, 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q323",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Palmar erythema could be present in all the following conditions except:",
+    "options": [
+      "Liver cirrhosis",
+      "Febrile illness",
+      "Mitral stenosis",
+      "Rheumatoid arthritis."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q323 • Palmar erythema · MED-422 PY · Liver/Hepatitis · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q324",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "In treating hepatic encephalopathy, the following are therapeutic options except:",
+    "options": [
+      "Give purgation and enemas to empty the bowels of nitrogenous substances.",
+      "Maintain nutrition with adequate calories.",
+      "Give antibiotics.",
+      "Give sedatives."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q324 • HE management · MED-422 PY · Liver/Hepatitis · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q325",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Precipitating factors of hepatic encephalopathy includes the following:",
+    "options": [
+      "Increased intake of dietary protein",
+      "Gastrointestinal hemorrhage",
+      "Excess diuretics.",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q325 • HE precipitants · MED-422 PY · Liver/Hepatitis · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q326",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "The typical features of liver cell failure include the following except:",
+    "options": [
+      "Ascites",
+      "Jaundice",
+      "Epistaxis",
+      "Chest pain"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q326 • Liver failure signs · MED-422 PY · Liver/Hepatitis · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q327",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Causes of ascites in the absence of liver disease include the following:",
+    "options": [
+      "Congestive cardiac failure",
+      "Nephrotic syndrome",
+      "Peritoneal tuberculosis",
+      "AIl of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q327 • Non-cirrhotic ascites · MED-422 PY · Liver/Hepatitis · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q329",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding patients with hepatic cirrhosis:",
+    "options": [
+      "Increasing jaundice suggests progressive liver disease",
+      "Esophageal varices indicates portal hypertension",
+      "Etiology includes viral hepatitis, alcohol, autoimmune hepatitis.",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q329 • Cirrhosis overview · MED-422 PY · Liver/Hepatitis · 184 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q330",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "ERCP is used for treatment of:",
+    "options": [
+      "Congenital hyperbilirubinemia",
+      "Obstructive jaundice",
+      "Hemolytic jaundice",
+      "Hepatocellular jaundice"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q330 • ERCP indication · MED-422 PY · Jaundice  · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q331",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Prehepatic jaundice is also known as:",
+    "options": [
+      "Hepatocellular jaundice",
+      "Cholestasis",
+      "Hemolytic jaundice",
+      "Obstructive jaundice"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q331 • Pre-hepatic jaundice · MED-422 PY · Jaundice · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q332",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Obstructive Jaundice is caused by:",
+    "options": [
+      "Cancer pancreas",
+      "Acute hepatitis",
+      "G6PD deficiency",
+      "All the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q332 • Obstructive causes · MED-422 PY · Jaundice  · 196 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q333",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 70-year-old male presents with a complaint of fatigue. There is no history of alcohol abuse or liver disease; the patient is on no medication. Scleral icterus is noted on physical exam. There is no evidence for chronic liver disease on physical exam, and the liver and spleen are nonpalpable. The patient is noted to have a normocytic, normochromic anemia. The first step in evaluation of this patient would be:",
+    "options": [
+      "CT scan of the abdomen.",
+      "Hepatitis profile.",
+      "Liver function tests, including direct versus indirect bilirubin and urine bilirubin.",
+      "Abdominal ultrasound."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q333 • Jaundice evaluation · MED-422 PY · Jaundice  · 196 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q334",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Hemolytic jaundice occurs due to:",
+    "options": [
+      "Liver disease",
+      "Intestinal disease",
+      "Gall bladder disease",
+      "Destruction of red blood cells"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q334 • Hemolytic jaundice · MED-422 PY · Jaundice  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q335",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Obstruction of common bile duct",
+    "options": [
+      "Hemolytic jaundice",
+      "Hepatocellular jaundice",
+      "Obstructed jaundice",
+      "Neonatal jaundice"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q335 • CBD obstruction · MED-422 PY · Jaundice  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q336",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Jaundice in Gilbert’s syndrome is due to:",
+    "options": [
+      "Congenital Hyperbilirubinemia",
+      "Hemolytic",
+      "Hepatocellular",
+      "Obstructive"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q336 • Gilbert syndrome · MED-422 PY · Jaundice  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q337",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Jaundice is not detectable clinically if serum bilirubin is around:",
+    "options": [
+      "0 – 1mg/dl",
+      "2 – 3 mg/dl",
+      "6 – 8 mg/dl",
+      "10 – 12 mg/dl"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q337 • Jaundice threshold · MED-422 PY · Jaundice · 196 Slides, 195 Slides, 194 Slides • ⚠ Flagged in PDF key (raw: B)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q338",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Stercobilinogen is absent in the stools in the following type of jaundice:",
+    "options": [
+      "Congenital Hyperbilirubinemia",
+      "Hemolytic",
+      "Hepatocellular",
+      "Obstructive"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q338 • Obstructive stool · MED-422 PY · Jaundice  · 196 Slides, 195 2nd EOR, 195 Slides, | 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q339",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Cholestyramine binds bile salt and excreted in:",
+    "options": [
+      "Urine",
+      "Stool",
+      "Sweat",
+      "Saliva"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q339 • Pruritus therapy · MED-422 PY · Jaundice · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q340",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Ultrasound is important diagnostic test for:",
+    "options": [
+      "Hemolytic",
+      "Hepatocellular",
+      "Obstructive",
+      "All of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q340 • Ultrasound role · MED-422 PY · Jaundice  · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q341",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Ursodeoxycholic acid used in treatment of:",
+    "options": [
+      "Medical cholestasis",
+      "Hemolytic",
+      "Hepatocellular",
+      "Obstructive"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q341 • Cholestasis therapy · MED-422 PY · Jaundice · 196 Slides, 195 Slides, 194 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q342",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Intrahepatic biliary dilatation is possibly caused by:",
+    "options": [
+      "Cholecystitis.",
+      "A drug.",
+      "Cancer head of pancreas.",
+      "Hemolytic anemia."
+    ],
+    "answer": 2,
+    "explanation": "PDF Q342 • Biliary dilation · MED-422 PY · Jaundice · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q343",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "In pre-hepatic jaundice:",
+    "options": [
+      "Itching is a prominent feature.",
+      "There’s darkening of the colour of urine.",
+      "There’s elevation in the conjugated billirubin.",
+      "Usually associated with anemia."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q343 • Pre-hepatic features · MED-422 PY · Jaundice · 195 1st EOR, 194 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q344",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Intrahepatic biliary cholestasis is possibly caused by:",
+    "options": [
+      "A gall stone.",
+      "A drug.",
+      "Cancer head of pancreas.",
+      "Hemolytic anemia."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q344 • Intrahepatic cholestasis · MED-422 PY · Jaundice · 194 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q345",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Intrahepatic biliary cholestasis is caused by:",
+    "options": [
+      "Gall stones.",
+      "Sickle cell anemia.",
+      "Pancreatitis.",
+      "Autoimmune hepatitis."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q345 • Intrahepatic cholestasis · MED-422 PY · Jaundice · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q346",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Obstructive jaundice is characterized by:",
+    "options": [
+      "Elevation of indirect serum bilirubin.",
+      "Elevation of direct serum bilirubin.",
+      "Direct and indirect serum bilirubin are equal.",
+      "Normal total serum bilirubin."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q346 • Obstructive bilirubin · MED-422 PY · Jaundice · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q347",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Hepatocellular jaundice is caused by:",
+    "options": [
+      "Liver cirrhosis.",
+      "Acute hepatitis.",
+      "Chronic hepatitis.",
+      "All of the above."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q347 • Hepatocellular causes · MED-422 PY · Jaundice · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q348",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding jaundice one of the following is incorrect:",
+    "options": [
+      "Jaundice is only clinically evident if serum bilirubin is > 7 mg/dL",
+      "Jaundice can be seen in eye and skin",
+      "In acute virus hepatitis there is jaundice and dark colored urine",
+      "In hemolytic jaundice unconjugated bilirubin is the predominantly elevated bilirubin type"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q348 • Jaundice threshold · MED-422 PY · Jaundice  · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q349",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding obstructive jaundice one of the following is incorrect:",
+    "options": [
+      "Urine is dark in color",
+      "Stool is dark in color",
+      "Skin shows scratch marks",
+      "May result from a stone impacted in the common bile duct"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q349 • Obstructive features · MED-422 PY · Jaundice · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q350",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "In obstructive jaundice one of the following is incorrect:",
+    "options": [
+      "Urine is dark in color.",
+      "Stool is pale in color.",
+      "Associated with pruritis.",
+      "Urine is normal in color."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q350 • Obstructive urine · MED-422 PY · Jaundice  · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q351",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Causes of hemolytic jaundice include all of the following except:",
+    "options": [
+      "Thalassemia.",
+      "Aplastic anemia.",
+      "Hypersplenism.",
+      "Sickle cell anemia."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q351 • Hemolytic causes · MED-422 PY · Jaundice  · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q352",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Which of the following is Not a cause of Jaundice?",
+    "options": [
+      "Hemolytic anemia",
+      "Liver cell failure",
+      "Irritable bowel syndrome",
+      "Congestive heart failure"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q352 • Jaundice differential · MED-422 PY · Jaundice · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q353",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 45 -year-old patient presented by right sided abdominal pain and jaundice, The following could be a cause for his complain:",
+    "options": [
+      "Acute hepatitis",
+      "Cardiac failure",
+      "Liver secondaries.",
+      "All of the above."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q353 • RUQ pain + jaundice · MED-422 PY · Jaundice · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q354",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 53-year-old woman develops abdominal pain and icteric sclera on examination patient was jaundiced with right upper quadrant pain, what is the most appropriate diagnostic modality for her illness?",
+    "options": [
+      "Plain x-ray abdomen.",
+      "CT of the abdomen",
+      "Liver biopsy",
+      "Abdominal ultrasonography."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q354 • First-line imaging · MED-422 PY · Jaundice  · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q355",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 65-year-old patient presented by jaundice, pruritus and abdominal pain, he reported that his urine is dark colored and stool is pale. The following condition could be the cause of his condition except:",
+    "options": [
+      "Gall stones.",
+      "Peptic ulcer disease.",
+      "Carcinoma of the pancreas.",
+      "Cholangitis."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q355 • Obstructive differential · MED-422 PY · Jaundice · 190 Slides, 189 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q356",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding hemolytic jaundice, the following clinical manifestations could occur except.",
+    "options": [
+      "Splenomegaly",
+      "Pruritus.",
+      "Leg ulcers.",
+      "Gall stones."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q356 • Hemolytic features · MED-422 PY · Jaundice · 190 Slides, 189 1st EOR, 188 2nd EOR, 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q357",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Extrahepatic biliary obstruction can be due to any of the following condition except:",
+    "options": [
+      "Biliary stones.",
+      "Drugs.",
+      "Cholangiocarcinoma.",
+      "Pancreatic mass."
+    ],
+    "answer": 1,
+    "explanation": "PDF Q357 • Extrahepatic causes · MED-422 PY · Jaundice · 190 Slides, 189 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q358",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Investigations of a case presented by jaundice include the following except:",
+    "options": [
+      "Liver function tests.",
+      "Viral markers",
+      "Upper endoscopy",
+      "Abdominal ultrasound"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q358 • Jaundice workup · MED-422 PY · Jaundice  · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q359",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "You see a 54-year-old woman, referred to accident and emergency with a week's history of jaundice and right upper quadrant abdominal pain. Associated symptoms include dark urine and pale stools. There is no history of weight loss and the patient does not consume alcohol. Her liver function tests reveal a bilirubin of 4 mg/dl, ALT of 40 iu/L (7-56), AST 50 iu/L (10-40) and ALP of 350 iu/L (44- 147). The most likely diagnosis is:",
+    "options": [
+      "Gallstones",
+      "Viral hepatitis",
+      "Alcoholic hepatitis",
+      "Carcinoma of the head of the pancreas"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q359 • Calcular obstruction · MED-422 PY · Jaundice · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q360",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "A 64-year-old woman attends your clinic with a 2- week history of jaundice. Over the last three months the patient has lost 10 kg. Associated symptoms include decreased appetite, dark urine and pale stools. On examination, the patient is jaundiced, her abdomen is soft and you can palpate a painless mass in the right upper quadrant. From the list of answers below, select the most appropriate diagnosis for this patient:",
+    "options": [
+      "Gallstones",
+      "Carcinoma of the head of pancreas",
+      "Hepatitis",
+      "Liver cirrhosis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q360 • Malignant obstruction · MED-422 PY · Jaundice · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q361",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Investigations of a case presented by jaundice include the following:",
+    "options": [
+      "Liver function tests.",
+      "Viral markers",
+      "Abdominal ultrasound",
+      "All of the above."
+    ],
+    "answer": 3,
+    "explanation": "PDF Q361 • Jaundice workup · MED-422 PY · Jaundice  · 187 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q362",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Causes of cholestatic jaundice include the following:",
+    "options": [
+      "Biliary stones",
+      "Drugs",
+      "Biliary cirrhosis",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q362 • Cholestatic causes · MED-422 PY · Jaundice  · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q363",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Causes of intrahepatic jaundice include the following:",
+    "options": [
+      "Drugs",
+      "Viral hepatitis",
+      "Pregnancy",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q363 • Intrahepatic causes · MED-422 PY · Jaundice  · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q364",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "Regarding the clinical manifestations of extrahepatic cholestatic jaundice the following is true except:",
+    "options": [
+      "Serum bilirubin is mainly unconjugated",
+      "Urine is dark with pale stool",
+      "Pruritus is important symptom",
+      "Abdominal pain may be present"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q364 • Extrahepatic bilirubin · MED-422 PY · Jaundice · 185 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_git_q365",
+    "subjectId": "medicine",
+    "chapterId": "med_git",
+    "type": "mcq",
+    "stem": "In obstructive liver disease, which test of the following remains normal?",
+    "options": [
+      "AST & ALT",
+      "Alkaline phosphatase",
+      "Albumin",
+      "GGT"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q365 • Obstructive LFTs · MED-422 PY · Jaundice  · 184 1st EOR • ⚠ Flagged in PDF key (raw: C)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY",
+      "FLAGGED_CHECK"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  }
+]

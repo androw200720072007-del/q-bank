@@ -1,0 +1,2711 @@
+[
+  {
+    "id": "med_med_cardio_q3",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Hepatitis ★ Q3 Heart Failure · Midterm Dec 2020 · Q5 (p.1) All of the following is considered a cause of heart failure except:",
+    "options": [
+      "Smoking",
+      "Hypertension",
+      "Ischaemic heart disease",
+      "Anaemia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q3",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q4",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Hypertension is caused by all the following except:",
+    "options": [
+      "Renal artery stenosis",
+      "Oral contraceptive",
+      "Heart failure",
+      "Cushing"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q4 • Hypertension · Midterm Dec 2020 · (p.1)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q5",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Anaemia ★ Q5 Heart Failure · Midterm Dec 2020 · Q7 (p.1) The following is considered as a symptom of heart failure:",
+    "options": [
+      "Haemoptysis",
+      "Cough",
+      "Vomiting",
+      "Dyspnea on exertion"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q5",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q12",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Stage 2 ★ Q12 Rheumatic Fever · Exam Sheet p.6 · Q2 A 15 year old female gave a history of chorea and polyarthritis, what is your diagnosis?",
+    "options": [
+      "Rheumatoid arthritis",
+      "Wilson disease",
+      "Rheumatic fever",
+      "Viral hepatitis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q12",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q14",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "What is the most common cause of hypertension?",
+    "options": [
+      "Essential hypertension",
+      "Renovascular hypertension",
+      "Gestational hypertension",
+      "Steroid induced hypertension"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q14 • Hypertension · Cairo Univ Jan 2022 ·  (p.14)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q16",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "What is the threshold blood pressure for elective dental care?",
+    "options": [
+      "180/100 mmHg",
+      "160/100 mmHg",
+      "180/110 mmHg",
+      "160/110 mmHg"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q16 • Hypertension & BP Measurement · Cairo Univ Jan 2022 · (p.14)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q17",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is not an endocrinal cause of hypertension?",
+    "options": [
+      "Cushing syndrome",
+      "Primary hyperaldosteronism",
+      "Addison's disease",
+      "Pheochromocytoma"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q17 • Hypertension · Cairo Univ Jan 2022 ·  (p.14)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q18",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Causes of heart failure include:",
+    "options": [
+      "Cardiomyopathy",
+      "Valvular heart disease",
+      "Congenital heart disease",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q18 • Heart Failure · Cairo Univ Jan 2022 ·  (p.14)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q19",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is not among clinical picture of acute pulmonary edema?",
+    "options": [
+      "Dyspnea",
+      "Cyanosis",
+      "Dependent pitting lower limb edema",
+      "Blood-tinged frothy sputum"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q19 • Heart Failure · Cairo Univ Jan 2022 ·  (p.15)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q20",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "General treatment of heart failure:",
+    "options": [
+      "Salt restriction",
+      "Stop smoking",
+      "Stop alcohol",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q20 • Heart Failure · Cairo Univ Jan 2022 ·  (p.15)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q21",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Clinical picture of right sided heart failure include all the following EXCEPT:",
+    "options": [
+      "Congested tender liver",
+      "Bilateral lower limb edema (ankle edema)",
+      "Paroxysmal nocturnal dyspnea",
+      "Congested neck veins"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q21 • Heart Failure · Cairo Univ Jan 2022 ·  (p.16)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q25",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following patient needs prophylactic antibiotic before invasive dental procedures?",
+    "options": [
+      "Patient with rheumatic heart disease",
+      "Patients with congenital heart disease",
+      "Patient having prosthetic valve",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q25 • Infective Endocarditis · Cairo Univ Jan 2022 · (p.18)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q26",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is a feature of cardiac asthma?",
+    "options": [
+      "Acute with short duration",
+      "Occurs 1-2 hours after sleep",
+      "A & B",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q26 • Heart Failure · Oral Sheet · (p.23)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q29",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) H. influenza ★ Q29 Hypertension · Bank Q40 (p.35) All of the following produce systemic hypertension EXCEPT:",
+    "options": [
+      "Addison's disease",
+      "Polycystic kidney disease",
+      "Phaeochromocytoma",
+      "Unilateral renal artery stenosis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q29",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q30",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is true about orthopnoea?",
+    "options": [
+      "It improves with laying on left side",
+      "It improves with supine posture",
+      "It does not improve with leg rise",
+      "It improves with upright posture"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q30 • Heart Failure · Bank (p.35)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q31",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Unilateral renal artery stenosis ★ Q31 Heart Failure · Bank Q50 (p.26) Causes of heart failure include:",
+    "options": [
+      "Cardiomyopathy",
+      "Valvular heart disease",
+      "Congenital heart disease",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q31",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q33",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Clubbing of the fingers is seen in all of the following conditions EXCEPT:",
+    "options": [
+      "Tetralogy of Fallot",
+      "Coronary artery disease",
+      "Bronchiectasis",
+      "Lung abscess"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q33 • General Cardiology & Dental · Bank  (p.34)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q34",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "How frequently should blood pressure be documented for a regular patient at the dental office?",
+    "options": [
+      "Every visit",
+      "Every 3 months",
+      "Every 6 months",
+      "Every year"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q34 • Hypertension & BP Measurement · Bank  (p.33)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q35",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following patients will require antibiotic prophylaxis if undergoing extraction?",
+    "options": [
+      "A patient with mitral valve prolapse",
+      "A patient with rheumatoid arthritis",
+      "A patient with a repaired congenital heart defect",
+      "A patient with prosthetic heart valve"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q35 • Infective Endocarditis · Bank (p.33)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q36",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Causes of generalized edema include all the following EXCEPT:",
+    "options": [
+      "Lymphatic obstruction",
+      "Liver cell failure",
+      "Nutritional with decreased protein intake",
+      "Right side heart failure"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q36 • Edema & Systemic · Written Exam ·  (p.36)",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q38",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is considered investigation of infective endocarditis?",
+    "options": [
+      "Trans esophageal echo",
+      "Blood culture",
+      "Echo heart",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q38 • Infective Endocarditis · Year 2 Sheet p.40 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q40",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Anxiety reduction protocol include all the following except:",
+    "options": [
+      "Good night sleep before the day of the visit",
+      "Prolong the visit",
+      "Early morning appointment",
+      "Use of non-stressful team"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q40 • General Cardiology & Dental · Sheet p.38 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q42",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Use of non-stressful team ★ Q42 Hypertension · Green Book p.48 · Q17 Causes of secondary hypertension include each of the following except:",
+    "options": [
+      "Renal artery stenosis",
+      "Hyperthyroidism",
+      "Cushing",
+      "Diabetes"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q42",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q43",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following causes painless myocardial infarction?",
+    "options": [
+      "Heart failure",
+      "Hypertension",
+      "Dyslipidemia",
+      "Diabetes"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q43 • Ischemic Heart Disease · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q44",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Diabetes ★ Q44 Hypertension · Green Book p.50 · Q24 Which of the following is a major complication of hypertension?",
+    "options": [
+      "Aortic regurgitation",
+      "Liver failure",
+      "Cerebral stroke",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q44",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q45",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Diabetes ★ Q45 Heart Failure · Green Book p.51 · Q27 What is heart failure?",
+    "options": [
+      "Increased cardiac output",
+      "Impaired ability of ventricle to fill or eject blood",
+      "Arrhythmia is not a ppt factor",
+      "Treated with anticoagulant"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q45",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q46",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "From the characteristic feature of malignant hypertension:",
+    "options": [
+      "Diastolic pressure over 120",
+      "Stable over years",
+      "Accompanied with diabetes",
+      "All of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q46 • Hypertension · Green Book p.51 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q47",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding the pharmacological treatment of heart failure, all drugs could be used except:",
+    "options": [
+      "Calcium antagonists",
+      "Beta-blockers",
+      "Aldosterone antagonist",
+      "Calcium"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q47 • Heart Failure · Green Book p.51 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q49",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Side effect of beta blockers include all of the above except:",
+    "options": [
+      "Tachycardia",
+      "Bradycardia",
+      "Hypotension",
+      "Mask manifestation of hypoglycaemia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q49 • Hypertension · Green Book p.49 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q50",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "d) Congenital heart disease ★ Q50 Rheumatic Fever · Green Book p.49 · Q44 Patient with Rheumatic fever came with abnormal movement, how could this be explained?",
+    "options": [
+      "Myopathy",
+      "Psychosis",
+      "Chorea",
+      "Hyperthyroidism"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q50",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q51",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "All of the following is considered complication of myocardial infarction except:",
+    "options": [
+      "Sudden death",
+      "Myocardial rupture",
+      "Shock",
+      "Hypertension MED-422 PY Practice Bank (Strictly Curriculum-Audit"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q51 • Ischemic Heart Disease · Green Book p.49 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q52",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is not a typical symptom or sign of right-sided heart failure?",
+    "options": [
+      "Increased jugular venous pressure",
+      "Weight gain",
+      "Orthopnea",
+      "Bilateral lower limb oedema"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q52 • 1. Congestive Heart Failure · MED-422 PY · HF  · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q53",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "In patients with generalized edema and suspected heart failure, which of the following may be part of the clinical picture?",
+    "options": [
+      "Spider nevi and palmar erythema",
+      "Tender swollen calf muscle",
+      "Loss of outer eyebrow",
+      "Elevated jugular venous pressure"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q53 • 1. Congestive Heart Failure · MED-422 PY · HF & Edema · IM 2026 Slides p.36",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q55",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is a sign or symptom of right ventricular failure in heart failure?",
+    "options": [
+      "Agitation",
+      "Dyspnea",
+      "Fatigue",
+      "Lower limb edema"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q55 • 1. Congestive Heart Failure · MED-422 PY · HF  · IM 2026 Slides p.2",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q56",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 60-year-old patient with HFrEF (ejection fraction 30%) is on optimal doses of an ACE inhibitor and a beta-blocker. Which of the following medications should be considered next to reduce morbidity and mortality?",
+    "options": [
+      "Digoxin",
+      "Mineralocorticoid receptor antagonist (e.g., spironolactone)",
+      "Calcium channel blocker (e.g., amlodipine)",
+      "Antiplatelet therapy (e.g., aspirin)"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q56 • 1. Congestive Heart Failure · MED-422 PY · HF  · IM 2026 Slides p.4",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q57",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is the most appropriate initial diagnostic test to assess suspected heart failure in a patient presenting with dyspnea, fatigue, and peripheral edema?",
+    "options": [
+      "Cardiac MRI",
+      "Electrocardiogram (ECG)",
+      "B-type natriuretic peptide (BNP) or NT-proBNP testing",
+      "Coronary angiography"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q57 • 1. Congestive Heart Failure · MED-422 PY · HF  · IM 2026 Slides p.5",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q58",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 45-year-old patient is diagnosed with heart failure. Which of the following imaging modalities is most commonly used to assess left ventricular ejection fraction (LVEF) and guide the classification of heart failure?",
+    "options": [
+      "Chest X-ray",
+      "Transthoracic echocardiogram",
+      "Cardiac CT",
+      "Positron emission tomography (PET)"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q58 • 1. Congestive Heart Failure · MED-422 PY · HF  · IM 2026 Slides p.6",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q59",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 70-year-old patient presents with acute decompensated heart failure, exhibiting severe dyspnea, pulmonary edema, and hypotension. Which of the following is the most appropriate initial treatment?",
+    "options": [
+      "Oral furosemide",
+      "Intravenous loop diuretic (e.g., furosemide)",
+      "Beta-blocker initiation",
+      "Oral spironolactone"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q59 • 1. Congestive Heart Failure · MED-422 PY · HF  · IM 2026 Slides p.7",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q60",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is a feature of heart failure with preserved ejection fraction (HFpEF)?",
+    "options": [
+      "Decreased left atrial pressure",
+      "Decreased left ventricular end-diastolic pressure at rest or during exertion",
+      "Impaired right ventricular filling",
+      "Normal global contractility"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q60 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q61",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is a sign or symptom of right ventricular failure?",
+    "options": [
+      "Agitation",
+      "Paroxysmal nocturnal dyspnea",
+      "Fatigue",
+      "Lower limb edema"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q61 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q62",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A characteristic sign of left ventricular failure is:",
+    "options": [
+      "Swelling of lower limbs",
+      "Paroxysmal nocturnal dyspnea",
+      "Pain in right hypochondrium",
+      "Pleural effusion"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q62 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q63",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 60 year old woman known to have hypertension presents with congested neck veins and pitting lower limb edema, she possibly has:",
+    "options": [
+      "Pleural effusion",
+      "Dissecting aorta",
+      "Congestive heart failure",
+      "Pulmonary embolism"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q63 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q64",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Case: A patient with thirty year history of smoking and dyslipidaemia presents with dyspnoea causing them to awaken at night, inability to lie down without struggling to breathe, intense fatigue and peripheral oedema. [Expected lung finding:]",
+    "options": [
+      "Bibasal crackles",
+      "Wheeze",
+      "Stridor",
+      "Absent breath sounds"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q64 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q65",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "The patient's heart failure is now due to insufficient contractility to maintain adequate CO. What is this type of heart failure termed?",
+    "options": [
+      "Diastolic heart failure",
+      "Congenital heart failure",
+      "HFrEF",
+      "HFpEF"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q65 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q66",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is a sign of LVHF?",
+    "options": [
+      "Peripheral oedema",
+      "GI congestion",
+      "Asterixis",
+      "PND"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q66 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q67",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "The patient has a notable previous history of thyrotoxicosis. Of which class of heart failure aetiology is the patient related to?",
+    "options": [
+      "CAD",
+      "Conduction arrhythmia",
+      "Valvular defect",
+      "Increased CO"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q67 • 1. Congestive Heart Failure · MED-422 PY · HF  · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q68",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Paroxysmal nocturnal dyspnea is a sign of:",
+    "options": [
+      "Hypertension",
+      "Left sided heart failure",
+      "Pneumonia",
+      "Poorly controlled diabetes"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q68 • 1. Congestive Heart Failure · MED-422 PY · HF  & · 194 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q69",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "55 year old man heavy smoker and known to have hypertension, presented with raised jugular venous pressure and pitting lower limbs oedema. The most probable diagnosis is:",
+    "options": [
+      "Congestive heart failure",
+      "Right basal pneumonia",
+      "Left sided heart failure",
+      "Pulmonary embolism"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q69 • 1. Congestive Heart Failure · MED-422 PY · HF  · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q70",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Acute pulmonary oedema is a sign of:",
+    "options": [
+      "Left sided heart failure",
+      "Mediastinal syndrome",
+      "Right sided heart failure",
+      "Neoplastic invasion of pericardium"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q70 • 1. Congestive Heart Failure · MED-422 PY · HF  · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q73",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following statements regarding orthopnea is true?",
+    "options": [
+      "It can be caused by abdominal obesity",
+      "It does not improve with upright posture",
+      "It improves with upright posture",
+      "It improves on lying on left side"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q73 • 1. Congestive Heart Failure · MED-422 PY · HF  · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q74",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Choose the correct answer regarding orthopnea:",
+    "options": [
+      "Orthopnea is a symptom of right sided heart failure",
+      "Orthopnea is shortness of breath on exertion",
+      "Orthopnea is a symptom of left sided heart failure",
+      "Orthopnea is shortness of breath that awakens the patient 2 hours after sleep"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q74 • 1. Congestive Heart Failure · MED-422 PY · HF  · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q75",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Manifestation of pulmonary congestion include all the following except:",
+    "options": [
+      "Dyspnea",
+      "Orthopnea",
+      "Paroxysmal nocturnal dyspnea",
+      "Lower limbs edema"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q75 • 1. Congestive Heart Failure · MED-422 PY · HF  & · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q76",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 65-year-old patient with coronary artery disease is wakened up two hours after sleep with dyspnea and cough of pink frothy sputum, the most likely cause is:",
+    "options": [
+      "Cardiac asthma",
+      "Pleural effusion",
+      "Pneumothorax",
+      "Bronchial asthma"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q76 • 1. Congestive Heart Failure · MED-422 PY · HF  · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q77",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is Not a cause of left ventricular failure?",
+    "options": [
+      "Ischemic heart disease",
+      "Cardiomyopathy",
+      "Bronchial asthma",
+      "Hypertension"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q77 • 1. Congestive Heart Failure · MED-422 PY · HF  · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q78",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following could help to diagnose the cause of heart failure?",
+    "options": [
+      "Echocardiography",
+      "Electrocardiography (ECG)",
+      "Chest X ray",
+      "All the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q78 • 1. Congestive Heart Failure · MED-422 PY · HF  · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q79",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following could be a side effect of spironolactone?",
+    "options": [
+      "Hypokalemia",
+      "Hypernatremia",
+      "Hyperkalemia",
+      "Hypocalcemia"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q79 • 1. Congestive Heart Failure · MED-422 PY · HF  & · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q80",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following can be used to treat heart failure?",
+    "options": [
+      "Salt restriction",
+      "Diuretics",
+      "Angiotensin converting enzyme inhibitors (ACEI)",
+      "All the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q80 • 1. Congestive Heart Failure · MED-422 PY · HF  · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q82",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 68-year-old female patient was admitted with progressive increase in breathlessness, orthopnea and ankle edema over the previous 3 weeks, blood pressure was 160/100 mm Hg, pulse 110 beat per minute irregular, pansystolic murmur was audible and bilateral basal crepitation. The following could be precipitating factors for her illness:",
+    "options": [
+      "High sodium intake",
+      "Arrhythmias",
+      "Hypertension",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q82 • 1. Congestive Heart Failure · MED-422 PY · HF  · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q83",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 35-year-old female with rheumatic heart disease presented by palpitation, dyspnea and fatigue, on examination there were bibasal crackles and bilateral lower limb swelling. Which is the most likely diagnosis of her condition?",
+    "options": [
+      "Congestive heart failure",
+      "Pulmonary embolism",
+      "Pulmonary hypertension",
+      "Right side heart failure"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q83 • 1. Congestive Heart Failure · MED-422 PY · HF  · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q84",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 60 year old man complains of dyspnea on severe exertion which run progressive course till reach dyspnea on mild exertion over the past 3 years. He had a dry nocturnal cough. Physical examination showed few crackles at lung base. Chest films showed minimal increase in bronchovascular markings, with hilar congestion. What would you recommend next?",
+    "options": [
+      "CT Chest",
+      "Pulmonary function tests",
+      "Echocardiography",
+      "Pulmonary angiography"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q84 • 1. Congestive Heart Failure · MED-422 PY · HF  · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q85",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 65-year-old male presented by shortness of breath, known to have hypertension and ischemic heart disease, on examination he had signs of fluid retention, raised jugular venous pressure, lung crepitation, pitting leg edema, tender hepatomegaly. Which of the following conditions could be the diagnosis?",
+    "options": [
+      "Pulmonary embolism",
+      "Congestive heart failure",
+      "Chronic bronchitis",
+      "Left sided heart failure"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q85 • 1. Congestive Heart Failure · MED-422 PY · HF  · 188 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q86",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Precipitating factors of heart failure include the following except:",
+    "options": [
+      "Rapid atrial fibrillation",
+      "Anemia",
+      "Intravenous diuretics",
+      "Thyrotoxicosis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q86 • 1. Congestive Heart Failure · MED-422 PY · HF  & · 187 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q87",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Mechanisms leading to heart failure include the following:",
+    "options": [
+      "Impaired cardiac contractility",
+      "Pressure overload",
+      "Volume overload",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q87 • 1. Congestive Heart Failure · MED-422 PY · HF  · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q88",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Diastolic heart failure is a condition of:",
+    "options": [
+      "Abnormal left ventricular contraction",
+      "Abnormal left ventricular relaxation",
+      "Abnormal left ventricular pumping",
+      "Abnormal left ventricular ejection fraction"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q88 • 1. Congestive Heart Failure · MED-422 PY · HF  · 183 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q89",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "The pathophysiology of orthopnea is:",
+    "options": [
+      "Increased pulmonary congestion during recumbency",
+      "A decrease in cardiac output",
+      "An increase in the pulmonary vital capacity",
+      "A decrease in mean arterial blood pressure"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q89 • 1. Congestive Heart Failure · MED-422 PY · HF  · 183 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q90",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Precipitating factors of heart failure include all except:",
+    "options": [
+      "Arrhythmia",
+      "Pulmonary infection",
+      "Salt restriction",
+      "Anemia"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q90 • 1. Congestive Heart Failure · MED-422 PY · HF  · 183 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q91",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Systemic arterial hypertension leads to:",
+    "options": [
+      "Left ventricular hypertrophy",
+      "Increased incidence of infective endocarditis",
+      "Both of them",
+      "None of them"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q91 • 2. Hypertension · MED-422 PY · HTN · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q92",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following drugs can be used as an initial treatment of HTN:",
+    "options": [
+      "ACE-I",
+      "ARBS",
+      "CCBs",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q92 • 2. Hypertension · MED-422 PY · HTN · IM 2026 Slides p.24",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q93",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "The most accurate method for diagnosing HTN:",
+    "options": [
+      "Self monitoring of BP reading",
+      "Ambulatory blood pressure monitoring",
+      "Automated office BP monitoring",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q93 • 2. Hypertension · MED-422 PY · HTN · IM 2026 Slides p.25",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q94",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is considered HTN emergency:",
+    "options": [
+      "BP 200/120 with no end organ damage",
+      "BP 180/110 with acute cerebrovascular stroke",
+      "BP ≥ 180/110 in patient with post renal transplant surgery",
+      "B, c"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q94 • 2. Hypertension · MED-422 PY · HTN · IM 2026 Slides p.26",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q95",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "How to deal with a patient with asymptomatic severe HTN without end organ damage:",
+    "options": [
+      "Rapid reduction of blood pressure",
+      "Urgent admission to ICU",
+      "Gradual decrease of blood pressure with anti- HTN TTT",
+      "Just follow up"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q95 • 2. Hypertension · MED-422 PY · HTN · IM 2026 Slides p.27",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q96",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is the side effect of ACE inhibitors:",
+    "options": [
+      "Hyperkalaemia",
+      "Hypercalcemia",
+      "Hyperglycaemia",
+      "Hypertension",
+      "Hypermagnesemia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q96 • 2. Hypertension · MED-422 PY · HTN &  · IM 2026 Slides p.28",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q97",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 45-year-old male presents with BP 210/120 mmHg, chest pain, and signs of pulmonary edema. This condition is classified as:",
+    "options": [
+      "Hypertensive urgency",
+      "White coat hypertension",
+      "Hypertensive emergency",
+      "Resistant hypertension"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q97 • 2. Hypertension · MED-422 PY · HTN · IM 2026 Slides p.32",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q98",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A consequence of prolonged uncontrolled hypertension is:",
+    "options": [
+      "Refractory anemia",
+      "Respiratory failure",
+      "Liver cell failure",
+      "Left ventricular hypertrophy"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q98 • 2. Hypertension · MED-422 PY · HTN &  · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q99",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding secondary hypertension:",
+    "options": [
+      "Constitutes the major causes of hypertension",
+      "Suspected in heavy smokers men",
+      "Usually associated with obesity",
+      "Serum creatinine may be elevated"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q99 • 2. Hypertension · MED-422 PY · HTN · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q100",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A common symptom of hypertension is:",
+    "options": [
+      "Asymptomatic",
+      "Blurring of vision",
+      "Ringing ears",
+      "Swelling of extremities"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q100 • 2. Hypertension · MED-422 PY · HTN &  · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q101",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Secondary hypertension can be due to:",
+    "options": [
+      "Cushing disease",
+      "Polycystic kidney disease",
+      "Brain tumor with increase intracranial tension",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q101 • 2. Hypertension · MED-422 PY · HTN &  · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q102",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding arterial hypertension, one of the following is incorrect:",
+    "options": [
+      "10% of cases are classified as secondary hypertension",
+      "10% of cases are classified as essential hypertension",
+      "Untreated hypertension is an important cause of chronic renal failure",
+      "Salt restriction and weight reduction in obese patients are beneficial in reducing blood pressure"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q102 • 2. Hypertension · MED-422 PY · HTN &  & · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q103",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "All of the following conditions are causes of secondary hypertension except:",
+    "options": [
+      "Cushing syndrome",
+      "β-Blocker agents",
+      "Toxemia of pregnancy",
+      "Renal artery stenosis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q103 • 2. Hypertension · MED-422 PY · HTN &  & · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q104",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is Not true regarding hypertension?",
+    "options": [
+      "It can be asymptomatic",
+      "Headache is always the first symptom",
+      "It can cause heart failure",
+      "It is a risk factor for chronic kidney disease"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q104 • 2. Hypertension · MED-422 PY · HTN · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q105",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following classes of drugs would Not be expected to reduce blood pressure?",
+    "options": [
+      "β-adrenoceptor agonists",
+      "ACE inhibitors",
+      "Angiotensin II receptor blockers",
+      "Aldosterone antagonists"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q105 • 2. Hypertension · MED-422 PY · HTN · 190 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q106",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding Hypertensive emergencies, the following is true except:",
+    "options": [
+      "Encompass a spectrum of clinical presentations in which uncontrolled blood pressure leads to progressive end-organ dysfunction",
+      "In these conditions, the blood pressure should not be lowered aggressively",
+      "Neurologic end-organ damage includes hypertensive encephalopathy",
+      "Cardiovascular end-organ damage includes acute pulmonary edema"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q106 • 2. Hypertension · MED-422 PY · HTN · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q107",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding treatment of mild hypertension, the following statements are true except:",
+    "options": [
+      "Regular Alcohol intake is beneficial",
+      "Regular Aerobic physical exercise is beneficial",
+      "Weight reduction in obese patient is beneficial",
+      "Salt restriction is beneficial"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q107 • 2. Hypertension · MED-422 PY · HTN · 190 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q108",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Consider secondary hypertension in the following scenarios:",
+    "options": [
+      "Sudden onset of severe hypertension in a previously normotensive patient",
+      "Severe hypertension in a young subject",
+      "Hypertension resistant to three or more drugs",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q108 • 2. Hypertension · MED-422 PY · HTN · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q109",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding hypertension, the following statements are true:",
+    "options": [
+      "Hypertension defines as blood pressure 140/90 mm Hg or higher (i.e., SBP ≥140 mm Hg, DBP ≥90 mm Hg, or both)",
+      "Hypertensive emergency refers to severe hypertension with acute end-organ dysfunction",
+      "Most patients (>90%) do not have an identifiable cause of hypertension, this is commonly referred to as essential hypertension",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q109 • 2. Hypertension · MED-422 PY · HTN · 187 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q110",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Treatment of hypertension includes the following except:",
+    "options": [
+      "Salt restriction",
+      "Digitalis",
+      "Diuretic",
+      "Calcium channel blockers"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q110 • 2. Hypertension · MED-422 PY · HTN · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q111",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Complications of systemic hypertension include the following:",
+    "options": [
+      "Cerebrovascular stroke",
+      "Aortic dissection",
+      "Renal damage",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q111 • 2. Hypertension · MED-422 PY · HTN &  · 186 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q112",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is characteristic of stable angina?",
+    "options": [
+      "Chest pain that occurs with exertion and relieves by rest",
+      "Severe crushing chest pain for more than 20 minutes",
+      "Chest pain that occurs at rest",
+      "Bradycardia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q112 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q113",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "p.22 Which is the first diagnosis to rule-out in a patient with chest pain?",
+    "options": [
+      "Myocardial infarction",
+      "Rupture esophagus",
+      "Pneumothorax",
+      "Pulmonary embolism"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q113 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · IM 2026 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q114",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Symptoms of angina pectoris may be a vague, barely troublesome ache or may rapidly become a severe, intense precordial crushing sensation. Although the location of the discomfort varies, it is most commonly felt at?",
+    "options": [
+      "Beneath the sternum",
+      "Down the inside of the right arm",
+      "In the throat, jaws, and teeth",
+      "In the upper abdomen"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q114 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · IM 2026 Slides p.15",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q115",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Chest pain that lasts greater than 20 or 30 minutes is more likely which of the following?",
+    "options": [
+      "Acute Myocardial Infarction",
+      "Angina Pectoris",
+      "Printzmetals Angina",
+      "GERD"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q115 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · IM 2026 Slides p.16",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q116",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is correct regarding the anginal pain?",
+    "options": [
+      "Related to food intake",
+      "Exertional",
+      "Increases with respiration",
+      "Increases with leaning forward"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q116 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 195 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q117",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 55-year-old heavy smoker male presents to ER with chest pain, the most probable diagnosis is:",
+    "options": [
+      "Acute coronary syndrome",
+      "Pleural effusion",
+      "Bronchogenic carcinoma",
+      "Acute pancreatitis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q117 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 195 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q118",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "What is the classic site for anginal pain?",
+    "options": [
+      "Epigastric",
+      "Retrosternal",
+      "Left inframammary",
+      "Lower jaw"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q118 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q119",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "What is the key pathogenic factor in IHD?",
+    "options": [
+      "Atherosclerosis",
+      "Necrosis",
+      "Coronary vasculitis",
+      "Traumatic aneurysmal dilatation"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q119 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q120",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is a modifiable risk factor for IHD?",
+    "options": [
+      "Gender",
+      "Genetic Background",
+      "Age",
+      "Smoking"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q120 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q121",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "What is the preferred reperfusion modality in myocardial infarction?",
+    "options": [
+      "Thrombolytic therapy",
+      "Percutaneous coronary intervention",
+      "Intravenous heparin infusion",
+      "Oral loading antiplatelet therapy"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q121 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q122",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 62-year-old heavy smoker male presented to ER with crushing chest pain radiating to left shoulder. The most appropriate diagnosis is:",
+    "options": [
+      "Acute pericarditis",
+      "Fracture rib",
+      "Myocardial infarction",
+      "Perforated peptic ulcer"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q122 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q123",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Male patient 60 year old, cigarette smoker, diabetic presented to ER with retrosternal oppressing chest pain which was precipitated by walking and referred to left shoulder and left arm. The most likely cause of his pain is:",
+    "options": [
+      "Pericarditis",
+      "Pleurisy",
+      "Coronary heart disease",
+      "Acute bronchitis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q123 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q124",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Chest pain of stable angina is characterized by all the following except:",
+    "options": [
+      "Occurs in anterior chest",
+      "Is referred to left shoulder",
+      "Occurs with exertion and is relieved by rest after few minutes",
+      "Is sharp localized and increases with deep inspiration"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q124 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q125",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "One of the following is incorrect:",
+    "options": [
+      "Chest pain that is associated with skin vesicles in the distribution of one dermatome occurs in herpes zoster",
+      "Among non-cardiac causes of chest pain is esophageal spasm",
+      "Burning retrosternal pain after fatty meal is suggestive of Gastroesophageal reflux disease (GERD)",
+      "In myocardial infarction the chest pain is relieved after few minutes of rest or sublingual nitrates"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q125 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q126",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following can change the presentation of myocardial infarction?",
+    "options": [
+      "Diabetes mellitus",
+      "If the patient is male",
+      "History of previous myocardial infarction",
+      "History of Hypertension"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q126 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 190 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q127",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "A 55-year-old man has just arrived in accident and emergency complaining of 3 hours central crushing chest pain and sweating, the most appropriate initial investigation to be carried out is:",
+    "options": [
+      "Chest X-ray",
+      "Electrocardiogram",
+      "Complete blood count",
+      "Echocardiography"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q127 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & & · 190 1st | EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q128",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "The investigations needed to a patient presenting with acute onset of chest pain include the following:",
+    "options": [
+      "Electrocardiogram",
+      "Chest x-ray",
+      "Cardiac enzymes",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q128 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP · 186 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q129",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Life threatening causes of chest pain include all the following except:",
+    "options": [
+      "Acute myocardial infarction",
+      "Tension pneumothorax",
+      "Dissecting aortic aneurysm",
+      "Gastro-esophageal reflux disease (GERD)"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q129 • 3. Ischemic Heart Disease & Chest Pain · MED-422 PY · CP & · 192 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q130",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q130 Disease · MED-422 PY · HTN Q22 · 192 1st EOR Regarding hypertension one of the following is incorrect:",
+    "options": [
+      "A patient with average blood pressure readings 142/94 mmHg has stage one hypertension",
+      "White coat hypertension is normal blood pressure in the clinic and readings in the hypertension range at home",
+      "Cushing syndrome is a cause of secondary hypertension",
+      "Use of small cuff size leads to false high blood pressure reading"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q130",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q131",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q131 Disease · MED-422 PY · HTN Q32 · 190 Slides Regarding indications for ambulatory Blood pressure recording, the following statements are true except:",
+    "options": [
+      "When blood pressure reading shows variability",
+      "To exclude white coat hypertension",
+      "All cases of hypertension",
+      "When hypertension is resistant to drug treatment with 3 or more drugs"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q131",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q132",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q132 Disease · MED-422 PY · HF Q18 · 195 1st EOR Presence of pulse deficit points to:",
+    "options": [
+      "Atrial flutter",
+      "Atrial fibrillation",
+      "Atrial extrasystole",
+      "Ventricular premature beat"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q132",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q133",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q133 Disease · MED-422 PY · HF Q19 · 195 1st EOR One of the causes of big pulse volume is:",
+    "options": [
+      "Aortic stenosis",
+      "Constrictive pericarditis",
+      "Mitral stenosis",
+      "Aortic regurge"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q133",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q134",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q134 Disease · MED-422 PY · HF Q46 & CP Q42 · 190 2nd EOR Which one of the following does Not cause bradycardia?",
+    "options": [
+      "Hypothyroidism",
+      "Complete heart block",
+      "Increased intracranial tension",
+      "Heart failure"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q134",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q135",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q135 Disease · MED-422 PY · CP Q41 · 188 2nd EOR A 40-year-old male patient presented by palpitation and dizziness, on examination his pulse was irregular. The following could be a cause for his symptoms?",
+    "options": [
+      "Mitral valvular disease",
+      "Ischemic heart disease",
+      "Thyrotoxicosis",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q135",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q136",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q136 Disease · MED-422 PY · HF Q4 · 196 1st EOR Which of the following is a common finding on physical examination in patients with aortic stenosis?",
+    "options": [
+      "Jugular venous distension",
+      "Peripheral oedema",
+      "Reduced pulse pressure",
+      "Pulsus paradoxsus"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q136",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q137",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q137 Disease · MED-422 PY · HF Q5 · 196 1st EOR Which of the following isn't a clinical sign related to mitral stenosis?",
+    "options": [
+      "Malar flush",
+      "Atrial fibrillation",
+      "Pan-systolic murmur radiating to the axilla",
+      "A mid-diastolic rumbling murmur"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q137",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q138",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "4. BP Measurement, Pulse & Valvular Heart Q138 Disease · MED-422 PY · HF Q17 · 195 1st EOR Left ventricular hypertrophy occurs with:",
+    "options": [
+      "Aortic stenosis",
+      "Mitral stenosis",
+      "Pulmonary hypertension",
+      "Pulmonary stenosis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q138",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q139",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Causes of generalized pitting oedema include the following except:",
+    "options": [
+      "Hyperbilirubinemia",
+      "Nephrotic syndrome",
+      "Heart failure",
+      "Myxedema"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q139 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema · 196 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q140",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "p.37 In patients with generalized edema, elevated JVP and suspected heart failure, which of the following tests is most appropriate to do?",
+    "options": [
+      "Serum albumin level",
+      "ECG & echocardiography",
+      "Abdominal ultrasound",
+      "Lower extremity ultrasonography",
+      "Fecal fat estimation"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q140 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema & · IM 2026 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q141",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which disease is not a cause of generalized edema?",
+    "options": [
+      "Liver cirrhosis",
+      "Nephrotic syndrome",
+      "Deep venous thrombosis",
+      "Myxedema",
+      "Right heart failure"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q141 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q142",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following diseases can cause edema with elevated JVP?",
+    "options": [
+      "Left sided heart failure & nephrotic disease",
+      "Cirrhosis & lymphedema",
+      "Congestive heart failure & end stage renal disease",
+      "Anaphylaxis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q142 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema · 195 Slides",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q143",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Which of the following is the mechanism of edema in patients with congestive heart failure?",
+    "options": [
+      "Decreased plasma oncotic pressure",
+      "Endothelial damage",
+      "Increase hydrostatic pressure",
+      "Increase vascular permeability"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q143 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema & · 194 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q144",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Causes of bilateral lower limb edema include the following:",
+    "options": [
+      "Renal diseases",
+      "Liver cell failure",
+      "Right side heart failure",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q144 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema & · 193 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q145",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Causes of unilateral edema include the following except:",
+    "options": [
+      "Congestive heart failure",
+      "Deep venous thrombosis",
+      "Lymphedema",
+      "Cellulitis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q145 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema & & · 192 1st | EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q146",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Regarding edema in heart failure one of the following is incorrect:",
+    "options": [
+      "Starts behind the medial malleolus",
+      "Non pitting",
+      "Bilateral",
+      "In bed ridden patients may not be detectable in ankles"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q146 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema · 191 1st EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_cardio_q147",
+    "subjectId": "medicine",
+    "chapterId": "med_cardio",
+    "type": "mcq",
+    "stem": "Causes of bilateral lower limb edema include the following except:",
+    "options": [
+      "Liver cirrhosis",
+      "Nephrotic syndrome",
+      "Drugs eg. Calcium channel blockers",
+      "Left side heart failure"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q147 • 5. Edema — Cardiac Differentiation · MED- 422 PY · Edema · 188 2nd EOR",
+    "tags": [
+      "UNPRINTED",
+      "TERM1",
+      "MED422_PY"
+    ],
+    "priority": "MQ",
+    "repeat": 1
+  }
+]

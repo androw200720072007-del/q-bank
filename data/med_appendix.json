@@ -1,0 +1,2904 @@
+[
+  {
+    "id": "med_med_appendix_q419",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Type 1 diabetes is characterized by:",
+    "options": [
+      "Beta cell destruction",
+      "Absolute insulin deficiency",
+      "Immune mediated",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q419 • Diabetes Mellitus · Midterm Dec 2020 ·  (p.5)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q420",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "xam Questions (131 MCQs) ★ Q420 Diabetes Mellitus · Exam Sheet p.7 · Q10 Microvascular complications of diabetes include all of the following except:",
+    "options": [
+      "Retinopathy",
+      "Neuropathy",
+      "Nephropathy",
+      "Coronary heart disease"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q420",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q421",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of these diseases is thyroid gland disease?",
+    "options": [
+      "Acromegaly",
+      "Goitre",
+      "Hypoadrenalism",
+      "Cushing's disease"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q421 • Thyroid & Parathyroid · Oral Sheet ·  (p.23)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q422",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Coronary heart disease ★ Q422 Diabetes Mellitus · Oral Sheet · Q7 (p.23) Hypoglycaemia is characterized by all the following EXCEPT:",
+    "options": [
+      "Dizziness",
+      "Cognitive impairment",
+      "Dry skin",
+      "Hunger"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q422",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q423",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is a cause of tetany and carpopedal spasm?",
+    "options": [
+      "Mal occlusion of teeth",
+      "Hypoparathyroidism",
+      "Primary hyperparathyroidism",
+      "All of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q423 • Thyroid & Parathyroid · Oral Sheet ·  (p.21)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q424",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Hunger ★ Q424 Thyroid & Parathyroid · Bank Q7 (p.28) A 35 years old female has 4 children complains of tingling sensation in her hands, bone pains, dental pains and feels tired all the time, she has normal blood sugar, you might suspect the presence of:",
+    "options": [
+      "Hypocalcemia",
+      "Hyperthyroidism",
+      "Hypercalcemia",
+      "Diabetes Mellitus"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q424",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q425",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "In type 2 diabetes mellitus all are correct EXCEPT:",
+    "options": [
+      "Presence of islet autoantibodies",
+      "Common in adults more than 25 years",
+      "Could require insulin for treatment",
+      "Onset usually not acute"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q425 • Diabetes Mellitus · Bank (p.28)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q426",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Diabetes Mellitus ★ Q426 Diabetes Mellitus · Bank Q14 (p.31) Which of the following is not a criterion for diagnosis of diabetes mellitus?",
+    "options": [
+      "HbA1c 6.5 or more",
+      "Fasting blood glucose 100 mg/dl or more",
+      "Two-hour plasma glucose 200 mg/dl or more",
+      "Random plasma glucose 200 mg/dl or more plus classic symptoms of hyperglycemia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q426",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q427",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is one of the acute complications of diabetes?",
+    "options": [
+      "Diabetic ketoacidosis",
+      "Hypoglycemia",
+      "Hyperosmolar hyperglycemic nonketotic syndrome",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q427 • Diabetes Mellitus · Bank (p.26)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q428",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "classic symptoms of hyperglycemia ★ Q428 Diabetes Mellitus · Bank Q60 (p.34) Insulin is contraindicated in:",
+    "options": [
+      "Type 1 DM",
+      "Complicated type 2 DM",
+      "DM with pregnancy",
+      "Hypoglycaemic coma"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q428",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q429",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) All of the above ★ Q429 Diabetes Mellitus · Bank Q62 (p.24) All are features of diabetic ketoacidosis EXCEPT:",
+    "options": [
+      "Hyperthermia",
+      "Polyuria",
+      "Dehydration",
+      "Kussmaul breathing"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q429",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q430",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Myxoedema is characterized by all EXCEPT:",
+    "options": [
+      "Butterfly rash in face",
+      "Sinus bradycardia",
+      "Non pitting oedema",
+      "Hair loss of eyebrows"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q430 • Thyroid & Parathyroid · Bank (p.24)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q431",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Moon face is characteristic of:",
+    "options": [
+      "Addison's disease",
+      "Cushing disease",
+      "Sjogren's syndrome",
+      "Hyperthyroidism"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q431 • Adrenal & Pituitary · Bank (p.24)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q432",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Addison's disease is characterized by all of the following EXCEPT:",
+    "options": [
+      "Skin and buccal mucosa pigmentation",
+      "Hypotension",
+      "Fatigue",
+      "Constipation"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q432 • Adrenal & Pituitary · Bank (p.24)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q433",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Calcium level in blood is regulated by:",
+    "options": [
+      "Pancreas",
+      "Adrenal medulla",
+      "Parathyroid",
+      "Thymus"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q433 • Thyroid & Parathyroid · Bank (p.24)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q434",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Constipation ★ Q434 Diabetes Mellitus · Bank Q67 (p.24) Which of the following is most sensitive for detecting diabetic nephropathy?",
+    "options": [
+      "Serum creatinine level",
+      "Urine albumin",
+      "Glucose tolerance test",
+      "Ultrasonography"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q434",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q435",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The physiological effect of insulin includes:",
+    "options": [
+      "Increase glycogenolysis",
+      "Increased lipolysis",
+      "Increased lipogenesis in adipose tissue",
+      "Increased gluconeogenesis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q435 • Diabetes Mellitus · Bank (p.24)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q436",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "If a female patient came complaining of recent voice change, your differential diagnosis would include which of the following?",
+    "options": [
+      "Hyperthyroidism, Acromegaly",
+      "Cushing's disease, Hypothyroidism",
+      "Hypothyroidism, Acromegaly",
+      "Cushing's disease, Hyperthyroidism"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q436 • Thyroid & Parathyroid · Written Exam ·  (p.36)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q437",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "During dental care of middle age female, you noticed fine tremors in the patient's hands and staring look. This may indicate which disease?",
+    "options": [
+      "Acromegaly",
+      "Hyperthyroidism",
+      "Cushing",
+      "Hyperparathyroidism"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q437 • Thyroid & Parathyroid · Written Exam ·  (p.36)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q438",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following can cause hypothyroidism?",
+    "options": [
+      "Graves' disease",
+      "Toxic multinodular goiter",
+      "Total thyroidectomy",
+      "Toxic solitary nodule"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q438 • Thyroid & Parathyroid · Written Exam ·  (p.36)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q439",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Hyperparathyroidism ★ Q439 Diabetes Mellitus · Year 2 Sheet p.40 · Q5 A 45 year old obese male with fasting glucose 350 mg/dl. What type of diabetes does your patient have?",
+    "options": [
+      "Type 2 diabetes",
+      "Type 1 diabetes",
+      "Endocrinopathies",
+      "MODY diabetes"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q439",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q440",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Excessive production of growth hormone in adults results in:",
+    "options": [
+      "Tetany",
+      "Renal failure",
+      "Acromegaly",
+      "Gigantism"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q440 • Adrenal & Pituitary · Green Book p.48 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q441",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Nervousness, increased body temperature and weight loss are indication of:",
+    "options": [
+      "Diabetes mellitus",
+      "Hypoglycemia",
+      "Hypothyroidism",
+      "Hyperthyroidism"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q441 • Thyroid & Parathyroid · Green Book p.48 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q442",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Graves disease is due to:",
+    "options": [
+      "Hyperactivity of adrenal cortex",
+      "Hypoactivity of thyroid gland",
+      "Hyperactivity of thyroid gland",
+      "Hypo function of adrenal gland"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q442 • Thyroid & Parathyroid · Green Book p.48 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q443",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 45 year old male presented with polyuria, polydipsia with peripheral neuropathy. The most probable diagnosis could be:",
+    "options": [
+      "Diabetes insipidus",
+      "Diabetes mellitus",
+      "Conn's syndrome",
+      "Addison disease"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q443 • Diabetes Mellitus · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q444",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is manifestation of hypothyroidism?",
+    "options": [
+      "Weight loss",
+      "Tachycardia",
+      "Constipation",
+      "Nervousness"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q444 • Thyroid & Parathyroid · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q445",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Addison disease ★ Q445 Diabetes Mellitus · Green Book p.51 · Q26 Which of the following serum measurements are not used for diagnosis of diabetes mellitus?",
+    "options": [
+      "Insulin level",
+      "Fasting glucose",
+      "Post prandial glucose",
+      "Glycated hemoglobin HbA1C"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q445",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q446",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The four glands related to thyroid gland are:",
+    "options": [
+      "Adrenal glands",
+      "Parathyroid glands",
+      "Salivary glands",
+      "Pineal glands"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q446 • Thyroid & Parathyroid · Green Book p.51 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q447",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "In acromegaly which of the following is true?",
+    "options": [
+      "Chronic regressive disease",
+      "Mostly caused by pituitary adenoma",
+      "Bleeding tendency",
+      "Hypocalcaemia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q447 • Adrenal & Pituitary · Green Book p.52 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q448",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 23 year old male presented with lethargy, nausea and muscle weakness. Which of the following could be the probable diagnosis?",
+    "options": [
+      "Congenital adrenal hyperplasia",
+      "Addison disease",
+      "Cushing disease",
+      "Renal insufficiency"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q448 • Adrenal & Pituitary · Green Book p.52 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q449",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "What stimulates the release of parathyroid hormone?",
+    "options": [
+      "TSH from ant pituitary",
+      "High calcium level",
+      "Calcitonin secreted by C cell of the thyroid gland",
+      "Low calcium level"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q449 • Thyroid & Parathyroid · Green Book p.52 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q450",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The rate of metabolism of all body cells is regulated by:",
+    "options": [
+      "Calcitonin",
+      "Parathyroid hormone",
+      "Thyroid hormone",
+      "Aldosterone"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q450 • Thyroid & Parathyroid · Green Book p.49 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q451",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which is not a symptom of Cushing syndrome?",
+    "options": [
+      "Moon face",
+      "Hypotension",
+      "Osteoporosis",
+      "Obesity"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q451 • Adrenal & Pituitary · Green Book p.49 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q452",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "All of the following are considered complication of Cushing except:",
+    "options": [
+      "Diabetes",
+      "Hypertension",
+      "Osteoporosis",
+      "Weight loss"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q452 • Adrenal & Pituitary · Green Book p.49 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q453",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following anaemia is associated with hepatosplenomegaly?",
+    "options": [
+      "Chronic renal failure",
+      "Aplastic anaemia",
+      "Thalassaemia major",
+      "Sickle-cell anaemia"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q453 • Anemia · Oral Sheet · (p.23)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q454",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following can cause lymphadenopathy?",
+    "options": [
+      "Tuberculosis",
+      "Chronic leukemia",
+      "Hodgkin's lymphoma",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q454 • Lymphadenopathy & Leukemia · Bank  (p.28)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q455",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Commonest cause of jaundice in thalassemia is:",
+    "options": [
+      "Viral hepatitis C",
+      "Hemolysis",
+      "Viral hepatitis B",
+      "Iron deposition in liver"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q455 • Anemia · Bank (p.31)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q456",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "If a patient has enlarged cervical lymph nodes and has an abnormal blood cell count with very high white blood cell count, the most probable diagnosis is:",
+    "options": [
+      "Leukemia",
+      "HIV",
+      "Nasopharyngeal carcinoma",
+      "All of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q456 • Lymphadenopathy & Leukemia · Bank  (p.35)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q457",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Sickle Cell Anemia can cause:",
+    "options": [
+      "Congenital Hyperbilirubinaemia",
+      "Haemolytic jaundice",
+      "Hepatocellular jaundice",
+      "None of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q457 • Anemia · Bank (p.35)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q458",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) All of the above ★ Q458 Bleeding Disorders · Bank Q46 (p.35) Which of the following is not a cause of thrombocytopenic purpura?",
+    "options": [
+      "Autoimmune purpura",
+      "Hypersplenism",
+      "Hemophilia",
+      "Disseminated intravascular coagulation"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q458",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q459",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Koilonychia can be seen in:",
+    "options": [
+      "Thalassemia major",
+      "Anemia of chronic illness",
+      "Iron deficiency anemia",
+      "Alcoholism"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q459 • Anemia · Bank (p.34)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q460",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Disseminated intravascular coagulation ★ Q460 Anemia · Bank Q57 (p.34) Causes of microcytic hypochromic anemia include all of the following EXCEPT:",
+    "options": [
+      "Thalassemia",
+      "Iron deficiency anemia",
+      "Anemia of chronic disease",
+      "Acute blood loss"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q460",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q461",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Causes of macrocytic anemia include all of the following EXCEPT:",
+    "options": [
+      "Vitamin B12 deficiency",
+      "Folic acid deficiency",
+      "Acute blood loss",
+      "Pernicious anemia"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q461 • Anemia · Bank (p.34)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q462",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Acute blood loss ★ Q462 Anemia · Bank Q69 (p.24) Nuclear maturation defects of RBCs result from:",
+    "options": [
+      "Vitamin B12 or Folic acid deficiency",
+      "Hypocalcaemia",
+      "Iron deficiency",
+      "Hypoxia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q462",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q463",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Pernicious anemia ★ Q463 Anemia · Bank Q70 (p.33) Which of the following reflects iron supply?",
+    "options": [
+      "Serum iron",
+      "Total iron-binding capacity (TIBC)",
+      "Serum ferritin",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q463",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q464",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 30 year old female with pallor came with complete blood picture showing microcytic hypochromic anemia. Which of the following could be the cause?",
+    "options": [
+      "Vitamin B12 deficiency",
+      "Aplastic anemia",
+      "Folic acid deficiency",
+      "Iron deficiency anemia"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q464 • Anemia · Sheet p.38 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q465",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is the main line of treatment in hemolytic anemia?",
+    "options": [
+      "Blood transfusion",
+      "Steroids",
+      "Non steroidal anti inflammatory drugs",
+      "Iron"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q465 • Anemia · Green Book p.48 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q466",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is a cause of bleeding?",
+    "options": [
+      "Vessel wall disorders",
+      "Platelet disorders",
+      "Coagulation factor defect",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q466 • Bleeding Disorders · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q467",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 31 year old male with spontaneous bleeding from gum, multiple purpuric eruptions noticed on extremities. What is your diagnosis?",
+    "options": [
+      "Hemolytic anemia",
+      "Hemophilia",
+      "Immune thrombocytopenic purpura",
+      "Scurvy"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q467 • Bleeding Disorders · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q468",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Angular cheilitis is a sign suggestive of:",
+    "options": [
+      "Thalassemia minor",
+      "Iron deficiency anemia",
+      "Aplastic anemia",
+      "Thalassemia major"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q468 • Anemia · Green Book p.50 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q469",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "From the causes of generalized lymphadenopathy:",
+    "options": [
+      "Lymphoma",
+      "Epstein Barr virus infection",
+      "Systemic lupus",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q469 • Lymphadenopathy & Leukemia · Green Book p.51 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q470",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Inherited hemolytic anemia include the following except:",
+    "options": [
+      "Sickle cell anemia",
+      "Aplastic anemia",
+      "Thalassemia",
+      "Spherocytosis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q470 • Anemia · Green Book p.51 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q471",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The deficient factor in Hemophilia A is:",
+    "options": [
+      "Factor IX",
+      "Factor VIII",
+      "Factor VII",
+      "Factor V"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q471 • Bleeding Disorders · Green Book p.51 ·",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q472",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Spherocytosis ★ Q472 Anemia · Green Book p.51 · Q34 All of the following are causes of autoimmune hemolytic anemia except:",
+    "options": [
+      "Lupus",
+      "Hepatitis",
+      "Cytomegalovirus",
+      "Sickle cell anemia"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q472",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q473",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Factor V ★ Q473 Anemia · Green Book p.52 · Q37 Anemia can develop through:",
+    "options": [
+      "Increase RBC production",
+      "Decrease RBC production",
+      "Blood transfusion",
+      "Vitamin K deficiency"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q473",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q474",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Sickle cell anemia ★ Q474 Anemia · Green Book p.49 · Q50 Symptoms of anemia is dependent on all of the following except:",
+    "options": [
+      "The degree of anemia",
+      "Rate at which it has evolved",
+      "Oxygen demand of the patient",
+      "Age of the patient"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q474",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q475",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is crystal induced arthropathy?",
+    "options": [
+      "SLE",
+      "Gout",
+      "Rheumatoid arthritis",
+      "Sjogren's syndrome"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q475 • Rheumatology · Oral Sheet · (p.21)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q476",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Age of the patient ★ Q476 Rheumatology · Bank Q20 (p.31) A 28-year-old woman has repeated attacks of fatigue, arthralgia, malar rash, photosensitivity, mucosal ulcers and pleural effusion in the last 2 years. Which of the following is the most likely diagnosis?",
+    "options": [
+      "Rheumatic fever",
+      "Scleroderma",
+      "Systemic Lupus Erythematosus (SLE)",
+      "None of the above"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q476",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q477",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Example of autoimmune arthritis is:",
+    "options": [
+      "Hemophilic arthritis",
+      "Rheumatoid arthritis",
+      "Psoriatic arthritis",
+      "Osteoarthritis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q477 • Rheumatology · Bank (p.30)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q478",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) None of the above ★ Q478 Rheumatology · Bank Q22 (p.30) Which of the following usually presents as monoarthropathy?",
+    "options": [
+      "Rheumatoid arthritis",
+      "Gout",
+      "Sjogren's syndrome",
+      "Osteoarthritis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q478",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q479",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is degenerative arthropathy?",
+    "options": [
+      "SLE",
+      "Rheumatoid arthritis",
+      "Osteoarthritis",
+      "Gout"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q479 • Rheumatology · Bank (p.30)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q480",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 54-year-old woman presents to her GP with swollen painful hands and feet, which are stiffer in the mornings. On examination there are signs of ulnar deviation and subluxation at the metacarpophalangeal (MCP) joints.",
+    "options": [
+      "Sjögren's syndrome",
+      "Psoriatic arthritis",
+      "Discoid lupus erythematosus",
+      "Rheumatoid arthritis"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q480 • Rheumatology · Bank (p.30)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q481",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is not a criterion for diagnosis of nephrotic syndrome?",
+    "options": [
+      "Hypertension",
+      "Massive proteinuria",
+      "Anasarca",
+      "Hypoalbuminemia"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q481 • Renal · Bank (p.31)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q482",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Rheumatoid arthritis ★ Q482 Renal · Bank Q18 (p.31) Patients having chronic kidney disease on dialysis are best treated:",
+    "options": [
+      "The day after dialysis",
+      "The day before dialysis",
+      "The same day of dialysis",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q482",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q483",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Hypoalbuminemia ★ Q483 Renal · Bank Q19 (p.31) As regards to management of patients with chronic kidney disease:",
+    "options": [
+      "Nephrotoxic drugs should be avoided",
+      "Patients are better treated with local analgesics",
+      "Avoidance of NSAIDs, paracetamol would be the alternative drug of choice",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q483",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q484",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) None of the above ★ Q484 Infections · Oral Sheet · Q4 (p.23) Causative agent of tetanus is:",
+    "options": [
+      "Clostridium tetani",
+      "Salmonella",
+      "Parvovirus",
+      "Clostridium perfringens"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q484",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q485",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) All of the above ★ Q485 Infections · Oral Sheet · Q15 (p.21) Which of the following is major symptom and sign of HIV?",
+    "options": [
+      "Wasting",
+      "Diarrhea",
+      "Fever",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q485",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q486",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 12-year-old boy presents a few days after a sore throat with a punctate, erythematous generalized rash that spares his face. He has a 'strawberry tongue'. Choose the most likely infecting organism.",
+    "options": [
+      "Rickettsia",
+      "Group A beta hemolytic streptococci",
+      "Herpes zoster",
+      "Pseudomonas aeruginosa"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q486 • Infections · Bank (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q487",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "A 10-year-old girl presents with fever, photophobia and neck stiffness. (Bottom clipped options: likely N. meningitidis)",
+    "options": [
+      "Escherichia coli",
+      "Staphylococcus aureus",
+      "Neisseria meningitidis (meningococcus)",
+      "[clipped: tuberculosis]"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q487 • Infections · Bank (p.27)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q488",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Pseudomonas aeruginosa ★ Q488 Infections · Bank Q42 (p.35) What is the source of infection of tetanus?",
+    "options": [
+      "Case of tetanus",
+      "Soil",
+      "Carrier state",
+      "All of the above"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q488",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q489",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) [clipped: tuberculosis] ★ Q489 Infections · Bank Q43 (p.35) Which is mode of transmission of HIV?",
+    "options": [
+      "Transmission through contaminated blood",
+      "Vertical transmission from mother",
+      "Sexual transmission",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q489",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q490",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Bacterial exotoxins cause:",
+    "options": [
+      "Metastatic infection",
+      "Metastatic injury",
+      "Metastatic inflammation",
+      "Metastatic tissue necrosis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q490 • Infections · Bank (p.33)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q491",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Shingles:",
+    "options": [
+      "Is caused by Herpes simplex virus",
+      "It is characterized by a group of vesicles on erythematous base",
+      "Recurrence is common",
+      "Local lymph nodes never be enlarged"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q491 • Dermatology · Skin/Andrology · (p.25)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q492",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Acyclovir is used in the treatment of herpes zoster using dose of:",
+    "options": [
+      "Acyclovir 800mg 5 times per day for 7 days",
+      "Acyclovir 800mg 3 times per day for 7 days",
+      "Acyclovir 800 mg once per day for 7 days",
+      "Acyclovir 800 mg 8 times per day for 7 days"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q492 • Dermatology · Skin/Andrology · (p.25)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q493",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Local lymph nodes never be enlarged ★ Q493 Dermatology · Skin/Andrology · Q3 (p.25) Desquamative gingivitis may be seen in:",
+    "options": [
+      "Cicatricial pemphigoid",
+      "Herpes zoster",
+      "Herpes simplex",
+      "Hand mouth disease"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q493",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q494",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Acyclovir 800 mg 8 times per day for 7 days ★ Q494 Dermatology · Skin/Andrology · Q4 (p.25) Candidiasis is characterized by all of the following EXCEPT:",
+    "options": [
+      "Is caused by Candida albicans",
+      "Oral thrush is raised white curd like pseudo membrane which can't be wiped off easily",
+      "Angular stomatitis affect mainly the mouth corners",
+      "Acute atrophic stomatitis is painful atrophic patches usually on the tongue after prolonged antibiotic therapy"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q494",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q495",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Treatment of oral lichen planus:",
+    "options": [
+      "Topical corticosteroid in orabase",
+      "Topical antibiotic",
+      "Topical antiviral",
+      "Topical antifungal"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q495 • Dermatology · Skin/Andrology · (p.25)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q496",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "antibiotic therapy ★ Q496 Dermatology · Skin/Andrology · Q6 (p.25) Behcet disease is characterized by:",
+    "options": [
+      "Group of vesicles on erythematous base",
+      "Oral aphthae and recurrent genital ulcers",
+      "Polyangular itchy violaceous papules",
+      "Leukoplakia"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q496",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q497",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Topical antifungal ★ Q497 Dermatology · Skin/Andrology · Q7 (p.25) Squamous cell carcinoma may be seen in:",
+    "options": [
+      "Oral pemphigus vulgaris",
+      "Herpes Zoster",
+      "Behcet Disease",
+      "Ulcerative lesions of lichen planus"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q497",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q498",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Leukoplakia ★ Q498 Dermatology · Skin/Andrology · Q8 (p.22) Pemphigus vulgaris is:",
+    "options": [
+      "Viral disease",
+      "An autoimmune disease",
+      "Bacterial disease",
+      "Fungal disease"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q498",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q499",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "d) Ulcerative lesions of lichen planus ★ Q499 Dermatology · Skin/Andrology · Q9 (p.22) Hand, Foot and Mouth disease is characterized by all the following EXCEPT:",
+    "options": [
+      "It is caused by coxsackie virus",
+      "Systemic corticosteroids is the main line of treatment",
+      "Oral lesions are most common on tongue, buccal mucosa, palate",
+      "Skin lesions in the form of vesicular eruptions on the palms and soles"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q499",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q500",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Thick irregular leathery white plaques that cannot be easily rubbed off is characteristic of:",
+    "options": [
+      "Leukoplakia",
+      "Pemphigus",
+      "Herpes simplex",
+      "Herpes zoster"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q500 • Dermatology · Skin/Andrology ·  (p.22)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q501",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Ulcerated punched out lesions of the gingival interdental papillae are characteristic lesions of which disease:",
+    "options": [
+      "Candidiasis",
+      "Herpangina",
+      "Necrotizing Ulcerative Gingivitis (Vincent angina)",
+      "Oral thrush"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q501 • Dermatology · Skin/Andrology ·  (p.22)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q502",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Angular stomatitis is:",
+    "options": [
+      "Affection of mouth corners",
+      "Affection of tongue",
+      "Affection of gingiva",
+      "Affection of throat"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q502 • Dermatology · Skin/Andrology ·  (p.22)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q503",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Topical therapy of pemphigus includes all of the following EXCEPT:",
+    "options": [
+      "Topical corticosteroids",
+      "Topical antibiotics",
+      "Topical immunomodulators",
+      "Topical antiviral"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q503 • Dermatology · Skin/Andrology ·  (p.22)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q504",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Minor aphthae is characterized by all of the following EXCEPT:",
+    "options": [
+      "The most common form of aphthous ulcers (80%)",
+      "Round to ovoid shallow, painful ulcers",
+      "Individual lesions are covered by a creamy white pseudo membrane, have sharply defined border and erythematous rim",
+      "Heal with scarring within 1-2 weeks"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q504 • Dermatology · Skin/Andrology ·  (p.22)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q505",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Erythema multiform major is characterized by all of the following EXCEPT:",
+    "options": [
+      "Little or no mucosal involvement",
+      "Severe systemic affection",
+      "It may be fatal",
+      "Treatment with systemic antibiotics, oral antihistamines, systemic corticosteroids"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q505 • Dermatology · Skin/Andrology ·  (p.20)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q506",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The cause of frequent recurrent oral ulceration is:",
+    "options": [
+      "Herpes simplex",
+      "Aphthous ulcer",
+      "Behcet's disease",
+      "Iron deficiency anemia",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "PDF Q506 • Dermatology · Skin/Andrology ·  (p.32)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q507",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "All of the following are complications of herpes simplex virus infection except:",
+    "options": [
+      "Post herpetic neuralgia",
+      "Meningitis and encephalitis",
+      "Keratitis",
+      "[clipped option]"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q507 • Dermatology · Dermatology June 2021 ·  (p.39)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q508",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Hand foot and mouth disease is caused by:",
+    "options": [
+      "Varicella zoster virus",
+      "Coxsackie virus type A",
+      "Coxsackie virus type B",
+      "Human papilloma virus"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q508 • Dermatology · Dermatology June 2021 ·  (p.39)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q509",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following may be used in the treatment of pemphigus/lichen planus (dapsone/tacrolimus/steroids/MTX — stem clipped on right edge of p.39):",
+    "options": [
+      "Dapsone",
+      "Topical tacrolimus",
+      "Systemic steroids",
+      "Methotrexate"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q509 • Dermatology · Dermatology June 2021 ·  (p.39)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q510",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following are manifestations of Behcet's disease except:",
+    "options": [
+      "Oral aphthae",
+      "Genital ulcers",
+      "Erythema nodosum",
+      "Erythema multiforme"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q510 • Dermatology · Dermatology June 2021 ·  (p.39)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q511",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Cutaneous lichen planus presents by:",
+    "options": [
+      "Violaceous itchy papules",
+      "Silvery scaly plaques",
+      "Flaccid bullae that easily rupture",
+      "Grouped skin colored papules"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q511 • Dermatology · Dermatology June 2021 ·  (p.41)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q512",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "All of the following could be used in the treatment of herpes zoster except:",
+    "options": [
+      "Systemic and topical acyclovir",
+      "Gabapentin",
+      "Systemic antibiotics",
+      "Systemic Methylprednisone"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q512 • Dermatology · Dermatology June 2021 ·  (p.41)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q513",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Erythema multiforme presents clinically by:",
+    "options": [
+      "Target lesions with purpuric center",
+      "Itchy violaceous papules",
+      "Scaly erythematous plaques",
+      "Annular grouped skin colored papules"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q513 • Dermatology · Dermatology June 2021 ·  (p.41)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q514",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Pemphigus vulgaris is an autoimmune blistering disease that is characterized by:",
+    "options": [
+      "Circulating antibodies against Desmoglein-1 only",
+      "Circulating antibodies against Desmoglein-1 and 3",
+      "Circulating antibodies against Desmoplakin",
+      "Circulating antibodies against BP 180 antigen"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q514 • Dermatology · Dermatology June 2021 ·  (p.41)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q515",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "All of the following are clinical manifestations of oral candidiasis except:",
+    "options": [
+      "Leukoplakia",
+      "Cheilitis",
+      "Angular stomatitis",
+      "Thrush"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q515 • Dermatology · Dermatology June 2021 ·  (p.41)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q516",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Paraneoplastic pemphigus is characterized by all of the following except:",
+    "options": [
+      "Extensive cutaneous lesions and mild mucosal affection",
+      "Associated with both benign and malignant conditions",
+      "Severe stomatitis and conjunctivitis",
+      "Erosions and ulcerations that extend to oropharynx"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q516 • Dermatology · Dermatology June 2021 ·  (p.43)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q517",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "All of the following is true regarding erythema multiforme major except:",
+    "options": [
+      "Has severe affection of oral mucosa",
+      "Skin eruption is widespread",
+      "May be fatal",
+      "Systemic symptoms are uncommon"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q517 • Dermatology · Dermatology June 2021 ·  (p.43)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q518",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Regarding cicatricial pemphigoid the following is correct except:",
+    "options": [
+      "Oral lesions occur in 90% of cases",
+      "Skin lesions occur in minority of affected patients",
+      "Desquamative gingivitis, mucosal ulceration are the main manifestations",
+      "There is increased risk of adenocarcinomas in those patients"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q518 • Dermatology · Dermatology June 2021 ·  (p.43)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q519",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Treatment of oral lichen planus include all the following except:",
+    "options": [
+      "Steroids in orabase",
+      "IL steroids",
+      "Topical cyclosporine and tacrolimus",
+      "Angiotensin Converting Enzyme Inhibitors"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q519 • Dermatology · Dermatology June 2021 ·  (p.43)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q520",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Extracutaneous manifestations of Behcet's disease include except:",
+    "options": [
+      "Thrombophlebitis",
+      "Erythema nodosum",
+      "Pyoderma",
+      "Diabetes mellitus"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q520 • Dermatology · Dermatology June 2021 ·  (p.43)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q521",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Hand foot and mouth disease:",
+    "options": [
+      "Presents with oral vesicles and greyish pustules",
+      "Usually not associated with cutaneous eruption",
+      "Affects mainly adults",
+      "Caused by human papilloma virus"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q521 • Dermatology · Dermatology June 2021 ·  (p.42)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q522",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Prevention of sexual transmission:",
+    "options": [
+      "Abstinence",
+      "Condoms",
+      "Use of microbicides",
+      "Treatment of STDs",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "PDF Q522 • Andrology & STIs · Skin/Andrology ·  (p.20)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q523",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "All of the following signs are characteristic of secondary Syphilis infection, EXCEPT:",
+    "options": [
+      "Chancre",
+      "Skin rash",
+      "Condyloma lata",
+      "Generalized lymphadenopathy",
+      "Mucous patches"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q523 • Andrology & STIs · Skin/Andrology ·  (p.20)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q524",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following infections may present with genital ulcers, EXCEPT:",
+    "options": [
+      "TB Ulcer",
+      "Chancroid",
+      "Syphilis",
+      "Gonorrhea",
+      "Herpes simplex virus infection"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q524 • Andrology & STIs · Skin/Andrology ·  (p.20)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q525",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is NOT present in the stigmata of early congenital syphilis?",
+    "options": [
+      "Hutchinson teeth",
+      "Mucous patches",
+      "Rhagades",
+      "Bulldog Jaw",
+      "Moons mulberry molars"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q525 • Andrology & STIs · Skin/Andrology ·  (p.20)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q526",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following route has the highest relative risk of acquisition of HIV?",
+    "options": [
+      "Receptive oral",
+      "Insertive anal",
+      "Insertive vaginal",
+      "Receptive anal",
+      "Insertive oral"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q526 • Andrology & STIs · Skin/Andrology ·  (p.20)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q527",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following may present with painless ulcer (primary syphilis):",
+    "options": [
+      "Traumatic ulcer",
+      "Fixed drug eruption",
+      "Syphilis infection",
+      "Malignant ulcer"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q527 • Andrology & STIs · Skin/Andrology ·  (p.32)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q528",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Characteristic inflammatory cell infiltrate in primary syphilis chancre:",
+    "options": [
+      "Basophils",
+      "Lymphocytes",
+      "Plasma cells",
+      "Monocytes",
+      "Fibroblasts"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q528 • Andrology & STIs · Skin/Andrology ·  (p.32)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q529",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Serological tests are important in the diagnosis of Syphilis infections, EXCEPT:",
+    "options": [
+      "VDRL",
+      "FTA",
+      "TPHA",
+      "TPI",
+      "HIV PCR"
+    ],
+    "answer": 4,
+    "explanation": "PDF Q529 • Andrology & STIs · Skin/Andrology ·  (p.32)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q530",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following are modes of transmission of syphilis EXCEPT:",
+    "options": [
+      "Sexual contact",
+      "Trans placental",
+      "Blood transfusion",
+      "Faeco oral"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q530 • Andrology & STIs · Skin/Andrology ·  (p.32)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q531",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The causative organism of Syphilis is:",
+    "options": [
+      "Treponema macrodentium",
+      "Treponema pallidum",
+      "Treponema microdentium",
+      "Chlamydia trachomatis"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q531 • Andrology & STIs · Skin/Andrology ·  (p.32)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q532",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following stage of Syphilis is infectious stage EXCEPT:",
+    "options": [
+      "Chancre",
+      "2ry stage",
+      "Early Latent",
+      "Late Latent"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q532 • Andrology & STIs · Skin/Andrology ·  (p.37)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q533",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is mode of transmission of HIV infection?",
+    "options": [
+      "Sexual contact",
+      "Blood exposure",
+      "Breast feeding",
+      "Trans placental",
+      "All of the above"
+    ],
+    "answer": 4,
+    "explanation": "PDF Q533 • Andrology & STIs · Skin/Andrology ·  (p.37)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q534",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following signs/diseases are not considered sexually transmitted?",
+    "options": [
+      "Syphilis",
+      "Behcet's disease",
+      "Herpes progenitalis",
+      "Chancroids",
+      "HIV"
+    ],
+    "answer": 1,
+    "explanation": "PDF Q534 • Andrology & STIs · Skin/Andrology ·  (p.37)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q535",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Serological tests are important in the diagnosis of Syphilis infections, EXCEPT:",
+    "options": [
+      "VDRL",
+      "FTA",
+      "TPHA",
+      "TPI",
+      "HIV PCR"
+    ],
+    "answer": 4,
+    "explanation": "PDF Q535 • Andrology & STIs · Andrology Exam ·  (p.47)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q536",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Single dose of suitable medical treatment can treat all of the following except:",
+    "options": [
+      "Gonococcal urethritis",
+      "Syphilis",
+      "Scabies",
+      "Herpes zoster infection",
+      "Trichomoniasis"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q536 • Andrology & STIs · Andrology Exam ·  (p.47)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q537",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following vaccines used for protection against STIs?",
+    "options": [
+      "Anti Gonorrhea vaccine",
+      "Anti Syphilis vaccine",
+      "Anti HPV vaccine",
+      "Anti HIV vaccine"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q537 • Andrology & STIs · Andrology Exam ·  (p.47)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q538",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following signs are characteristic of secondary syphilis EXCEPT:",
+    "options": [
+      "Shallow, small painful ulcers",
+      "Condyloma lata",
+      "Generalized lymphadenopathy",
+      "Mucous patches"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q538 • Andrology & STIs · Andrology Exam ·  (p.45)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q539",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following infections cause urethral discharge, EXCEPT:",
+    "options": [
+      "Treponema pallidum",
+      "Gonorrhea",
+      "Trichomonas vaginalis",
+      "Mycoplasma hominis",
+      "Chlamydia trachomatis"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q539 • Andrology & STIs · Andrology Exam ·  (p.45)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q540",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following infections may present with ulcers EXCEPT:",
+    "options": [
+      "Lymphogranuloma venereum",
+      "Haemophilus ducreyi infection",
+      "Treponema pallidum infection",
+      "Neisseria gonorrhea",
+      "Herpes simplex virus infection"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q540 • Andrology & STIs · Andrology Exam ·  (p.45)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q541",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The most frequent cause of recurrent genital ulceration in Egypt is:",
+    "options": [
+      "Aphthous ulcer",
+      "Behcet's disease",
+      "Herpes progenitalis",
+      "Syphilis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q541 • Andrology & STIs · Andrology Exam ·  (p.45)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q542",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following is NOT present in the stigmata of early congenital syphilis?",
+    "options": [
+      "Hutchinson teeth",
+      "Mucous patches",
+      "Rhagades",
+      "Bulldog jaw",
+      "Moons mulberry molars"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q542 • Andrology & STIs · Andrology Exam ·  (p.46)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q543",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following are modes of transmission of HIV infection EXCEPT:",
+    "options": [
+      "Sexual contact",
+      "Blood transfusion",
+      "Transplacental",
+      "Faeco-oral"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q543 • Andrology & STIs · Andrology Exam ·  (p.46)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q544",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following route has least relative risk of acquisition of HIV?",
+    "options": [
+      "Receptive oral",
+      "Insertive anal",
+      "Insertive vaginal",
+      "Receptive anal",
+      "Insertive oral"
+    ],
+    "answer": 4,
+    "explanation": "PDF Q544 • Andrology & STIs · Andrology Exam ·  (p.46)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q545",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following lines of treatment is suitable for HPV infection?",
+    "options": [
+      "Cryotherapy",
+      "High dose of Acyclovir",
+      "High dose of Antibiotics",
+      "Anti HPV vaccine"
+    ],
+    "answer": 0,
+    "explanation": "PDF Q545 • Andrology & STIs · Andrology Exam ·  (p.46)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q546",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following complications are common after prolonged untreated male gonorrhea, EXCEPT:",
+    "options": [
+      "Prostatitis",
+      "Tysonitis",
+      "Bartholinitis",
+      "Littritis",
+      "Hepatitis"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q546 • Andrology & STIs · Andrology Exam ·  (p.44)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q547",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "Which of the following signs are not considered sexually transmitted?",
+    "options": [
+      "Single painless penile ulcer",
+      "Multiple easily bleeding superficial ulcers",
+      "Multiple genital vesicles on an erythematous base",
+      "Dermatomal distribution of genital vesicles",
+      "Mucous patches"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q547 • Andrology & STIs · Andrology Exam ·  (p.44)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q548",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The following diseases may present with multiple genital ulcers EXCEPT:",
+    "options": [
+      "Behcet's disease",
+      "Haemophilus ducreyi infection",
+      "Treponema pallidum infection",
+      "Intra-urethral infected warts",
+      "Herpes simplex virus infection"
+    ],
+    "answer": 3,
+    "explanation": "PDF Q548 • Andrology & STIs · Andrology Exam ·  (p.44)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  },
+  {
+    "id": "med_med_appendix_q549",
+    "subjectId": "medicine",
+    "chapterId": "med_appendix",
+    "type": "mcq",
+    "stem": "The characteristic cell infiltrate of primary syphilis chancre is:",
+    "options": [
+      "Basophils",
+      "Lymphocytes",
+      "Plasma cells",
+      "Monocytes",
+      "Fibroblasts"
+    ],
+    "answer": 2,
+    "explanation": "PDF Q549 • Andrology & STIs · Andrology Exam ·  (p.44)",
+    "tags": [
+      "UNPRINTED",
+      "TERM2",
+      "SACRED_GREEN"
+    ],
+    "priority": "PY",
+    "repeat": 1
+  }
+]

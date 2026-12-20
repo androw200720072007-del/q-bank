@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20",
+  "terms": [
+    { "id": "term1", "name": "Term 1", "nameAr": "الترم الأول" },
+    { "id": "term2", "name": "Term 2", "nameAr": "الترم الثاني" }
+  ],
+  "subjects": [
+    {
+      "id": "pathology",
+      "term": "term1",
+      "name": "General Pathology",
+      "nameAr": "الباثولوجي",
+      "color": "#be123c",
+      "soft": "rgba(190,18,60,0.12)",
+      "icon": "🔬",
+      "note": "الأسئلة الجديدة فقط (مستبعد منها الكتاب المطبوع)",
+      "chapters": [
+        { "id": "path_ch1", "title": "Ch. 1 — Cell Injury", "titleAr": "الأسئلة الجديدة غير المطبوعة", "file": "data/demo_starter.json", "readyNote": "جاهز للرفع: 48 MCQ + Cases" },
+        { "id": "path_ch2", "title": "Ch. 2 — Accumulations & Depositions", "titleAr": "الأسئلة الجديدة غير المطبوعة", "file": null, "readyNote": "جاهز للرفع: 37 MCQ + Cases" },
+        { "id": "path_ch3", "title": "Ch. 3 — Inflammation (New Only)", "titleAr": "الأسئلة الجديدة (0 تكرار مع المطبوع)", "file": null, "readyNote": "جاهز للرفع: 89 MCQ + 39 T/F + 18 Written" },
+        { "id": "path_ch4", "title": "Ch. 4 — Healing & Repair", "titleAr": "بانتظار التجميع", "file": null, "readyNote": "" },
+        { "id": "path_ch5", "title": "Ch. 5 — Disorders of Blood Flow", "titleAr": "بانتظار التجميع", "file": null, "readyNote": "" },
+        { "id": "path_ch6", "title": "Ch. 6–8 — Growth, Neoplasia & Infections", "titleAr": "بانتظار التجميع", "file": null, "readyNote": "" }
+      ]
+    },
+    {
+      "id": "medicine",
+      "term": "term1",
+      "name": "Internal Medicine",
+      "nameAr": "الباطنة (مديسن)",
+      "color": "#1e40af",
+      "soft": "rgba(30,64,175,0.12)",
+      "icon": "🩺",
+      "note": "Term 1 (Cardio → Chest → GIT → Neuro)",
+      "chapters": [
+        { "id": "med_cardio", "title": "Ch. 1 — Cardiology", "titleAr": "القلب والأوعية", "file": null, "readyNote": "جاهز: 299 في Master v5 + 213 بشري" },
+        { "id": "med_chest", "title": "Ch. 2 — Chest & Pulmonology", "titleAr": "الصدر والتنفس", "file": null, "readyNote": "جاهز: 152 في Master v5" },
+        { "id": "med_git", "title": "Ch. 3 — GIT & Hepatology", "titleAr": "الجهاز الهضمي والكبد", "file": null, "readyNote": "جاهز: 201 في Master v5" },
+        { "id": "med_neuro", "title": "Ch. 4 — Neurology", "titleAr": "الأعصاب", "file": null, "readyNote": "جاهز: 102 في Master v5" }
+      ]
+    },
+    {
+      "id": "materials",
+      "term": "term1",
+      "name": "Dental Materials",
+      "nameAr": "مواد الأسنان",
+      "color": "#0f766e",
+      "soft": "rgba(15,118,110,0.12)",
+      "icon": "🦷",
+      "note": "Applied Ch.1–2 (بدون Agar-Agar و Plaster of Paris) + Basics Ch.3–4",
+      "chapters": [
+        { "id": "mat_app1", "title": "Applied Ch. 1 — Impression Materials", "titleAr": "مواد الطبع", "file": null, "readyNote": "جاهز: 214 سؤال موثق" },
+        { "id": "mat_app2", "title": "Applied Ch. 2 — Model & Die (Gypsum)", "titleAr": "الجبس والموديلات", "file": null, "readyNote": "جاهز: 134 سؤال موثق" },
+        { "id": "mat_bas3", "title": "Basics Ch. 3 — Mechanical Properties", "titleAr": "الخواص الميكانيكية", "file": null, "readyNote": "" },
+        { "id": "mat_bas4", "title": "Basics Ch. 4 — Adhesion & Bonding", "titleAr": "الالتصاق", "file": null, "readyNote": "" }
+      ]
+    },
+    {
+      "id": "micro",
+      "term": "term1",
+      "name": "Microbiology",
+      "nameAr": "الميكروبيولوجي",
+      "color": "#7c3aed",
+      "soft": "rgba(124,58,237,0.12)",
+      "icon": "🦠",
+      "note": "General Bacteriology + Immunology + Practical",
+      "chapters": [
+        { "id": "mic_bact", "title": "Theory Ch. 1–8 — General Bacteriology", "titleAr": "بكتريولوجي عام", "file": null, "readyNote": "" },
+        { "id": "mic_imm", "title": "Theory Ch. 9–15 — Immunology", "titleAr": "المناعة", "file": null, "readyNote": "" },
+        { "id": "mic_prac", "title": "Practical Ch. 1–3 — Lab & Staining", "titleAr": "العملي", "file": null, "readyNote": "" }
+      ]
+    },
+    {
+      "id": "pharma",
+      "term": "term1",
+      "name": "Pharmacology",
+      "nameAr": "الفارماكولوجي",
+      "color": "#b45309",
+      "soft": "rgba(180,83,9,0.12)",
+      "icon": "💊",
+      "note": "مجهزة لرفع أسئلة الفارما غير المطبوعة أول بأول",
+      "chapters": [
+        { "id": "ph_ans", "title": "ANS — Sympathetic & Parasympathetic", "titleAr": "الجهاز العصبي الذاتي", "file": null, "readyNote": "" },
+        { "id": "ph_abx", "title": "Antimicrobials", "titleAr": "المضادات الحيوية", "file": null, "readyNote": "" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "demo_gh_1",
+    "subjectId": "pathology",
+    "chapterId": "path_ch1",
+    "type": "mcq",
+    "stem": "[DEMO] Example Cell Injury MCQ — Which feature distinguishes necrosis from apoptosis on light microscopy?",
+    "options": ["Cell shrinkage", "Intact plasma membrane", "Adjacent acute inflammation", "Formation of apoptotic bodies"],
+    "answer": 2,
+    "explanation": "Loaded automatically from data/demo_starter.json via manifest.json! Replace this file with real questions anytime.",
+    "tags": ["DEMO", "GITHUB"],
+    "priority": "PY",
+    "repeat": 1,
+    "isDemo": true
+  }
+]

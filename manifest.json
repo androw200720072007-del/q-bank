@@ -12,7 +12,10 @@
       "short": "Pharma",
       "term": "Term 1",
       "description": "3 Unified Chapters · General, ANS & Chemotherapy (★ Past Exam)",
-      "file": "data/pharmacology.json",
+      "files": [
+        "data/pharmacology.json",
+        "data/pharmacology_senny_midterm.json"
+      ],
       "chapters": []
     },
     {
@@ -21,7 +24,10 @@
       "short": "Pathology",
       "term": "Term 1",
       "description": "Drop data/pathology.json to update",
-      "file": "data/pathology.json",
+      "files": [
+        "data/pathology.json",
+        "data/pathology_senny_midterm.json"
+      ],
       "chapters": []
     },
     {
@@ -30,7 +36,10 @@
       "short": "Medicine",
       "term": "Term 1 & 2",
       "description": "Drop data/medicine.json to update",
-      "file": "data/medicine.json",
+      "files": [
+        "data/medicine.json",
+        "data/medicine_senny_midterm.json"
+      ],
       "chapters": []
     },
     {
@@ -39,7 +48,10 @@
       "short": "Materials",
       "term": "Term 1 & 2",
       "description": "Drop data/dental_materials.json to update",
-      "file": "data/dental_materials.json",
+      "files": [
+        "data/dental_materials.json",
+        "data/dental_materials_senny_midterm.json"
+      ],
       "chapters": []
     },
     {
@@ -48,7 +60,10 @@
       "short": "Micro",
       "term": "Term 1 & 2",
       "description": "Drop data/microbiology.json to update",
-      "file": "data/microbiology.json",
+      "files": [
+        "data/microbiology.json",
+        "data/microbiology_senny_midterm.json"
+      ],
       "chapters": []
     },
     {
@@ -57,7 +72,10 @@
       "short": "Oral Histo",
       "term": "Term 1 & 2",
       "description": "6 Exam Chapters · Tooth Dev, Enamel, Dentin, Cementum, PDL & Pulp",
-      "file": "data/oral_histology.json",
+      "files": [
+        "data/oral_histology.json",
+        "data/oral_histology_senny_midterm.json"
+      ],
       "chapters": []
     }
   ]

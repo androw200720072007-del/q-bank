@@ -1057,19 +1057,23 @@
                                                "chapterTitle":  "Ch. 1 — General Pharmacology (PK \u0026 PD)",
                                                "topic":  "Mid 1 2021 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "All the following regarding facilitated ‘diffusion is correct EXCEPT:",
+                                               "stem":  "All the following regarding facilitated diffusion is correct EXCEPT:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "It involves large molecule drugs OO"
+                                                                   "text":  "It involves large molecule drugs"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "It helps drugs to pass through lipid membranes TeJ It occurs against concentration gradient"
+                                                                   "text":  "It helps drugs to pass through lipid membranes"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "It occurs against concentration gradient"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "It is carrier mediated transter"
+                                                                   "text":  "It is carrier mediated transfer"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -1121,19 +1125,23 @@
                                                "chapterTitle":  "Ch. 1 — General Pharmacology (PK \u0026 PD)",
                                                "topic":  "Mid 1 2021 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Regarding factors related to the drugs that affect drug absorption, which of the following is CORRECT? far Wrerrous iron is better absorbed that ferric iron",
+                                               "stem":  "Regarding factors related to the drugs that affect drug absorption, which of the following is CORRECT?",
                                                "options":  [
+                                                               {
+                                                                   "key":  "A",
+                                                                   "text":  "Ferrous iron is better absorbed than ferric iron"
+                                                               },
                                                                {
                                                                    "key":  "B",
                                                                    "text":  "The more water solubility the faster the rate of absorption"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Organic compounds are better absorbed than inorganic compound"
+                                                                   "text":  "Organic compounds are better absorbed than inorganic compounds"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "Suspensions are easily absorbed that aqueous solutions"
+                                                                   "text":  "Suspensions are easily absorbed than aqueous solutions"
                                                                }
                                                            ],
                                                "answer":  "A",
@@ -1155,7 +1163,11 @@
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Usually less than 100% after oral route (belie is high forGrugs undergoing extensive first pass hepatic metabolism"
+                                                                   "text":  "Usually less than 100% after oral route"
+                                                               },
+                                                               {
+                                                                   "key":  "B",
+                                                                   "text":  "It is high for drugs undergoing extensive first-pass hepatic metabolism"
                                                                },
                                                                {
                                                                    "key":  "C",
@@ -1589,23 +1601,27 @@
                                                "chapterTitle":  "Ch. 1 — General Pharmacology (PK \u0026 PD)",
                                                "topic":  "Final 2017 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Paracetamol can produce the following side effect: ray",
+                                               "stem":  "Paracetamol can produce the following side effect:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Bleeding tendency ."
+                                                                   "text":  "Bleeding tendency"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Peptic ulcer = ="
+                                                                   "text":  "Peptic ulcer"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Bronchial asthma rn G : d. Hepatotoxicity = \\\\“ss== p"
+                                                                   "text":  "Bronchial asthma"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "Hepatotoxicity"
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "Gout ‘"
+                                                                   "text":  "Gout"
                                                                }
                                                            ],
                                                "answer":  "D",
@@ -1691,11 +1707,11 @@
                                                "chapterTitle":  "Ch. 1 — General Pharmacology (PK \u0026 PD)",
                                                "topic":  "Final 2016 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Which of the following pharmacological actions of par: i hormone is INCORRECT?” ame",
+                                               "stem":  "Which of the following pharmacological actions of parathyroid hormone is INCORRECT?",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Increases absorption of Ga”* from, intéstine"
+                                                                   "text":  "Increases absorption of Ca2+ from intestine"
                                                                },
                                                                {
                                                                    "key":  "B",
@@ -1703,7 +1719,15 @@
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Stimulates the resorption of Ca”* from bone to blood ; - © qIncreases ‘serum Ca*\" level. . Inhibition of renal tubular re-absorption of Ca’* . Good, ,uck"
+                                                                   "text":  "Stimulates the resorption of Ca2+ from bone to blood"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "Increases serum Ca2+ level"
+                                                               },
+                                                               {
+                                                                   "key":  "E",
+                                                                   "text":  "Inhibition of renal tubular reabsorption of Ca2+"
                                                                }
                                                            ],
                                                "answer":  "E",
@@ -1721,7 +1745,7 @@
                                                "chapterTitle":  "Ch. 1 — General Pharmacology (PK \u0026 PD)",
                                                "topic":  "Past Years Archive (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Which of the following is CORRECT about morphine:",
+                                               "stem":  "Which of the following is CORRECT about morphine?",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
@@ -1729,15 +1753,19 @@
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "t doesnt pass the blood brain barrier . It stimulates the opiate receptors centr u"
+                                                                   "text":  "It doesn\u0027t pass the blood-brain barrier"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "It stimulates the opiate receptors centrally and peripherally"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "It produces diarrhea as a side effect ally and peripherally"
+                                                                   "text":  "It produces diarrhea as a side effect"
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "Tolerance is not expected after its long use fi: 2"
+                                                                   "text":  "Tolerance is not expected after its long use"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -2063,7 +2091,11 @@
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "It activates GABAg transmission ¢. It is used in treatment of convulsions"
+                                                                   "text":  "It activates GABA-B transmission"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "It is used in treatment of convulsions"
                                                                },
                                                                {
                                                                    "key":  "D",
@@ -6623,7 +6655,7 @@
                                                "chapterTitle":  "Ch. 2 — Autonomic Nervous System (ANS)",
                                                "topic":  "Mid 1 2021 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "All of the following uses of adrenaline is related to alpha stimulant effect of adrenaline EXCEPT:",
+                                               "stem":  "All of the following uses of adrenaline are related to its alpha stimulant effect EXCEPT:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
@@ -6635,7 +6667,11 @@
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Eye decongestant (G@]increase cardiac contractility in cardiac arrest"
+                                                                   "text":  "Eye decongestant"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "Increase cardiac contractility in cardiac arrest"
                                                                }
                                                            ],
                                                "answer":  "D",
@@ -6777,19 +6813,23 @@
                                                "chapterTitle":  "Ch. 2 — Autonomic Nervous System (ANS)",
                                                "topic":  "Mid 1 2021 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Carbachol is used clinically to: = Promote growth of hair",
+                                               "stem":  "Carbachol is used clinically to:",
                                                "options":  [
                                                                {
-                                                                   "key":  "B",
-                                                                   "text":  "Diaphoretic in fever : (Te WDecrease the intraocular.pressure in glaucoma a q. Sialagogue in dryness of mouth \"a : 24, All of the following is correct regarding methacholine EXCEPT:"
+                                                                   "key":  "A",
+                                                                   "text":  "Promote growth of hair"
                                                                },
                                                                {
-                                                                   "key":  "A",
-                                                                   "text":  "Itis acholine estery/ aD) It has muscarinic and nicotinic activity = \\tused in treatment of peripheral vascular disease"
+                                                                   "key":  "B",
+                                                                   "text":  "Diaphoretic in fever"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "Decrease the intraocular pressure in glaucoma"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "It is not used IV/"
+                                                                   "text":  "Sialagogue in dryness of mouth"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -7025,19 +7065,27 @@
                                                "chapterTitle":  "Ch. 2 — Autonomic Nervous System (ANS)",
                                                "topic":  "Final 2018 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "The following action is from-Morphine effects BUT IS NOT from Meperidine T effects: YT a, Miosis \\ %",
+                                               "stem":  "The following action is from morphine effects BUT IS NOT from meperidine effects:",
                                                "options":  [
                                                                {
+                                                                   "key":  "A",
+                                                                   "text":  "Miosis"
+                                                               },
+                                                               {
                                                                    "key":  "B",
-                                                                   "text":  "Analgesia y"
+                                                                   "text":  "Analgesia"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Vomiting “e ©"
+                                                                   "text":  "Vomiting"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "Addiction ii ¢. Respiratory centre depression ."
+                                                                   "text":  "Addiction"
+                                                               },
+                                                               {
+                                                                   "key":  "E",
+                                                                   "text":  "Respiratory centre depression"
                                                                }
                                                            ],
                                                "answer":  "A",
@@ -7123,19 +7171,27 @@
                                                "chapterTitle":  "Ch. 2 — Autonomic Nervous System (ANS)",
                                                "topic":  "Final 2017 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Which of the following is INCORRECT regarding Physostigmine? ; a. It is indirect parasympathomimetic",
+                                               "stem":  "Which of the following is INCORRECT regarding physostigmine?",
                                                "options":  [
+                                                               {
+                                                                   "key":  "A",
+                                                                   "text":  "It is an indirect parasympathomimetic"
+                                                               },
                                                                {
                                                                    "key":  "B",
                                                                    "text":  "It potentiates endogenous acetylcholine"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "it inhibits the choline esterase enzymé .d. It cannot pass the blood brain barrier \\"
+                                                                   "text":  "It inhibits the cholinesterase enzyme"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "It cannot pass the blood-brain barrier"
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "It used in treatment of atropine poisoning ie"
+                                                                   "text":  "It is used in treatment of atropine poisoning"
                                                                }
                                                            ],
                                                "answer":  "D",
@@ -7281,23 +7337,27 @@
                                                "chapterTitle":  "Ch. 2 — Autonomic Nervous System (ANS)",
                                                "topic":  "Final 2016 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Atropine is used clinically in all of the following conditions EXCEPT: Ge",
+                                               "stem":  "Atropine is used clinically in all of the following conditions EXCEPT:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Pre-anesthetic medication co"
+                                                                   "text":  "Pre-anesthetic medication"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Organic phosphate poisoning im"
+                                                                   "text":  "Organic phosphate poisoning"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Intestinal colic = AX Xerostomia (Dry mouth) \\ # =\u003c. Sus"
+                                                                   "text":  "Intestinal colic"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "Xerostomia (dry mouth)"
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "Heart block — \u003e. — . SK a (t= y a Sn"
+                                                                   "text":  "Heart block"
                                                                }
                                                            ],
                                                "answer":  "D",
@@ -13443,8 +13503,12 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Mid 1 2022 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Quinolones can produce the following side effect: -. Arthropathy",
+                                               "stem":  "Quinolones can produce the following side effect:",
                                                "options":  [
+                                                               {
+                                                                   "key":  "A",
+                                                                   "text":  "Arthropathy"
+                                                               },
                                                                {
                                                                    "key":  "B",
                                                                    "text":  "Red man syndrome"
@@ -13455,7 +13519,7 @@
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "Nephrotoxicity , } Lia afedical prarancooey (MINTS bea }) carkeloe of estas SCO ry u7A22 im. aN ge analogue that used in treatment of human immanndehcmney ae Enis srtide b, Indinav * Py Zidavssine gE Nevirep ne"
+                                                                   "text":  "Nephrotoxicity"
                                                                }
                                                            ],
                                                "answer":  "A",
@@ -13481,11 +13545,15 @@
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Occur after systemic distribution of the drug [cian be overcome by increase the dose of the drug"
+                                                                   "text":  "Occurs after systemic distribution of the drug"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "Can be overcome by increasing the dose of the drug"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "Kidney is the main site of it . * Which of the following conditions doesn’t cause phenytoin toxicity? FB Rifampicin treatment"
+                                                                   "text":  "Kidney is the main site of it"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -13907,23 +13975,27 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Final 2018 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Kach of the following antiviral drugs is paired with its mechanism of action \\ a EXCEPT: r 7",
+                                               "stem":  "Each of the following antiviral drugs is paired with its mechanism of action EXCEPT:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Interferon: — Inhibits viral attachment +e"
+                                                                   "text":  "Interferon: inhibits viral attachment"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Zanamivir: — Inhibits neuraminidase enzyme Tt"
+                                                                   "text":  "Zanamivir: inhibits neuraminidase enzyme"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "Acyclovir: — Inhibits DNA polymerase enzyme ,"
+                                                                   "text":  "Acyclovir: inhibits DNA polymerase enzyme"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "Ritonavir: — Inhibits protease enzyme tt e, Zidovudine: Unhibits viral fusion / tT"
+                                                                   "text":  "Ritonavir: inhibits protease enzyme"
+                                                               },
+                                                               {
+                                                                   "key":  "E",
+                                                                   "text":  "Zidovudine: inhibits viral fusion"
                                                                }
                                                            ],
                                                "answer":  "E",
@@ -13971,23 +14043,27 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Final 2017 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Rifampicin produces its antibacterial activity through inhibition of bacterial: * % % 4 Coast",
+                                               "stem":  "Rifampicin produces its antibacterial activity through inhibition of bacterial:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Cell wall synthesis \\ \\ e"
+                                                                   "text":  "Cell wall synthesis"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Protein synthesis an ="
+                                                                   "text":  "Protein synthesis"
                                                                },
                                                                {
                                                                    "key":  "C",
-                                                                   "text":  "DNA gyrase. ‘ } Ga \u0026 DNA-dependent RNA polymerase / }"
+                                                                   "text":  "DNA gyrase"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "DNA-dependent RNA polymerase"
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "Dihydrofolic acid reductase. / f \u0026 a - \u0026 a \u0026 5 ‘ § -262- \\ ——————"
+                                                                   "text":  "Dihydrofolic acid reductase"
                                                                }
                                                            ],
                                                "answer":  "D",
@@ -14373,23 +14449,27 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Final 2016 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Acetylsalicylic acid (aspirin) produces all of the following actions i. EXCEPT: KX oO \u0026 fi —",
+                                               "stem":  "Acetylsalicylic acid (aspirin) produces all of the following actions EXCEPT:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Analgesic antipyretic ee \u0026"
+                                                                   "text":  "Analgesic antipyretic"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Anti-inflammatory anti-theunaati (cas e¢ Uricosuric in small dose ad : d. Anti-platelet in smal] dose . Cs"
+                                                                   "text":  "Anti-inflammatory anti-rheumatic"
                                                                },
                                                                {
-                                                                   "key":  "E",
-                                                                   "text":  "Hyperacidity é. Su -256- C ee"
+                                                                   "key":  "C",
+                                                                   "text":  "Uricosuric in small dose"
                                                                },
                                                                {
                                                                    "key":  "D",
-                                                                   "text":  "Vitamin D “ id e. Aspirin i J (4 All of the following drugs can enhance the effect of warfarin EXCEPT: “ Ss a. Sulfonamide"
+                                                                   "text":  "Anti-platelet in small dose"
+                                                               },
+                                                               {
+                                                                   "key":  "E",
+                                                                   "text":  "Hyperacidity"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -14445,19 +14525,27 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Final 2016 (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "The antibacterial activity of the following drugs is through inhibition of Cars DNA gyrase (topoisomerase enzymes): eo!",
+                                               "stem":  "The antibacterial activity of the following drugs is through inhibition of DNA gyrase (topoisomerase enzymes):",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "Vancomycin St"
+                                                                   "text":  "Vancomycin"
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Clavulanic acid net \u0026 Quinolones . fan ‘ d. Aminoglycosides \u003c.!"
+                                                                   "text":  "Clavulanic acid"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "Quinolones"
+                                                               },
+                                                               {
+                                                                   "key":  "D",
+                                                                   "text":  "Aminoglycosides"
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "Tetracyclines = Some ‘ -258- Coe . - Lee a ad"
+                                                                   "text":  "Tetracyclines"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -14813,8 +14901,12 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Past Years Archive (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "All of the followings can be a side effects of amphotericin B EXCEPT: a, Hypertension",
+                                               "stem":  "All of the following can be side effects of amphotericin B EXCEPT:",
                                                "options":  [
+                                                               {
+                                                                   "key":  "A",
+                                                                   "text":  "Hypertension"
+                                                               },
                                                                {
                                                                    "key":  "B",
                                                                    "text":  "Fever"
@@ -14893,7 +14985,11 @@
                                                                },
                                                                {
                                                                    "key":  "B",
-                                                                   "text":  "Clavulanic acid ¢. Quinolones ,"
+                                                                   "text":  "Clavulanic acid"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "Quinolones"
                                                                },
                                                                {
                                                                    "key":  "D",
@@ -14901,7 +14997,7 @@
                                                                },
                                                                {
                                                                    "key":  "E",
-                                                                   "text":  "Tetracyclines a ° i ides is accurate?"
+                                                                   "text":  "Tetracyclines"
                                                                }
                                                            ],
                                                "answer":  "C",
@@ -15059,11 +15155,19 @@
                                                "chapterTitle":  "Ch. 3 — Chemotherapy \u0026 Antimicrobials",
                                                "topic":  "Past Years Archive (OCR Scan)",
                                                "type":  "mcq",
-                                               "stem":  "Azole group of antifungal drugs has the following effects EXCEPT",
+                                               "stem":  "Azole group of antifungal drugs has the following effects EXCEPT:",
                                                "options":  [
                                                                {
                                                                    "key":  "A",
-                                                                   "text":  "They are used either locally or systemically 77 ont { bv. They inhibit fungal cytochrome P450 I c. They are broad spectrum fungicidal drugs"
+                                                                   "text":  "They are used either locally or systemically"
+                                                               },
+                                                               {
+                                                                   "key":  "B",
+                                                                   "text":  "They inhibit fungal cytochrome P450"
+                                                               },
+                                                               {
+                                                                   "key":  "C",
+                                                                   "text":  "They are broad spectrum fungicidal drugs"
                                                                },
                                                                {
                                                                    "key":  "D",

@@ -21,6 +21,7 @@
       starsOnly: false,
       repeatsOnly: false,
       negativesOnly: false,
+      sourceFilter: "all", // all | senny | original
       spectate: false,
       repeatMistakes: false,
       viewMode: "horizontal",
@@ -135,7 +136,9 @@
       examTag: raw.examTag || raw.examYear || "",
       repeats: Number(raw.repeats || raw.repeatCount || raw.repeat || 1),
       negative: Boolean(raw.negative || /\b(EXCEPT|NOT|INCORRECT|WRONG|FALSE|LEAST)\b/i.test(stem)),
-      sourceTag: raw.sourceTag || raw.tag || "",
+      sourceTag: raw.sourceTag || raw.tag || raw.source || "",
+      source: raw.source || raw.sourceTag || raw.tag || "",
+      isSenny: /senny/i.test(`${raw.source || ""} ${raw.sourceTag || ""} ${raw.tag || ""} ${raw.examTag || ""} ${raw.id || ""}`),
       explanation: raw.explanation || raw.note || ""
     };
   }
@@ -669,6 +672,8 @@
     if (app.setup.starsOnly) pool = pool.filter((q) => q.star);
     if (app.setup.repeatsOnly) pool = pool.filter((q) => q.repeats > 1);
     if (app.setup.negativesOnly) pool = pool.filter((q) => q.negative);
+    if (app.setup.sourceFilter === "senny") pool = pool.filter((q) => q.isSenny);
+    else if (app.setup.sourceFilter === "original") pool = pool.filter((q) => !q.isSenny);
     return pool;
   }
 
@@ -737,7 +742,9 @@
               <div class="chapter-list">
                 ${availChapters.map((ch) => {
                   const sel = app.setup.chapterIds.has(ch.id);
-                  const cnt = app.banks[ch.id].questions.length;
+                  const qs = app.banks[ch.id].questions;
+                  const cnt = qs.length;
+                  const sennyCnt = qs.filter((q) => q.isSenny).length;
                   return `
                     <label class="check-row ${sel ? "selected" : ""}">
                       <input type="checkbox" data-ch="${ch.id}" ${sel ? "checked" : ""} />
@@ -745,7 +752,10 @@
                         <strong>${esc(ch.title)}</strong>
                         <small>${esc(ch.subtitle || "")}</small>
                       </div>
-                      <span class="pill accent">${cnt} Qs</span>
+                      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
+                        ${sennyCnt > 0 ? `<span class="pill">${sennyCnt} Senny</span>` : ""}
+                        <span class="pill accent">${cnt} Qs</span>
+                      </div>
                     </label>`;
                 }).join("")}
               </div>
@@ -781,6 +791,14 @@
               <label class="toggle-item"><span>${T("setup.repeatMistakes")}</span><input type="checkbox" id="fltRepMistakes" ${app.setup.repeatMistakes ? "checked" : ""} /></label>
             </div>
             <div class="field-inline" style="margin-top:14px;">
+              <div class="field-group">
+                <label>Source</label>
+                <select id="selSourceFilter">
+                  <option value="all" ${app.setup.sourceFilter === "all" ? "selected" : ""}>All (Original + Senny)</option>
+                  <option value="original" ${app.setup.sourceFilter === "original" ? "selected" : ""}>Original only (no Senny)</option>
+                  <option value="senny" ${app.setup.sourceFilter === "senny" ? "selected" : ""}>Senny only</option>
+                </select>
+              </div>
               <div class="field-group">
                 <label>${T("setup.viewLabel")}</label>
                 <select id="selViewMode">
@@ -885,6 +903,10 @@
     syncToggle("fltSpectate", "spectate");
     syncToggle("fltRepMistakes", "repeatMistakes");
 
+    document.getElementById("selSourceFilter")?.addEventListener("change", (e) => {
+      app.setup.sourceFilter = e.target.value;
+      renderStudySetup(false);
+    });
     document.getElementById("selViewMode")?.addEventListener("change", (e) => {
       app.setup.viewMode = e.target.value;
       app.state.prefs.viewMode = e.target.value;
@@ -1129,6 +1151,21 @@
             <span class="pill accent">${idx + 1} / ${total}</span>
             <span class="pill ltr-block">${esc(q.chapterTitle)}</span>
             <span class="pill ltr-block">${esc(q.topic)}</span>
+            ${q.isSenny ? (() => {
+              const t = String(q.chapterTitle || "");
+              const m = t.match(/^(Ch\.\s*\d+(?:[–-]\d+)?)/i);
+              const shortCh = m ? m[1]
+                : /cardio/i.test(t) ? "Cardio"
+                : /chest|pulmon/i.test(t) ? "Chest"
+                : /\bgit\b|hepato/i.test(t) ? "GIT"
+                : /neuro/i.test(t) ? "Neuro"
+                : /practical/i.test(t) ? "Practical"
+                : t.split("—")[0].trim();
+              const label = (q.examTag && /senny/i.test(q.examTag) && /·/.test(q.examTag) && !/high-yield/i.test(q.examTag))
+                ? q.examTag
+                : `${shortCh} · Senny`;
+              return `<span class="pill accent ltr-block">${esc(label)}</span>`;
+            })() : ""}
             ${q.star ? `<span class="pill warn">★ Past Exam${q.examTag && q.examTag !== "Past Exam" ? ` · ${esc(q.examTag)}` : ""}</span>` : ""}
             ${q.repeats > 1 ? `<span class="pill warn">×${q.repeats}</span>` : ""}
           </div>
@@ -1296,7 +1333,7 @@
               <span>${esc(q.stem.slice(0, 120))}${q.stem.length > 120 ? "..." : ""}</span>
               <span class="pill err">×${app.state.mistakes[q.id]}</span>
             </div>
-            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
+            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}${q.isSenny ? " · Senny" : ""}</span></div>
           </div>`).join("")}
       </div>`;
 
@@ -1340,7 +1377,7 @@
               <span>${esc(q.stem.slice(0, 130))}${q.stem.length > 130 ? "..." : ""}</span>
               <button type="button" class="btn btn-sm" data-unbm="${esc(q.id)}">Remove</button>
             </div>
-            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
+            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}${q.isSenny ? " · Senny" : ""}</span></div>
           </div>`).join("")}
       </div>`;
 

@@ -1,0 +1,361 @@
+{
+  "subject": "Pharmacology — First 3 Chapters (Verified NEW vs Site Baseline 632 Qs)",
+  "baselineComparedAgainst": "Pharmacology — Midterm 3 Chapters QBank (632 Qs).pdf",
+  "auditNotes": [
+    "Fixed cross-section answer-key shift discovered in 01_First_Term_AmrElAbd.txt.",
+    "Stripped all Arabic header/footer prayers and PDF artifacts.",
+    "Removed 16 Term-2 questions (Antihistaminics, CVS, LA/GA, Cortisol, DTIs) and 1 malformed matching stub.",
+    "Fixed wrapped 'enzyme' line in MS Forms Antiviral question.",
+    "Compared 435 scanned Term-1 questions against the 632-question baseline: 383 already exist on site/baseline (excluded as duplicates).",
+    "24 genuinely NEW Midterm-scope MCQs verified 24/24 with medically checked answers."
+  ],
+  "totalNewVerified": 24,
+  "totalAnswered": 24,
+  "chapters": [
+    {
+      "id": "general",
+      "title": "Ch. 1: General Pharmacology",
+      "count": 14,
+      "answeredCount": 14,
+      "questions": [
+        {
+          "id": "pharma_new_gen_q1",
+          "question": "Regarding factors affecting drug absorption, all the following are TRUE EXCEPT:",
+          "options": [
+            "More lipid solubility → better absorption",
+            "Quaternary ammonium compounds → ionized → poor absorption",
+            "Ferrous iron (Fe+2) absorbed better than Ferric (Fe+3)",
+            "Tablets absorbed better than solution"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q2",
+          "question": "Regarding factors affecting drug absorption, which of the following is TRUE?",
+          "options": [
+            "Absorption from stomach is more than absorption from intestine",
+            "Absorption decreases in cases of shock and heart failure",
+            "Gastritis increases absorption",
+            "Milk (calcium) increases oral absorption of tetracycline"
+          ],
+          "answer": 1,
+          "answerLetter": "B",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q3",
+          "question": "First pass effect of a drug means:",
+          "options": [
+            "Transfer of the drug from administration site to blood",
+            "Passage of the drug from blood to intracellular fluid",
+            "Metabolism of the drug by phase I metabolism",
+            "Metabolism of the drug before reaching systemic circulation"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q4",
+          "question": "Which of the following statements about metabolism is WRONG?",
+          "options": [
+            "Impaired in premature babies",
+            "May convert an active drug into an active metabolite",
+            "Converts lipid soluble drugs into more polar compounds",
+            "Androgen inhibits drug metabolism"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q5",
+          "question": "Prodrug term means:",
+          "options": [
+            "The drug that prevents absorption of other drugs",
+            "Inactive drug that is converted to an active one by metabolism",
+            "Drug that is converted to a toxic product",
+            "Drug that inhibits metabolism of other drugs"
+          ],
+          "answer": 1,
+          "answerLetter": "B",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q6",
+          "question": "A drug with receptor affinity, no efficacy, and slow dissociation from receptors is:",
+          "options": [
+            "A full agonist",
+            "A partial agonist",
+            "An inverse agonist",
+            "An antagonist"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q7",
+          "question": "A drug with receptor affinity, high efficacy, and rapid dissociation from receptors is:",
+          "options": [
+            "A full agonist",
+            "A partial agonist",
+            "An inverse agonist",
+            "An antagonist"
+          ],
+          "answer": 0,
+          "answerLetter": "A",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q8",
+          "question": "Drug-induced disease is termed:",
+          "options": [
+            "Idiosyncrasy",
+            "Hypersensitivity",
+            "Iatrogenic",
+            "Teratogenic"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q9",
+          "question": "Ability of a drug to induce fetal malformation is termed:",
+          "options": [
+            "Idiosyncrasy",
+            "Hypersensitivity",
+            "Teratogenic",
+            "Iatrogenic"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q10",
+          "question": "Abnormal unpredictable response due to antigen-antibody reaction is termed:",
+          "options": [
+            "Idiosyncrasy",
+            "Hypersensitivity",
+            "Teratogenic",
+            "Iatrogenic"
+          ],
+          "answer": 1,
+          "answerLetter": "B",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q11",
+          "question": "Regarding a competitive antagonist, which statement is CORRECT?",
+          "options": [
+            "It causes parallel shift to the right of dose-response curve for agonist",
+            "It causes non-parallel shift in the dose-response curve",
+            "It decreases the maximal effect obtained by the agonist",
+            "High dose of the agonist cannot overcome its effect"
+          ],
+          "answer": 0,
+          "answerLetter": "A",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q12",
+          "question": "Verapamil enhances the cytotoxic action of methotrexate as verapamil:",
+          "options": [
+            "Increases gut motility",
+            "Increases gastric acidity",
+            "Inhibits gut metabolizing enzymes",
+            "Inhibits P-glycoprotein transporters"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q13",
+          "question": "All the following regarding facilitated diffusion is correct EXCEPT:",
+          "options": [
+            "It involves large molecule drugs",
+            "It helps drugs to pass through lipid membranes",
+            "It occurs against concentration gradient",
+            "It is carrier mediated transfer"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "First Term Pharma Amr el Abd (General)"
+        },
+        {
+          "id": "pharma_new_gen_q14",
+          "question": "Enteric coated tablets are used in:",
+          "options": [
+            "Drugs destroyed by intestinal enzymes",
+            "Drugs destroyed by saliva",
+            "Insoluble drugs",
+            "Drugs irritant to stomach",
+            "Short acting drugs"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "Pharmacology 2025 - quiz.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ans",
+      "title": "Ch. 2: Autonomic Nervous System (ANS)",
+      "count": 3,
+      "answeredCount": 3,
+      "questions": [
+        {
+          "id": "pharma_new_ans_q1",
+          "question": "Which of the following choline ester drugs has both muscarinic and nicotinic actions and resists hydrolysis by cholinesterase enzymes?",
+          "options": [
+            "Acetylcholine",
+            "Bethanechol",
+            "Methacholine",
+            "Carbachol"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "First Term Pharma Amr el Abd (ANS)"
+        },
+        {
+          "id": "pharma_new_ans_q2",
+          "question": "Adrenaline is added to local anesthesia to:",
+          "options": [
+            "Increase absorption",
+            "Increase heart rate",
+            "Prolong duration",
+            "Accelerate onset"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "First Term Pharma Amr el Abd (General/ANS)"
+        },
+        {
+          "id": "pharma_new_ans_q3",
+          "question": "Which of the following drugs is a direct parasympathomimetic that is hydrolyzed by both true and pseudo cholinesterases?",
+          "options": [
+            "Acetylcholine",
+            "Physostigmine",
+            "Pilocarpine",
+            "Carbachol",
+            "Methacholine"
+          ],
+          "answer": 0,
+          "answerLetter": "A",
+          "source": "Pre-Midyear Exam"
+        }
+      ]
+    },
+    {
+      "id": "chemotherapy",
+      "title": "Ch. 3: Chemotherapy (Antimicrobials, Antivirals & Antifungals)",
+      "count": 7,
+      "answeredCount": 7,
+      "questions": [
+        {
+          "id": "pharma_new_chemo_q1",
+          "question": "Which of the following antiviral drugs acts by inhibiting reverse transcriptase enzyme?",
+          "options": [
+            "Oseltamivir",
+            "Acyclovir",
+            "Lamivudine",
+            "Amantadine",
+            "Indinavir"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "Antiviral A.E. (MS Forms)"
+        },
+        {
+          "id": "pharma_new_chemo_q2",
+          "question": "The main side effect of chloramphenicol is:",
+          "options": [
+            "Yellow discoloration of the teeth",
+            "Ototoxicity",
+            "Aplastic anemia",
+            "Gum hyperplasia",
+            "Gynaecomastia"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "Quiz Chemo 2021 (Dr. Amr El Abd)"
+        },
+        {
+          "id": "pharma_new_chemo_q3",
+          "question": "A patient develops antibiotic-associated pseudomembranous colitis (AAPMC) in response to drug therapy. Which of the following was the most likely cause of this severe problem?",
+          "options": [
+            "Amoxicillin",
+            "Azithromycin",
+            "Clindamycin",
+            "Metronidazole",
+            "Trimethoprim plus sulfamethoxazole (TMP-SMZ)"
+          ],
+          "answer": 2,
+          "answerLetter": "C",
+          "source": "Quiz Chemo 2021 (Dr. Amr El Abd)"
+        },
+        {
+          "id": "pharma_new_chemo_q4",
+          "question": "Clinical uses of vancomycin include:",
+          "options": [
+            "Prophylaxis of infective endocarditis",
+            "MRSA infections",
+            "Pseudomembranous colitis caused by Clostridium difficile (given orally)",
+            "Enterococcal infections",
+            "All of the above"
+          ],
+          "answer": 4,
+          "answerLetter": "E",
+          "source": "Pre-Midyear Exam"
+        },
+        {
+          "id": "pharma_new_chemo_q5",
+          "question": "Azithromycin and clarithromycin have the following advantages compared to erythromycin:",
+          "options": [
+            "Longer duration",
+            "More effective against Chlamydia, Legionella and Hemophilus influenzae",
+            "Less side effects",
+            "All of the above",
+            "None of the above"
+          ],
+          "answer": 3,
+          "answerLetter": "D",
+          "source": "Pre-Midyear Exam"
+        },
+        {
+          "id": "pharma_new_chemo_q6",
+          "question": "The following penicillin is injected deep intramuscular every 4 weeks to prevent recurrent streptococcal infection in prophylaxis of rheumatic fever:",
+          "options": [
+            "Benzyl penicillin G",
+            "Phenoxymethyl penicillin",
+            "Methicillin",
+            "Oxacillin",
+            "Benzathine penicillin"
+          ],
+          "answer": 4,
+          "answerLetter": "E",
+          "source": "Pre-Midyear Exam"
+        },
+        {
+          "id": "pharma_new_chemo_q7",
+          "question": "A characteristic adverse effect of vancomycin is:",
+          "options": [
+            "Red man syndrome due to histamine release by rapid I.V. infusion",
+            "Grey baby syndrome",
+            "Jaundice and kernicterus",
+            "Agranulocytosis",
+            "Hepatotoxicity"
+          ],
+          "answer": 0,
+          "answerLetter": "A",
+          "source": "ANS MCQ Revision (Ali)"
+        }
+      ]
+    }
+  ]
+}

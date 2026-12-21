@@ -1,0 +1,11 @@
+{
+  "note": "Append these filenames to QBank Hub manifest.json for each subject's Auto-Merge array.",
+  "files": {
+    "pharmacology": "pharmacology_senny_midterm.json",
+    "medicine": "medicine_senny_midterm.json",
+    "pathology": "pathology_senny_midterm.json",
+    "oral_histology": "oral_histology_senny_midterm.json",
+    "dental_materials": "dental_materials_senny_midterm.json",
+    "microbiology": "microbiology_senny_midterm.json"
+  }
+}

@@ -753,7 +753,7 @@
                         <small>${esc(ch.subtitle || "")}</small>
                       </div>
                       <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
-                        ${sennyCnt > 0 ? `<span class="pill">${sennyCnt} Senny</span>` : ""}
+                        ${sennyCnt > 0 ? `<button type="button" class="pill ${sel && app.setup.sourceFilter === "senny" ? "accent" : ""}" data-ch-senny="${ch.id}" title="Select Senny questions only in this chapter" style="cursor:pointer;">${sennyCnt} Senny</button>` : ""}
                         <span class="pill accent">${cnt} Qs</span>
                       </div>
                     </label>`;
@@ -782,6 +782,22 @@
 
           <div class="surface-card">
             <div class="section-head"><h2>${T("setup.filters")}</h2></div>
+            <div class="chip-row" style="margin-bottom:14px;">
+              ${(() => {
+                const base = app.allQuestions.filter((q) =>
+                  q.subjectId === app.setup.subjectId &&
+                  app.setup.chapterIds.has(q.chapterId) &&
+                  (app.setup.topics.size === 0 || app.setup.topics.has(q.topic))
+                );
+                const sennyN = base.filter((q) => q.isSenny).length;
+                const origN = base.length - sennyN;
+                return `
+                  <button type="button" class="chip ${app.setup.sourceFilter === "all" ? "active" : ""}" data-src-chip="all">All (${base.length})</button>
+                  <button type="button" class="chip ${app.setup.sourceFilter === "original" ? "active" : ""}" data-src-chip="original">Original (${origN})</button>
+                  <button type="button" class="chip ${app.setup.sourceFilter === "senny" ? "active" : ""}" data-src-chip="senny">Senny only (${sennyN})</button>
+                `;
+              })()}
+            </div>
             <div class="toggle-list">
               <label class="toggle-item"><span>${T("setup.unsolved")}</span><input type="checkbox" id="fltUnsolved" ${app.setup.unsolvedOnly ? "checked" : ""} /></label>
               <label class="toggle-item"><span>${T("setup.stars")}</span><input type="checkbox" id="fltStars" ${app.setup.starsOnly ? "checked" : ""} /></label>
@@ -791,14 +807,6 @@
               <label class="toggle-item"><span>${T("setup.repeatMistakes")}</span><input type="checkbox" id="fltRepMistakes" ${app.setup.repeatMistakes ? "checked" : ""} /></label>
             </div>
             <div class="field-inline" style="margin-top:14px;">
-              <div class="field-group">
-                <label>Source</label>
-                <select id="selSourceFilter">
-                  <option value="all" ${app.setup.sourceFilter === "all" ? "selected" : ""}>All (Original + Senny)</option>
-                  <option value="original" ${app.setup.sourceFilter === "original" ? "selected" : ""}>Original only (no Senny)</option>
-                  <option value="senny" ${app.setup.sourceFilter === "senny" ? "selected" : ""}>Senny only</option>
-                </select>
-              </div>
               <div class="field-group">
                 <label>${T("setup.viewLabel")}</label>
                 <select id="selViewMode">
@@ -903,9 +911,24 @@
     syncToggle("fltSpectate", "spectate");
     syncToggle("fltRepMistakes", "repeatMistakes");
 
-    document.getElementById("selSourceFilter")?.addEventListener("change", (e) => {
-      app.setup.sourceFilter = e.target.value;
-      renderStudySetup(false);
+    document.querySelectorAll("[data-src-chip]").forEach((b) => {
+      b.addEventListener("click", () => {
+        app.setup.sourceFilter = b.dataset.srcChip;
+        renderStudySetup(false);
+      });
+    });
+    document.querySelectorAll("[data-ch-senny]").forEach((b) => {
+      b.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const cid = b.dataset.chSenny;
+        app.setup.chapterIds.clear();
+        app.setup.chapterIds.add(cid);
+        app.setup.topics.clear();
+        (app.banks[cid]?.questions || []).forEach((q) => app.setup.topics.add(q.topic));
+        app.setup.sourceFilter = "senny";
+        renderStudySetup(false);
+      });
     });
     document.getElementById("selViewMode")?.addEventListener("change", (e) => {
       app.setup.viewMode = e.target.value;

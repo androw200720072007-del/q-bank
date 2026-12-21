@@ -1,17 +1,17 @@
 {
-  "version": 7,
-  "updated": "2026-12-20",
+  "version": 8,
+  "updated": "2026-12-21",
   "title": "QBank Hub — 2nd Year Dentistry",
-  "subtitle": "Cairo University · One File Per Subject",
+  "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
-  "architecture": "one-file-per-subject",
+  "architecture": "auto-merge-multi-file",
   "subjects": [
     {
       "id": "pharmacology",
       "name": "Pharmacology",
       "short": "Pharma",
       "term": "Term 1",
-      "description": "Past Exams (General, ANS & Antimicrobials)",
+      "description": "3 Unified Chapters · General, ANS & Chemotherapy (★ Past Exam)",
       "file": "data/pharmacology.json",
       "chapters": []
     },
@@ -56,7 +56,7 @@
       "name": "Oral Histology",
       "short": "Oral Histo",
       "term": "Term 1 & 2",
-      "description": "Drop data/oral_histology.json to update",
+      "description": "6 Exam Chapters · Tooth Dev, Enamel, Dentin, Cementum, PDL & Pulp",
       "file": "data/oral_histology.json",
       "chapters": []
     }

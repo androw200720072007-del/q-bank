@@ -1600,3 +1600,28 @@ body.low-motion *::after {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ---- Desktop Collapsible Sidebar (Focus Mode) ---- */
+.desktop-only { display: inline-flex; }
+@media (max-width: 760px) {
+  .desktop-only { display: none !important; }
+}
+.app-shell {
+  transition: grid-template-columns 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@media (min-width: 761px) {
+  .app-shell.sidebar-collapsed {
+    grid-template-columns: 0px minmax(0, 1fr);
+  }
+  .app-shell.sidebar-collapsed .sidebar {
+    opacity: 0;
+    pointer-events: none;
+    border-inline-end-color: transparent;
+    overflow: hidden;
+    padding-inline: 0;
+  }
+  .app-shell.sidebar-collapsed .view-stage {
+    max-width: 1420px;
+  }
+}

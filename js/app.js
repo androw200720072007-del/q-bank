@@ -131,8 +131,9 @@
       optionKeys,
       answer,
       answerKey,
-      star: Boolean(raw.star || raw.isPastExam || raw.sacred),
-      repeats: Number(raw.repeats || raw.repeatCount || 1),
+      star: Boolean(raw.star || raw.pastExam || raw.isPastExam || raw.sacred),
+      examTag: raw.examTag || raw.examYear || "",
+      repeats: Number(raw.repeats || raw.repeatCount || raw.repeat || 1),
       negative: Boolean(raw.negative || /\b(EXCEPT|NOT|INCORRECT|WRONG|FALSE|LEAST)\b/i.test(stem)),
       sourceTag: raw.sourceTag || raw.tag || "",
       explanation: raw.explanation || raw.note || ""
@@ -158,42 +159,70 @@
       return;
     }
 
-    // One-file-per-subject architecture: fetch exactly 1 JSON file per subject (no-store + cache-bust)
+    // Auto-Merge v8 architecture: supports single `file` OR array `files: [...]` per subject.
+    // Automatically merges duplicate chapter names across files & deduplicates questions by normalized stem.
+    const normChapterKey = (t) => String(t || "").toLowerCase()
+      .replace(/^(past exams|your pack)\s*[-—:]*\s*/i, "")
+      .replace(/^(ch\.?|chapter)\s*\d+\s*[-—:.)]*\s*/i, "")
+      .replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+    const normStemKey = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 140);
+
     const ts = Date.now();
     const tasks = [];
     for (const subj of app.manifest.subjects || []) {
-      if (subj.file) {
+      const fileList = Array.isArray(subj.files) && subj.files.length
+        ? subj.files
+        : (subj.file ? [subj.file] : []);
+      if (fileList.length) {
         tasks.push(
-          fetch(`${subj.file}?t=${ts}`, { cache: "no-store" })
-            .then((r) => (r.ok ? r.json() : null))
-            .then((json) => {
-              if (!json) return;
-              if (Array.isArray(json.chapters)) {
-                subj.chapters = json.chapters.map((ch) => ({
-                  id: ch.id,
-                  title: ch.title || ch.id,
-                  subtitle: ch.subtitle || "",
-                  badge: ch.badge || "",
-                  count: Array.isArray(ch.questions) ? ch.questions.length : 0,
-                  file: subj.file
-                }));
-                for (const ch of json.chapters) {
-                  const rawList = Array.isArray(ch.questions) ? ch.questions : [];
-                  if (!rawList.length) continue;
-                  const meta = { id: ch.id, title: ch.title || ch.id, subtitle: ch.subtitle || "", badge: ch.badge || "" };
-                  const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, meta));
-                  app.banks[ch.id] = { meta, subject: subj, questions: norm };
+          Promise.all(fileList.map((fUrl) =>
+            fetch(`${fUrl}?t=${ts}`, { cache: "no-store" })
+              .then((r) => (r.ok ? r.json() : null))
+              .catch(() => null)
+              .then((json) => ({ fUrl, json }))
+          )).then((results) => {
+            const chapterMap = new Map(); // normKey -> { meta, qMap }
+            for (const { fUrl, json } of results) {
+              if (!json) continue;
+              const chArr = Array.isArray(json.chapters)
+                ? json.chapters
+                : [{ id: `${subj.id}_all`, title: subj.name, subtitle: "", badge: "", questions: Array.isArray(json) ? json : (json.questions || []) }];
+              for (const ch of chArr) {
+                const rawList = Array.isArray(ch.questions) ? ch.questions : [];
+                if (!rawList.length) continue;
+                const cKey = normChapterKey(ch.title || ch.id);
+                if (!chapterMap.has(cKey)) {
+                  chapterMap.set(cKey, {
+                    meta: { id: ch.id || `${subj.id}_${cKey}`, title: ch.title || ch.id, subtitle: ch.subtitle || "", badge: ch.badge || "", file: fUrl },
+                    qMap: new Map()
+                  });
                 }
-              } else {
-                const rawList = Array.isArray(json) ? json : (json.questions || []);
-                if (!rawList.length) return;
-                const chMeta = { id: `${subj.id}_all`, title: subj.name, subtitle: `${rawList.length} Qs`, badge: "Past Exam", count: rawList.length, file: subj.file };
-                subj.chapters = [chMeta];
-                const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, chMeta));
-                app.banks[chMeta.id] = { meta: chMeta, subject: subj, questions: norm };
+                const target = chapterMap.get(cKey);
+                rawList.forEach((rawQ, idx) => {
+                  const q = normalizeQuestion(rawQ, idx, subj, target.meta);
+                  const sKey = normStemKey(q.stem);
+                  if (!sKey) return;
+                  if (!target.qMap.has(sKey)) {
+                    target.qMap.set(sKey, q);
+                  } else {
+                    const ex = target.qMap.get(sKey);
+                    const pick = (q.answer >= 0 && ex.answer < 0) ? { ...q, id: ex.id } : { ...ex };
+                    if (q.star || ex.star) pick.star = true;
+                    if (!pick.examTag && q.examTag) pick.examTag = q.examTag;
+                    pick.repeats = Math.max(ex.repeats || 1, q.repeats || 1);
+                    target.qMap.set(sKey, pick);
+                  }
+                });
               }
-            })
-            .catch(() => {})
+            }
+            subj.chapters = [];
+            for (const entry of chapterMap.values()) {
+              const questions = Array.from(entry.qMap.values());
+              const meta = { ...entry.meta, count: questions.length, badge: `${questions.length} Qs` };
+              subj.chapters.push(meta);
+              app.banks[meta.id] = { meta, subject: subj, questions };
+            }
+          })
         );
       } else {
         for (const ch of subj.chapters || []) {
@@ -1100,7 +1129,7 @@
             <span class="pill accent">${idx + 1} / ${total}</span>
             <span class="pill ltr-block">${esc(q.chapterTitle)}</span>
             <span class="pill ltr-block">${esc(q.topic)}</span>
-            ${q.star ? `<span class="pill warn">★ Past Exam</span>` : ""}
+            ${q.star ? `<span class="pill warn">★ Past Exam${q.examTag && q.examTag !== "Past Exam" ? ` · ${esc(q.examTag)}` : ""}</span>` : ""}
             ${q.repeats > 1 ? `<span class="pill warn">×${q.repeats}</span>` : ""}
           </div>
           <button type="button" class="icon-btn" data-bm="${esc(q.id)}" title="Bookmark (Shift+B)">
@@ -1436,4 +1465,31 @@
   }
 
   document.addEventListener("DOMContentLoaded", init);
+
+  /* ---------- Desktop Sidebar Collapse (Focus Mode) ---------- */
+  (function initDesktopSidebarToggle() {
+    const KEY = "andro_qbank_hub_sidebar_collapsed";
+    const shell = document.getElementById("appShell");
+    const btn = document.getElementById("toggleSidebarDesktopBtn");
+    if (!shell || !btn) return;
+    const applyState = (collapsed) => {
+      shell.classList.toggle("sidebar-collapsed", Boolean(collapsed));
+      btn.setAttribute("aria-pressed", collapsed ? "true" : "false");
+      btn.title = collapsed ? "Show sidebar (Shift+S)" : "Hide sidebar (Shift+S)";
+    };
+    try {
+      if (localStorage.getItem(KEY) === "1") applyState(true);
+    } catch (_) {}
+    btn.addEventListener("click", () => {
+      const next = !shell.classList.contains("sidebar-collapsed");
+      applyState(next);
+      try { localStorage.setItem(KEY, next ? "1" : "0"); } catch (_) {}
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.shiftKey && e.key.toLowerCase() === "s" && !/input|textarea|select/i.test((e.target && e.target.tagName) || "")) {
+        e.preventDefault();
+        btn.click();
+      }
+    });
+  })();
 })();

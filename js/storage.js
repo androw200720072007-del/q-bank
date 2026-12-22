@@ -4,11 +4,12 @@ window.QBStorage = (function () {
 
   const defaults = () => ({
     answers: {},       // qid -> { selected, correct, ts }
-    mistakes: {},      // qid -> count
-    bookmarks: {},     // qid -> true
-    activity: {},      // YYYY-MM-DD -> count
-    sessions: [],      // recent completed sessions
-    lastSession: null, // resumable unfinished session snapshot
+    mistakes: {},         // qid -> active miss count
+    resolvedMistakes: {}, // qid -> { count, resolvedAt } (previously wrong, now solved right)
+    bookmarks: {},        // qid -> true
+    activity: {},         // YYYY-MM-DD -> count
+    sessions: [],         // recent completed sessions
+    lastSession: null,    // resumable unfinished session snapshot
     prefs: {
       theme: "dark",
       lang: "en",
@@ -30,6 +31,7 @@ window.QBStorage = (function () {
         prefs: { ...defaults().prefs, ...(parsed.prefs || {}) },
         answers: parsed.answers || {},
         mistakes: parsed.mistakes || {},
+        resolvedMistakes: parsed.resolvedMistakes || {},
         bookmarks: parsed.bookmarks || {},
         activity: parsed.activity || {},
         sessions: Array.isArray(parsed.sessions) ? parsed.sessions : []

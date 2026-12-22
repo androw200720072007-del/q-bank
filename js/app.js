@@ -21,7 +21,6 @@
       starsOnly: false,
       repeatsOnly: false,
       negativesOnly: false,
-      sourceFilter: "all", // all | senny | original
       spectate: false,
       repeatMistakes: false,
       viewMode: "horizontal",
@@ -136,9 +135,7 @@
       examTag: raw.examTag || raw.examYear || "",
       repeats: Number(raw.repeats || raw.repeatCount || raw.repeat || 1),
       negative: Boolean(raw.negative || /\b(EXCEPT|NOT|INCORRECT|WRONG|FALSE|LEAST)\b/i.test(stem)),
-      sourceTag: raw.sourceTag || raw.tag || raw.source || "",
-      source: raw.source || raw.sourceTag || raw.tag || "",
-      isSenny: /senny/i.test(`${raw.source || ""} ${raw.sourceTag || ""} ${raw.tag || ""} ${raw.examTag || ""} ${raw.id || ""}`),
+      sourceTag: raw.sourceTag || raw.tag || "",
       explanation: raw.explanation || raw.note || ""
     };
   }
@@ -672,8 +669,6 @@
     if (app.setup.starsOnly) pool = pool.filter((q) => q.star);
     if (app.setup.repeatsOnly) pool = pool.filter((q) => q.repeats > 1);
     if (app.setup.negativesOnly) pool = pool.filter((q) => q.negative);
-    if (app.setup.sourceFilter === "senny") pool = pool.filter((q) => q.isSenny);
-    else if (app.setup.sourceFilter === "original") pool = pool.filter((q) => !q.isSenny);
     return pool;
   }
 
@@ -742,9 +737,7 @@
               <div class="chapter-list">
                 ${availChapters.map((ch) => {
                   const sel = app.setup.chapterIds.has(ch.id);
-                  const qs = app.banks[ch.id].questions;
-                  const cnt = qs.length;
-                  const sennyCnt = qs.filter((q) => q.isSenny).length;
+                  const cnt = app.banks[ch.id].questions.length;
                   return `
                     <label class="check-row ${sel ? "selected" : ""}">
                       <input type="checkbox" data-ch="${ch.id}" ${sel ? "checked" : ""} />
@@ -752,10 +745,7 @@
                         <strong>${esc(ch.title)}</strong>
                         <small>${esc(ch.subtitle || "")}</small>
                       </div>
-                      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
-                        ${sennyCnt > 0 ? `<button type="button" class="pill ${sel && app.setup.sourceFilter === "senny" ? "accent" : ""}" data-ch-senny="${ch.id}" title="Select Senny questions only in this chapter" style="cursor:pointer;">${sennyCnt} Senny</button>` : ""}
-                        <span class="pill accent">${cnt} Qs</span>
-                      </div>
+                      <span class="pill accent">${cnt} Qs</span>
                     </label>`;
                 }).join("")}
               </div>
@@ -782,22 +772,6 @@
 
           <div class="surface-card">
             <div class="section-head"><h2>${T("setup.filters")}</h2></div>
-            <div class="chip-row" style="margin-bottom:14px;">
-              ${(() => {
-                const base = app.allQuestions.filter((q) =>
-                  q.subjectId === app.setup.subjectId &&
-                  app.setup.chapterIds.has(q.chapterId) &&
-                  (app.setup.topics.size === 0 || app.setup.topics.has(q.topic))
-                );
-                const sennyN = base.filter((q) => q.isSenny).length;
-                const origN = base.length - sennyN;
-                return `
-                  <button type="button" class="chip ${app.setup.sourceFilter === "all" ? "active" : ""}" data-src-chip="all">All (${base.length})</button>
-                  <button type="button" class="chip ${app.setup.sourceFilter === "original" ? "active" : ""}" data-src-chip="original">Original (${origN})</button>
-                  <button type="button" class="chip ${app.setup.sourceFilter === "senny" ? "active" : ""}" data-src-chip="senny">Senny only (${sennyN})</button>
-                `;
-              })()}
-            </div>
             <div class="toggle-list">
               <label class="toggle-item"><span>${T("setup.unsolved")}</span><input type="checkbox" id="fltUnsolved" ${app.setup.unsolvedOnly ? "checked" : ""} /></label>
               <label class="toggle-item"><span>${T("setup.stars")}</span><input type="checkbox" id="fltStars" ${app.setup.starsOnly ? "checked" : ""} /></label>
@@ -911,25 +885,6 @@
     syncToggle("fltSpectate", "spectate");
     syncToggle("fltRepMistakes", "repeatMistakes");
 
-    document.querySelectorAll("[data-src-chip]").forEach((b) => {
-      b.addEventListener("click", () => {
-        app.setup.sourceFilter = b.dataset.srcChip;
-        renderStudySetup(false);
-      });
-    });
-    document.querySelectorAll("[data-ch-senny]").forEach((b) => {
-      b.addEventListener("click", (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        const cid = b.dataset.chSenny;
-        app.setup.chapterIds.clear();
-        app.setup.chapterIds.add(cid);
-        app.setup.topics.clear();
-        (app.banks[cid]?.questions || []).forEach((q) => app.setup.topics.add(q.topic));
-        app.setup.sourceFilter = "senny";
-        renderStudySetup(false);
-      });
-    });
     document.getElementById("selViewMode")?.addEventListener("change", (e) => {
       app.setup.viewMode = e.target.value;
       app.state.prefs.viewMode = e.target.value;
@@ -1041,9 +996,23 @@
       const today = window.QBStorage.todayStr(0);
       app.state.activity[today] = (app.state.activity[today] || 0) + 1;
       if (isCorrect) {
-        delete app.state.mistakes[q.id];
+        if (app.state.mistakes[q.id]) {
+          app.state.resolvedMistakes = app.state.resolvedMistakes || {};
+          const prevRes = app.state.resolvedMistakes[q.id];
+          const prevCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
+          app.state.resolvedMistakes[q.id] = {
+            count: Math.max(prevCount, app.state.mistakes[q.id]),
+            resolvedAt: Date.now()
+          };
+          delete app.state.mistakes[q.id];
+        }
       } else {
-        app.state.mistakes[q.id] = (app.state.mistakes[q.id] || 0) + 1;
+        app.state.resolvedMistakes = app.state.resolvedMistakes || {};
+        const prevRes = app.state.resolvedMistakes[q.id];
+        const prevResCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
+        const baseCount = app.state.mistakes[q.id] || prevResCount || 0;
+        app.state.mistakes[q.id] = baseCount + 1;
+        delete app.state.resolvedMistakes[q.id];
         if (app.session.repeatMistakes && app.session.items[app.session.items.length - 1].id !== q.id) {
           app.session.items.push(q);
           showToast(window.QBI18n.lang === "ar" ? "اتضاف لآخر الجلسة للمراجعة" : "Added to end of session");
@@ -1098,8 +1067,21 @@
           app.state.answers[qid] = { selected: r.selected, correct: ok, ts: Date.now() };
           const today = window.QBStorage.todayStr(0);
           app.state.activity[today] = (app.state.activity[today] || 0) + 1;
-          if (!ok) app.state.mistakes[qid] = (app.state.mistakes[qid] || 0) + 1;
-          else delete app.state.mistakes[qid];
+          app.state.resolvedMistakes = app.state.resolvedMistakes || {};
+          if (!ok) {
+            const prevRes = app.state.resolvedMistakes[qid];
+            const prevResCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
+            app.state.mistakes[qid] = (app.state.mistakes[qid] || prevResCount || 0) + 1;
+            delete app.state.resolvedMistakes[qid];
+          } else if (app.state.mistakes[qid]) {
+            const prevRes = app.state.resolvedMistakes[qid];
+            const prevCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
+            app.state.resolvedMistakes[qid] = {
+              count: Math.max(prevCount, app.state.mistakes[qid]),
+              resolvedAt: Date.now()
+            };
+            delete app.state.mistakes[qid];
+          }
         }
       }
       if (r.correct) correct++;
@@ -1174,21 +1156,6 @@
             <span class="pill accent">${idx + 1} / ${total}</span>
             <span class="pill ltr-block">${esc(q.chapterTitle)}</span>
             <span class="pill ltr-block">${esc(q.topic)}</span>
-            ${q.isSenny ? (() => {
-              const t = String(q.chapterTitle || "");
-              const m = t.match(/^(Ch\.\s*\d+(?:[–-]\d+)?)/i);
-              const shortCh = m ? m[1]
-                : /cardio/i.test(t) ? "Cardio"
-                : /chest|pulmon/i.test(t) ? "Chest"
-                : /\bgit\b|hepato/i.test(t) ? "GIT"
-                : /neuro/i.test(t) ? "Neuro"
-                : /practical/i.test(t) ? "Practical"
-                : t.split("—")[0].trim();
-              const label = (q.examTag && /senny/i.test(q.examTag) && /·/.test(q.examTag) && !/high-yield/i.test(q.examTag))
-                ? q.examTag
-                : `${shortCh} · Senny`;
-              return `<span class="pill accent ltr-block">${esc(label)}</span>`;
-            })() : ""}
             ${q.star ? `<span class="pill warn">★ Past Exam${q.examTag && q.examTag !== "Past Exam" ? ` · ${esc(q.examTag)}` : ""}</span>` : ""}
             ${q.repeats > 1 ? `<span class="pill warn">×${q.repeats}</span>` : ""}
           </div>
@@ -1328,11 +1295,54 @@
 
   /* ---------- VIEW: Mistakes Lab ---------- */
   function renderMistakes(animate = true) {
+    const isAr = window.QBI18n.lang === "ar";
     const byId = new Map(app.allQuestions.map((q) => [q.id, q]));
-    const items = Object.keys(app.state.mistakes).map((id) => byId.get(id)).filter(Boolean);
+    app.state.resolvedMistakes = app.state.resolvedMistakes || {};
+    if (!app.mistakeTab) app.mistakeTab = "active";
+    if (!app.mistakeSubject) app.mistakeSubject = "all";
+
+    const activeItems = Object.keys(app.state.mistakes).map((id) => byId.get(id)).filter(Boolean);
+    const resolvedItems = Object.keys(app.state.resolvedMistakes).map((id) => byId.get(id)).filter(Boolean);
+    const tabItems = app.mistakeTab === "resolved" ? resolvedItems : activeItems;
     const anim = animate ? "anim-enter anim-d1" : "";
 
-    if (!items.length) {
+    const subjMap = new Map();
+    (app.manifest.subjects || []).forEach((s) => subjMap.set(s.id, s.name));
+    const subjCounts = new Map();
+    tabItems.forEach((q) => {
+      subjCounts.set(q.subjectId, (subjCounts.get(q.subjectId) || 0) + 1);
+    });
+    if (app.mistakeSubject !== "all" && !subjCounts.has(app.mistakeSubject)) {
+      app.mistakeSubject = "all";
+    }
+    const filtered = app.mistakeSubject === "all"
+      ? tabItems
+      : tabItems.filter((q) => q.subjectId === app.mistakeSubject);
+
+    const tabLabels = {
+      active: isAr ? `أخطاء حالية (${activeItems.length})` : `Active Mistakes (${activeItems.length})`,
+      resolved: isAr ? `كنت حاللها غلط وصلحتها (${resolvedItems.length})` : `Fixed History (${resolvedItems.length})`
+    };
+    const startLabel = app.mistakeSubject === "all"
+      ? (isAr ? `ابدأ الكل (${filtered.length})` : `Practice All (${filtered.length})`)
+      : (isAr ? `ابدأ ${subjMap.get(app.mistakeSubject) || app.mistakeSubject} (${filtered.length})` : `Practice ${subjMap.get(app.mistakeSubject) || app.mistakeSubject} (${filtered.length})`);
+
+    const subjChips = [
+      `<button type="button" class="chip ${app.mistakeSubject === "all" ? "active" : ""}" data-msubj="all">${isAr ? "كل المواد" : "All Subjects"} (${tabItems.length})</button>`,
+      ...[...subjCounts.entries()].sort((a, b) => b[1] - a[1]).map(([sid, cnt]) =>
+        `<button type="button" class="chip ${app.mistakeSubject === sid ? "active" : ""}" data-msubj="${esc(sid)}"><span class="ltr-block">${esc(subjMap.get(sid) || sid)}</span> (${cnt})</button>`
+      )
+    ].join("");
+
+    const getMissCount = (qid) => {
+      if (app.mistakeTab === "resolved") {
+        const rec = app.state.resolvedMistakes[qid];
+        return typeof rec === "object" && rec ? rec.count || 1 : (rec || 1);
+      }
+      return app.state.mistakes[qid] || 1;
+    };
+
+    if (!activeItems.length && !resolvedItems.length) {
       document.getElementById("viewStage").innerHTML = `
         <div class="surface-card empty-state ${anim}">
           <h3>${T("mistakes.emptyTitle")}</h3>
@@ -1344,27 +1354,62 @@
     document.getElementById("viewStage").innerHTML = `
       <div class="surface-card ${anim}">
         <div class="section-head">
-          <h2>${T("nav.mistakes")} (${items.length})</h2>
+          <h2>${T("nav.mistakes")}</h2>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary btn-sm" id="startMistakesBtn">${I.play} ${T("mistakes.start")}</button>
-            <button type="button" class="btn btn-danger btn-sm" id="clearMistakesBtn">${T("mistakes.clear")}</button>
+            ${filtered.length ? `<button type="button" class="btn btn-primary btn-sm" id="startMistakesBtn">${I.play} ${esc(startLabel)}</button>` : ""}
+            ${tabItems.length ? `<button type="button" class="btn btn-danger btn-sm" id="clearMistakesBtn">${app.mistakeTab === "resolved" ? (isAr ? "مسح السجل" : "Clear History") : T("mistakes.clear")}</button>` : ""}
           </div>
         </div>
-        ${items.slice(0, 60).map((q) => `
+        <div class="chip-row" style="margin-bottom:10px;">
+          <button type="button" class="chip ${app.mistakeTab === "active" ? "active" : ""}" data-mtab="active">${tabLabels.active}</button>
+          <button type="button" class="chip ${app.mistakeTab === "resolved" ? "active" : ""}" data-mtab="resolved">${tabLabels.resolved}</button>
+        </div>
+        ${tabItems.length ? `
+          <div class="chip-row" style="margin-bottom:14px;">${subjChips}</div>
+        ` : ""}
+        ${filtered.length ? filtered.slice(0, 80).map((q) => `
           <div class="perf-row">
             <div class="perf-top ltr-block">
               <span>${esc(q.stem.slice(0, 120))}${q.stem.length > 120 ? "..." : ""}</span>
-              <span class="pill err">×${app.state.mistakes[q.id]}</span>
+              <span style="display:flex;gap:6px;flex-shrink:0;">
+                <span class="pill ${app.mistakeTab === "resolved" ? "ok" : "err"}">${app.mistakeTab === "resolved" ? (isAr ? "اتصلح ✓" : "Fixed ✓") : `×${getMissCount(q.id)}`}</span>
+                ${app.mistakeTab === "resolved" ? `<span class="pill">×${getMissCount(q.id)}</span>` : ""}
+              </span>
             </div>
-            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}${q.isSenny ? " · Senny" : ""}</span></div>
-          </div>`).join("")}
+            <div class="perf-sub ltr-block"><span>${esc(subjMap.get(q.subjectId) || q.subjectId)} · ${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
+          </div>`).join("") : `
+          <div class="empty-state" style="padding:24px 12px;">
+            <p>${app.mistakeTab === "resolved" ? (isAr ? "لسه مفيش أسئلة غلط اتحلت صح لحد دلوقتي." : "No fixed mistakes saved yet.") : (isAr ? "مفيش أخطاء حالية في الاختيار ده 🎉" : "No active mistakes in this filter 🎉")}</p>
+          </div>`}
       </div>`;
 
+    document.querySelectorAll("[data-mtab]").forEach((b) => {
+      b.addEventListener("click", () => {
+        app.mistakeTab = b.dataset.mtab;
+        app.mistakeSubject = "all";
+        renderMistakes(false);
+      });
+    });
+    document.querySelectorAll("[data-msubj]").forEach((b) => {
+      b.addEventListener("click", () => {
+        app.mistakeSubject = b.dataset.msubj;
+        renderMistakes(false);
+      });
+    });
     document.getElementById("startMistakesBtn")?.addEventListener("click", () => {
-      startSession(shuffle(items), { label: T("nav.mistakes"), mode: "training", viewMode: app.setup.viewMode });
+      const label = app.mistakeSubject === "all"
+        ? (app.mistakeTab === "resolved" ? (isAr ? "سجل الأخطاء المتصلحة" : "Fixed Mistakes History") : T("nav.mistakes"))
+        : `${subjMap.get(app.mistakeSubject) || app.mistakeSubject} · ${app.mistakeTab === "resolved" ? (isAr ? "اتصلحت" : "Fixed") : T("nav.mistakes")}`;
+      startSession(shuffle(filtered), { label, mode: "training", viewMode: app.setup.viewMode });
     });
     document.getElementById("clearMistakesBtn")?.addEventListener("click", () => {
-      if (confirm("Clear all recorded mistakes?")) {
+      if (app.mistakeTab === "resolved") {
+        if (confirm(isAr ? "تمسح سجل الأسئلة اللي كنت حاللها غلط وصلحتها؟" : "Clear saved fixed-mistakes history?")) {
+          app.state.resolvedMistakes = {};
+          window.QBStorage.save(app.state);
+          renderMistakes(false);
+        }
+      } else if (confirm(isAr ? "تمسح كل الأخطاء الحالية؟" : "Clear all active mistakes?")) {
         app.state.mistakes = {};
         window.QBStorage.save(app.state);
         updateBadges();
@@ -1400,7 +1445,7 @@
               <span>${esc(q.stem.slice(0, 130))}${q.stem.length > 130 ? "..." : ""}</span>
               <button type="button" class="btn btn-sm" data-unbm="${esc(q.id)}">Remove</button>
             </div>
-            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}${q.isSenny ? " · Senny" : ""}</span></div>
+            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
           </div>`).join("")}
       </div>`;
 

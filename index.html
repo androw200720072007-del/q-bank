@@ -1,625 +1,139 @@
-<!doctype html>
-<html lang="en" data-theme="dark">
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>QBank Hub — 2nd Year Dentistry</title>
+  <meta name="description" content="Modular interactive Question Bank Hub for 2nd-year Dentistry (Cairo University)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=15" />
-
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <canvas id="constellationCanvas" aria-hidden="true"></canvas>
+  <div class="app-shell" id="appShell">
+    <!-- Persistent Sidebar (Desktop) / Slide Drawer (Mobile) -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-top">
+        <a href="#dashboard" class="brand" data-route="dashboard">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2" stroke-opacity="0.35"/>
+              <path d="M14 3a11 11 0 0 1 9.53 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="14" cy="14" r="3.2" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>QBank Hub</strong>
+            <small data-i18n="brand.sub">Dentistry · Year 2</small>
+          </span>
+        </a>
+        <button class="icon-btn mobile-only" id="closeSidebarBtn" type="button" aria-label="Close menu"></button>
+      </div>
 
-  <div class="app-shell">
-    <!-- Floating Topbar with Draggable Liquid Thumb -->
-    <header class="topbar">
-      <button class="brand" id="brandBtn" aria-label="Go to Home">
-        <span class="brand-mark">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2.5l2.2 6.3 6.3 2.2-6.3 2.2L12 19.5l-2.2-6.3L3.5 11l6.3-2.2L12 2.5z" />
-          </svg>
-        </span>
-        <span style="text-align:left">
-          <span class="brand-title" style="display:block">QBank Hub</span>
-          <span class="brand-sub" style="display:block">Year 2 Dentistry</span>
-        </span>
-      </button>
-
-      <nav class="liquid-nav" id="pageNav" aria-label="Primary Navigation">
-        <div class="liquid-thumb" id="navThumb"></div>
-        <button class="nav-pill is-active" data-view="home" title="Home">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>
-          <span>Home</span>
+      <nav class="nav-list" id="navList">
+        <button class="nav-item active" type="button" data-route="dashboard">
+          <span class="nav-icon" data-icon="home"></span>
+          <span class="nav-label" data-i18n="nav.dashboard">Dashboard</span>
         </button>
-        <button class="nav-pill" data-view="dashboard" title="Dashboard">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/></svg>
-          <span>Dashboard</span>
+        <button class="nav-item" type="button" data-route="study">
+          <span class="nav-icon" data-icon="layers"></span>
+          <span class="nav-label" data-i18n="nav.study">Practice Setup</span>
         </button>
-        <button class="nav-pill" data-view="quiz" title="Practice Quiz">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          <span>Quiz</span>
+        <button class="nav-item" type="button" data-route="mistakes">
+          <span class="nav-icon" data-icon="alertCircle"></span>
+          <span class="nav-label" data-i18n="nav.mistakes">Mistakes Lab</span>
+          <span class="nav-badge" id="mistakesBadge">0</span>
         </button>
-        <button class="nav-pill" data-view="library" title="My Library">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          <span>Library</span>
+        <button class="nav-item" type="button" data-route="bookmarks">
+          <span class="nav-icon" data-icon="bookmark"></span>
+          <span class="nav-label" data-i18n="nav.bookmarks">Bookmarks</span>
+          <span class="nav-badge" id="bookmarksBadge">0</span>
+        </button>
+        <button class="nav-item" type="button" data-route="performance">
+          <span class="nav-icon" data-icon="barChart"></span>
+          <span class="nav-label" data-i18n="nav.performance">Performance</span>
+        </button>
+        <button class="nav-item" type="button" data-route="settings">
+          <span class="nav-icon" data-icon="sliders"></span>
+          <span class="nav-label" data-i18n="nav.settings">Settings</span>
         </button>
       </nav>
 
-      <div class="topbar-actions">
-        <button class="cmd-hint" id="cmdOpenBtn" title="Command Palette">
-          <span>Search</span>
-          <span class="kbd">⌘K</span>
-        </button>
-        <button class="icon-btn" id="themeToggleBtn" title="Toggle Dark / Light Theme" aria-label="Toggle Theme">
-          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>
-        </button>
-        <button class="icon-btn" id="settingsOpenBtn" title="Settings & Profile" aria-label="Settings">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <div class="sidebar-footer">
+        <div class="streak-mini" id="sidebarStreak">
+          <span class="streak-dot"></span>
+          <span id="sidebarStreakText">0 day streak</span>
+        </div>
+        <button class="shortcuts-trigger" type="button" id="openShortcutsBtn">
+          <span class="nav-icon" data-icon="keyboard"></span>
+          <span data-i18n="nav.shortcuts">Shortcuts</span>
+          <kbd>?</kbd>
         </button>
       </div>
-    </header>
+    </aside>
 
-    <main class="views-stage" id="viewsStage">
-      <!-- ==================== HOME VIEW ==================== -->
-      <section class="view is-active" id="view-home">
-        <div class="home-hero">
-          <div class="bento-card hero-welcome">
-            <div class="hero-orbits" aria-hidden="true">
-              <div class="orbit"></div>
-              <div class="orbit o2"></div>
-              <div class="orbit o3"></div>
-            </div>
-            <div>
-              <div class="row" style="margin-bottom:16px">
-                <div class="avatar-circle" id="homeAvatar">A</div>
-                <div>
-                  <div class="eyebrow" style="margin:0">Cairo University · Dentistry</div>
-                  <h1 class="display-title" style="font-size:clamp(1.85rem,3.4vw,2.65rem)" id="homeGreeting">Welcome back</h1>
-                </div>
-              </div>
-              <p class="muted" style="max-width:46ch;margin:0">
-                Shape focused sets from your 6 subjects, track every upcoming exam countdown, and climb the rank ladder with your friends.
-              </p>
-            </div>
-            <div class="mt-3" style="max-width:400px">
-              <div class="between mb-1">
-                <span style="font-size:0.8rem;font-weight:600" id="streakLabel">Daily streak goal: 0 / 5 questions</span>
-                <span class="badge badge-gold mono" id="streakBadge">Day 1</span>
-              </div>
-              <div class="progress-bar"><span id="streakFill" style="width:0%"></span></div>
-            </div>
-          </div>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
 
-          <div class="action-pair" style="grid-template-columns:1fr;gap:14px">
-            <button class="bento-card interactive action-tile" id="homeBeginBtn">
-              <div class="between" style="width:100%">
-                <span class="eyebrow" style="margin:0">A fresh start</span>
-                <span class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                </span>
-              </div>
-              <div>
-                <div style="font-size:1.15rem;font-weight:600">Begin session</div>
-                <div class="muted" style="font-size:0.82rem;margin-top:2px">Choose subjects, tags, Spectate mode & timer</div>
-              </div>
-            </button>
-
-            <button class="bento-card interactive action-tile" id="homeContinueBtn">
-              <div class="between" style="width:100%">
-                <span class="eyebrow" style="margin:0">Pick up your thread</span>
-                <span class="card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </span>
-              </div>
-              <div>
-                <div style="font-size:1.15rem;font-weight:600">Continue last quiz</div>
-                <div class="muted mono" style="font-size:0.8rem;margin-top:2px" id="continueSub">Ready to launch</div>
-              </div>
-            </button>
+    <!-- Main Workspace -->
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-only" id="openSidebarBtn" type="button" aria-label="Open menu"></button>
+          <button class="icon-btn desktop-only" id="toggleSidebarDesktopBtn" type="button" aria-label="Toggle sidebar" title="Toggle sidebar (Shift+S)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <line x1="9" y1="3" x2="9" y2="21"/>
+            </svg>
+          </button>
+          <div class="topbar-title-wrap">
+            <h1 class="topbar-title" id="topbarTitle" data-i18n="nav.dashboard">Dashboard</h1>
+            <span class="topbar-meta" id="topbarMeta">Cairo University · Term 1 &amp; 2</span>
           </div>
         </div>
 
-        <div class="stats-strip scroll-reveal is-visible">
-          <div class="bento-card">
-            <div class="dim" style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.1em">Question Pool</div>
-            <div class="stat-value" id="statPool">2,265</div>
-            <div class="muted" style="font-size:0.76rem;margin-top:4px">Across 6 subjects</div>
+        <div class="topbar-actions">
+          <div class="lang-switch" role="group" aria-label="UI language">
+            <button type="button" class="lang-btn active" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="ar">عربي</button>
           </div>
-          <div class="bento-card">
-            <div class="dim" style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.1em">Answered Today</div>
-            <div class="stat-value" id="statAnswered">0</div>
-            <div class="muted" style="font-size:0.76rem;margin-top:4px">Saved locally</div>
-          </div>
-          <div class="bento-card">
-            <div class="dim" style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.1em">Your Accuracy</div>
-            <div class="stat-value" id="statAccuracy">0%</div>
-            <div class="muted" style="font-size:0.76rem;margin-top:4px" id="statTier">Tier: Novice</div>
-          </div>
-          <div class="bento-card">
-            <div class="dim" style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.1em">SR Rating</div>
-            <div class="stat-value" style="color:var(--accent)" id="statSR">120</div>
-            <div class="muted" style="font-size:0.76rem;margin-top:4px">Accuracy × Volume</div>
-          </div>
+          <button class="icon-btn" id="themeToggleBtn" type="button" aria-label="Toggle theme" title="Toggle theme"></button>
         </div>
+      </header>
 
-        <!-- Scroll-Reactive Exam Countdowns (Your next target) -->
-        <div class="scroll-reveal" id="targetsSection">
-          <div class="targets-header">
-            <div>
-              <div class="eyebrow">Exam Radar</div>
-              <h2 class="section-title">Your next target</h2>
-              <p class="muted" style="margin:4px 0 0;font-size:0.86rem">Live countdowns with progress comparison against year average and daily question pacing.</p>
-            </div>
-            <button class="btn btn-primary btn-sm" id="addTargetBtn">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
-              Add target
-            </button>
-          </div>
-          <div class="targets-grid" id="targetsGrid"></div>
+      <main class="view-stage" id="viewStage" tabindex="-1">
+        <div class="loading-state" id="initialLoader">
+          <div class="orbit-loader" aria-hidden="true"></div>
+          <p data-i18n="state.loading">Loading question bank...</p>
         </div>
-        <!-- Daily Activity Heatmap -->
-        <div class="bento-card mt-3 scroll-reveal is-visible" id="activityCard">
-          <div class="between mb-2">
-            <div>
-              <div class="eyebrow" style="margin-bottom:4px">Study Consistency</div>
-              <h2 class="section-title" style="font-size:1.45rem">Daily activity</h2>
-            </div>
-            <div class="row" style="gap:14px">
-              <span class="badge badge-ok mono" id="hmActiveDays">38 active days</span>
-              <div class="hm-legend">
-                <span>Less</span>
-                <span class="hm-cell"></span>
-                <span class="hm-cell hm-l1"></span>
-                <span class="hm-cell hm-l2"></span>
-                <span class="hm-cell hm-l3"></span>
-                <span class="hm-cell hm-l4"></span>
-                <span>More</span>
-              </div>
-            </div>
-          </div>
-          <div class="heatmap-wrap">
-            <div class="heatmap-grid" id="activityHeatmap"></div>
-          </div>
-          <div class="between mt-1" style="font-size:0.78rem">
-            <span class="muted" id="hmHoverReadout">Hover any square to inspect daily questions solved</span>
-            <span class="dim mono">Last 14 weeks</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== DASHBOARD VIEW ==================== -->
-      <section class="view" id="view-dashboard">
-        <div class="between mb-2">
-          <div>
-            <div class="eyebrow">Practice Builder</div>
-            <h1 class="display-title" style="font-size:clamp(2rem,3.6vw,2.8rem)">Shape the next set</h1>
-          </div>
-          <div class="segmented" id="modeSegmented">
-            <div class="liquid-thumb" id="modeThumb"></div>
-            <button class="seg-btn is-active" data-mode="training">Training</button>
-            <button class="seg-btn" data-mode="shuffle">Shuffle</button>
-            <button class="seg-btn" data-mode="timed">Timed</button>
-          </div>
-        </div>
-
-        <!-- Mini Exam Strip right inside Dashboard -->
-        <div class="bento-card mb-2" style="padding:14px 18px">
-          <div class="between">
-            <div class="row" style="gap:10px">
-              <span class="badge badge-gold">Next Exam</span>
-              <strong id="dashNextExamName" style="font-size:0.9rem">Internal Medicine Midterm</strong>
-            </div>
-            <div class="row" style="gap:12px">
-              <span class="mono" style="color:var(--accent);font-weight:600;font-size:0.88rem" id="dashNextExamTimer">--d --h --m</span>
-              <button class="btn btn-ghost btn-sm" id="dashViewAllExamsBtn">View exam dates</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="dash-grid">
-          <div class="stack-md">
-            <!-- Mode-specific controls -->
-            <div class="bento-card" id="modeOptionsCard" style="display:none;padding:16px 20px"></div>
-
-                        <!-- Study Time Donut Summary in Dashboard -->
-            <div class="bento-card">
-              <div class="between mb-2">
-                <div>
-                  <h3 style="margin:0;font-size:0.98rem">Tracked study time by subject</h3>
-                  <span class="muted" style="font-size:0.76rem">Auto-tracks while studying or solving timed quizzes</span>
-                </div>
-                <span class="mono" style="font-size:0.78rem;color:var(--accent);font-weight:700" id="dashTimerTotal">0m</span>
-              </div>
-              <div class="donut-layout">
-                <div class="donut-svg-wrap" style="width:140px;height:140px">
-                  <svg class="donut-svg" viewBox="0 0 120 120" id="dashDonutSvg" style="width:140px;height:140px"></svg>
-                  <div class="donut-center">
-                    <strong id="dashDonutCenterVal" style="font-size:0.92rem">0m</strong>
-                    <span>logged</span>
-                  </div>
-                </div>
-                <div class="donut-legend" id="dashDonutLegend"></div>
-              </div>
-            </div>
-
-            <!-- Subjects & Chapters Selection -->
-            <div class="bento-card">
-              <div class="between mb-2">
-                <div>
-                  <h3 style="margin:0;font-size:0.98rem">Subjects & chapters</h3>
-                  <span class="muted" style="font-size:0.78rem">Select subjects below, then pick specific chapters inside each module</span>
-                </div>
-                <div class="row">
-                  <span class="q-data-status" id="dataLoadStatus"><span class="q-data-dot"></span>Loading QBank…</span>
-                  <button class="btn btn-ghost btn-sm" id="selectAllSubjectsBtn">Select all</button>
-                  <button class="btn btn-ghost btn-sm" id="clearSubjectsBtn">Clear</button>
-                </div>
-              </div>
-              <div class="subjects-grid" id="subjectsGrid"></div>
-              <div class="chapters-panel" id="chaptersPanel"></div>
-            </div>
-
-            <!-- Bookmarks & Mistakes by Subject -->
-            <div class="bento-card">
-              <div class="between">
-                <div>
-                  <h3 style="margin:0;font-size:0.98rem">Bookmarks & mistakes by subject</h3>
-                  <span class="muted" style="font-size:0.78rem">Click any subject to jump straight into its saved questions or wrong answers</span>
-                </div>
-                <div class="row">
-                  <button class="chip is-active" data-review-mode="wrong" id="reviewModeWrongBtn">Mistakes</button>
-                  <button class="chip" data-review-mode="bookmarked" id="reviewModeBmBtn">Bookmarks</button>
-                </div>
-              </div>
-              <div class="review-subj-grid" id="reviewSubjGrid"></div>
-            </div>
-
-            <!-- Tag & Provenance Filter -->
-            <div class="bento-card">
-              <h3 style="margin:0 0 10px;font-size:0.98rem">Source & tag filter</h3>
-              <div class="tag-row" id="tagFilterRow">
-                <button class="chip is-active" data-tag="all">All questions</button>
-                <button class="chip" data-tag="past">Past Exam</button>
-                <button class="chip" data-tag="senny">Senny Tag</button>
-                <button class="chip" data-tag="unanswered">Never attempted</button>
-                <button class="chip" data-tag="wrong">Wrong answers</button>
-                <button class="chip" data-tag="bookmarked">Bookmarked</button>
-                <button class="chip" data-tag="reported">Reported (<span id="reportedChipCount">0</span>)</button>
-              </div>
-            </div>
-
-            <!-- Smart Study Toggles -->
-            <div class="bento-card">
-              <h3 style="margin:0 0 6px;font-size:0.98rem">Session options</h3>
-              <div class="toggle-row">
-                <div>
-                  <div style="font-weight:600;font-size:0.88rem">Spectate mode</div>
-                  <div class="muted" style="font-size:0.78rem">Show the question with its correct answer & explanation right away for rapid revision</div>
-                </div>
-                <button class="switch" id="toggleSpectate" aria-label="Toggle Spectate Mode"></button>
-              </div>
-              <div class="toggle-row">
-                <div>
-                  <div style="font-weight:600;font-size:0.88rem">Skip duplicate questions</div>
-                  <div class="muted" style="font-size:0.78rem">Automatically hide overlapping stems across merged chapters</div>
-                </div>
-                <button class="switch is-on" id="toggleDedup" aria-label="Toggle Skip Duplicates"></button>
-              </div>
-              <div class="toggle-row">
-                <div>
-                  <div style="font-weight:600;font-size:0.88rem">Horizontal layout (USMLE-style)</div>
-                  <div class="muted" style="font-size:0.78rem">One question per screen with Previous / Next navigation</div>
-                </div>
-                <button class="switch is-on" id="toggleHorizontal" aria-label="Toggle Horizontal Layout"></button>
-              </div>
-              <div class="toggle-row">
-                <div>
-                  <div style="font-weight:600;font-size:0.88rem">Hide OCR questions</div>
-                  <div class="muted" style="font-size:0.78rem">Skip Pharmacology OCR questions until verified against the source PDF</div>
-                </div>
-                <button class="switch" id="toggleHideOcr" aria-label="Toggle Hide OCR"></button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Sticky Live Set Summary -->
-          <aside class="bento-card summary-sticky">
-            <div class="eyebrow" style="margin-bottom:6px">Your set</div>
-            <div class="ring-wrap mb-2">
-              <svg class="ring-svg" viewBox="0 0 80 80">
-                <circle class="ring-bg" cx="40" cy="40" r="33"></circle>
-                <circle class="ring-fg" id="summaryRing" cx="40" cy="40" r="33" stroke-dasharray="207.3" stroke-dashoffset="160"></circle>
-              </svg>
-              <div>
-                <div class="mono" style="font-size:1.75rem;font-weight:600;line-height:1" id="summaryCount">12</div>
-                <div class="muted" style="font-size:0.78rem;margin-top:4px">Questions ready in set</div>
-                <div class="dim mono" style="font-size:0.72rem;margin-top:2px" id="summaryPoolLabel">Pool: 2,265 Qs</div>
-              </div>
-            </div>
-
-            <div class="stack-sm mb-2" style="padding:12px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--line);font-size:0.8rem">
-              <div class="between"><span class="muted">Accuracy</span><strong class="mono" style="color:var(--ok)" id="summaryAcc">0%</strong></div>
-              <div class="between"><span class="muted">Quality</span><strong class="badge badge-gold" id="summaryQuality" style="padding:2px 8px">Building</strong></div>
-              <div class="between"><span class="muted">Mode</span><strong id="summaryMode">Training</strong></div>
-              <div class="between"><span class="muted">Subjects</span><strong id="summarySubjects">All (6)</strong></div>
-              <div class="between"><span class="muted">Est. time</span><strong class="mono" id="summaryTime">~14 min</strong></div>
-              <div class="between"><span class="muted">Spectate</span><strong id="summarySpectate">Off</strong></div>
-            </div>
-
-            <div class="count-slider-box mb-2" id="sessionCountBox" title="Scroll mouse wheel or drag to change question count">
-              <div class="between">
-                <span style="font-size:0.78rem;font-weight:600">Questions in session</span>
-                <span class="mono" style="font-size:0.86rem;font-weight:700;color:var(--accent)" id="sessionCountLabel">20</span>
-              </div>
-              <input type="range" class="q-range" id="sessionCountSlider" min="1" max="50" value="20" />
-              <div class="between" style="font-size:0.68rem;color:var(--text-muted)">
-                <span>Scroll or drag</span>
-                <span class="mono" id="sessionPoolMax">of 0 matching</span>
-              </div>
-            </div>
-
-            <div class="stack-sm">
-              <button class="btn btn-primary" id="startPracticeBtn" style="width:100%">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                Start practice
-              </button>
-              <button class="btn" id="practiceWrongBtn" style="width:100%">Practice wrong answers (<span id="wrongCountBadge">0</span>)</button>
-              <button class="btn" id="practiceBookmarksBtn" style="width:100%">Practice bookmarks (<span id="bookmarkCountBadge">0</span>)</button>
-              <button class="btn btn-ghost" id="exportPdfPreviewBtn" style="width:100%">Print or save PDF</button>
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <!-- ==================== QUIZ VIEW ==================== -->
-      <section class="view" id="view-quiz">
-        <div class="quiz-shell">
-          <div class="between mb-2">
-            <div>
-              <span class="badge badge-gold" id="quizSubjectBadge">Pharmacology</span>
-              <span class="badge" id="quizTagBadge" style="margin-left:6px">Past Exam</span>
-              <span class="badge badge-info" id="quizSpectateBadge" style="display:none;margin-left:6px">Spectate Mode</span>
-            </div>
-            <div class="row">
-              <span class="mono muted" id="quizTimer" style="font-size:0.86rem;display:none">30:00</span>
-              <span class="mono" style="font-size:0.84rem;font-weight:600" id="quizCounter">1 / 12</span>
-              <button class="btn btn-ghost btn-sm" id="quizReportBtn" title="Flag this question as having an error">⚑ Report</button>
-              <button class="btn btn-ghost btn-sm" id="quizFocusBtn" title="Toggle fullscreen focus mode (F)" aria-label="Focus Mode">⛶ Focus (F)</button>
-              <button class="icon-btn" id="quizBookmarkBtn" title="Bookmark question" aria-label="Bookmark">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-              </button>
-            </div>
-          </div>
-
-          <div class="progress-bar mb-2"><span id="quizProgressFill" style="width:10%"></span></div>
-
-          <div class="bento-card" id="quizCard">
-            <div class="provenance-row" id="quizProvenanceRow"></div>
-            <h2 style="margin:0 0 18px;font-size:1.12rem;line-height:1.5;font-weight:600" id="quizQuestionText">Loading question...</h2>
-            <div class="stack-sm" id="quizOptions"></div>
-            <div id="quizExplanationBox" style="display:none;margin-top:18px;padding:14px 16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--accent-border)">
-              <div class="eyebrow" style="margin-bottom:4px">Explanation</div>
-              <p id="quizExplanationText" style="margin:0;font-size:0.88rem;color:var(--text-muted);line-height:1.55"></p>
-            </div>
-          </div>
-
-          <div class="between mt-2">
-            <button class="btn" id="quizPrevBtn">Previous</button>
-            <div class="row">
-              <button class="btn btn-ghost btn-sm" id="quizBackDashBtn">Back to Dashboard</button>
-              <button class="btn btn-primary" id="quizNextBtn">Next question</button>
-            </div>
-          </div>
-          <div class="kbd-hint-bar mt-2">
-            <span><kbd>←</kbd><kbd>→</kbd> Prev / Next</span>
-            <span><kbd>1</kbd>–<kbd>5</kbd> Answer</span>
-            <span><kbd>R</kbd> Retry Q</span>
-            <span><kbd>E</kbd>/<kbd>L</kbd> Explain</span>
-            <span><kbd>B</kbd> Save</span>
-            <span><kbd>F</kbd> Focus</span>
-          </div>
-        </div>
-      </section>
-
-      <!-- ==================== MY LIBRARY (CSV UPLOAD) ==================== -->
-      
-      <!-- ==================== STUDY TIME (WINDOWS-STYLE FOCUS TIMER) ==================== -->
-      <section class="view" id="view-studytime">
-        <div class="st-shell">
-          <div class="between mb-2" style="flex-wrap:wrap;gap:10px">
-            <div>
-              <div class="eyebrow">Focus Session</div>
-              <h1 class="display-title" style="font-size:clamp(2rem,3.6vw,2.7rem)">Study Time</h1>
-            </div>
-            <div class="row" style="gap:8px">
-              <span class="badge" id="stSubjectLoggedBadge">0m logged today</span>
-              <button class="btn btn-ghost btn-sm" id="stSoundToggleBtn" title="Toggle voice & chime alerts">🔊 Alert On</button>
-            </div>
-          </div>
-
-          <!-- Subject color picker -->
-          <div class="bento-card mb-2" style="padding:14px 16px">
-            <div class="st-subj-pills" id="stSubjectPills"></div>
-          </div>
-
-          <!-- Windows Clock circular timer stage -->
-          <div class="bento-card st-stage" id="stStage">
-            <div class="st-ring-wrap">
-              <svg class="st-ring-svg" viewBox="0 0 280 280">
-                <circle class="st-ring-track" cx="140" cy="140" r="122"></circle>
-                <circle class="st-ring-prog" id="stRingProg" cx="140" cy="140" r="122" stroke-dasharray="766.55" stroke-dashoffset="0"></circle>
-              </svg>
-              <div class="st-ring-center">
-                <span class="st-subj-label" id="stCenterSubj">Pharmacology</span>
-                <div class="st-clock-text" id="stClockText">25:00</div>
-                <div class="st-eta-pill" id="stEtaPill">🔔 Ready · 25 min</div>
-              </div>
-            </div>
-
-            <!-- Duration presets & custom input -->
-            <div class="st-presets" id="stPresets">
-              <button class="chip" data-st-mins="15">15m</button>
-              <button class="chip is-active" data-st-mins="25">25m</button>
-              <button class="chip" data-st-mins="45">45m</button>
-              <button class="chip" data-st-mins="60">60m</button>
-              <button class="chip" data-st-mins="90">90m</button>
-              <label class="st-custom-wrap">
-                <input type="number" id="stCustomMins" min="1" max="240" value="25" aria-label="Custom minutes" />
-                <span>min</span>
-              </label>
-            </div>
-
-            <!-- Controls -->
-            <div class="st-actions">
-              <button class="btn btn-primary st-start-btn" id="stStartBtn">Start Study</button>
-              <button class="btn btn-ghost" id="stPauseBtn" style="display:none">Pause</button>
-              <button class="btn btn-ghost" id="stResetBtn">Reset</button>
-            </div>
-            <p class="muted" style="font-size:0.74rem;margin:10px 0 0;text-align:center">
-              Starts in Fullscreen · Exiting fullscreen or switching tabs triggers a chime & “Continue studying” alert · Synced with your QBank study time
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Continue Studying Distraction Alert Overlay -->
-      <div class="modal-backdrop" id="stAlertModal" style="z-index:10050">
-        <div class="modal-box" style="max-width:400px;text-align:center">
-          <div style="font-size:2.4rem;line-height:1;margin-bottom:8px">⏱</div>
-          <h3 style="margin:0 0 6px;font-family:var(--font-display);font-size:1.7rem">Continue studying!</h3>
-          <p class="muted" id="stAlertMsg" style="font-size:0.88rem;margin:0 0 18px">You left your focus session. Jump back in to finish your timer.</p>
-          <div class="row" style="justify-content:center;gap:10px">
-            <button class="btn btn-primary" id="stResumeFocusBtn">Resume Fullscreen</button>
-            <button class="btn btn-ghost" id="stEndSessionBtn">End session</button>
-          </div>
-        </div>
-      </div>
-
-      <section class="view" id="view-library">
-        <div class="between mb-2">
-          <div>
-            <div class="eyebrow">Private Imports</div>
-            <h1 class="display-title" style="font-size:clamp(2rem,3.6vw,2.8rem)">My library</h1>
-          </div>
-          <button class="btn btn-sm" id="downloadTemplateBtn">Download CSV template</button>
-        </div>
-
-        <div class="bento-card mb-2">
-          <p class="muted" style="margin:0 0 14px;font-size:0.88rem">Import your own MCQ CSV (`subject,question,optionA,optionB,optionC,optionD,answer,explanation`). Imported questions are added straight into the live Quiz Player for this browser.</p>
-          <div class="row">
-            <input type="file" id="csvFileInput" accept=".csv,text/csv" class="input" style="max-width:340px" />
-            <button class="btn btn-primary btn-sm" id="importCsvBtn">Import questions</button>
-          </div>
-        </div>
-
-        <div class="bento-card">
-          <h3 style="margin:0 0 10px;font-size:0.96rem">Custom imported questions (<span id="customQCount">0</span>)</h3>
-          <div id="customQList" class="muted" style="font-size:0.84rem">No custom questions imported yet. Download the CSV template to get started.</div>
-        </div>
-      </section>
-    </main>
-    <footer style="margin-top:42px;padding:18px 4px 8px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:0.78rem;color:var(--text-dim)">
-      <span>QBank Hub — 2nd Year Dentistry</span>
-      <span>Press <span class="kbd">⌘K</span> for quick actions · Space flips cards</span>
-    </footer>
+      </main>
+    </div>
   </div>
 
-  <!-- Add Exam Target Modal -->
-  <div class="modal-backdrop" id="targetModal">
-    <div class="modal-box">
-      <div class="between mb-2">
-        <h3 style="margin:0;font-family:var(--font-display);font-size:1.6rem">Add exam target</h3>
-        <button class="icon-btn" id="closeTargetModalBtn" aria-label="Close">✕</button>
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal-backdrop" id="shortcutsModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle">
+      <div class="modal-head">
+        <h2 id="shortcutsTitle" data-i18n="shortcuts.title">Keyboard Guide</h2>
+        <button class="icon-btn" id="closeShortcutsBtn" type="button" aria-label="Close"></button>
       </div>
-      <div class="field">
-        <label for="targetNameInput">Exam name</label>
-        <input class="input" id="targetNameInput" placeholder="e.g. Pharmacology Final" />
-      </div>
-      <div class="field">
-        <label for="targetDateInput">Exam date</label>
-        <input class="input" id="targetDateInput" type="datetime-local" />
-      </div>
-      <div class="grid-2">
-        <div class="field">
-          <label for="targetTotalInput">Total questions</label>
-          <input class="input" id="targetTotalInput" type="number" min="10" value="300" />
-        </div>
-        <div class="field">
-          <label for="targetSolvedInput">Solved so far</label>
-          <input class="input" id="targetSolvedInput" type="number" min="0" value="40" />
-        </div>
-      </div>
-      <div class="row" style="justify-content:flex-end">
-        <button class="btn btn-ghost" id="cancelTargetBtn">Cancel</button>
-        <button class="btn btn-primary" id="saveTargetBtn">Save target</button>
+      <div class="shortcut-grid">
+        <div class="shortcut-row"><kbd>A – E</kbd> / <kbd>1 – 5</kbd> <span data-i18n="shortcuts.choose">Choose option</span></div>
+        <div class="shortcut-row"><kbd>Enter</kbd> <span data-i18n="shortcuts.next">Next question</span></div>
+        <div class="shortcut-row"><kbd>←</kbd> / <kbd>→</kbd> <span data-i18n="shortcuts.nav">Navigate questions</span></div>
+        <div class="shortcut-row"><kbd>Shift + B</kbd> <span data-i18n="shortcuts.bookmark">Toggle bookmark</span></div>
+        <div class="shortcut-row"><kbd>?</kbd> <span data-i18n="shortcuts.guide">Open this guide</span></div>
+        <div class="shortcut-row"><kbd>Esc</kbd> <span data-i18n="shortcuts.close">Close dialog</span></div>
       </div>
     </div>
   </div>
 
-  <!-- Settings Modal -->
-  <div class="modal-backdrop" id="settingsModal">
-    <div class="modal-box">
-      <div class="between mb-2">
-        <h3 style="margin:0;font-family:var(--font-display);font-size:1.6rem">Profile & settings</h3>
-        <button class="icon-btn" id="closeSettingsBtn" aria-label="Close">✕</button>
-      </div>
-      <div class="field">
-        <label for="aliasInput">Display alias (anonymous on leaderboard)</label>
-        <input class="input" id="aliasInput" />
-      </div>
-      <div class="toggle-row">
-        <div>
-          <div style="font-weight:600;font-size:0.86rem">Low Performance Mode</div>
-          <div class="muted" style="font-size:0.76rem">Disable animations, transitions & blur for older phones</div>
-        </div>
-        <button class="switch" id="settingsLowPerfSwitch"></button>
-      </div>
-      <div style="padding:12px 0;border-bottom:1px solid var(--line)">
-        <div class="between">
-          <div>
-            <div style="font-weight:600;font-size:0.86rem">Font size</div>
-            <div class="muted" style="font-size:0.76rem">Drag to scale questions & options live</div>
-          </div>
-          <div class="row" style="gap:8px">
-            <span class="mono" style="font-size:0.82rem;font-weight:700;color:var(--accent)" id="fontScaleValue">100%</span>
-            <button class="btn btn-ghost btn-sm" id="fontScaleResetBtn">100%</button>
-          </div>
-        </div>
-        <input type="range" class="q-range" id="fontScaleSlider" min="80" max="145" step="2" value="100" />
-        <div class="font-preview-card">
-          <div class="font-preview-stem">Which beta-lactam antibiotic covers Pseudomonas aeruginosa?</div>
-          <div class="font-preview-opt">B. Piperacillin / Tazobactam</div>
-        </div>
-      </div>
-            <div class="backup-row">
-        <button class="btn btn-primary btn-sm" id="exportBackupBtn">Export backup (.json)</button>
-        <button class="btn btn-ghost btn-sm" id="importBackupBtn">Import backup (.json)</button>
-        <input type="file" id="importBackupInput" accept="application/json,.json" style="display:none" />
-      </div>
-      <div class="between mt-2">
-        <button class="btn btn-danger btn-sm" id="resetDataBtn">Reset progress</button>
-        <button class="btn btn-primary btn-sm" id="saveSettingsBtn">Done</button>
-      </div>
-    </div>
-  </div>
+  <!-- Toast Container -->
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
 
-  <!-- Command Palette (Ctrl/Cmd + K) -->
-  <div class="modal-backdrop" id="cmdModal">
-    <div class="modal-box" style="max-width:440px">
-      <div class="field mb-1">
-        <input class="input" id="cmdSearchInput" placeholder="Jump to view or toggle action..." />
-      </div>
-      <div class="stack-sm" id="cmdResults"></div>
-    </div>
-  </div>
-
-  <div class="toast-stack" id="toastStack"></div>
-
-  
-  <script src="js/storage.js?v=15"></script>
-  <script src="js/app.js?v=15"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

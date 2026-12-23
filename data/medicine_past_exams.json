@@ -1,0 +1,3441 @@
+{
+  "subject": "medicine",
+  "name": "Internal Medicine",
+  "updated": "2026-12-23",
+  "version": 8,
+  "sourceNote": "Internal Medicine Past Exams (Midterm 2024, Mid-Year 2022, Midterm Dec 2020, Resit & Extra Sheet) tagged with pastExam: true.",
+  "chapters": [
+    {
+      "id": "med_past_mid2024",
+      "title": "Midterm 2024 (Past Exam)",
+      "subtitle": "30 MCQs (all answered)",
+      "badge": "Past Exam",
+      "questions": [
+        {
+          "id": "med_past_1",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following define dyspnea?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increase work of breathing"
+            },
+            {
+              "key": "B",
+              "text": "Shortness of breath"
+            },
+            {
+              "key": "C",
+              "text": "A & B"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_2",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following is true about wheezes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is coughing of blood"
+            },
+            {
+              "key": "B",
+              "text": "It is musical sounds produced by passage of air in narrow bronchi"
+            },
+            {
+              "key": "C",
+              "text": "It doesn't occur in bronchial asthma"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_3",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "Which of the following is not a cause of syncope?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Postural hypotension"
+            },
+            {
+              "key": "B",
+              "text": "Neurocardiogenic (vasovagal)"
+            },
+            {
+              "key": "C",
+              "text": "Hypoglycemia"
+            },
+            {
+              "key": "D",
+              "text": "Rapid tachycardia"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_4",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Clinical picture of right sided heart failure include all the following EXCEPT:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Congested enlarged tender liver"
+            },
+            {
+              "key": "B",
+              "text": "Paroxysmal nocturnal dyspnea"
+            },
+            {
+              "key": "C",
+              "text": "Bilateral lower limb edema (ankle edema)"
+            },
+            {
+              "key": "D",
+              "text": "Congested neck veins"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_5",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Chronic obstructive pulmonary disease (COPD) includes the diagnosis of which lung diseases?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chronic bronchitis"
+            },
+            {
+              "key": "B",
+              "text": "Emphysema"
+            },
+            {
+              "key": "C",
+              "text": "Both"
+            },
+            {
+              "key": "D",
+              "text": "Neither"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_6",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following does not belong to triad of bronchial asthma?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chest pain"
+            },
+            {
+              "key": "B",
+              "text": "Wheezes"
+            },
+            {
+              "key": "C",
+              "text": "Dyspnea"
+            },
+            {
+              "key": "D",
+              "text": "Cough"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_7",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following can cause secondary hypertension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Essential hypertension"
+            },
+            {
+              "key": "B",
+              "text": "Portal hypertension"
+            },
+            {
+              "key": "C",
+              "text": "Renal vascular diseases"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_8",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Prophylactic antibiotics for infective endocarditis before dental procedures are indicated for?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Patient with rheumatic heart disease"
+            },
+            {
+              "key": "B",
+              "text": "Patients with congenital heart disease"
+            },
+            {
+              "key": "C",
+              "text": "Patient having prosthetic valve"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_9",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Jaundice in Viral Hepatitis can be classified under:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Congenital hyperbilirubinaemia"
+            },
+            {
+              "key": "B",
+              "text": "Hepatocellular"
+            },
+            {
+              "key": "C",
+              "text": "A & B"
+            },
+            {
+              "key": "D",
+              "text": "Haemolytic"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_10",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Clubbing of the fingers is seen in all of the following conditions EXCEPT:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tetralogy of Fallot"
+            },
+            {
+              "key": "B",
+              "text": "Bronchiectasis"
+            },
+            {
+              "key": "C",
+              "text": "Coronary artery disease"
+            },
+            {
+              "key": "D",
+              "text": "Lung abscess"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_11",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Complications of liver cirrhosis include:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Portal hypertension"
+            },
+            {
+              "key": "B",
+              "text": "Liver cell failure"
+            },
+            {
+              "key": "C",
+              "text": "Hepatic encephalopathy"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_12",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Hepatitis C virus transmission is through:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Air borne"
+            },
+            {
+              "key": "B",
+              "text": "Blood and blood products"
+            },
+            {
+              "key": "C",
+              "text": "Faeco-oral"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_13",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following are the most common symptoms of post primary pulmonary TB?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Productive cough, night fever, malaise"
+            },
+            {
+              "key": "B",
+              "text": "Anorexia and weight loss"
+            },
+            {
+              "key": "C",
+              "text": "Dyspnea & haemoptysis"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_14",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Fever, expectoration and cough after dental procedure under general anesthesia, most likely diagnosis:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cystic lung disease"
+            },
+            {
+              "key": "B",
+              "text": "Aspiration pneumonia"
+            },
+            {
+              "key": "C",
+              "text": "Bronchiectasis"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_15",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "What are the complications of a peptic ulcer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hematemesis and perforation"
+            },
+            {
+              "key": "B",
+              "text": "Hemoptysis and dyspnea"
+            },
+            {
+              "key": "C",
+              "text": "Cough and expectoration"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_16",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following is called \"cardiac asthma\"?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bronchial asthma"
+            },
+            {
+              "key": "B",
+              "text": "Paroxysmal nocturnal dyspnea (PND)"
+            },
+            {
+              "key": "C",
+              "text": "Platypnea"
+            },
+            {
+              "key": "D",
+              "text": "Trepopnea"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_17",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "A 14-year-old healthy-looking girl developed sudden dyspnea during dental care. Which of the following can be the possible cause?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Emphysema"
+            },
+            {
+              "key": "B",
+              "text": "Chronic bronchitis"
+            },
+            {
+              "key": "C",
+              "text": "Pneumonia"
+            },
+            {
+              "key": "D",
+              "text": "Foreign body inhalation"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_18",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "All of the following produce systemic hypertension EXCEPT:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Addison's disease"
+            },
+            {
+              "key": "B",
+              "text": "Polycystic kidney disease"
+            },
+            {
+              "key": "C",
+              "text": "Phaeochromocytoma"
+            },
+            {
+              "key": "D",
+              "text": "Unilateral renal artery stenosis"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_19",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Causes of heart failure include:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cardiomyopathy"
+            },
+            {
+              "key": "B",
+              "text": "Valvular heart disease"
+            },
+            {
+              "key": "C",
+              "text": "Congenital heart disease"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_20",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "The following can cause hematemesis EXCEPT:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Esophageal varices"
+            },
+            {
+              "key": "B",
+              "text": "Cancer colon"
+            },
+            {
+              "key": "C",
+              "text": "Duodenal ulcer"
+            },
+            {
+              "key": "D",
+              "text": "Non-steroidal anti-inflammatory drugs (NSAIDs)"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_21",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which is not a major manifestation of Jones criteria in rheumatic fever?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chorea"
+            },
+            {
+              "key": "B",
+              "text": "Subcutaneous nodule"
+            },
+            {
+              "key": "C",
+              "text": "Erythema nodosum"
+            },
+            {
+              "key": "D",
+              "text": "Polyarthritis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_22",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Which of the following is the most common cause of portal hypertension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fatty liver"
+            },
+            {
+              "key": "B",
+              "text": "Acute hepatitis A viral infection"
+            },
+            {
+              "key": "C",
+              "text": "Cirrhosis of liver"
+            },
+            {
+              "key": "D",
+              "text": "Steatohepatitis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_23",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which condition is a known cause of hemoptysis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Peptic ulcer"
+            },
+            {
+              "key": "B",
+              "text": "Pulmonary tuberculosis"
+            },
+            {
+              "key": "C",
+              "text": "Hepatitis A"
+            },
+            {
+              "key": "D",
+              "text": "All are known causes of hemoptysis"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_24",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following condition can result in medical emergency in dental clinic in a patient presenting with severe retrosternal chest pain, sweating, palpitation, hypotension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Myocardial infarction"
+            },
+            {
+              "key": "B",
+              "text": "Esophageal spasm"
+            },
+            {
+              "key": "C",
+              "text": "Pericarditis"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_25",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "For treatment of dental pain, non-steroidal anti-inflammatory drugs are contraindicated in patients with:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Obesity"
+            },
+            {
+              "key": "B",
+              "text": "Fatty liver"
+            },
+            {
+              "key": "C",
+              "text": "Peptic ulcer"
+            },
+            {
+              "key": "D",
+              "text": "Gaseous colon"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_26",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "A 39-year-old man presents with night fever, sweats, weight loss and coughing of cup full of blood. Ziehl-Neelsen stain is positive for acid-fast bacilli. What is the possible diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bronchiectasis"
+            },
+            {
+              "key": "B",
+              "text": "Lung abscess"
+            },
+            {
+              "key": "C",
+              "text": "Pulmonary tuberculosis"
+            },
+            {
+              "key": "D",
+              "text": "Bronchogenic carcinoma"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_27",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Long-term exposure to which of the following can increase the risk for chronic obstructive pulmonary diseases (COPD)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cigarette smoking"
+            },
+            {
+              "key": "B",
+              "text": "Air pollution"
+            },
+            {
+              "key": "C",
+              "text": "Bronchial irritants"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_28",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following is suppurative lung syndrome?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lung abscess"
+            },
+            {
+              "key": "B",
+              "text": "Bronchitis"
+            },
+            {
+              "key": "C",
+              "text": "Pneumothorax"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_29",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following is true about shock?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is usually associated with hypertension"
+            },
+            {
+              "key": "B",
+              "text": "It is a condition characterized by decreased tissue perfusion and impaired cellular metabolism"
+            },
+            {
+              "key": "C",
+              "text": "It doesn't occur in severe sepsis"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        },
+        {
+          "id": "med_past_30",
+          "chapterId": "med_past_mid2024",
+          "chapterTitle": "Midterm 2024 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "What is the normal heart rate?",
+          "options": [
+            {
+              "key": "A",
+              "text": "60 to 89"
+            },
+            {
+              "key": "B",
+              "text": "70 to 100"
+            },
+            {
+              "key": "C",
+              "text": "60 to 100"
+            },
+            {
+              "key": "D",
+              "text": "50 to 90"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm 2024",
+          "examTag": "Midterm 2024",
+          "star": true
+        }
+      ]
+    },
+    {
+      "id": "med_past_midyear2022",
+      "title": "Mid-Year 2022 (Past Exam)",
+      "subtitle": "30 MCQs (all answered)",
+      "badge": "Past Exam",
+      "questions": [
+        {
+          "id": "med_past_31",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "What is the most common cause of hypertension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Essential hypertension"
+            },
+            {
+              "key": "B",
+              "text": "Renovascular hypertension"
+            },
+            {
+              "key": "C",
+              "text": "Gestational hypertension"
+            },
+            {
+              "key": "D",
+              "text": "Steroid induced hypertension"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_32",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Among complications of hypertension which of the following is correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cerebrovascular stroke"
+            },
+            {
+              "key": "B",
+              "text": "Renal failure"
+            },
+            {
+              "key": "C",
+              "text": "Congestive heart failure"
+            },
+            {
+              "key": "D",
+              "text": "All the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_33",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "What is the threshold blood pressure for elective dental care?",
+          "options": [
+            {
+              "key": "A",
+              "text": "180/100 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "160/100 mmHg"
+            },
+            {
+              "key": "C",
+              "text": "180/110 mmHg"
+            },
+            {
+              "key": "D",
+              "text": "160/110 mmHg"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_34",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following is not an endocrinal cause of hypertension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cushing syndrome"
+            },
+            {
+              "key": "B",
+              "text": "Primary hyperaldosteronism"
+            },
+            {
+              "key": "C",
+              "text": "Addison's disease"
+            },
+            {
+              "key": "D",
+              "text": "Pheochromocytoma"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_35",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Causes of heart failure include:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cardiomyopathy"
+            },
+            {
+              "key": "B",
+              "text": "Valvular heart disease"
+            },
+            {
+              "key": "C",
+              "text": "Congenital heart disease"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_36",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "During dental treatment, aspiration of a foreign body into the respiratory tract might lead to the development of:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Asthmatic attack"
+            },
+            {
+              "key": "B",
+              "text": "Hyperventilation syndrome"
+            },
+            {
+              "key": "C",
+              "text": "Lung abscess"
+            },
+            {
+              "key": "D",
+              "text": "TB ulcer"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_37",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "The two respiratory disorders that require anxiety reduction protocol before and during dental treatment are:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Asthma and hyperventilation syndrome"
+            },
+            {
+              "key": "B",
+              "text": "Asthma and TB"
+            },
+            {
+              "key": "C",
+              "text": "Hyperventilation syndrome and lung abscess"
+            },
+            {
+              "key": "D",
+              "text": "TB and lung abscess"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_38",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following is not among clinical picture of acute pulmonary edema?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dyspnea"
+            },
+            {
+              "key": "B",
+              "text": "Cyanosis"
+            },
+            {
+              "key": "C",
+              "text": "Dependent pitting lower limb edema"
+            },
+            {
+              "key": "D",
+              "text": "Blood-tinged frothy sputum"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_39",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "General treatment of heart failure:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Salt restriction"
+            },
+            {
+              "key": "B",
+              "text": "Stop smoking"
+            },
+            {
+              "key": "C",
+              "text": "Stop alcohol"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_40",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "All of the following are causes of obstructive jaundice EXCEPT:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Choledocholithiasis (CBD or CHD stone)"
+            },
+            {
+              "key": "B",
+              "text": "Cancer (peri-ampullary or cholangiocarcinoma)"
+            },
+            {
+              "key": "C",
+              "text": "Congenital haemolytic anemias"
+            },
+            {
+              "key": "D",
+              "text": "Strictures after invasive procedures"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_41",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which condition is a known cause of hemoptysis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Peptic ulcer"
+            },
+            {
+              "key": "B",
+              "text": "Pulmonary tuberculosis"
+            },
+            {
+              "key": "C",
+              "text": "Hepatitis C"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_42",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "A patient with late-stage cirrhosis develops portal hypertension. Which of the following is not a complication of advanced liver cirrhosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increase albumin levels"
+            },
+            {
+              "key": "B",
+              "text": "Ascites"
+            },
+            {
+              "key": "C",
+              "text": "Splenomegaly"
+            },
+            {
+              "key": "D",
+              "text": "Esophageal varices"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_43",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "While providing mouth care to a patient with late-stage cirrhosis, you note a sweet, musty slightly fecal smell to the breath. This is known as:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Metallic Hepatico"
+            },
+            {
+              "key": "B",
+              "text": "Fetor Hepaticus"
+            },
+            {
+              "key": "C",
+              "text": "Hepaticoacidosis"
+            },
+            {
+              "key": "D",
+              "text": "Asterixis"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_44",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Regarding H. pylori infection, it:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Causes 90% of duodenal ulcer"
+            },
+            {
+              "key": "B",
+              "text": "Causes 40% of gastric ulcer"
+            },
+            {
+              "key": "C",
+              "text": "Eradication increases ulcer recurrence"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_45",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Complication of peptic ulcer includes:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hemorrhage"
+            },
+            {
+              "key": "B",
+              "text": "Obstruction"
+            },
+            {
+              "key": "C",
+              "text": "Perforation"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_46",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Which of the following is not a mode of transmission of viral hepatitis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Airborne route"
+            },
+            {
+              "key": "B",
+              "text": "Parenteral route"
+            },
+            {
+              "key": "C",
+              "text": "Sexual route"
+            },
+            {
+              "key": "D",
+              "text": "Faeco-oral route"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_47",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Clinical picture of right sided heart failure include all the following EXCEPT:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Congested tender liver"
+            },
+            {
+              "key": "B",
+              "text": "Bilateral lower limb edema (ankle edema)"
+            },
+            {
+              "key": "C",
+              "text": "Paroxysmal nocturnal dyspnea"
+            },
+            {
+              "key": "D",
+              "text": "Congested neck veins"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_48",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Clinical picture of left sided heart failure include which of the following:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dyspnea"
+            },
+            {
+              "key": "B",
+              "text": "Orthopnea"
+            },
+            {
+              "key": "C",
+              "text": "Tachycardia"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_49",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which is not a major manifestation of Jones criteria in rheumatic fever?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chorea"
+            },
+            {
+              "key": "B",
+              "text": "Erythema nodosum"
+            },
+            {
+              "key": "C",
+              "text": "Subcutaneous nodule"
+            },
+            {
+              "key": "D",
+              "text": "Polyarthritis"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_50",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Which of the following is considered as a cause of ascites?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hepatic failure"
+            },
+            {
+              "key": "B",
+              "text": "Nephrotic syndrome (Hypoalbuminemia)"
+            },
+            {
+              "key": "C",
+              "text": "Right side heart failure"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_51",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Causes of liver cirrhosis:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hepatitis"
+            },
+            {
+              "key": "B",
+              "text": "Autoimmune disorders"
+            },
+            {
+              "key": "C",
+              "text": "Wilson disease"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_52",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "Which of the following is a cause of syncope?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hypoglycemia"
+            },
+            {
+              "key": "B",
+              "text": "Epilepsy"
+            },
+            {
+              "key": "C",
+              "text": "Neurocardiogenic (vasovagal)"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_53",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following is not a bronchial asthma symptom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cough"
+            },
+            {
+              "key": "B",
+              "text": "Hiccough"
+            },
+            {
+              "key": "C",
+              "text": "Dyspnea"
+            },
+            {
+              "key": "D",
+              "text": "Wheezing"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_54",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following can cause Suppurative lung syndrome?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lung abscess"
+            },
+            {
+              "key": "B",
+              "text": "Bronchiectasis"
+            },
+            {
+              "key": "C",
+              "text": "Infected cystic lung"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_55",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following condition can result in medical emergency in dental clinic in a patient presenting with severe retrosternal chest pain, sweating, palpitation, and hypotension?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Esophageal spasm"
+            },
+            {
+              "key": "B",
+              "text": "Pericarditis"
+            },
+            {
+              "key": "C",
+              "text": "Myocardial infarction"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_56",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following patients should receive prophylactic antibiotics for infective endocarditis before dental procedures?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Patient with rheumatic heart disease"
+            },
+            {
+              "key": "B",
+              "text": "Patients with congenital heart disease"
+            },
+            {
+              "key": "C",
+              "text": "Patient having prosthetic valve"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_57",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following is true about pulmonary tuberculosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Viral disease"
+            },
+            {
+              "key": "B",
+              "text": "Air born"
+            },
+            {
+              "key": "C",
+              "text": "Has no vaccine"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_58",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Liver cirrhosis is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diffuse process of necrosis and fibrosis of the liver"
+            },
+            {
+              "key": "B",
+              "text": "Diffuse process of regeneration of the liver"
+            },
+            {
+              "key": "C",
+              "text": "Diffuse process of normal architecture"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Correction: Official scanned key guessed 'd', medically correct is 'a'.",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_59",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "Which of the following can cause Hematemesis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Peptic ulcer"
+            },
+            {
+              "key": "B",
+              "text": "Esophageal varices"
+            },
+            {
+              "key": "C",
+              "text": "Hemorrhagic blood disease"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        },
+        {
+          "id": "med_past_60",
+          "chapterId": "med_past_midyear2022",
+          "chapterTitle": "Mid-Year 2022 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following can cause sudden Dyspnea?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Foreign body inhalation"
+            },
+            {
+              "key": "B",
+              "text": "Emphysema"
+            },
+            {
+              "key": "C",
+              "text": "Chronic bronchitis"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Mid-Year 2022",
+          "examTag": "Mid-Year 2022",
+          "star": true
+        }
+      ]
+    },
+    {
+      "id": "med_past_middec2020",
+      "title": "Midterm Dec 2020 (Past Exam)",
+      "subtitle": "15 MCQs (all answered)",
+      "badge": "Past Exam",
+      "questions": [
+        {
+          "id": "med_past_61",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "A 45 year old female with prosthetic valve underwent root canal and after few days complained of hypochondrial pain and fever. What is the most probable diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Heart failure"
+            },
+            {
+              "key": "B",
+              "text": "Pneumonia"
+            },
+            {
+              "key": "C",
+              "text": "Infective endocarditis"
+            },
+            {
+              "key": "D",
+              "text": "Hepatitis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_62",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Infective endocarditis commonest organism:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Klebsiella"
+            },
+            {
+              "key": "B",
+              "text": "Fungi"
+            },
+            {
+              "key": "C",
+              "text": "Streptococcus viridans"
+            },
+            {
+              "key": "D",
+              "text": "Staph aureus"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Source key marks 'd' (Staph aureus); note classic dental link is Strep viridans.",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_63",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Bronchial asthma is characterized by:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Airway hyper responsiveness"
+            },
+            {
+              "key": "B",
+              "text": "Haemoptysis"
+            },
+            {
+              "key": "C",
+              "text": "Cough"
+            },
+            {
+              "key": "D",
+              "text": "Cyanosis"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_64",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Which of the following is considered as a complication of COPD?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cor pulmonale"
+            },
+            {
+              "key": "B",
+              "text": "Arrhythmia"
+            },
+            {
+              "key": "C",
+              "text": "Infective endocarditis"
+            },
+            {
+              "key": "D",
+              "text": "Bronchitis"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_65",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "All of the following is considered a cause of heart failure except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Smoking"
+            },
+            {
+              "key": "B",
+              "text": "Hypertension"
+            },
+            {
+              "key": "C",
+              "text": "Ischaemic heart disease"
+            },
+            {
+              "key": "D",
+              "text": "Anaemia"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_66",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Hypertension is caused by all the following except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Renal artery stenosis"
+            },
+            {
+              "key": "B",
+              "text": "Oral contraceptive"
+            },
+            {
+              "key": "C",
+              "text": "Heart failure"
+            },
+            {
+              "key": "D",
+              "text": "Cushing"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_67",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "The following is considered as a symptom of heart failure:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Haemoptysis"
+            },
+            {
+              "key": "B",
+              "text": "Cough"
+            },
+            {
+              "key": "C",
+              "text": "Vomiting"
+            },
+            {
+              "key": "D",
+              "text": "Dyspnea on exertion"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_68",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following is present in infective endocarditis regardless the cause?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Valve calcification"
+            },
+            {
+              "key": "B",
+              "text": "Vegetations"
+            },
+            {
+              "key": "C",
+              "text": "Myocarditis"
+            },
+            {
+              "key": "D",
+              "text": "Valve fibrosis"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_69",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "A 67 year old heavy smoker presented with RT side heart failure. Which of the following is a suspected cause?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bronchogenic carcinoma"
+            },
+            {
+              "key": "B",
+              "text": "Smoking"
+            },
+            {
+              "key": "C",
+              "text": "Pneumonia"
+            },
+            {
+              "key": "D",
+              "text": "Bronchitis"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_70",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Regarding blood pressure measurement which of the following is considered an important precaution?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stop smoking 30 min before"
+            },
+            {
+              "key": "B",
+              "text": "Stop smoking 30 min after"
+            },
+            {
+              "key": "C",
+              "text": "Patient must exercise before reading"
+            },
+            {
+              "key": "D",
+              "text": "Measured at least 3 times"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Source key lists 'd' (both 'a' and 'd' are valid precautions).",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_71",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "The commonest risk factor for COPD is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Air pollution"
+            },
+            {
+              "key": "B",
+              "text": "Asthma"
+            },
+            {
+              "key": "C",
+              "text": "Chest infection"
+            },
+            {
+              "key": "D",
+              "text": "Cigarette smoking"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_72",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Which of the following is considered a symptom of RT side failure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cyanosis"
+            },
+            {
+              "key": "B",
+              "text": "Ascites"
+            },
+            {
+              "key": "C",
+              "text": "Dyspnea"
+            },
+            {
+              "key": "D",
+              "text": "Cough"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_73",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "In emphysema all the following is true except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Barrel shaped chest"
+            },
+            {
+              "key": "B",
+              "text": "Destruction of the alveoli"
+            },
+            {
+              "key": "C",
+              "text": "Cough"
+            },
+            {
+              "key": "D",
+              "text": "Excess mucus"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_74",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "Blood pressure 160/110 is considered:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pre hypertension"
+            },
+            {
+              "key": "B",
+              "text": "Normal"
+            },
+            {
+              "key": "C",
+              "text": "Stage 1"
+            },
+            {
+              "key": "D",
+              "text": "Stage 2"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        },
+        {
+          "id": "med_past_75",
+          "chapterId": "med_past_middec2020",
+          "chapterTitle": "Midterm Dec 2020 (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "Regarding the pathogenesis of chronic bronchitis which of the following is true?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increased mucus clearing"
+            },
+            {
+              "key": "B",
+              "text": "Airway destruction"
+            },
+            {
+              "key": "C",
+              "text": "Airway hyperresponsiveness"
+            },
+            {
+              "key": "D",
+              "text": "Hypertrophy of mucus secreting glands"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Midterm Dec 2020",
+          "examTag": "Midterm Dec 2020",
+          "star": true
+        }
+      ]
+    },
+    {
+      "id": "med_past_resit_extra",
+      "title": "Resit + Extra Sheet (Past Exam)",
+      "subtitle": "25 MCQs (all answered)",
+      "badge": "Past Exam",
+      "questions": [
+        {
+          "id": "med_past_76",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Resit Q16] What route transmits hepatitis A and E?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tactile"
+            },
+            {
+              "key": "B",
+              "text": "Droplet"
+            },
+            {
+              "key": "C",
+              "text": "Fecal/oral"
+            },
+            {
+              "key": "D",
+              "text": "Blood"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_77",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Resit Q17] Which of the following causes of viral hepatitis is a DNA virus?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hepatitis A virus"
+            },
+            {
+              "key": "B",
+              "text": "Hepatitis B virus"
+            },
+            {
+              "key": "C",
+              "text": "Hepatitis C virus"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_78",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "[Resit Q25] A patient suffering from pulmonary TB with a severely painful tooth, persistent dry cough, fever, hemoptysis, and positive sputum culture. How would you manage the case?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Treat in a normal manner with standard precautions"
+            },
+            {
+              "key": "B",
+              "text": "No treatment should be done"
+            },
+            {
+              "key": "C",
+              "text": "Emergency treatment only for relief of pain with appropriate protection and sterilization in an isolated room"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_79",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Hematology & Bleeding",
+          "type": "mcq",
+          "stem": "[Resit Q29] In cases of postoperative oral bleeding, for what period of time should tranexamic acid mouthwash be prescribed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "12 hours"
+            },
+            {
+              "key": "B",
+              "text": "24 hours"
+            },
+            {
+              "key": "C",
+              "text": "48 hours"
+            },
+            {
+              "key": "D",
+              "text": "72 hours"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Standard dental guideline: 48–72 hours (48h is the typical exam key).",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_80",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Hematology & Bleeding",
+          "type": "mcq",
+          "stem": "[Resit Q30] The INR should be measured prior to a major surgical procedure within a maximal duration of:",
+          "options": [
+            {
+              "key": "A",
+              "text": "12 hours"
+            },
+            {
+              "key": "B",
+              "text": "24 hours"
+            },
+            {
+              "key": "C",
+              "text": "48 hours"
+            },
+            {
+              "key": "D",
+              "text": "72 hours"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Typically within 24–72 hours before surgery depending on protocol (72h max).",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_81",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "[Sheet Q1] Dental cause of facial palsy include all of the following except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mal directed injection of local anesthesia"
+            },
+            {
+              "key": "B",
+              "text": "Prolonged instrumentation during root canal"
+            },
+            {
+              "key": "C",
+              "text": "Rarely after extraction of impacted wisdom teeth"
+            },
+            {
+              "key": "D",
+              "text": "Idiopathic Bell's palsy"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_82",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "[Sheet Q2] A 15 year old female gave a history of chorea and polyarthritis, what is your diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rheumatoid arthritis"
+            },
+            {
+              "key": "B",
+              "text": "Wilson disease"
+            },
+            {
+              "key": "C",
+              "text": "Rheumatic fever"
+            },
+            {
+              "key": "D",
+              "text": "Viral hepatitis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_83",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q3] Regarding hepatitis A, which of the following is correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Has a chronic carrier state"
+            },
+            {
+              "key": "B",
+              "text": "Mortality up to 10%"
+            },
+            {
+              "key": "C",
+              "text": "Incubation period 2-6 weeks"
+            },
+            {
+              "key": "D",
+              "text": "Related to hepatitis C virus infection"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_84",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "[Sheet Q4] Regarding the definition of syncope, which statement is correct?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Transient sensory loss"
+            },
+            {
+              "key": "B",
+              "text": "Transient cardiac pain"
+            },
+            {
+              "key": "C",
+              "text": "Transient motor deficit"
+            },
+            {
+              "key": "D",
+              "text": "Transient loss of consciousness"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_85",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q5] A 45 year old male presented with jaundice and ascites, what is the most probable diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Liver cirrhosis"
+            },
+            {
+              "key": "B",
+              "text": "Hepatitis A"
+            },
+            {
+              "key": "C",
+              "text": "Myocardial infarction"
+            },
+            {
+              "key": "D",
+              "text": "Suppurative lung disease"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_86",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q6] Obstructive jaundice may result from all the following except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Gall bladder stones"
+            },
+            {
+              "key": "B",
+              "text": "Viral hepatitis"
+            },
+            {
+              "key": "C",
+              "text": "Cancer head of pancreas"
+            },
+            {
+              "key": "D",
+              "text": "Chronic pancreatitis"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_87",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q7] What important functions are affected by chronic liver disease?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Blood clotting"
+            },
+            {
+              "key": "B",
+              "text": "Elimination of drugs and toxins from the body"
+            },
+            {
+              "key": "C",
+              "text": "Manufacture of plasma proteins"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_88",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "[Sheet Q8] A 35 year old female complaining of severe headache with photophobia precipitated by stress, what is your diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tension headache"
+            },
+            {
+              "key": "B",
+              "text": "Cluster headache"
+            },
+            {
+              "key": "C",
+              "text": "Migraine headache"
+            },
+            {
+              "key": "D",
+              "text": "Sinusitis"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_89",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "[Sheet Q9] A 55 year old male complaining of sharp stabbing episodic pain in the cheek, lips and gums on one side of the face:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Temporal arteritis"
+            },
+            {
+              "key": "B",
+              "text": "Trigeminal neuralgia"
+            },
+            {
+              "key": "C",
+              "text": "Temporomandibular joint dysfunction"
+            },
+            {
+              "key": "D",
+              "text": "Cluster headache"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_90",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Endocrinology",
+          "type": "mcq",
+          "stem": "[Sheet Q10] Microvascular complications of diabetes include all of the following except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Retinopathy"
+            },
+            {
+              "key": "B",
+              "text": "Neuropathy"
+            },
+            {
+              "key": "C",
+              "text": "Nephropathy"
+            },
+            {
+              "key": "D",
+              "text": "Coronary heart disease"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_91",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "[Sheet Q11] All of the following are considered cardinal symptoms of TB except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fever"
+            },
+            {
+              "key": "B",
+              "text": "Lower limb oedema"
+            },
+            {
+              "key": "C",
+              "text": "Weight loss"
+            },
+            {
+              "key": "D",
+              "text": "Hemoptysis"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_92",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q12] What is the most common type of chronic viral hepatitis in Egypt?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hepatitis A"
+            },
+            {
+              "key": "B",
+              "text": "Hepatitis B"
+            },
+            {
+              "key": "C",
+              "text": "Hepatitis C"
+            },
+            {
+              "key": "D",
+              "text": "Hepatitis D"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_93",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "[Sheet Q13] Which of the following is considered a major criteria for rheumatic fever?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Polyarthritis"
+            },
+            {
+              "key": "B",
+              "text": "Fever"
+            },
+            {
+              "key": "C",
+              "text": "Oligo arthritis"
+            },
+            {
+              "key": "D",
+              "text": "Elevated ESR"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_94",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q14] Each of the following is a common complication of cirrhosis except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Portal hypertension"
+            },
+            {
+              "key": "B",
+              "text": "Ascites"
+            },
+            {
+              "key": "C",
+              "text": "Congestive heart failure"
+            },
+            {
+              "key": "D",
+              "text": "Hepatic encephalopathy"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_95",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "GIT & Hepatology",
+          "type": "mcq",
+          "stem": "[Sheet Q15] Which of the following specimen contain hepatitis B in infected person?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Blood"
+            },
+            {
+              "key": "B",
+              "text": "Semen"
+            },
+            {
+              "key": "C",
+              "text": "Saliva"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_96",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "[Sheet Q16] In suppurative lung syndrome all the following are considered cardinal symptoms except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Long history of productive cough"
+            },
+            {
+              "key": "B",
+              "text": "Large amount of purulent sputum"
+            },
+            {
+              "key": "C",
+              "text": "Foetid odour"
+            },
+            {
+              "key": "D",
+              "text": "Amount of sputum not related to posture"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_97",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Neurology",
+          "type": "mcq",
+          "stem": "[Sheet Q17] Which of the following is considered a metabolic cause of coma?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Epilepsy"
+            },
+            {
+              "key": "B",
+              "text": "Heat stroke"
+            },
+            {
+              "key": "C",
+              "text": "Uraemic encephalopathy"
+            },
+            {
+              "key": "D",
+              "text": "Hypertensive encephalopathy"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_98",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Cardiology",
+          "type": "mcq",
+          "stem": "[Sheet Q18] Which of the following is considered a symptom of systemic congestion?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Exertional cough"
+            },
+            {
+              "key": "B",
+              "text": "Lower limb oedema"
+            },
+            {
+              "key": "C",
+              "text": "Hemoptysis"
+            },
+            {
+              "key": "D",
+              "text": "Sweating"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_99",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Chest & Pulmonology",
+          "type": "mcq",
+          "stem": "[Sheet Q19] TB can be transmitted by the following except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Droplet"
+            },
+            {
+              "key": "B",
+              "text": "Inhalation"
+            },
+            {
+              "key": "C",
+              "text": "Ingestion of contaminated milk"
+            },
+            {
+              "key": "D",
+              "text": "Blood transfusion"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        },
+        {
+          "id": "med_past_100",
+          "chapterId": "med_past_resit_extra",
+          "chapterTitle": "Resit + Extra Sheet (Past Exam)",
+          "topic": "Endocrinology",
+          "type": "mcq",
+          "stem": "[Sheet Q20] Type 1 diabetes is characterized by:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Beta cell destruction"
+            },
+            {
+              "key": "B",
+              "text": "Absolute insulin deficiency"
+            },
+            {
+              "key": "C",
+              "text": "Immune mediated"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Past Exam - Resit & Extra Sheet",
+          "examTag": "Resit & Sheet",
+          "star": true
+        }
+      ]
+    }
+  ]
+}

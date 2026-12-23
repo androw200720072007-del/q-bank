@@ -135,7 +135,7 @@
       examTag: raw.examTag || raw.examYear || "",
       repeats: Number(raw.repeats || raw.repeatCount || raw.repeat || 1),
       negative: Boolean(raw.negative || /\b(EXCEPT|NOT|INCORRECT|WRONG|FALSE|LEAST)\b/i.test(stem)),
-      sourceTag: raw.sourceTag || raw.tag || "",
+      sourceTag: raw.sourceTag || raw.tag || (String(raw.id || "").toLowerCase().startsWith("senny_") || /senny/i.test(raw.source || "") ? "Senny" : ""),
       explanation: raw.explanation || raw.note || ""
     };
   }
@@ -1157,6 +1157,7 @@
             <span class="pill ltr-block">${esc(q.chapterTitle)}</span>
             <span class="pill ltr-block">${esc(q.topic)}</span>
             ${q.star ? `<span class="pill warn">★ Past Exam${q.examTag && q.examTag !== "Past Exam" ? ` · ${esc(q.examTag)}` : ""}</span>` : ""}
+            ${q.sourceTag ? `<span class="pill">${esc(q.sourceTag)}</span>` : ""}
             ${q.repeats > 1 ? `<span class="pill warn">×${q.repeats}</span>` : ""}
           </div>
           <button type="button" class="icon-btn" data-bm="${esc(q.id)}" title="Bookmark (Shift+B)">
@@ -1420,9 +1421,36 @@
 
   /* ---------- VIEW: Bookmarks ---------- */
   function renderBookmarks(animate = true) {
+    const isAr = window.QBI18n.lang === "ar";
     const byId = new Map(app.allQuestions.map((q) => [q.id, q]));
+    if (!app.bookmarkSubject) app.bookmarkSubject = "all";
+
     const items = Object.keys(app.state.bookmarks).filter((id) => app.state.bookmarks[id]).map((id) => byId.get(id)).filter(Boolean);
     const anim = animate ? "anim-enter anim-d1" : "";
+
+    const subjMap = new Map();
+    (app.manifest.subjects || []).forEach((s) => subjMap.set(s.id, s.name));
+    const subjCounts = new Map();
+    items.forEach((q) => {
+      subjCounts.set(q.subjectId, (subjCounts.get(q.subjectId) || 0) + 1);
+    });
+    if (app.bookmarkSubject !== "all" && !subjCounts.has(app.bookmarkSubject)) {
+      app.bookmarkSubject = "all";
+    }
+    const filtered = app.bookmarkSubject === "all"
+      ? items
+      : items.filter((q) => q.subjectId === app.bookmarkSubject);
+
+    const startLabel = app.bookmarkSubject === "all"
+      ? (isAr ? `ابدأ الكل (${filtered.length})` : `Practice All (${filtered.length})`)
+      : (isAr ? `ابدأ ${subjMap.get(app.bookmarkSubject) || app.bookmarkSubject} (${filtered.length})` : `Practice ${subjMap.get(app.bookmarkSubject) || app.bookmarkSubject} (${filtered.length})`);
+
+    const subjChips = [
+      `<button type="button" class="chip ${app.bookmarkSubject === "all" ? "active" : ""}" data-bsubj="all">${isAr ? "كل المواد" : "All Subjects"} (${items.length})</button>`,
+      ...[...subjCounts.entries()].sort((a, b) => b[1] - a[1]).map(([sid, cnt]) =>
+        `<button type="button" class="chip ${app.bookmarkSubject === sid ? "active" : ""}" data-bsubj="${esc(sid)}"><span class="ltr-block">${esc(subjMap.get(sid) || sid)}</span> (${cnt})</button>`
+      )
+    ].join("");
 
     if (!items.length) {
       document.getElementById("viewStage").innerHTML = `
@@ -1437,20 +1465,33 @@
       <div class="surface-card ${anim}">
         <div class="section-head">
           <h2>${T("nav.bookmarks")} (${items.length})</h2>
-          <button type="button" class="btn btn-primary btn-sm" id="startBmBtn">${I.play} ${T("bookmarks.start")}</button>
+          ${filtered.length ? `<button type="button" class="btn btn-primary btn-sm" id="startBmBtn">${I.play} ${esc(startLabel)}</button>` : ""}
         </div>
-        ${items.slice(0, 80).map((q) => `
+        <div class="chip-row" style="margin-bottom:14px;">${subjChips}</div>
+        ${filtered.length ? filtered.slice(0, 80).map((q) => `
           <div class="perf-row">
             <div class="perf-top ltr-block">
               <span>${esc(q.stem.slice(0, 130))}${q.stem.length > 130 ? "..." : ""}</span>
-              <button type="button" class="btn btn-sm" data-unbm="${esc(q.id)}">Remove</button>
+              <button type="button" class="btn btn-sm" data-unbm="${esc(q.id)}">${isAr ? "إزالة" : "Remove"}</button>
             </div>
-            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
-          </div>`).join("")}
+            <div class="perf-sub ltr-block"><span>${esc(subjMap.get(q.subjectId) || q.subjectId)} · ${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
+          </div>`).join("") : `
+          <div class="empty-state" style="padding:24px 12px;">
+            <p>${isAr ? "مفيش أسئلة محفوظة في الاختيار ده" : "No bookmarked questions in this filter"}</p>
+          </div>`}
       </div>`;
 
+    document.querySelectorAll("[data-bsubj]").forEach((b) => {
+      b.addEventListener("click", () => {
+        app.bookmarkSubject = b.dataset.bsubj;
+        renderBookmarks(false);
+      });
+    });
     document.getElementById("startBmBtn")?.addEventListener("click", () => {
-      startSession(items, { label: T("nav.bookmarks"), mode: "training", viewMode: app.setup.viewMode });
+      const label = app.bookmarkSubject === "all"
+        ? T("nav.bookmarks")
+        : `${subjMap.get(app.bookmarkSubject) || app.bookmarkSubject} · ${T("nav.bookmarks")}`;
+      startSession(filtered, { label, mode: "training", viewMode: app.setup.viewMode });
     });
     document.querySelectorAll("[data-unbm]").forEach((b) => {
       b.addEventListener("click", () => { toggleBookmark(b.dataset.unbm); renderBookmarks(false); });

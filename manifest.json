@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updated": "2026-12-21",
+  "version": 9,
+  "updated": "2026-12-23",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
@@ -38,7 +38,8 @@
       "description": "Drop data/medicine.json to update",
       "files": [
         "data/medicine.json",
-        "data/medicine_senny_midterm.json"
+        "data/medicine_senny_midterm.json",
+        "data/medicine_past_exams.json"
       ],
       "chapters": []
     },

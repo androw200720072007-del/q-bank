@@ -1,19 +1,17 @@
 {
-  "version": 9,
-  "updated": "2026-12-23",
+  "version": 8,
+  "updated": "2026-12-21",
   "title": "QBank Hub — 2nd Year Dentistry",
-  "subtitle": "Cairo University · Fast Bilingual Study Studio",
+  "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
   "architecture": "auto-merge-multi-file",
   "subjects": [
     {
       "id": "pharmacology",
       "name": "Pharmacology",
-      "nameAr": "فارماكولوجي",
       "short": "Pharma",
       "term": "Term 1",
-      "color": "#0d9488",
-      "description": "General PK/PD, ANS & Chemotherapy + Senny",
+      "description": "3 Unified Chapters · General, ANS & Chemotherapy (★ Past Exam)",
       "files": [
         "data/pharmacology.json",
         "data/pharmacology_senny_midterm.json"
@@ -23,11 +21,9 @@
     {
       "id": "pathology",
       "name": "General Pathology",
-      "nameAr": "باثولوجي عام",
       "short": "Pathology",
       "term": "Term 1",
-      "color": "#dc2626",
-      "description": "Cell Injury, Accumulation & Inflammation + Senny",
+      "description": "Drop data/pathology.json to update",
       "files": [
         "data/pathology.json",
         "data/pathology_senny_midterm.json"
@@ -37,11 +33,9 @@
     {
       "id": "medicine",
       "name": "Internal Medicine",
-      "nameAr": "باطنة عامة",
       "short": "Medicine",
       "term": "Term 1 & 2",
-      "color": "#2563eb",
-      "description": "Cardiology, Chest, GIT, Neuro & Appendix + Senny",
+      "description": "Drop data/medicine.json to update",
       "files": [
         "data/medicine.json",
         "data/medicine_senny_midterm.json"
@@ -51,11 +45,9 @@
     {
       "id": "dental_materials",
       "name": "Dental Materials",
-      "nameAr": "مواد الأسنان",
       "short": "Materials",
       "term": "Term 1 & 2",
-      "color": "#7c3aed",
-      "description": "Properties, Alloys, Polymers & Senny Midterm",
+      "description": "Drop data/dental_materials.json to update",
       "files": [
         "data/dental_materials.json",
         "data/dental_materials_senny_midterm.json"
@@ -65,11 +57,9 @@
     {
       "id": "microbiology",
       "name": "Microbiology",
-      "nameAr": "ميكروبيولوجي",
       "short": "Micro",
       "term": "Term 1 & 2",
-      "color": "#ea580c",
-      "description": "Bacteriology, Virology, Immunology & Senny Midterm",
+      "description": "Drop data/microbiology.json to update",
       "files": [
         "data/microbiology.json",
         "data/microbiology_senny_midterm.json"
@@ -79,11 +69,9 @@
     {
       "id": "oral_histology",
       "name": "Oral Histology",
-      "nameAr": "هستولوجيا الفم",
       "short": "Oral Histo",
       "term": "Term 1 & 2",
-      "color": "#16a34a",
-      "description": "Tooth Dev, Enamel, Dentin, Cementum, PDL & Pulp + Senny",
+      "description": "6 Exam Chapters · Tooth Dev, Enamel, Dentin, Cementum, PDL & Pulp",
       "files": [
         "data/oral_histology.json",
         "data/oral_histology_senny_midterm.json"

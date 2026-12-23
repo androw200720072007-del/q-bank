@@ -1,44 +1,43 @@
-/* QBank Hub v6 — Modular SPA Controller */
+/* QBank Hub v9 — Clean, Fast, Bilingual Study Studio */
 (function () {
   "use strict";
 
-  const I = window.QBIcons;
-  const T = (k) => window.QBI18n.t(k);
+  const S = window.QBStorage;
+  const I = window.QBI18n;
+  const T = (k) => I.t(k);
 
   const app = {
     manifest: null,
-    state: window.QBStorage.load(),
-    banks: {},          // chapterId -> { meta, questions: [...] }
-    allQuestions: [],   // flattened normalized array
-    route: "dashboard",
-    timerId: null,
+    state: S.load(),
+    subjects: [],       // enriched subjects with chapters
+    chapterMap: {},     // chapterId -> chapter
+    allQuestions: [],   // flattened unique questions
+    route: "home",      // home | subject | quiz | wrong | bookmarks
+    activeSubjectId: null,
     setup: {
-      subjectId: "pharmacology",
-      chapterIds: new Set(),
-      topics: new Set(),
-      mode: "training", // training | shuffle | timed
-      unsolvedOnly: false,
-      starsOnly: false,
-      repeatsOnly: false,
-      negativesOnly: false,
-      spectate: false,
-      repeatMistakes: false,
-      viewMode: "horizontal",
-      limit: 30,
-      minutes: 20
+      selectedChapterIds: new Set(),
+      filter: "all",    // all | unsolved | wrong | bookmarked | past | senny | negative
+      limit: 50
     },
-    session: null,
-    toastTimer: null
+    session: null,      // active quiz session
+    timerId: null,
+    cmdIndex: 0,
+    cmdItems: []
   };
 
-  /* ---------- Utilities ---------- */
-  function esc(str) {
-    return String(str == null ? "" : str)
+  /* -------------------- Utilities -------------------- */
+  const esc = (s) =>
+    String(s == null ? "" : s)
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
-  }
+
+  const normStem = (s) =>
+    String(s || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim();
 
   function highlightNegatives(stem) {
     return esc(stem).replace(
@@ -47,20 +46,9 @@
     );
   }
 
-  function shuffle(arr) {
-    const a = arr.slice();
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  }
-
-  function formatTime(sec) {
+  function formatMMSS(sec) {
     const s = Math.max(0, Math.floor(sec));
-    const m = Math.floor(s / 60);
-    const r = s % 60;
-    return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
   }
 
   function showToast(msg) {
@@ -70,31 +58,71 @@
     el.className = "toast";
     el.textContent = msg;
     region.appendChild(el);
-    setTimeout(() => el.remove(), 2600);
+    setTimeout(() => el.remove(), 2400);
   }
 
-  function animateCounters(root = document) {
-    if (app.state.prefs.lowMotion || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    root.querySelectorAll("[data-countup]").forEach((el) => {
-      const target = Number(el.dataset.countup) || 0;
-      const suffix = el.dataset.suffix || "";
-      if (target === 0) {
-        el.textContent = "0" + suffix;
-        return;
+  function isSennyQuestion(q) {
+    const blob = `${q.source || ""} ${q.sourceTag || ""} ${q.examTag || ""} ${q.topic || ""} ${q.id || ""}`.toLowerCase();
+    return blob.includes("senny") || blob.includes("سني");
+  }
+
+  /* -------------------- Theme & Language -------------------- */
+  function resolveTheme(pref) {
+    if (pref === "light" || pref === "dark") return pref;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+
+  function applyTheme() {
+    const pref = app.state.prefs.theme || "system";
+    const resolved = resolveTheme(pref);
+    document.documentElement.dataset.theme = resolved;
+    const slot = document.getElementById("themeIconSlot");
+    if (slot) {
+      if (pref === "system") {
+        slot.innerHTML = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>`;
+      } else if (resolved === "dark") {
+        slot.innerHTML = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+      } else {
+        slot.innerHTML = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg>`;
       }
-      const dur = 520;
-      const t0 = performance.now();
-      const step = (now) => {
-        const p = Math.min(1, (now - t0) / dur);
-        const eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = Math.round(target * eased).toLocaleString() + suffix;
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
+    }
+    const btn = document.getElementById("themeToggleBtn");
+    if (btn) btn.title = `${T("themeSystem")} / ${T("themeLight")} / ${T("themeDark")} (${pref})`;
+  }
+
+  function cycleTheme() {
+    const order = ["system", "light", "dark"];
+    const next = order[(order.indexOf(app.state.prefs.theme || "system") + 1) % order.length];
+    app.state.prefs.theme = next;
+    S.save(app.state);
+    applyTheme();
+    const label = next === "system" ? T("themeSystem") : next === "light" ? T("themeLight") : T("themeDark");
+    showToast(label);
+  }
+
+  function applyLang() {
+    const lang = app.state.prefs.lang === "en" ? "en" : "ar";
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    const toggleLbl = document.getElementById("langToggleLabel");
+    if (toggleLbl) toggleLbl.textContent = lang === "ar" ? "EN" : "ع";
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      el.textContent = T(el.dataset.i18n);
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      el.placeholder = T(el.dataset.i18nPlaceholder);
     });
   }
 
-  function normalizeQuestion(raw, idx, subject, chapterMeta) {
+  function toggleLang() {
+    app.state.prefs.lang = app.state.prefs.lang === "ar" ? "en" : "ar";
+    S.save(app.state);
+    applyLang();
+    renderCurrentView(false);
+  }
+
+  /* -------------------- Data Loading (Auto-Merge Multi-File) -------------------- */
+  function normalizeQuestion(raw, idx, subject, chapterId, chapterTitle) {
     const optsRaw = raw.options || raw.choices || [];
     const options = optsRaw.map((o) => (typeof o === "string" ? o : (o.text || "")));
     const optionKeys = raw.optionKeys || optsRaw.map((o, i) => (typeof o === "object" && o.key ? o.key : String.fromCharCode(65 + i)));
@@ -112,323 +140,186 @@
       answerKey = optionKeys[answer];
     }
 
-    const qNum = raw.num || raw.q || (idx + 1);
-    const id = raw.id || `${chapterMeta.id}_q${qNum}`;
     const stem = raw.stem || raw.question || raw.qText || "";
-    const type = raw.type || (options.length === 2 && /^(true|false)/i.test(options[0] || "") ? "tf" : "mcq");
-
-    return {
+    const id = raw.id || `${chapterId}_q${raw.num || idx + 1}`;
+    const q = {
       id,
-      num: qNum,
       subjectId: subject.id,
       subjectName: subject.name,
-      chapterId: chapterMeta.id,
-      chapterTitle: chapterMeta.title,
-      topic: raw.topic || raw.section || "General",
-      type,
+      subjectColor: subject.color || "#0d9488",
+      chapterId,
+      chapterTitle: raw.chapterTitle || chapterTitle,
+      topic: raw.topic || raw.section || "",
       stem,
       options,
       optionKeys,
       answer,
       answerKey,
-      star: Boolean(raw.star || raw.pastExam || raw.isPastExam || raw.sacred),
+      pastExam: Boolean(raw.star || raw.pastExam || raw.isPastExam || raw.sacred),
       examTag: raw.examTag || raw.examYear || "",
-      repeats: Number(raw.repeats || raw.repeatCount || raw.repeat || 1),
+      repeat: Number(raw.repeats || raw.repeatCount || raw.repeat || 1),
       negative: Boolean(raw.negative || /\b(EXCEPT|NOT|INCORRECT|WRONG|FALSE|LEAST)\b/i.test(stem)),
-      sourceTag: raw.sourceTag || raw.tag || "",
+      source: raw.source || raw.sourceTag || raw.tag || "",
       explanation: raw.explanation || raw.note || ""
     };
+    q.senny = isSennyQuestion(q);
+    return q;
   }
 
-  /* ---------- Init & Data Loading ---------- */
-  async function init() {
-    applyPreferences();
-    hydrateStaticIcons();
-    bindChromeEvents();
-
-    try {
-      const res = await fetch(`manifest.json?t=${Date.now()}`, { cache: "no-store" });
-      if (!res.ok) throw new Error("manifest.json missing");
-      app.manifest = await res.json();
-    } catch (e) {
-      document.getElementById("viewStage").innerHTML = `
-        <div class="surface-card empty-state">
-          <h3>Could not load manifest.json</h3>
-          <p>Make sure you serve this folder via GitHub Pages or a local HTTP server.</p>
-        </div>`;
-      return;
-    }
-
-    // Auto-Merge v8 architecture: supports single `file` OR array `files: [...]` per subject.
-    // Automatically merges duplicate chapter names across files & deduplicates questions by normalized stem.
-    const normChapterKey = (t) => String(t || "").toLowerCase()
-      .replace(/^(past exams|your pack)\s*[-—:]*\s*/i, "")
-      .replace(/^(ch\.?|chapter)\s*\d+\s*[-—:.)]*\s*/i, "")
-      .replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
-    const normStemKey = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 140);
-
-    const ts = Date.now();
-    const tasks = [];
-    for (const subj of app.manifest.subjects || []) {
-      const fileList = Array.isArray(subj.files) && subj.files.length
-        ? subj.files
-        : (subj.file ? [subj.file] : []);
-      if (fileList.length) {
-        tasks.push(
-          Promise.all(fileList.map((fUrl) =>
-            fetch(`${fUrl}?t=${ts}`, { cache: "no-store" })
-              .then((r) => (r.ok ? r.json() : null))
-              .catch(() => null)
-              .then((json) => ({ fUrl, json }))
-          )).then((results) => {
-            const chapterMap = new Map(); // normKey -> { meta, qMap }
-            for (const { fUrl, json } of results) {
-              if (!json) continue;
-              const chArr = Array.isArray(json.chapters)
-                ? json.chapters
-                : [{ id: `${subj.id}_all`, title: subj.name, subtitle: "", badge: "", questions: Array.isArray(json) ? json : (json.questions || []) }];
-              for (const ch of chArr) {
-                const rawList = Array.isArray(ch.questions) ? ch.questions : [];
-                if (!rawList.length) continue;
-                const cKey = normChapterKey(ch.title || ch.id);
-                if (!chapterMap.has(cKey)) {
-                  chapterMap.set(cKey, {
-                    meta: { id: ch.id || `${subj.id}_${cKey}`, title: ch.title || ch.id, subtitle: ch.subtitle || "", badge: ch.badge || "", file: fUrl },
-                    qMap: new Map()
-                  });
-                }
-                const target = chapterMap.get(cKey);
-                rawList.forEach((rawQ, idx) => {
-                  const q = normalizeQuestion(rawQ, idx, subj, target.meta);
-                  const sKey = normStemKey(q.stem);
-                  if (!sKey) return;
-                  if (!target.qMap.has(sKey)) {
-                    target.qMap.set(sKey, q);
-                  } else {
-                    const ex = target.qMap.get(sKey);
-                    const pick = (q.answer >= 0 && ex.answer < 0) ? { ...q, id: ex.id } : { ...ex };
-                    if (q.star || ex.star) pick.star = true;
-                    if (!pick.examTag && q.examTag) pick.examTag = q.examTag;
-                    pick.repeats = Math.max(ex.repeats || 1, q.repeats || 1);
-                    target.qMap.set(sKey, pick);
-                  }
-                });
-              }
-            }
-            subj.chapters = [];
-            for (const entry of chapterMap.values()) {
-              const questions = Array.from(entry.qMap.values());
-              const meta = { ...entry.meta, count: questions.length, badge: `${questions.length} Qs` };
-              subj.chapters.push(meta);
-              app.banks[meta.id] = { meta, subject: subj, questions };
-            }
-          })
-        );
-      } else {
-        for (const ch of subj.chapters || []) {
-          tasks.push(
-            fetch(`${ch.file}?t=${ts}`, { cache: "no-store" })
-              .then((r) => (r.ok ? r.json() : null))
-              .then((json) => {
-                if (!json) return;
-                const rawList = Array.isArray(json) ? json : (json.questions || []);
-                const norm = rawList.map((q, idx) => normalizeQuestion(q, idx, subj, ch));
-                app.banks[ch.id] = { meta: ch, subject: subj, questions: norm };
-              })
-              .catch(() => {})
-          );
-        }
-      }
-    }
-    await Promise.all(tasks);
-
+  async function loadAllData() {
+    const res = await fetch(`manifest.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("manifest.json missing");
+    app.manifest = JSON.parse((await res.text()).replace(/^\uFEFF/, ""));
+    app.subjects = [];
+    app.chapterMap = {};
     app.allQuestions = [];
-    for (const subj of app.manifest.subjects || []) {
-      for (const ch of subj.chapters || []) {
-        if (app.banks[ch.id]) {
-          app.allQuestions.push(...app.banks[ch.id].questions);
+
+    for (const sub of app.manifest.subjects || []) {
+      const files = Array.isArray(sub.files) && sub.files.length ? sub.files : (sub.file ? [sub.file] : []);
+      const mergedChapters = {}; // chapterId -> { id, title, questions: [], seen: Map }
+
+      for (const filePath of files) {
+        try {
+          const r = await fetch(`${filePath}?t=${Date.now()}`, { cache: "no-store" });
+          if (!r.ok) continue;
+          const payload = JSON.parse((await r.text()).replace(/^\uFEFF/, ""));
+          const chList = Array.isArray(payload.chapters)
+            ? payload.chapters
+            : (Array.isArray(payload.questions)
+              ? [{ id: `${sub.id}_main`, title: payload.title || sub.name, questions: payload.questions }]
+              : []);
+
+          for (const ch of chList) {
+            const cid = ch.id || `${sub.id}_${normStem(ch.title || ch.name || "ch").slice(0, 24)}`;
+            const ctitle = ch.title || ch.name || "General";
+            if (!mergedChapters[cid]) {
+              mergedChapters[cid] = {
+                id: cid,
+                title: ctitle,
+                subjectId: sub.id,
+                subjectName: sub.name,
+                questions: [],
+                seen: new Map()
+              };
+            }
+            (ch.questions || []).forEach((rawQ, idx) => {
+              const q = normalizeQuestion(rawQ, idx, sub, cid, ctitle);
+              if (!q.stem) return;
+              const key = normStem(q.stem);
+              const existingIdx = mergedChapters[cid].seen.get(key);
+              if (existingIdx !== undefined) {
+                const prev = mergedChapters[cid].questions[existingIdx];
+                // Prefer answered over unanswered, merge provenance flags
+                if (prev.answer < 0 && q.answer >= 0) {
+                  q.pastExam = q.pastExam || prev.pastExam;
+                  q.senny = q.senny || prev.senny;
+                  q.examTag = q.examTag || prev.examTag;
+                  mergedChapters[cid].questions[existingIdx] = q;
+                } else {
+                  prev.pastExam = prev.pastExam || q.pastExam;
+                  prev.senny = prev.senny || q.senny;
+                  if (!prev.examTag && q.examTag) prev.examTag = q.examTag;
+                }
+              } else {
+                mergedChapters[cid].seen.set(key, mergedChapters[cid].questions.length);
+                mergedChapters[cid].questions.push(q);
+              }
+            });
+          }
+        } catch (err) {
+          console.warn("Skipped file:", filePath, err);
         }
       }
-    }
 
-    // Default setup selects Pharmacology chapters if available
-    const pharma = app.manifest.subjects.find((s) => s.id === "pharmacology");
-    if (pharma && pharma.chapters.some((c) => app.banks[c.id])) {
-      app.setup.subjectId = "pharmacology";
-      selectAllChaptersForSubject("pharmacology");
-    } else {
-      const firstAvail = app.manifest.subjects.find((s) => s.chapters.some((c) => app.banks[c.id]));
-      if (firstAvail) {
-        app.setup.subjectId = firstAvail.id;
-        selectAllChaptersForSubject(firstAvail.id);
-      }
-    }
-
-    app.setup.viewMode = app.state.prefs.viewMode || "horizontal";
-    app.setup.repeatMistakes = Boolean(app.state.prefs.repeatMistakes);
-
-    updateBadges();
-    navigate("dashboard");
-  }
-
-  function applyPreferences() {
-    const p = app.state.prefs;
-    document.documentElement.setAttribute("data-theme", p.theme || "dark");
-    document.documentElement.style.setProperty("--ui-font-scale", String(p.fontScale || 1));
-    document.body.classList.toggle("low-motion", Boolean(p.lowMotion));
-    window.QBI18n.lang = p.lang || "en";
-    document.documentElement.lang = window.QBI18n.lang;
-    document.documentElement.dir = window.QBI18n.lang === "ar" ? "rtl" : "ltr";
-    window.QBI18n.applyStatic();
-    document.querySelectorAll(".lang-btn").forEach((b) => {
-      b.classList.toggle("active", b.dataset.lang === window.QBI18n.lang);
-    });
-    updateThemeIcon();
-  }
-
-  function updateThemeIcon() {
-    const btn = document.getElementById("themeToggleBtn");
-    if (!btn) return;
-    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
-    btn.innerHTML = isDark ? I.sun : I.moon;
-  }
-
-  function hydrateStaticIcons() {
-    document.querySelectorAll("[data-icon]").forEach((el) => {
-      const name = el.getAttribute("data-icon");
-      if (I[name]) el.innerHTML = I[name];
-    });
-    const openBtn = document.getElementById("openSidebarBtn");
-    const closeBtn = document.getElementById("closeSidebarBtn");
-    const closeShort = document.getElementById("closeShortcutsBtn");
-    if (openBtn) openBtn.innerHTML = I.menu;
-    if (closeBtn) closeBtn.innerHTML = I.x;
-    if (closeShort) closeShort.innerHTML = I.x;
-  }
-
-  function bindChromeEvents() {
-    document.querySelectorAll(".nav-item, .brand").forEach((btn) => {
-      btn.addEventListener("click", (e) => {
-        e.preventDefault();
-        const route = btn.dataset.route;
-        closeMobileSidebar();
-        if (route) navigate(route);
+      const chapters = Object.values(mergedChapters).map((c) => {
+        delete c.seen;
+        app.chapterMap[c.id] = c;
+        app.allQuestions.push(...c.questions);
+        return c;
       });
-    });
 
-    document.getElementById("openSidebarBtn")?.addEventListener("click", () => {
-      document.getElementById("sidebar")?.classList.add("open");
-      document.getElementById("sidebarBackdrop")?.classList.add("open");
-    });
-
-    document.getElementById("closeSidebarBtn")?.addEventListener("click", closeMobileSidebar);
-    document.getElementById("sidebarBackdrop")?.addEventListener("click", closeMobileSidebar);
-
-    document.getElementById("themeToggleBtn")?.addEventListener("click", () => {
-      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      app.state.prefs.theme = next;
-      document.documentElement.setAttribute("data-theme", next);
-      window.QBStorage.save(app.state);
-      updateThemeIcon();
-    });
-
-    document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const nextLang = btn.dataset.lang;
-        app.state.prefs.lang = nextLang;
-        window.QBStorage.save(app.state);
-        window.QBI18n.setLanguage(nextLang, () => {
-          updateBadges();
-          renderCurrentRoute(false);
-        });
+      app.subjects.push({
+        ...sub,
+        chapters,
+        totalQuestions: chapters.reduce((acc, c) => acc + c.questions.length, 0)
       });
+    }
+  }
+
+  /* -------------------- Stats & Counters -------------------- */
+  function getOverallStats() {
+    const qIds = new Set(app.allQuestions.map((q) => q.id));
+    let solved = 0;
+    let correct = 0;
+    let wrongCount = 0;
+    let bmCount = 0;
+
+    for (const q of app.allQuestions) {
+      const a = app.state.answers[q.id];
+      if (a) {
+        solved++;
+        if (a.correct) correct++;
+        else wrongCount++;
+      }
+      if (app.state.bookmarks[q.id]) bmCount++;
+    }
+    const accuracy = solved ? Math.round((correct / solved) * 100) : 0;
+    const streak = S.computeStreak(app.state.activity);
+    return { total: qIds.size, solved, correct, wrongCount, bmCount, accuracy, streak };
+  }
+
+  function updateNavCounts() {
+    const st = getOverallStats();
+    const wEl = document.getElementById("navWrongCount");
+    const bEl = document.getElementById("navBmCount");
+    if (wEl) {
+      wEl.textContent = st.wrongCount;
+      wEl.hidden = st.wrongCount === 0;
+    }
+    if (bEl) {
+      bEl.textContent = st.bmCount;
+      bEl.hidden = st.bmCount === 0;
+    }
+    document.querySelectorAll(".nav-link").forEach((el) => {
+      el.classList.toggle("is-active", el.dataset.nav === app.route || (el.dataset.nav === "home" && (app.route === "subject" || app.route === "quiz")));
     });
+  }
 
-    const openModal = () => { document.getElementById("shortcutsModal").hidden = false; };
-    const closeModal = () => { document.getElementById("shortcutsModal").hidden = true; };
-    document.getElementById("openShortcutsBtn")?.addEventListener("click", openModal);
-    document.getElementById("closeShortcutsBtn")?.addEventListener("click", closeModal);
-    document.getElementById("shortcutsModal")?.addEventListener("click", (e) => {
-      if (e.target.id === "shortcutsModal") closeModal();
+  /* -------------------- Navigation & Breadcrumbs -------------------- */
+  function renderBreadcrumbs() {
+    const bc = document.getElementById("breadcrumbs");
+    if (!bc) return;
+    if (app.route === "home") {
+      bc.hidden = true;
+      return;
+    }
+    const items = [{ label: T("navHome"), action: () => navigate("home") }];
+    if (app.route === "subject" && app.activeSubjectId) {
+      const sub = app.subjects.find((s) => s.id === app.activeSubjectId);
+      if (sub) items.push({ label: sub.name, current: true });
+    } else if (app.route === "wrong") {
+      items.push({ label: T("wrongTitle"), current: true });
+    } else if (app.route === "bookmarks") {
+      items.push({ label: T("bmTitle"), current: true });
+    } else if (app.route === "quiz" && app.session) {
+      if (app.session.subjectId) {
+        const sub = app.subjects.find((s) => s.id === app.session.subjectId);
+        if (sub) items.push({ label: sub.name, action: () => openSubject(sub.id) });
+      }
+      items.push({ label: app.session.title, current: true });
+    }
+    bc.hidden = false;
+    bc.innerHTML = items
+      .map((it, idx) => {
+        const sep = idx > 0 ? `<span class="crumb-sep" aria-hidden="true">/</span>` : "";
+        if (it.current) return `${sep}<span class="crumb-current"><bdi>${esc(it.label)}</bdi></span>`;
+        return `${sep}<button class="crumb-btn" type="button" data-crumb="${idx}"><bdi>${esc(it.label)}</bdi></button>`;
+      })
+      .join("");
+    bc.querySelectorAll("[data-crumb]").forEach((btn) => {
+      const idx = Number(btn.dataset.crumb);
+      btn.addEventListener("click", () => items[idx].action());
     });
-
-    window.addEventListener("keydown", handleGlobalKeydown);
-  }
-
-  function closeMobileSidebar() {
-    document.getElementById("sidebar")?.classList.remove("open");
-    document.getElementById("sidebarBackdrop")?.classList.remove("open");
-  }
-
-  function handleGlobalKeydown(e) {
-    const tag = (e.target && e.target.tagName) || "";
-    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
-
-    const modal = document.getElementById("shortcutsModal");
-    if (e.key === "Escape") {
-      if (!modal.hidden) modal.hidden = true;
-      closeMobileSidebar();
-      return;
-    }
-    if (e.key === "?") {
-      modal.hidden = !modal.hidden;
-      return;
-    }
-    if (app.route !== "session" || !app.session || app.session.finished) return;
-
-    const curQ = app.session.items[app.session.index];
-    if (!curQ) return;
-
-    if (e.shiftKey && e.key.toLowerCase() === "b") {
-      e.preventDefault();
-      toggleBookmark(curQ.id);
-      renderSession();
-      return;
-    }
-    if (e.key === "Enter" || e.key === "ArrowRight") {
-      if (app.session.viewMode === "horizontal") {
-        e.preventDefault();
-        if (app.session.index < app.session.items.length - 1) {
-          app.session.index++;
-          renderSession(true);
-        }
-      }
-      return;
-    }
-    if (e.key === "ArrowLeft") {
-      if (app.session.viewMode === "horizontal" && app.session.index > 0) {
-        e.preventDefault();
-        app.session.index--;
-        renderSession(true);
-      }
-      return;
-    }
-    const keyMap = { a: 0, b: 1, c: 2, d: 3, e: 4, "1": 0, "2": 1, "3": 2, "4": 3, "5": 4 };
-    const k = e.key.toLowerCase();
-    if (k in keyMap && curQ.type !== "matching") {
-      const optIdx = keyMap[k];
-      if (optIdx < curQ.options.length) {
-        selectOption(curQ, optIdx);
-      }
-    }
-  }
-
-  function updateBadges() {
-    const validIds = new Set(app.allQuestions.map((q) => q.id));
-    const mistakeCount = Object.keys(app.state.mistakes).filter((id) => validIds.has(id) || app.state.mistakes[id] > 0).length;
-    const bookmarkCount = Object.keys(app.state.bookmarks).filter((id) => app.state.bookmarks[id]).length;
-    const mEl = document.getElementById("mistakesBadge");
-    const bEl = document.getElementById("bookmarksBadge");
-    if (mEl) mEl.textContent = mistakeCount;
-    if (bEl) bEl.textContent = bookmarkCount;
-
-    const streak = window.QBStorage.computeStreak(app.state.activity);
-    const sEl = document.getElementById("sidebarStreakText");
-    if (sEl) {
-      sEl.textContent = window.QBI18n.lang === "ar"
-        ? `${streak} ${T("kpi.days")} streak`
-        : `${streak} day streak`;
-    }
   }
 
   function stopTimer() {
@@ -439,1162 +330,1113 @@
   }
 
   function navigate(route) {
-    if (route !== "session") stopTimer();
+    if (route !== "quiz") stopTimer();
     app.route = route;
-    document.querySelectorAll(".nav-item").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.route === route);
-    });
-    const titleEl = document.getElementById("topbarTitle");
-    if (titleEl) {
-      const key = route === "session" ? "nav.study" : `nav.${route}`;
-      titleEl.textContent = T(key);
+    renderCurrentView(true);
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function openSubject(subjectId) {
+    app.activeSubjectId = subjectId;
+    const sub = app.subjects.find((s) => s.id === subjectId);
+    app.setup.selectedChapterIds = new Set(sub ? sub.chapters.map((c) => c.id) : []);
+    app.setup.filter = "all";
+    navigate("subject");
+  }
+
+  function renderCurrentView(animate = false) {
+    updateNavCounts();
+    renderBreadcrumbs();
+    const stage = document.getElementById("mainStage");
+    if (!stage) return;
+
+    if (app.route === "home") renderHome(stage);
+    else if (app.route === "subject") renderSubject(stage);
+    else if (app.route === "quiz") renderQuiz(stage);
+    else if (app.route === "wrong") renderQueueView(stage, "wrong");
+    else if (app.route === "bookmarks") renderQueueView(stage, "bookmarks");
+
+    if (animate) {
+      stage.classList.remove("view-enter");
+      void stage.offsetWidth;
+      stage.classList.add("view-enter");
     }
-    renderCurrentRoute(true);
-    window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  function renderCurrentRoute(animate = true) {
-    switch (app.route) {
-      case "dashboard": renderDashboard(animate); break;
-      case "study": renderStudySetup(animate); break;
-      case "session": renderSession(animate); break;
-      case "mistakes": renderMistakes(animate); break;
-      case "bookmarks": renderBookmarks(animate); break;
-      case "performance": renderPerformance(animate); break;
-      case "settings": renderSettings(animate); break;
-    }
+  /* -------------------- View 1: Home Dashboard -------------------- */
+  function getNearestExam() {
+    const today = S.todayStr(0);
+    const list = (app.state.exams || [])
+      .slice()
+      .sort((a, b) => a.date.localeCompare(b.date));
+    const upcoming = list.filter((e) => e.date >= today);
+    return upcoming[0] || list[0] || null;
   }
 
-  /* ---------- Stats Helpers ---------- */
-  function getOverallStats() {
-    const entries = Object.values(app.state.answers);
-    const answered = entries.length;
-    const correct = entries.filter((x) => x.correct).length;
-    const accuracy = answered ? Math.round((correct / answered) * 100) : 0;
-    const streak = window.QBStorage.computeStreak(app.state.activity);
-    const total = app.allQuestions.length;
-    return { total, answered, correct, accuracy, streak, sessions: app.state.sessions.length };
+  function daysUntil(dateStr) {
+    const now = new Date();
+    const startToday = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+    const [y, m, d] = dateStr.split("-").map(Number);
+    const target = new Date(y, m - 1, d).getTime();
+    return Math.round((target - startToday) / 86400000);
   }
 
-  function getSubjectStats(subjectId) {
-    const qs = app.allQuestions.filter((q) => q.subjectId === subjectId);
-    let answered = 0, correct = 0;
-    qs.forEach((q) => {
-      const a = app.state.answers[q.id];
-      if (a) {
-        answered++;
-        if (a.correct) correct++;
-      }
-    });
-    return {
-      total: qs.length,
-      answered,
-      correct,
-      pct: qs.length ? Math.round((answered / qs.length) * 100) : 0,
-      acc: answered ? Math.round((correct / answered) * 100) : 0
-    };
-  }
-
-  function renderHeatmapHTML() {
+  function buildHeatmapHTML() {
+    const weeks = 14;
+    const totalDays = weeks * 7;
     const cells = [];
-    for (let i = 27; i >= 0; i--) {
-      const day = window.QBStorage.todayStr(-i);
-      const cnt = app.state.activity[day] || 0;
-      const lvl = cnt === 0 ? "" : cnt < 5 ? "l1" : cnt < 15 ? "l2" : cnt < 30 ? "l3" : "l4";
-      cells.push(`<div class="heat-cell ${lvl}" title="${day}: ${cnt} Qs"></div>`);
+    let activeDays = 0;
+    for (let i = totalDays - 1; i >= 0; i--) {
+      const dateStr = S.todayStr(-i);
+      const count = app.state.activity[dateStr] || 0;
+      if (count > 0) activeDays++;
+      const lvl = count === 0 ? "" : count <= 5 ? "l1" : count <= 15 ? "l2" : count <= 30 ? "l3" : "l4";
+      cells.push(`<div class="hm-cell ${lvl}" data-hm-date="${dateStr}" data-hm-count="${count}" title="${dateStr}: ${count}"></div>`);
     }
-    return `
-      <div class="heatmap-wrap">
-        <div class="heatmap-grid">${cells.join("")}</div>
-        <div class="heatmap-legend">
-          <span>${T("heatmap.less")}</span>
-          <div class="heat-cell"></div>
-          <div class="heat-cell l1"></div>
-          <div class="heat-cell l2"></div>
-          <div class="heat-cell l3"></div>
-          <div class="heat-cell l4"></div>
-          <span>${T("heatmap.more")}</span>
-        </div>
-      </div>`;
+    return { html: cells.join(""), activeDays };
   }
 
-  /* ---------- VIEW: Dashboard ---------- */
-  function renderDashboard(animate = true) {
+  function renderHome(stage) {
     const st = getOverallStats();
-    const anim = (d) => (animate ? `anim-enter anim-d${d}` : "");
-    const circ = 2 * Math.PI * 46;
-    const progressRatio = st.total ? Math.min(1, st.answered / st.total) : 0;
-    const dashOffset = circ * (1 - progressRatio);
-    const hasResume = app.state.lastSession && app.state.lastSession.itemIds?.length;
+    const last = app.state.lastSession;
+    const exam = getNearestExam();
+    const hm = buildHeatmapHTML();
 
-    const subjectCards = (app.manifest.subjects || []).map((subj) => {
-      const ss = getSubjectStats(subj.id);
-      const isEmpty = ss.total === 0;
-      return `
-        <button type="button" class="subject-card ${isEmpty ? "empty" : ""}" data-pick-subject="${subj.id}">
-          <div class="subject-top">
-            <span class="subject-name ltr-block">${esc(subj.name)}</span>
-            <span class="pill ${isEmpty ? "" : "accent"}">${isEmpty ? T("subjects.soon") : T("subjects.ready")}</span>
-          </div>
-          <p class="subject-desc ltr-block">${esc(subj.description)}</p>
-          <div class="progress-bar"><span style="width:${ss.pct}%"></span></div>
-          <div class="subject-foot">
-            <span>${ss.total.toLocaleString()} ${T("subjects.qs")}</span>
-            <span>${ss.answered}/${ss.total} ${T("subjects.done")}</span>
-          </div>
-        </button>`;
-    }).join("");
+    let examStripHtml = `<span class="body-muted">${T("examEmpty")}</span>`;
+    if (exam) {
+      const diff = daysUntil(exam.date);
+      const badgeText = diff > 0 ? `${diff} ${T("examDaysLeft")}` : diff === 0 ? T("examToday") : T("examPassed");
+      examStripHtml = `
+        <div class="exam-strip-info">
+          <span class="pill pill-accent">${T("examTitle")}</span>
+          <strong><bdi>${esc(exam.title)}</bdi></strong>
+          <span class="exam-countdown-num num">${esc(badgeText)}</span>
+          <span class="body-muted num">${esc(exam.date)}</span>
+        </div>
+      `;
+    }
 
-    document.getElementById("viewStage").innerHTML = `
-      <section class="hero-grid">
-        <div class="surface-card hero-card ${anim(1)}">
+    const subjectsHtml = app.subjects
+      .map((s) => {
+        const solved = s.chapters.reduce(
+          (acc, c) => acc + c.questions.filter((q) => app.state.answers[q.id]).length,
+          0
+        );
+        const pct = s.totalQuestions ? Math.round((solved / s.totalQuestions) * 100) : 0;
+        const label = app.state.prefs.lang === "ar" && s.nameAr ? s.nameAr : s.name;
+        return `
+          <button class="subject-card card-interactive" type="button" data-open-subject="${esc(s.id)}">
+            <div class="subject-top">
+              <div class="subject-name-wrap">
+                <span class="subject-dot" style="background:${esc(s.color)}" aria-hidden="true"></span>
+                <span class="subject-title"><bdi>${esc(label)}</bdi></span>
+              </div>
+              <span class="pill num">${s.totalQuestions} ${T("questionsWord")}</span>
+            </div>
+            <p class="subject-desc"><bdi>${esc(s.description)}</bdi></p>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="width:${pct}%"></div>
+            </div>
+            <div class="subject-meta">
+              <span class="num">${solved} / ${s.totalQuestions} ${T("solvedWord")}</span>
+              <span class="num" style="font-weight:600;color:var(--ink)">${pct}%</span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+
+    stage.innerHTML = `
+      <section class="hero-row">
+        <div class="card resume-card">
           <div>
-            <span class="eyebrow">${T("hero.eyebrow")} · v${app.manifest.version}</span>
-            <h2 class="hero-title">${T("hero.title")}</h2>
-            <p class="hero-sub">${T("hero.sub")}</p>
+            <div class="eyebrow">${T("resumeEyebrow")}</div>
+            <h1><bdi>${last ? esc(last.title) : T("resumeEmptyTitle")}</bdi></h1>
+            <p class="body-muted" style="margin-top:6px">
+              ${
+                last
+                  ? `<span class="num">${Math.min((last.index || 0) + 1, (last.qIds || []).length)} / ${(last.qIds || []).length} ${T("questionsWord")}</span>`
+                  : T("resumeEmptySub")
+              }
+            </p>
           </div>
-          <div class="hero-actions">
-            <button type="button" class="btn btn-primary" id="dashBeginBtn">${I.play} ${T("hero.begin")}</button>
-            ${hasResume ? `<button type="button" class="btn btn-soft" id="dashResumeBtn">${I.arrowRight} ${T("hero.continue")}</button>` : ""}
-            <button type="button" class="btn" id="dashMistakesBtn">${I.alertCircle} ${T("hero.mistakes")}</button>
+          <div class="resume-actions">
+            ${
+              last && Array.isArray(last.qIds) && last.qIds.length
+                ? `<button class="btn btn-primary" id="resumeBtn" type="button">${T("resumeAction")}</button>`
+                : `<button class="btn btn-primary" id="quickStartBtn" type="button">${T("startQuick")}</button>`
+            }
+            ${
+              st.wrongCount > 0
+                ? `<button class="btn btn-secondary" id="homeWrongBtn" type="button">${T("navWrong")} (<span class="num">${st.wrongCount}</span>)</button>`
+                : ""
+            }
           </div>
         </div>
 
-        <div class="surface-card orbit-card ${anim(2)}">
-          <div class="orbit-ring-wrap">
-            <svg viewBox="0 0 112 112">
-              <defs>
-                <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#2dd4bf" />
-                  <stop offset="100%" stop-color="#10b981" />
-                </linearGradient>
-              </defs>
-              <circle class="orbit-track" cx="56" cy="56" r="46" />
-              <circle class="orbit-progress" cx="56" cy="56" r="46"
-                stroke-dasharray="${circ.toFixed(2)}"
-                stroke-dashoffset="${dashOffset.toFixed(2)}" />
-            </svg>
-            <div class="orbit-center">
-              <strong data-countup="${st.accuracy}" data-suffix="%">${st.accuracy}%</strong>
-              <span>${T("orbit.mastery")}</span>
-            </div>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">${T("kpiSolved")}</span>
+            <span class="kpi-value num">${st.solved}<span style="font-size:0.9rem;color:var(--ink-dim);font-weight:500"> / ${st.total}</span></span>
           </div>
-          <div class="orbit-meta">
-            <h3>${T("orbit.title")}</h3>
-            <p>${st.streak > 0 ? T("orbit.keepStreak") : T("orbit.startStreak")}</p>
-            <div class="orbit-stats">
-              <span><b>${st.answered}</b> ${T("orbit.answered")}</span>
-              <span><b>${st.sessions}</b> ${T("orbit.sessions")}</span>
-            </div>
+          <div class="kpi-card">
+            <span class="kpi-label">${T("kpiAccuracy")}</span>
+            <span class="kpi-value is-accent num">${st.accuracy}%</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">${T("kpiWrong")}</span>
+            <span class="kpi-value ${st.wrongCount > 0 ? "is-bad" : ""} num">${st.wrongCount}</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">${T("kpiStreak")}</span>
+            <span class="kpi-value num">${st.streak}</span>
           </div>
         </div>
       </section>
 
-      <section class="kpi-strip ${anim(3)}">
-        <div class="kpi-card">
-          <span class="kpi-label">${T("kpi.total")}</span>
-          <span class="kpi-value accent" data-countup="${st.total}">${st.total.toLocaleString()}</span>
-          <span class="kpi-foot">${Object.keys(app.banks).length} chapters loaded</span>
+      <section class="card star-card" aria-label="${T("heatmapTitle")}">
+        <div class="star-head">
+          <div>
+            <h2>${T("heatmapTitle")}</h2>
+            <p class="body-muted">${T("heatmapSub")} · <strong class="num">${hm.activeDays}</strong> ${T("heatmapActive")}</p>
+          </div>
+          <div class="hm-legend" aria-hidden="true">
+            <span>${T("heatmapLess")}</span>
+            <span class="hm-cell"></span>
+            <span class="hm-cell l1"></span>
+            <span class="hm-cell l2"></span>
+            <span class="hm-cell l3"></span>
+            <span class="hm-cell l4"></span>
+            <span>${T("heatmapMore")}</span>
+          </div>
         </div>
-        <div class="kpi-card">
-          <span class="kpi-label">${T("kpi.answered")}</span>
-          <span class="kpi-value" data-countup="${st.answered}">${st.answered.toLocaleString()}</span>
-          <span class="kpi-foot">${st.total ? Math.round((st.answered / st.total) * 100) : 0}% ${T("subjects.done")}</span>
+        <div class="hm-scroll">
+          <div class="hm-grid" id="hmGrid">${hm.html}</div>
         </div>
-        <div class="kpi-card">
-          <span class="kpi-label">${T("kpi.accuracy")}</span>
-          <span class="kpi-value" data-countup="${st.accuracy}" data-suffix="%">${st.accuracy}%</span>
-          <span class="kpi-foot">${st.correct} ${T("session.correct")}</span>
+        <div class="hm-foot">
+          <span id="hmReadout">${T("heatmapHint")}</span>
         </div>
-        <div class="kpi-card">
-          <span class="kpi-label">${T("kpi.streak")}</span>
-          <span class="kpi-value" data-countup="${st.streak}">${st.streak}</span>
-          <span class="kpi-foot">${T("kpi.days")}</span>
+        <div class="exam-strip">
+          ${examStripHtml}
+          <button class="btn btn-secondary btn-sm" id="manageExamsBtn" type="button">${T("examManage")}</button>
         </div>
       </section>
 
-      <div class="section-head ${anim(4)}">
-        <h2>${T("subjects.title")}</h2>
-        <span>${T("subjects.meta")}</span>
-      </div>
-      <section class="subjects-grid ${anim(4)}">
-        ${subjectCards}
-      </section>
-
-      <section class="surface-card ${anim(5)}">
+      <section id="subjectsSection">
         <div class="section-head">
-          <h2>${T("heatmap.title")}</h2>
-          <span>${T("heatmap.sub")}</span>
+          <h2>${T("subjectsTitle")}</h2>
+          <span class="body-muted">${T("subjectsSub")}</span>
         </div>
-        ${renderHeatmapHTML()}
+        <div class="subjects-grid">${subjectsHtml}</div>
       </section>
     `;
 
-    animateCounters(document.getElementById("viewStage"));
+    const resumeBtn = document.getElementById("resumeBtn");
+    if (resumeBtn) resumeBtn.addEventListener("click", resumeLastSession);
+    const qsBtn = document.getElementById("quickStartBtn");
+    if (qsBtn) qsBtn.addEventListener("click", () => document.getElementById("subjectsSection").scrollIntoView({ behavior: "smooth" }));
+    const hwBtn = document.getElementById("homeWrongBtn");
+    if (hwBtn) hwBtn.addEventListener("click", () => navigate("wrong"));
+    document.getElementById("manageExamsBtn").addEventListener("click", openExamModal);
 
-    document.getElementById("dashBeginBtn")?.addEventListener("click", () => navigate("study"));
-    document.getElementById("dashMistakesBtn")?.addEventListener("click", () => navigate("mistakes"));
-    document.getElementById("dashResumeBtn")?.addEventListener("click", resumeLastSession);
-    document.querySelectorAll("[data-pick-subject]").forEach((card) => {
-      card.addEventListener("click", () => {
-        const sid = card.dataset.pickSubject;
-        app.setup.subjectId = sid;
-        selectAllChaptersForSubject(sid);
-        navigate("study");
-      });
-    });
-  }
-
-  /* ---------- VIEW: Practice Setup ---------- */
-  function selectAllChaptersForSubject(subjectId) {
-    app.setup.chapterIds.clear();
-    app.setup.topics.clear();
-    const subj = (app.manifest.subjects || []).find((s) => s.id === subjectId);
-    if (!subj) return;
-    subj.chapters.forEach((ch) => {
-      if (app.banks[ch.id]) {
-        app.setup.chapterIds.add(ch.id);
-        app.banks[ch.id].questions.forEach((q) => app.setup.topics.add(q.topic));
-      }
-    });
-  }
-
-  function getFilteredPool() {
-    let pool = app.allQuestions.filter((q) =>
-      q.subjectId === app.setup.subjectId &&
-      app.setup.chapterIds.has(q.chapterId) &&
-      (app.setup.topics.size === 0 || app.setup.topics.has(q.topic))
-    );
-    if (app.setup.unsolvedOnly) pool = pool.filter((q) => !app.state.answers[q.id]);
-    if (app.setup.starsOnly) pool = pool.filter((q) => q.star);
-    if (app.setup.repeatsOnly) pool = pool.filter((q) => q.repeats > 1);
-    if (app.setup.negativesOnly) pool = pool.filter((q) => q.negative);
-    return pool;
-  }
-
-  function renderStudySetup(animate = true) {
-    const subj = (app.manifest.subjects || []).find((s) => s.id === app.setup.subjectId) || app.manifest.subjects[0];
-    const availChapters = (subj?.chapters || []).filter((c) => app.banks[c.id]);
-    const topicsList = [];
-    const seenTopics = new Set();
-    availChapters.forEach((ch) => {
-      if (!app.setup.chapterIds.has(ch.id)) return;
-      app.banks[ch.id].questions.forEach((q) => {
-        if (!seenTopics.has(q.topic)) {
-          seenTopics.add(q.topic);
-          topicsList.push(q.topic);
-        }
+    const hmReadout = document.getElementById("hmReadout");
+    stage.querySelectorAll(".hm-cell[data-hm-date]").forEach((cell) => {
+      cell.addEventListener("pointerenter", () => {
+        hmReadout.textContent = `${cell.dataset.hmDate}: ${cell.dataset.hmCount} ${T("questionsWord")}`;
       });
     });
 
-    const pool = getFilteredPool();
-    const anim = animate ? "anim-enter anim-d1" : "";
+    stage.querySelectorAll("[data-open-subject]").forEach((btn) => {
+      btn.addEventListener("click", () => openSubject(btn.dataset.openSubject));
+    });
+  }
 
-    document.getElementById("viewStage").innerHTML = `
-      <div class="setup-grid ${anim}">
-        <div class="setup-stack">
-          <div class="surface-card">
-            <div class="section-head">
-              <h2>${T("setup.mode")}</h2>
-              <span>${T("setup.title")}</span>
+  /* -------------------- View 2: Subject Chapters & Mode Picker -------------------- */
+  function filterQuestions(list, filterKey) {
+    return list.filter((q) => {
+      if (filterKey === "unsolved") return !app.state.answers[q.id];
+      if (filterKey === "wrong") return Boolean(app.state.answers[q.id] && !app.state.answers[q.id].correct);
+      if (filterKey === "bookmarked") return Boolean(app.state.bookmarks[q.id]);
+      if (filterKey === "past") return q.pastExam;
+      if (filterKey === "senny") return q.senny;
+      if (filterKey === "negative") return q.negative;
+      return true;
+    });
+  }
+
+  function getSelectedSubjectPool(sub) {
+    const selected = app.setup.selectedChapterIds;
+    const raw = sub.chapters
+      .filter((c) => selected.has(c.id))
+      .flatMap((c) => c.questions);
+    return filterQuestions(raw, app.setup.filter);
+  }
+
+  function renderSubject(stage) {
+    const sub = app.subjects.find((s) => s.id === app.activeSubjectId);
+    if (!sub) return navigate("home");
+
+    const mode = app.state.prefs.quizMode === "exam" ? "exam" : "practice";
+    const clipVal = mode === "practice"
+      ? (document.documentElement.dir === "rtl" ? "inset(0 0 0 50%)" : "inset(0 50% 0 0)")
+      : (document.documentElement.dir === "rtl" ? "inset(0 50% 0 0)" : "inset(0 0 0 50%)");
+
+    if (!sub.chapters.length || sub.totalQuestions === 0) {
+      stage.innerHTML = `
+        <div class="empty-state">
+          <h2><bdi>${esc(sub.name)}</bdi></h2>
+          <p>${T("emptyChapterTitle")} — ${T("emptyChapterSub")}</p>
+          <button class="btn btn-secondary" type="button" id="emptyBackBtn">${T("backHome")}</button>
+        </div>
+      `;
+      document.getElementById("emptyBackBtn").addEventListener("click", () => navigate("home"));
+      return;
+    }
+
+    const pool = getSelectedSubjectPool(sub);
+    const chCards = sub.chapters
+      .map((c) => {
+        const isSel = app.setup.selectedChapterIds.has(c.id);
+        const solved = c.questions.filter((q) => app.state.answers[q.id]).length;
+        const pastCnt = c.questions.filter((q) => q.pastExam).length;
+        const pct = c.questions.length ? Math.round((solved / c.questions.length) * 100) : 0;
+        return `
+          <button class="chapter-card ${isSel ? "is-selected" : ""}" type="button" data-ch-toggle="${esc(c.id)}">
+            <div class="subject-top">
+              <strong style="color:var(--ink)"><bdi>${esc(c.title)}</bdi></strong>
+              <span class="pill num">${c.questions.length} ${T("questionsWord")}</span>
             </div>
-            <div class="mode-grid">
-              ${["training", "shuffle", "timed"].map((m) => `
-                <button type="button" class="mode-card ${app.setup.mode === m ? "active" : ""}" data-mode="${m}">
-                  <strong>${T("setup." + m)}</strong>
-                  <span>${T("setup." + m + "Desc")}</span>
-                </button>`).join("")}
+            <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+            <div class="subject-meta">
+              <span class="num">${solved} / ${c.questions.length} ${T("solvedWord")}</span>
+              ${pastCnt ? `<span class="pill pill-accent num">★ ${pastCnt}</span>` : `<span class="num">${pct}%</span>`}
             </div>
+          </button>
+        `;
+      })
+      .join("");
+
+    const filters = [
+      ["all", T("fAll")],
+      ["unsolved", T("fUnsolved")],
+      ["wrong", T("fWrong")],
+      ["bookmarked", T("fBookmarked")],
+      ["past", `★ ${T("fPast")}`],
+      ["senny", T("fSenny")],
+      ["negative", T("fNegative")]
+    ];
+
+    stage.innerHTML = `
+      <div class="card subject-banner">
+        <div>
+          <div class="subject-name-wrap">
+            <span class="subject-dot" style="background:${esc(sub.color)}"></span>
+            <h1><bdi>${esc(sub.name)}</bdi></h1>
           </div>
+          <p class="body-muted" style="margin-top:4px"><bdi>${esc(sub.description)}</bdi></p>
+        </div>
+        <button class="btn btn-secondary btn-sm" id="toggleAllChBtn" type="button">${T("chapterAll")}</button>
+      </div>
 
-          <div class="surface-card">
-            <div class="section-head">
-              <h2>${T("setup.subject")}</h2>
-            </div>
-            <div class="chip-row">
-              ${(app.manifest.subjects || []).map((s) => {
-                const cnt = getSubjectStats(s.id).total;
-                return `<button type="button" class="chip ${app.setup.subjectId === s.id ? "active" : ""}" data-subj="${s.id}">
-                  <span class="ltr-block">${esc(s.name)}</span> (${cnt})
-                </button>`;
-              }).join("")}
-            </div>
+      <section>
+        <div class="section-head">
+          <h2>${T("chaptersTitle")}</h2>
+          <span class="body-muted num">${app.setup.selectedChapterIds.size} / ${sub.chapters.length}</span>
+        </div>
+        <div class="chapters-grid">${chCards}</div>
+      </section>
+
+      <section class="card control-bar">
+        <div>
+          <div class="eyebrow">${T("filterLabel")}</div>
+          <div class="filter-pills">
+            ${filters
+              .map(([k, lbl]) => `<button class="filter-chip ${app.setup.filter === k ? "is-active" : ""}" type="button" data-filter="${k}">${lbl}</button>`)
+              .join("")}
           </div>
+        </div>
 
-          <div class="surface-card">
-            <div class="section-head">
-              <h2>${T("setup.chapters")}</h2>
-              <div style="display:flex;gap:6px;">
-                <button type="button" class="btn btn-sm" id="chAllBtn">${T("setup.selectAll")}</button>
-                <button type="button" class="btn btn-sm" id="chClearBtn">${T("setup.clearAll")}</button>
-              </div>
-            </div>
-            ${availChapters.length === 0 ? `
-              <div class="empty-state" style="padding:24px 8px;">
-                <p>No JSON bank loaded yet for <b>${esc(subj.name)}</b>. Upload its <code>data/*.json</code> file or pick another subject.</p>
-              </div>
-            ` : `
-              <div class="chapter-list">
-                ${availChapters.map((ch) => {
-                  const sel = app.setup.chapterIds.has(ch.id);
-                  const cnt = app.banks[ch.id].questions.length;
-                  return `
-                    <label class="check-row ${sel ? "selected" : ""}">
-                      <input type="checkbox" data-ch="${ch.id}" ${sel ? "checked" : ""} />
-                      <div class="check-meta ltr-block">
-                        <strong>${esc(ch.title)}</strong>
-                        <small>${esc(ch.subtitle || "")}</small>
-                      </div>
-                      <span class="pill accent">${cnt} Qs</span>
-                    </label>`;
-                }).join("")}
-              </div>
-            `}
-          </div>
-
-          ${topicsList.length > 0 ? `
-            <div class="surface-card">
-              <div class="section-head">
-                <h2>${T("setup.sections")}</h2>
-                <div style="display:flex;gap:6px;">
-                  <button type="button" class="btn btn-sm" id="tpAllBtn">${T("setup.selectAll")}</button>
-                  <button type="button" class="btn btn-sm" id="tpClearBtn">${T("setup.clearAll")}</button>
+        <div class="launch-bar">
+          <div class="launch-options">
+            <div>
+              <div class="clip-tabs" role="tablist" aria-label="${T("modeLabel")}">
+                <button class="clip-tab-btn" type="button" data-mode="practice">${T("modePractice")}</button>
+                <button class="clip-tab-btn" type="button" data-mode="exam">${T("modeExam")}</button>
+                <div class="clip-tab-overlay" style="clip-path:${clipVal}" aria-hidden="true">
+                  <span>${T("modePractice")}</span>
+                  <span>${T("modeExam")}</span>
                 </div>
               </div>
-              <div class="chip-row">
-                ${topicsList.map((tp) => `
-                  <button type="button" class="chip ${app.setup.topics.has(tp) ? "active" : ""}" data-topic="${esc(tp)}">
-                    <span class="ltr-block">${esc(tp)}</span>
-                  </button>`).join("")}
+              <div class="body-muted" style="font-size:0.76rem;margin-top:5px">
+                ${mode === "practice" ? T("modePracticeDesc") : T("modeExamDesc")}
               </div>
             </div>
-          ` : ""}
 
-          <div class="surface-card">
-            <div class="section-head"><h2>${T("setup.filters")}</h2></div>
-            <div class="toggle-list">
-              <label class="toggle-item"><span>${T("setup.unsolved")}</span><input type="checkbox" id="fltUnsolved" ${app.setup.unsolvedOnly ? "checked" : ""} /></label>
-              <label class="toggle-item"><span>${T("setup.stars")}</span><input type="checkbox" id="fltStars" ${app.setup.starsOnly ? "checked" : ""} /></label>
-              <label class="toggle-item"><span>${T("setup.repeats")}</span><input type="checkbox" id="fltRepeats" ${app.setup.repeatsOnly ? "checked" : ""} /></label>
-              <label class="toggle-item"><span>${T("setup.negatives")}</span><input type="checkbox" id="fltNeg" ${app.setup.negativesOnly ? "checked" : ""} /></label>
-              <label class="toggle-item"><span>${T("setup.spectate")}</span><input type="checkbox" id="fltSpectate" ${app.setup.spectate ? "checked" : ""} /></label>
-              <label class="toggle-item"><span>${T("setup.repeatMistakes")}</span><input type="checkbox" id="fltRepMistakes" ${app.setup.repeatMistakes ? "checked" : ""} /></label>
-            </div>
-            <div class="field-inline" style="margin-top:14px;">
-              <div class="field-group">
-                <label>${T("setup.viewLabel")}</label>
-                <select id="selViewMode">
-                  <option value="horizontal" ${app.setup.viewMode === "horizontal" ? "selected" : ""}>${T("setup.horizontal")}</option>
-                  <option value="vertical" ${app.setup.viewMode === "vertical" ? "selected" : ""}>${T("setup.vertical")}</option>
-                </select>
-              </div>
-              <div class="field-group">
-                <label>${T("setup.limitLabel")}</label>
-                <input type="number" id="inpLimit" min="1" max="500" value="${app.setup.limit}" />
-              </div>
-              ${app.setup.mode === "timed" ? `
-                <div class="field-group">
-                  <label>${T("setup.timeLabel")}</label>
-                  <input type="number" id="inpMinutes" min="1" max="180" value="${app.setup.minutes}" />
-                </div>` : ""}
-            </div>
+            <label class="inline-field">
+              <input type="checkbox" id="timerEnableCheck" ${app.state.prefs.showTimer ? "checked" : ""} />
+              <span>${T("timerToggle")}</span>
+            </label>
+            ${
+              app.state.prefs.showTimer
+                ? `<label class="inline-field"><span>${T("timerMins")}</span><input id="timerMinsInput" class="input num" type="number" min="1" max="180" value="${app.state.prefs.timerMinutes || 20}" /></label>`
+                : ""
+            }
+            <label class="inline-field">
+              <span>${T("qLimit")}</span>
+              <input id="qLimitInput" class="input num" type="number" min="1" max="${Math.max(1, pool.length)}" value="${Math.min(app.setup.limit, Math.max(1, pool.length))}" />
+            </label>
           </div>
-        </div>
 
-        <aside class="surface-card summary-card">
-          <div class="eyebrow">${T("setup.summaryTitle")}</div>
-          <div>
-            <div class="big-count" id="poolCount">${pool.length}</div>
-            <span style="color:var(--text-muted);font-size:0.84rem;">${T("setup.matching")}</span>
-          </div>
-          <div class="summary-row"><span>${T("setup.subject")}</span><b class="ltr-block">${esc(subj.name)}</b></div>
-          <div class="summary-row"><span>${T("setup.mode")}</span><b>${T("setup." + app.setup.mode)}</b></div>
-          <div class="summary-row"><span>${T("setup.chapters")}</span><b>${app.setup.chapterIds.size}</b></div>
-          <div class="summary-row"><span>${T("setup.viewLabel")}</span><b>${T("setup." + app.setup.viewMode)}</b></div>
-          <button type="button" class="btn btn-primary" id="startSessionBtn" ${pool.length === 0 ? "disabled" : ""}>
-            ${I.play} ${T("setup.startBtn")}
+          <button class="btn btn-primary" id="launchSessionBtn" type="button" ${pool.length === 0 ? "disabled" : ""}>
+            ${T("launchBtn")} (<span class="num">${pool.length}</span>)
           </button>
-        </aside>
-      </div>
+        </div>
+      </section>
     `;
 
-    // Bind setup controls
-    document.querySelectorAll("[data-mode]").forEach((b) => {
-      b.addEventListener("click", () => { app.setup.mode = b.dataset.mode; renderStudySetup(false); });
-    });
-    document.querySelectorAll("[data-subj]").forEach((b) => {
-      b.addEventListener("click", () => {
-        app.setup.subjectId = b.dataset.subj;
-        selectAllChaptersForSubject(b.dataset.subj);
-        renderStudySetup(false);
-      });
-    });
-    document.querySelectorAll("[data-ch]").forEach((cb) => {
-      cb.addEventListener("change", () => {
-        const cid = cb.dataset.ch;
-        if (cb.checked) app.setup.chapterIds.add(cid);
-        else app.setup.chapterIds.delete(cid);
-        // Refresh valid topics
-        app.setup.topics.clear();
-        app.setup.chapterIds.forEach((id) => {
-          (app.banks[id]?.questions || []).forEach((q) => app.setup.topics.add(q.topic));
-        });
-        renderStudySetup(false);
-      });
-    });
-    document.getElementById("chAllBtn")?.addEventListener("click", () => {
-      selectAllChaptersForSubject(app.setup.subjectId);
-      renderStudySetup(false);
-    });
-    document.getElementById("chClearBtn")?.addEventListener("click", () => {
-      app.setup.chapterIds.clear();
-      app.setup.topics.clear();
-      renderStudySetup(false);
-    });
-    document.querySelectorAll("[data-topic]").forEach((b) => {
-      b.addEventListener("click", () => {
-        const tp = b.dataset.topic;
-        if (app.setup.topics.has(tp)) app.setup.topics.delete(tp);
-        else app.setup.topics.add(tp);
-        renderStudySetup(false);
-      });
-    });
-    document.getElementById("tpAllBtn")?.addEventListener("click", () => {
-      topicsList.forEach((tp) => app.setup.topics.add(tp));
-      renderStudySetup(false);
-    });
-    document.getElementById("tpClearBtn")?.addEventListener("click", () => {
-      app.setup.topics.clear();
-      renderStudySetup(false);
-    });
-
-    const syncToggle = (id, key) => {
-      document.getElementById(id)?.addEventListener("change", (e) => {
-        app.setup[key] = e.target.checked;
-        if (key === "repeatMistakes") {
-          app.state.prefs.repeatMistakes = e.target.checked;
-          window.QBStorage.save(app.state);
+    stage.querySelectorAll("[data-ch-toggle]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const id = btn.dataset.chToggle;
+        if (app.setup.selectedChapterIds.has(id)) {
+          if (app.setup.selectedChapterIds.size > 1) app.setup.selectedChapterIds.delete(id);
+        } else {
+          app.setup.selectedChapterIds.add(id);
         }
-        renderStudySetup(false);
+        renderSubject(stage);
       });
-    };
-    syncToggle("fltUnsolved", "unsolvedOnly");
-    syncToggle("fltStars", "starsOnly");
-    syncToggle("fltRepeats", "repeatsOnly");
-    syncToggle("fltNeg", "negativesOnly");
-    syncToggle("fltSpectate", "spectate");
-    syncToggle("fltRepMistakes", "repeatMistakes");
+    });
 
-    document.getElementById("selViewMode")?.addEventListener("change", (e) => {
-      app.setup.viewMode = e.target.value;
-      app.state.prefs.viewMode = e.target.value;
-      window.QBStorage.save(app.state);
-      renderStudySetup(false);
-    });
-    document.getElementById("inpLimit")?.addEventListener("change", (e) => {
-      app.setup.limit = Math.max(1, Math.min(500, parseInt(e.target.value, 10) || 30));
-    });
-    document.getElementById("inpMinutes")?.addEventListener("change", (e) => {
-      app.setup.minutes = Math.max(1, Math.min(180, parseInt(e.target.value, 10) || 20));
-    });
-    document.getElementById("startSessionBtn")?.addEventListener("click", () => {
-      let chosen = getFilteredPool();
-      if (app.setup.mode === "shuffle" || app.setup.mode === "timed") {
-        chosen = shuffle(chosen);
+    document.getElementById("toggleAllChBtn").addEventListener("click", () => {
+      if (app.setup.selectedChapterIds.size === sub.chapters.length) {
+        app.setup.selectedChapterIds = new Set([sub.chapters[0].id]);
+      } else {
+        app.setup.selectedChapterIds = new Set(sub.chapters.map((c) => c.id));
       }
-      chosen = chosen.slice(0, app.setup.limit);
-      startSession(chosen, {
-        label: subj.name,
-        mode: app.setup.mode,
-        spectate: app.setup.spectate,
-        viewMode: app.setup.viewMode,
-        repeatMistakes: app.setup.repeatMistakes,
-        timeLimitSec: app.setup.mode === "timed" ? app.setup.minutes * 60 : 0
+      renderSubject(stage);
+    });
+
+    stage.querySelectorAll("[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        app.setup.filter = btn.dataset.filter;
+        renderSubject(stage);
+      });
+    });
+
+    stage.querySelectorAll("[data-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        app.state.prefs.quizMode = btn.dataset.mode;
+        S.save(app.state);
+        renderSubject(stage);
+      });
+    });
+
+    document.getElementById("timerEnableCheck").addEventListener("change", (e) => {
+      app.state.prefs.showTimer = e.target.checked;
+      S.save(app.state);
+      renderSubject(stage);
+    });
+
+    const tIn = document.getElementById("timerMinsInput");
+    if (tIn) {
+      tIn.addEventListener("change", (e) => {
+        app.state.prefs.timerMinutes = Math.max(1, Math.min(180, Number(e.target.value) || 20));
+        S.save(app.state);
+      });
+    }
+
+    const limIn = document.getElementById("qLimitInput");
+    if (limIn) {
+      limIn.addEventListener("change", (e) => {
+        app.setup.limit = Math.max(1, Number(e.target.value) || 50);
+      });
+    }
+
+    document.getElementById("launchSessionBtn").addEventListener("click", () => {
+      const lim = Number(document.getElementById("qLimitInput").value) || pool.length;
+      const chosen = pool.slice(0, Math.min(lim, pool.length));
+      if (!chosen.length) return showToast(T("noMatch"));
+      startSession({
+        title: `${sub.name} · ${T("mode" + (mode === "exam" ? "Exam" : "Practice"))}`,
+        subjectId: sub.id,
+        mode,
+        questions: chosen
       });
     });
   }
 
-  /* ---------- Session Engine ---------- */
-  function startSession(items, opts) {
-    if (!items || !items.length) return;
+  /* -------------------- View 3: Quiz / Study View -------------------- */
+  function startSession({ title, subjectId, mode, questions }) {
     stopTimer();
+    const timerSec = app.state.prefs.showTimer ? (app.state.prefs.timerMinutes || 20) * 60 : 0;
     app.session = {
-      label: opts.label || "Practice",
-      mode: opts.mode || "training",
-      spectate: Boolean(opts.spectate),
-      viewMode: opts.viewMode || "horizontal",
-      repeatMistakes: Boolean(opts.repeatMistakes),
-      timeLimitSec: opts.timeLimitSec || 0,
-      elapsedSec: 0,
-      items: items.slice(),
+      title,
+      subjectId: subjectId || null,
+      mode: mode || "practice",
+      questions,
       index: 0,
-      responses: {}, // qid -> { selected, correct, revealed }
-      finished: false
+      examChoices: {},  // qid -> optIdx (used before exam submission)
+      submitted: false,
+      timerLeft: timerSec
     };
     saveLastSessionSnapshot();
-    startTimer();
-    navigate("session");
+
+    if (timerSec > 0) {
+      app.timerId = setInterval(() => {
+        if (!app.session || app.session.submitted) return stopTimer();
+        app.session.timerLeft--;
+        const tEl = document.getElementById("quizTimerVal");
+        if (tEl) {
+          tEl.textContent = formatMMSS(app.session.timerLeft);
+          tEl.parentElement.classList.toggle("is-low", app.session.timerLeft <= 60);
+        }
+        if (app.session.timerLeft <= 0) {
+          stopTimer();
+          if (app.session.mode === "exam") submitExam();
+          else showToast("Time is up!");
+        }
+      }, 1000);
+    }
+
+    navigate("quiz");
+  }
+
+  function saveLastSessionSnapshot() {
+    if (!app.session) return;
+    app.state.lastSession = {
+      title: app.session.title,
+      subjectId: app.session.subjectId,
+      mode: app.session.mode,
+      index: app.session.index,
+      qIds: app.session.questions.map((q) => q.id)
+    };
+    S.save(app.state);
   }
 
   function resumeLastSession() {
     const snap = app.state.lastSession;
-    if (!snap || !snap.itemIds) return;
+    if (!snap || !Array.isArray(snap.qIds)) return;
     const byId = new Map(app.allQuestions.map((q) => [q.id, q]));
-    const items = snap.itemIds.map((id) => byId.get(id)).filter(Boolean);
-    if (!items.length) return;
-    app.session = {
-      ...snap,
-      items,
-      finished: false
-    };
-    startTimer();
-    navigate("session");
-  }
-
-  function saveLastSessionSnapshot() {
-    if (!app.session || app.session.finished) {
-      app.state.lastSession = null;
-    } else {
-      app.state.lastSession = {
-        label: app.session.label,
-        mode: app.session.mode,
-        spectate: app.session.spectate,
-        viewMode: app.session.viewMode,
-        repeatMistakes: app.session.repeatMistakes,
-        timeLimitSec: app.session.timeLimitSec,
-        elapsedSec: app.session.elapsedSec,
-        index: app.session.index,
-        itemIds: app.session.items.map((q) => q.id),
-        responses: app.session.responses
-      };
-    }
-    window.QBStorage.save(app.state);
-  }
-
-  function startTimer() {
-    stopTimer();
-    app.timerId = setInterval(() => {
-      if (!app.session || app.session.finished) return stopTimer();
-      app.session.elapsedSec++;
-      const el = document.getElementById("sessionTimer");
-      if (el) {
-        if (app.session.timeLimitSec > 0) {
-          const left = app.session.timeLimitSec - app.session.elapsedSec;
-          el.textContent = `${T("session.left")} ${formatTime(left)}`;
-          if (left <= 0) finishSession();
-        } else {
-          el.textContent = `${T("session.elapsed")} ${formatTime(app.session.elapsedSec)}`;
-        }
-      }
-    }, 1000);
-  }
-
-  function recordAnswer(q, selected, isCorrect) {
-    app.session.responses[q.id] = { selected, correct: isCorrect, revealed: true };
-    if (!app.session.spectate) {
-      app.state.answers[q.id] = { selected, correct: isCorrect, ts: Date.now() };
-      const today = window.QBStorage.todayStr(0);
-      app.state.activity[today] = (app.state.activity[today] || 0) + 1;
-      if (isCorrect) {
-        if (app.state.mistakes[q.id]) {
-          app.state.resolvedMistakes = app.state.resolvedMistakes || {};
-          const prevRes = app.state.resolvedMistakes[q.id];
-          const prevCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
-          app.state.resolvedMistakes[q.id] = {
-            count: Math.max(prevCount, app.state.mistakes[q.id]),
-            resolvedAt: Date.now()
-          };
-          delete app.state.mistakes[q.id];
-        }
-      } else {
-        app.state.resolvedMistakes = app.state.resolvedMistakes || {};
-        const prevRes = app.state.resolvedMistakes[q.id];
-        const prevResCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
-        const baseCount = app.state.mistakes[q.id] || prevResCount || 0;
-        app.state.mistakes[q.id] = baseCount + 1;
-        delete app.state.resolvedMistakes[q.id];
-        if (app.session.repeatMistakes && app.session.items[app.session.items.length - 1].id !== q.id) {
-          app.session.items.push(q);
-          showToast(window.QBI18n.lang === "ar" ? "اتضاف لآخر الجلسة للمراجعة" : "Added to end of session");
-        }
-      }
-      saveLastSessionSnapshot();
-      updateBadges();
-    }
-  }
-
-  function selectOption(q, optIdx) {
-    if (!app.session) return;
-    if (app.session.mode === "timed") {
-      app.session.responses[q.id] = { selected: optIdx, correct: optIdx === q.answer, revealed: false };
-      saveLastSessionSnapshot();
-      renderSession(false);
-      return;
-    }
-    if (app.session.responses[q.id]?.revealed) return;
-    const isCorrect = q.answer >= 0 ? optIdx === q.answer : true;
-    recordAnswer(q, optIdx, isCorrect);
-    renderSession(false);
-  }
-
-  function toggleBookmark(qid) {
-    if (app.state.bookmarks[qid]) {
-      delete app.state.bookmarks[qid];
-      showToast(window.QBI18n.lang === "ar" ? "اتشال من المحفوظات" : "Removed bookmark");
-    } else {
-      app.state.bookmarks[qid] = true;
-      showToast(window.QBI18n.lang === "ar" ? "اتحفظ في المحفوظات" : "Bookmarked");
-    }
-    window.QBStorage.save(app.state);
-    updateBadges();
-  }
-
-  function finishSession() {
-    stopTimer();
-    const s = app.session;
-    if (!s) return;
-    let correct = 0, wrong = 0;
-    const uniqueIds = [...new Set(s.items.map((q) => q.id))];
-    uniqueIds.forEach((qid) => {
-      const r = s.responses[qid];
-      if (!r) return;
-      if (s.mode === "timed") {
-        const q = s.items.find((x) => x.id === qid);
-        const ok = q && q.answer >= 0 ? r.selected === q.answer : true;
-        r.correct = ok;
-        r.revealed = true;
-        if (!s.spectate && q) {
-          app.state.answers[qid] = { selected: r.selected, correct: ok, ts: Date.now() };
-          const today = window.QBStorage.todayStr(0);
-          app.state.activity[today] = (app.state.activity[today] || 0) + 1;
-          app.state.resolvedMistakes = app.state.resolvedMistakes || {};
-          if (!ok) {
-            const prevRes = app.state.resolvedMistakes[qid];
-            const prevResCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
-            app.state.mistakes[qid] = (app.state.mistakes[qid] || prevResCount || 0) + 1;
-            delete app.state.resolvedMistakes[qid];
-          } else if (app.state.mistakes[qid]) {
-            const prevRes = app.state.resolvedMistakes[qid];
-            const prevCount = typeof prevRes === "object" && prevRes ? prevRes.count || 0 : (prevRes || 0);
-            app.state.resolvedMistakes[qid] = {
-              count: Math.max(prevCount, app.state.mistakes[qid]),
-              resolvedAt: Date.now()
-            };
-            delete app.state.mistakes[qid];
-          }
-        }
-      }
-      if (r.correct) correct++;
-      else wrong++;
+    const questions = snap.qIds.map((id) => byId.get(id)).filter(Boolean);
+    if (!questions.length) return showToast(T("noMatch"));
+    startSession({
+      title: snap.title,
+      subjectId: snap.subjectId,
+      mode: snap.mode || "practice",
+      questions
     });
-
-    const total = correct + wrong;
-    const acc = total ? Math.round((correct / total) * 100) : 0;
-    if (!s.spectate && total > 0) {
-      app.state.sessions.unshift({
-        date: new Date().toISOString(),
-        label: s.label,
-        mode: s.mode,
-        correct,
-        wrong,
-        accuracy: acc,
-        elapsedSec: s.elapsedSec
-      });
-      app.state.sessions = app.state.sessions.slice(0, 30);
-    }
-    s.finished = true;
-    s.summary = { correct, wrong, acc };
-    app.state.lastSession = null;
-    window.QBStorage.save(app.state);
-    updateBadges();
-    renderSession(true);
+    app.session.index = Math.min(snap.index || 0, questions.length - 1);
+    renderCurrentView(true);
   }
 
-  function renderQuestionCard(q, idx, total) {
-    const s = app.session;
-    const resp = s.responses[q.id];
-    const showAns = s.spectate || (resp && resp.revealed);
-    const isBookmarked = Boolean(app.state.bookmarks[q.id]);
+  function recordAnswer(q, optIdx) {
+    const isCorrect = optIdx === q.answer;
+    app.state.answers[q.id] = { selected: optIdx, correct: isCorrect, ts: Date.now() };
+    const today = S.todayStr(0);
+    app.state.activity[today] = (app.state.activity[today] || 0) + 1;
+    if (!isCorrect) {
+      app.state.mistakes[q.id] = (app.state.mistakes[q.id] || 0) + 1;
+    } else if (app.state.mistakes[q.id]) {
+      app.state.resolvedMistakes[q.id] = { count: app.state.mistakes[q.id], resolvedAt: Date.now() };
+      delete app.state.mistakes[q.id];
+    }
+    S.save(app.state);
+    updateNavCounts();
+  }
 
-    const optionsHtml = q.options.map((text, oi) => {
-      const key = q.optionKeys[oi] || String.fromCharCode(65 + oi);
-      let cls = "";
-      if (showAns) {
-        if (q.answer === oi) cls = "correct";
-        else if (resp && resp.selected === oi && q.answer !== oi) cls = "wrong";
-      } else if (resp && resp.selected === oi) {
-        cls = "selected";
-      }
-      return `
-        <button type="button" class="opt-btn ${cls}" data-qid="${esc(q.id)}" data-oi="${oi}" ${showAns && q.type !== "matching" ? "disabled" : ""}>
-          <span class="opt-key">${esc(key)}</span>
-          <span class="ltr-block">${esc(text)}</span>
-        </button>`;
-    }).join("");
+  function submitExam() {
+    if (!app.session || app.session.submitted) return;
+    stopTimer();
+    app.session.submitted = true;
+    for (const q of app.session.questions) {
+      const ch = app.session.examChoices[q.id];
+      if (ch !== undefined) recordAnswer(q, ch);
+    }
+    renderCurrentView(false);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
 
-    const matchingControls = (q.type === "matching" || q.answer === -1) && !showAns ? `
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="btn btn-soft btn-sm" data-reveal="${esc(q.id)}">${I.eye} ${T("session.reveal")}</button>
-      </div>` : "";
+  function buildQuestionCardHTML(q, displayIndex, total) {
+    const isBm = Boolean(app.state.bookmarks[q.id]);
+    const isExamPending = app.session.mode === "exam" && !app.session.submitted;
+    const savedAns = app.state.answers[q.id];
+    const selectedIdx = isExamPending
+      ? app.session.examChoices[q.id]
+      : (app.session.mode === "exam" ? app.session.examChoices[q.id] : savedAns?.selected);
+    const showResult = !isExamPending && selectedIdx !== undefined;
+    const noteText = app.state.notes[q.id] || "";
 
-    const selfGradeControls = (q.type === "matching" || q.answer === -1) && resp && resp.revealed && resp.selected === -1 ? `
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="btn btn-soft btn-sm" data-selfgrade="${esc(q.id)}" data-ok="1">${I.check} ${T("session.markRight")}</button>
-        <button type="button" class="btn btn-danger btn-sm" data-selfgrade="${esc(q.id)}" data-ok="0">${T("session.markWrong")}</button>
-      </div>` : "";
-
-    const explainBlock = showAns ? `
-      <div class="q-explain ltr-block">
-        <strong>Answer: ${esc(q.answerKey || (q.answer >= 0 ? q.optionKeys[q.answer] : "Self-Grade"))}</strong>
-        ${q.explanation ? `<div style="margin-top:4px;color:var(--text-secondary);">${esc(q.explanation)}</div>` : ""}
-      </div>` : "";
+    const optsHtml = q.options
+      .map((opt, idx) => {
+        const key = q.optionKeys[idx] || String.fromCharCode(65 + idx);
+        let cls = "opt-btn";
+        let status = "";
+        if (showResult) {
+          if (idx === q.answer) {
+            cls += " is-correct";
+            status = `<span class="opt-status">✓ ${T("correct")}</span>`;
+          } else if (idx === selectedIdx) {
+            cls += " is-wrong";
+            status = `<span class="opt-status">✕ ${T("incorrect")}</span>`;
+          }
+        } else if (idx === selectedIdx) {
+          cls += " is-selected";
+        }
+        return `
+          <button class="${cls}" type="button" data-qid="${esc(q.id)}" data-opt="${idx}" ${showResult && app.session.mode === "practice" ? "disabled" : ""}>
+            <span class="opt-main">
+              <span class="opt-key num">${esc(key)}</span>
+              <span>${esc(opt)}</span>
+            </span>
+            ${status}
+          </button>
+        `;
+      })
+      .join("");
 
     return `
-      <article class="q-card ${s.viewMode === "horizontal" ? "q-slide-in" : ""}">
-        <div class="q-head">
+      <article class="card q-card" data-qcard="${esc(q.id)}">
+        <div class="q-meta">
           <div class="q-badges">
-            <span class="pill accent">${idx + 1} / ${total}</span>
-            <span class="pill ltr-block">${esc(q.chapterTitle)}</span>
-            <span class="pill ltr-block">${esc(q.topic)}</span>
-            ${q.star ? `<span class="pill warn">★ Past Exam${q.examTag && q.examTag !== "Past Exam" ? ` · ${esc(q.examTag)}` : ""}</span>` : ""}
-            ${q.repeats > 1 ? `<span class="pill warn">×${q.repeats}</span>` : ""}
+            <span class="pill num">${displayIndex + 1} ${T("qOf")} ${total}</span>
+            ${q.pastExam ? `<span class="pill pill-accent">★ ${esc(q.examTag || T("fPast"))}</span>` : ""}
+            ${q.senny ? `<span class="pill pill-ok">${T("fSenny")}</span>` : ""}
+            ${q.repeat > 1 ? `<span class="pill pill-warn num">×${q.repeat}</span>` : ""}
+            ${q.source ? `<span class="pill"><bdi>${esc(q.source)}</bdi></span>` : ""}
           </div>
-          <button type="button" class="icon-btn" data-bm="${esc(q.id)}" title="Bookmark (Shift+B)">
-            ${isBookmarked ? I.bookmarkFill : I.bookmark}
+          <button class="btn btn-secondary btn-sm" type="button" data-bm="${esc(q.id)}">
+            ${isBm ? `★ ${T("bookmarked")}` : `☆ ${T("bookmark")}`}
           </button>
         </div>
 
-        <p class="q-stem ltr-block">${highlightNegatives(q.stem)}</p>
+        <h2 class="q-stem ltr-block">${highlightNegatives(q.stem)}</h2>
 
-        <div class="options-list">${optionsHtml}</div>
-        ${matchingControls}
-        ${explainBlock}
-        ${selfGradeControls}
+        <div class="options-list">${optsHtml}</div>
 
-        ${s.viewMode === "horizontal" ? `
-          <div class="q-footer">
-            <button type="button" class="btn btn-sm" id="prevQBtn" ${idx === 0 ? "disabled" : ""}>${I.arrowLeft} ${T("session.prev")}</button>
-            <div style="display:flex;gap:8px;">
-              ${idx < total - 1
-                ? `<button type="button" class="btn btn-primary btn-sm" id="nextQBtn">${T("session.next")} ${I.arrowRight}</button>`
-                : `<button type="button" class="btn btn-primary btn-sm" id="finishQBtn">${I.check} ${T("session.submit")}</button>`}
-            </div>
-          </div>` : ""}
-      </article>`;
+        ${
+          showResult && q.explanation
+            ? `<div class="exp-box ltr-block"><strong>${T("explanation")}</strong>${esc(q.explanation)}</div>`
+            : ""
+        }
+
+        <div class="note-box">
+          <label for="note_${esc(q.id)}">${T("noteLabel")}</label>
+          <textarea class="note-input" id="note_${esc(q.id)}" data-note-qid="${esc(q.id)}" placeholder="${T("notePlaceholder")}">${esc(noteText)}</textarea>
+        </div>
+      </article>
+    `;
   }
 
-  function renderSession() {
-    const s = app.session;
-    if (!s) return navigate("study");
+  function renderQuiz(stage) {
+    const ses = app.session;
+    if (!ses || !ses.questions.length) return navigate("home");
 
-    if (s.finished) {
-      const { correct, wrong, acc } = s.summary;
-      document.getElementById("viewStage").innerHTML = `
-        <section class="surface-card anim-enter anim-d1" style="max-width:680px;margin:0 auto;text-align:center;">
-          <span class="eyebrow">${T("session.complete")}</span>
-          <h2 class="hero-title">${esc(s.label)}</h2>
-          <div class="kpi-strip" style="margin:24px 0;">
-            <div class="kpi-card"><span class="kpi-label">${T("session.correct")}</span><span class="kpi-value" style="color:var(--ok);">${correct}</span></div>
-            <div class="kpi-card"><span class="kpi-label">${T("session.wrong")}</span><span class="kpi-value" style="color:var(--err);">${wrong}</span></div>
-            <div class="kpi-card"><span class="kpi-label">${T("session.accuracy")}</span><span class="kpi-value accent">${acc}%</span></div>
-            <div class="kpi-card"><span class="kpi-label">${T("session.elapsed")}</span><span class="kpi-value">${formatTime(s.elapsedSec)}</span></div>
+    const viewMode = app.state.prefs.viewMode === "scroll" ? "scroll" : "focus";
+    const total = ses.questions.length;
+    const pct = Math.round(((ses.index + 1) / total) * 100);
+
+    let examSummaryHtml = "";
+    if (ses.mode === "exam" && ses.submitted) {
+      const correctCnt = ses.questions.filter((q) => ses.examChoices[q.id] === q.answer).length;
+      const scorePct = Math.round((correctCnt / total) * 100);
+      examSummaryHtml = `
+        <div class="card exam-summary">
+          <div>
+            <div class="eyebrow">${T("scoreLabel")}</div>
+            <div class="exam-score-big num">${scorePct}% <span style="font-size:1rem;color:var(--ink-muted)">(${correctCnt} / ${total})</span></div>
+            <p class="body-muted">${T("submitBanner")}</p>
           </div>
-          <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
-            ${wrong > 0 ? `<button type="button" class="btn btn-primary" id="retryWrongBtn">${I.alertCircle} ${T("session.reviewWrong")}</button>` : ""}
-            <button type="button" class="btn btn-soft" id="tryAgainBtn">${I.refresh} ${T("session.tryAgain")}</button>
-            <button type="button" class="btn" id="backDashBtn">${T("session.backDash")}</button>
+          <div class="btn-row">
+            ${correctCnt < total ? `<button class="btn btn-primary btn-sm" id="reviewWrongOnlyBtn" type="button">${T("reviewWrong")}</button>` : ""}
+            <button class="btn btn-secondary btn-sm" id="examBackBtn" type="button">${T("backToChapters")}</button>
           </div>
-        </section>`;
-      document.getElementById("retryWrongBtn")?.addEventListener("click", () => {
-        const missed = s.items.filter((q) => s.responses[q.id] && !s.responses[q.id].correct);
-        startSession([...new Map(missed.map((q) => [q.id, q])).values()], { ...s, timeLimitSec: 0, label: s.label + " (Missed)" });
-      });
-      document.getElementById("tryAgainBtn")?.addEventListener("click", () => startSession(s.items, { ...s }));
-      document.getElementById("backDashBtn")?.addEventListener("click", () => navigate("dashboard"));
-      return;
+        </div>
+      `;
     }
 
-    let okCount = 0, errCount = 0;
-    Object.values(s.responses).forEach((r) => {
-      if (!r.revealed) return;
-      if (r.correct) okCount++;
-      else errCount++;
-    });
-    const ansTotal = okCount + errCount;
-    const acc = ansTotal ? Math.round((okCount / ansTotal) * 100) : 0;
+    const cardsHtml = viewMode === "scroll"
+      ? `<div class="scroll-stack">${ses.questions.map((q, i) => buildQuestionCardHTML(q, i, total)).join("")}</div>`
+      : buildQuestionCardHTML(ses.questions[ses.index], ses.index, total);
 
-    const timerLabel = s.timeLimitSec > 0
-      ? `${T("session.left")} ${formatTime(s.timeLimitSec - s.elapsedSec)}`
-      : `${T("session.elapsed")} ${formatTime(s.elapsedSec)}`;
+    const timerHtml = ses.timerLeft > 0 && !ses.submitted
+      ? `<span class="timer-pill ${ses.timerLeft <= 60 ? "is-low" : ""} num"><span id="quizTimerVal">${formatMMSS(ses.timerLeft)}</span></span>`
+      : "";
 
-    const bodyHtml = s.viewMode === "horizontal"
-      ? renderQuestionCard(s.items[s.index], s.index, s.items.length)
-      : s.items.map((q, idx) => renderQuestionCard(q, idx, s.items.length)).join("");
-
-    const dotsHtml = s.viewMode === "horizontal" && s.items.length <= 120 ? `
-      <div class="q-dot-strip">
-        ${s.items.map((q, i) => {
-          const r = s.responses[q.id];
-          const cls = i === s.index ? "current" : r && r.revealed ? (r.correct ? "ok" : "err") : "";
-          return `<button type="button" class="q-dot ${cls}" data-jump="${i}">${i + 1}</button>`;
-        }).join("")}
-      </div>` : "";
-
-    document.getElementById("viewStage").innerHTML = `
-      <div class="session-bar">
-        <div class="session-stats">
-          <button type="button" class="btn btn-sm" id="exitSessionBtn">${I.arrowLeft} ${T("session.back")}</button>
-          <span class="ok">${okCount} ${T("session.correct")}</span>
-          <span class="err">${errCount} ${T("session.wrong")}</span>
-          <span>${acc}% ${T("session.accuracy")}</span>
-          <span id="sessionTimer">${timerLabel}</span>
+    stage.innerHTML = `
+      <div class="quiz-wrap">
+        <div class="quiz-toolbar">
+          <div class="btn-row">
+            <button class="btn btn-secondary btn-sm" id="quizBackBtn" type="button">${T("backToChapters")}</button>
+            <span class="pill ${ses.mode === "exam" ? "pill-warn" : "pill-accent"}">${ses.mode === "exam" ? T("modeExam") : T("modePractice")}</span>
+          </div>
+          <div class="quiz-toolbar-end">
+            ${timerHtml}
+            <button class="btn btn-secondary btn-sm" id="toggleViewModeBtn" type="button">
+              ${viewMode === "focus" ? T("layoutScroll") : T("layoutFocus")}
+            </button>
+            ${
+              ses.mode === "exam" && !ses.submitted
+                ? `<button class="btn btn-primary btn-sm" id="submitExamBtn" type="button">${T("finishExam")}</button>`
+                : ""
+            }
+          </div>
         </div>
-        <button type="button" class="btn btn-soft btn-sm" id="finishTopBtn">${I.check} ${T("session.submit")}</button>
+
+        <div class="quiz-progress-line" aria-hidden="true">
+          <span style="width:${viewMode === "scroll" ? 100 : pct}%"></span>
+        </div>
+
+        ${examSummaryHtml}
+        ${cardsHtml}
+
+        ${
+          viewMode === "focus"
+            ? `<div class="quiz-nav-bar">
+                <button class="btn btn-secondary" id="prevQBtn" type="button" ${ses.index <= 0 ? "disabled" : ""}>${T("prev")}</button>
+                <span class="body-muted num">${ses.index + 1} / ${total}</span>
+                <button class="btn btn-primary" id="nextQBtn" type="button" ${ses.index >= total - 1 ? "disabled" : ""}>${T("next")}</button>
+              </div>`
+            : ""
+        }
       </div>
-      ${bodyHtml}
-      ${dotsHtml}
     `;
 
-    document.getElementById("exitSessionBtn")?.addEventListener("click", () => navigate("study"));
-    document.getElementById("finishTopBtn")?.addEventListener("click", finishSession);
-    document.getElementById("finishQBtn")?.addEventListener("click", finishSession);
-    document.getElementById("prevQBtn")?.addEventListener("click", () => {
-      if (s.index > 0) { s.index--; renderSession(); }
+    document.getElementById("quizBackBtn").addEventListener("click", () => {
+      if (ses.subjectId) openSubject(ses.subjectId);
+      else navigate("home");
     });
-    document.getElementById("nextQBtn")?.addEventListener("click", () => {
-      if (s.index < s.items.length - 1) { s.index++; renderSession(); }
+
+    document.getElementById("toggleViewModeBtn").addEventListener("click", () => {
+      app.state.prefs.viewMode = viewMode === "focus" ? "scroll" : "focus";
+      S.save(app.state);
+      renderQuiz(stage);
     });
-    document.querySelectorAll("[data-jump]").forEach((b) => {
-      b.addEventListener("click", () => { s.index = Number(b.dataset.jump); renderSession(); });
-    });
-    document.querySelectorAll("[data-bm]").forEach((b) => {
-      b.addEventListener("click", () => { toggleBookmark(b.dataset.bm); renderSession(); });
-    });
-    document.querySelectorAll(".opt-btn").forEach((b) => {
-      b.addEventListener("click", () => {
-        const q = s.items.find((x) => x.id === b.dataset.qid);
-        if (q) selectOption(q, Number(b.dataset.oi));
+
+    const subBtn = document.getElementById("submitExamBtn");
+    if (subBtn) subBtn.addEventListener("click", submitExam);
+
+    const rwBtn = document.getElementById("reviewWrongOnlyBtn");
+    if (rwBtn) {
+      rwBtn.addEventListener("click", () => {
+        const wrongQs = ses.questions.filter((q) => ses.examChoices[q.id] !== q.answer);
+        startSession({ title: T("reviewWrong"), subjectId: ses.subjectId, mode: "practice", questions: wrongQs });
       });
-    });
-    document.querySelectorAll("[data-reveal]").forEach((b) => {
-      b.addEventListener("click", () => {
-        s.responses[b.dataset.reveal] = { selected: -1, correct: false, revealed: true };
-        renderSession();
-      });
-    });
-    document.querySelectorAll("[data-selfgrade]").forEach((b) => {
-      b.addEventListener("click", () => {
-        const q = s.items.find((x) => x.id === b.dataset.selfgrade);
-        if (q) {
-          recordAnswer(q, Number(b.dataset.ok), b.dataset.ok === "1");
-          renderSession();
+    }
+    const ebBtn = document.getElementById("examBackBtn");
+    if (ebBtn) ebBtn.addEventListener("click", () => (ses.subjectId ? openSubject(ses.subjectId) : navigate("home")));
+
+    const prevBtn = document.getElementById("prevQBtn");
+    if (prevBtn) prevBtn.addEventListener("click", () => { if (ses.index > 0) { ses.index--; saveLastSessionSnapshot(); renderQuiz(stage); } });
+    const nextBtn = document.getElementById("nextQBtn");
+    if (nextBtn) nextBtn.addEventListener("click", () => { if (ses.index < total - 1) { ses.index++; saveLastSessionSnapshot(); renderQuiz(stage); } });
+
+    stage.querySelectorAll("[data-opt]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qid = btn.dataset.qid;
+        const optIdx = Number(btn.dataset.opt);
+        const q = ses.questions.find((x) => x.id === qid);
+        if (!q) return;
+        if (ses.mode === "exam" && !ses.submitted) {
+          ses.examChoices[qid] = optIdx;
+          renderQuiz(stage);
+        } else if (ses.mode === "practice") {
+          recordAnswer(q, optIdx);
+          renderQuiz(stage);
         }
+      });
+    });
+
+    stage.querySelectorAll("[data-bm]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qid = btn.dataset.bm;
+        if (app.state.bookmarks[qid]) delete app.state.bookmarks[qid];
+        else app.state.bookmarks[qid] = true;
+        S.save(app.state);
+        updateNavCounts();
+        renderQuiz(stage);
+      });
+    });
+
+    stage.querySelectorAll("[data-note-qid]").forEach((ta) => {
+      ta.addEventListener("input", () => {
+        const qid = ta.dataset.noteQid;
+        const val = ta.value;
+        if (val.trim()) app.state.notes[qid] = val;
+        else delete app.state.notes[qid];
+        S.save(app.state);
       });
     });
   }
 
-  /* ---------- VIEW: Mistakes Lab ---------- */
-  function renderMistakes(animate = true) {
-    const isAr = window.QBI18n.lang === "ar";
-    const byId = new Map(app.allQuestions.map((q) => [q.id, q]));
-    app.state.resolvedMistakes = app.state.resolvedMistakes || {};
-    if (!app.mistakeTab) app.mistakeTab = "active";
-    if (!app.mistakeSubject) app.mistakeSubject = "all";
+  /* -------------------- Views 4 & 5: Wrong Queue & Bookmarks -------------------- */
+  function renderQueueView(stage, type) {
+    const isWrong = type === "wrong";
+    const list = app.allQuestions.filter((q) =>
+      isWrong
+        ? Boolean(app.state.answers[q.id] && !app.state.answers[q.id].correct)
+        : Boolean(app.state.bookmarks[q.id])
+    );
 
-    const activeItems = Object.keys(app.state.mistakes).map((id) => byId.get(id)).filter(Boolean);
-    const resolvedItems = Object.keys(app.state.resolvedMistakes).map((id) => byId.get(id)).filter(Boolean);
-    const tabItems = app.mistakeTab === "resolved" ? resolvedItems : activeItems;
-    const anim = animate ? "anim-enter anim-d1" : "";
-
-    const subjMap = new Map();
-    (app.manifest.subjects || []).forEach((s) => subjMap.set(s.id, s.name));
-    const subjCounts = new Map();
-    tabItems.forEach((q) => {
-      subjCounts.set(q.subjectId, (subjCounts.get(q.subjectId) || 0) + 1);
-    });
-    if (app.mistakeSubject !== "all" && !subjCounts.has(app.mistakeSubject)) {
-      app.mistakeSubject = "all";
+    if (!list.length) {
+      stage.innerHTML = `
+        <div class="empty-state">
+          <h1>${isWrong ? T("wrongTitle") : T("bmTitle")}</h1>
+          <p>${isWrong ? T("wrongEmpty") : T("bmEmpty")}</p>
+          <button class="btn btn-primary" id="queueHomeBtn" type="button">${T("backHome")}</button>
+        </div>
+      `;
+      document.getElementById("queueHomeBtn").addEventListener("click", () => navigate("home"));
+      return;
     }
-    const filtered = app.mistakeSubject === "all"
-      ? tabItems
-      : tabItems.filter((q) => q.subjectId === app.mistakeSubject);
 
-    const tabLabels = {
-      active: isAr ? `أخطاء حالية (${activeItems.length})` : `Active Mistakes (${activeItems.length})`,
-      resolved: isAr ? `كنت حاللها غلط وصلحتها (${resolvedItems.length})` : `Fixed History (${resolvedItems.length})`
-    };
-    const startLabel = app.mistakeSubject === "all"
-      ? (isAr ? `ابدأ الكل (${filtered.length})` : `Practice All (${filtered.length})`)
-      : (isAr ? `ابدأ ${subjMap.get(app.mistakeSubject) || app.mistakeSubject} (${filtered.length})` : `Practice ${subjMap.get(app.mistakeSubject) || app.mistakeSubject} (${filtered.length})`);
-
-    const subjChips = [
-      `<button type="button" class="chip ${app.mistakeSubject === "all" ? "active" : ""}" data-msubj="all">${isAr ? "كل المواد" : "All Subjects"} (${tabItems.length})</button>`,
-      ...[...subjCounts.entries()].sort((a, b) => b[1] - a[1]).map(([sid, cnt]) =>
-        `<button type="button" class="chip ${app.mistakeSubject === sid ? "active" : ""}" data-msubj="${esc(sid)}"><span class="ltr-block">${esc(subjMap.get(sid) || sid)}</span> (${cnt})</button>`
+    const preview = list
+      .slice(0, 40)
+      .map(
+        (q) => `
+          <div class="card" style="padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:center">
+            <div style="min-width:0">
+              <div class="q-badges" style="margin-bottom:6px">
+                <span class="pill"><bdi>${esc(q.subjectName)}</bdi></span>
+                ${q.pastExam ? `<span class="pill pill-accent">★ ${esc(q.examTag || T("fPast"))}</span>` : ""}
+              </div>
+              <div class="ltr-block" style="font-size:0.9rem;color:var(--ink)">${esc(q.stem)}</div>
+            </div>
+            <button class="btn btn-secondary btn-sm" type="button" data-open-single="${esc(q.id)}">→</button>
+          </div>
+        `
       )
-    ].join("");
+      .join("");
 
-    const getMissCount = (qid) => {
-      if (app.mistakeTab === "resolved") {
-        const rec = app.state.resolvedMistakes[qid];
-        return typeof rec === "object" && rec ? rec.count || 1 : (rec || 1);
+    stage.innerHTML = `
+      <div class="card subject-banner">
+        <div>
+          <h1>${isWrong ? T("wrongTitle") : T("bmTitle")}</h1>
+          <p class="body-muted">${isWrong ? T("wrongSub") : T("bmSub")}</p>
+        </div>
+        <button class="btn btn-primary" id="queueStartAllBtn" type="button">
+          ${isWrong ? T("wrongStart") : T("bmStart")} (<span class="num">${list.length}</span>)
+        </button>
+      </div>
+      <div class="stack-sm">${preview}</div>
+    `;
+
+    document.getElementById("queueStartAllBtn").addEventListener("click", () => {
+      startSession({
+        title: isWrong ? T("wrongTitle") : T("bmTitle"),
+        subjectId: null,
+        mode: "practice",
+        questions: list
+      });
+    });
+
+    stage.querySelectorAll("[data-open-single]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = list.findIndex((q) => q.id === btn.dataset.openSingle);
+        startSession({
+          title: isWrong ? T("wrongTitle") : T("bmTitle"),
+          subjectId: null,
+          mode: "practice",
+          questions: list
+        });
+        app.session.index = Math.max(0, idx);
+        renderCurrentView(true);
+      });
+    });
+  }
+
+  /* -------------------- Command Palette (Ctrl+K / Cmd+K) -------------------- */
+  function buildCmdActions() {
+    const items = [
+      { label: T("navHome"), meta: "View", run: () => navigate("home") },
+      { label: T("navWrong"), meta: "Queue", run: () => navigate("wrong") },
+      { label: T("navBookmarks"), meta: "Queue", run: () => navigate("bookmarks") },
+      { label: `${T("themeSystem")} / ${T("themeLight")} / ${T("themeDark")}`, meta: "Theme", run: cycleTheme },
+      { label: "Switch Language (AR / EN)", meta: "Lang", run: toggleLang },
+      { label: T("exportBtn"), meta: "Backup", run: () => { S.exportBackup(app.state); showToast(T("backupExported")); } }
+    ];
+    for (const s of app.subjects) {
+      items.push({ label: s.name, meta: `${s.totalQuestions} Qs`, run: () => openSubject(s.id) });
+      for (const c of s.chapters) {
+        items.push({
+          label: `${s.short} · ${c.title}`,
+          meta: `${c.questions.length} Qs`,
+          run: () => {
+            app.activeSubjectId = s.id;
+            app.setup.selectedChapterIds = new Set([c.id]);
+            app.setup.filter = "all";
+            navigate("subject");
+          }
+        });
       }
-      return app.state.mistakes[qid] || 1;
-    };
+    }
+    return items;
+  }
 
-    if (!activeItems.length && !resolvedItems.length) {
-      document.getElementById("viewStage").innerHTML = `
-        <div class="surface-card empty-state ${anim}">
-          <h3>${T("mistakes.emptyTitle")}</h3>
-          <p>${T("mistakes.emptyDesc")}</p>
-        </div>`;
+  function renderCmdList(query = "") {
+    const q = query.trim().toLowerCase();
+    const all = buildCmdActions();
+    app.cmdItems = q ? all.filter((i) => i.label.toLowerCase().includes(q) || i.meta.toLowerCase().includes(q)) : all.slice(0, 12);
+    app.cmdIndex = Math.min(app.cmdIndex, Math.max(0, app.cmdItems.length - 1));
+    const list = document.getElementById("cmdList");
+    if (!app.cmdItems.length) {
+      list.innerHTML = `<div style="padding:18px;text-align:center;color:var(--ink-muted)">${T("cmdNoResults")}</div>`;
       return;
     }
-
-    document.getElementById("viewStage").innerHTML = `
-      <div class="surface-card ${anim}">
-        <div class="section-head">
-          <h2>${T("nav.mistakes")}</h2>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            ${filtered.length ? `<button type="button" class="btn btn-primary btn-sm" id="startMistakesBtn">${I.play} ${esc(startLabel)}</button>` : ""}
-            ${tabItems.length ? `<button type="button" class="btn btn-danger btn-sm" id="clearMistakesBtn">${app.mistakeTab === "resolved" ? (isAr ? "مسح السجل" : "Clear History") : T("mistakes.clear")}</button>` : ""}
-          </div>
-        </div>
-        <div class="chip-row" style="margin-bottom:10px;">
-          <button type="button" class="chip ${app.mistakeTab === "active" ? "active" : ""}" data-mtab="active">${tabLabels.active}</button>
-          <button type="button" class="chip ${app.mistakeTab === "resolved" ? "active" : ""}" data-mtab="resolved">${tabLabels.resolved}</button>
-        </div>
-        ${tabItems.length ? `
-          <div class="chip-row" style="margin-bottom:14px;">${subjChips}</div>
-        ` : ""}
-        ${filtered.length ? filtered.slice(0, 80).map((q) => `
-          <div class="perf-row">
-            <div class="perf-top ltr-block">
-              <span>${esc(q.stem.slice(0, 120))}${q.stem.length > 120 ? "..." : ""}</span>
-              <span style="display:flex;gap:6px;flex-shrink:0;">
-                <span class="pill ${app.mistakeTab === "resolved" ? "ok" : "err"}">${app.mistakeTab === "resolved" ? (isAr ? "اتصلح ✓" : "Fixed ✓") : `×${getMissCount(q.id)}`}</span>
-                ${app.mistakeTab === "resolved" ? `<span class="pill">×${getMissCount(q.id)}</span>` : ""}
-              </span>
-            </div>
-            <div class="perf-sub ltr-block"><span>${esc(subjMap.get(q.subjectId) || q.subjectId)} · ${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
-          </div>`).join("") : `
-          <div class="empty-state" style="padding:24px 12px;">
-            <p>${app.mistakeTab === "resolved" ? (isAr ? "لسه مفيش أسئلة غلط اتحلت صح لحد دلوقتي." : "No fixed mistakes saved yet.") : (isAr ? "مفيش أخطاء حالية في الاختيار ده 🎉" : "No active mistakes in this filter 🎉")}</p>
-          </div>`}
-      </div>`;
-
-    document.querySelectorAll("[data-mtab]").forEach((b) => {
-      b.addEventListener("click", () => {
-        app.mistakeTab = b.dataset.mtab;
-        app.mistakeSubject = "all";
-        renderMistakes(false);
+    list.innerHTML = app.cmdItems
+      .map(
+        (it, i) => `
+          <button class="cmd-item ${i === app.cmdIndex ? "is-active" : ""}" type="button" data-cmd-i="${i}" role="option">
+            <span><bdi>${esc(it.label)}</bdi></span>
+            <span class="cmd-item-meta num">${esc(it.meta)}</span>
+          </button>
+        `
+      )
+      .join("");
+    list.querySelectorAll("[data-cmd-i]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.cmdI);
+        closeCmd();
+        app.cmdItems[idx]?.run();
       });
     });
-    document.querySelectorAll("[data-msubj]").forEach((b) => {
-      b.addEventListener("click", () => {
-        app.mistakeSubject = b.dataset.msubj;
-        renderMistakes(false);
+  }
+
+  function openCmd() {
+    app.cmdIndex = 0;
+    const modal = document.getElementById("cmdModal");
+    modal.hidden = false;
+    const inp = document.getElementById("cmdSearchInput");
+    inp.value = "";
+    renderCmdList("");
+    setTimeout(() => inp.focus(), 10);
+  }
+  function closeCmd() {
+    document.getElementById("cmdModal").hidden = true;
+  }
+
+  /* -------------------- Modals: Exam Manager & Backup -------------------- */
+  function openExamModal() {
+    const modal = document.getElementById("examModal");
+    modal.hidden = false;
+    const wrap = document.getElementById("examListWrap");
+    const exams = (app.state.exams || []).slice().sort((a, b) => a.date.localeCompare(b.date));
+    wrap.innerHTML = exams.length
+      ? exams
+          .map(
+            (e) => `
+              <div class="exam-row">
+                <div>
+                  <strong style="color:var(--ink)"><bdi>${esc(e.title)}</bdi></strong>
+                  <div class="body-muted num" style="font-size:0.78rem">${esc(e.date)}</div>
+                </div>
+                <button class="btn btn-danger-outline btn-sm" type="button" data-del-exam="${esc(e.id)}">${T("delete")}</button>
+              </div>
+            `
+          )
+          .join("")
+      : `<p class="body-muted">${T("examEmpty")}</p>`;
+    wrap.querySelectorAll("[data-del-exam]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        app.state.exams = app.state.exams.filter((x) => x.id !== btn.dataset.delExam);
+        S.save(app.state);
+        openExamModal();
+        if (app.route === "home") renderCurrentView(false);
       });
     });
-    document.getElementById("startMistakesBtn")?.addEventListener("click", () => {
-      const label = app.mistakeSubject === "all"
-        ? (app.mistakeTab === "resolved" ? (isAr ? "سجل الأخطاء المتصلحة" : "Fixed Mistakes History") : T("nav.mistakes"))
-        : `${subjMap.get(app.mistakeSubject) || app.mistakeSubject} · ${app.mistakeTab === "resolved" ? (isAr ? "اتصلحت" : "Fixed") : T("nav.mistakes")}`;
-      startSession(shuffle(filtered), { label, mode: "training", viewMode: app.setup.viewMode });
+  }
+
+  function openBackupModal() {
+    const modal = document.getElementById("backupModal");
+    modal.hidden = false;
+    const ansCnt = Object.keys(app.state.answers).length;
+    const noteCnt = Object.keys(app.state.notes).length;
+    const bmCnt = Object.keys(app.state.bookmarks).length;
+    document.getElementById("backupSummary").innerHTML =
+      `<span class="num">${ansCnt}</span> ${T("kpiSolved")} · <span class="num">${bmCnt}</span> ${T("navBookmarks")} · <span class="num">${noteCnt}</span> ${T("noteLabel")}`;
+  }
+
+  /* -------------------- Events & Keyboard Shortcuts -------------------- */
+  function bindEvents() {
+    document.getElementById("brandBtn").addEventListener("click", () => navigate("home"));
+    document.querySelectorAll(".nav-link").forEach((btn) => {
+      btn.addEventListener("click", () => navigate(btn.dataset.nav));
     });
-    document.getElementById("clearMistakesBtn")?.addEventListener("click", () => {
-      if (app.mistakeTab === "resolved") {
-        if (confirm(isAr ? "تمسح سجل الأسئلة اللي كنت حاللها غلط وصلحتها؟" : "Clear saved fixed-mistakes history?")) {
-          app.state.resolvedMistakes = {};
-          window.QBStorage.save(app.state);
-          renderMistakes(false);
+    document.getElementById("cmdOpenBtn").addEventListener("click", openCmd);
+    document.getElementById("langToggleBtn").addEventListener("click", toggleLang);
+    document.getElementById("themeToggleBtn").addEventListener("click", cycleTheme);
+    document.getElementById("backupOpenBtn").addEventListener("click", openBackupModal);
+
+    document.getElementById("cmdSearchInput").addEventListener("input", (e) => {
+      app.cmdIndex = 0;
+      renderCmdList(e.target.value);
+    });
+
+    document.getElementById("examModalClose").addEventListener("click", () => (document.getElementById("examModal").hidden = true));
+    document.getElementById("backupModalClose").addEventListener("click", () => (document.getElementById("backupModal").hidden = true));
+
+    document.getElementById("examAddForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const title = document.getElementById("examTitleInput").value.trim();
+      const date = document.getElementById("examDateInput").value;
+      if (!title || !date) return;
+      app.state.exams.push({ id: `exam_${Date.now()}`, title, date });
+      S.save(app.state);
+      e.target.reset();
+      openExamModal();
+      if (app.route === "home") renderCurrentView(false);
+    });
+
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      S.exportBackup(app.state);
+      showToast(T("backupExported"));
+    });
+
+    document.getElementById("importJsonInput").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          app.state = S.parseBackup(String(reader.result || ""));
+          S.save(app.state);
+          applyTheme();
+          applyLang();
+          document.getElementById("backupModal").hidden = true;
+          renderCurrentView(true);
+          showToast(T("backupImported"));
+        } catch (err) {
+          showToast(T("backupFailed"));
         }
-      } else if (confirm(isAr ? "تمسح كل الأخطاء الحالية؟" : "Clear all active mistakes?")) {
-        app.state.mistakes = {};
-        window.QBStorage.save(app.state);
-        updateBadges();
-        renderMistakes(false);
-      }
+      };
+      reader.readAsText(file);
+      e.target.value = "";
     });
-  }
 
-  /* ---------- VIEW: Bookmarks ---------- */
-  function renderBookmarks(animate = true) {
-    const byId = new Map(app.allQuestions.map((q) => [q.id, q]));
-    const items = Object.keys(app.state.bookmarks).filter((id) => app.state.bookmarks[id]).map((id) => byId.get(id)).filter(Boolean);
-    const anim = animate ? "anim-enter anim-d1" : "";
-
-    if (!items.length) {
-      document.getElementById("viewStage").innerHTML = `
-        <div class="surface-card empty-state ${anim}">
-          <h3>${T("bookmarks.emptyTitle")}</h3>
-          <p>${T("bookmarks.emptyDesc")}</p>
-        </div>`;
-      return;
-    }
-
-    document.getElementById("viewStage").innerHTML = `
-      <div class="surface-card ${anim}">
-        <div class="section-head">
-          <h2>${T("nav.bookmarks")} (${items.length})</h2>
-          <button type="button" class="btn btn-primary btn-sm" id="startBmBtn">${I.play} ${T("bookmarks.start")}</button>
-        </div>
-        ${items.slice(0, 80).map((q) => `
-          <div class="perf-row">
-            <div class="perf-top ltr-block">
-              <span>${esc(q.stem.slice(0, 130))}${q.stem.length > 130 ? "..." : ""}</span>
-              <button type="button" class="btn btn-sm" data-unbm="${esc(q.id)}">Remove</button>
-            </div>
-            <div class="perf-sub ltr-block"><span>${esc(q.chapterTitle)} · ${esc(q.topic)}</span></div>
-          </div>`).join("")}
-      </div>`;
-
-    document.getElementById("startBmBtn")?.addEventListener("click", () => {
-      startSession(items, { label: T("nav.bookmarks"), mode: "training", viewMode: app.setup.viewMode });
+    document.getElementById("resetProgressBtn").addEventListener("click", () => {
+      if (!confirm(T("resetConfirm"))) return;
+      const keepPrefs = app.state.prefs;
+      app.state = S.reset();
+      app.state.prefs = keepPrefs;
+      S.save(app.state);
+      document.getElementById("backupModal").hidden = true;
+      renderCurrentView(true);
     });
-    document.querySelectorAll("[data-unbm]").forEach((b) => {
-      b.addEventListener("click", () => { toggleBookmark(b.dataset.unbm); renderBookmarks(false); });
-    });
-  }
 
-  /* ---------- VIEW: Performance ---------- */
-  function renderPerformance(animate = true) {
-    const anim = animate ? "anim-enter anim-d1" : "";
-    const subjectRows = (app.manifest.subjects || []).filter((s) => getSubjectStats(s.id).total > 0).map((s) => {
-      const ss = getSubjectStats(s.id);
-      return `
-        <div class="perf-row">
-          <div class="perf-top ltr-block">
-            <strong>${esc(s.name)}</strong>
-            <span>${ss.acc}% accuracy · ${ss.answered}/${ss.total}</span>
-          </div>
-          <div class="progress-bar"><span style="width:${ss.pct}%"></span></div>
-        </div>`;
-    }).join("");
-
-    const historyRows = app.state.sessions.length
-      ? app.state.sessions.map((h) => `
-          <div class="perf-row">
-            <div class="perf-top">
-              <strong class="ltr-block">${esc(h.label)}</strong>
-              <span class="pill accent">${h.accuracy}%</span>
-            </div>
-            <div class="perf-sub">
-              <span>${h.correct} right · ${h.wrong} wrong · ${formatTime(h.elapsedSec)}</span>
-              <span>${new Date(h.date).toLocaleDateString()}</span>
-            </div>
-          </div>`).join("")
-      : `<p style="color:var(--text-muted);font-size:0.86rem;">${T("perf.noHistory")}</p>`;
-
-    document.getElementById("viewStage").innerHTML = `
-      <div class="setup-stack ${anim}">
-        <section class="surface-card">
-          <div class="section-head"><h2>${T("heatmap.title")}</h2><span>${T("heatmap.sub")}</span></div>
-          ${renderHeatmapHTML()}
-        </section>
-        <section class="surface-card">
-          <div class="section-head"><h2>${T("perf.title")}</h2></div>
-          ${subjectRows || `<p style="color:var(--text-muted);">${T("perf.noHistory")}</p>`}
-        </section>
-        <section class="surface-card">
-          <div class="section-head"><h2>${T("perf.history")}</h2></div>
-          ${historyRows}
-        </section>
-      </div>`;
-  }
-
-  /* ---------- VIEW: Settings ---------- */
-  function renderSettings(animate = true) {
-    const p = app.state.prefs;
-    const anim = animate ? "anim-enter anim-d1" : "";
-    document.getElementById("viewStage").innerHTML = `
-      <div class="surface-card ${anim}" style="max-width:680px;">
-        <div class="section-head"><h2>${T("settings.title")}</h2></div>
-        <div class="perf-row">
-          <div class="perf-top">
-            <strong>${T("settings.theme")}</strong>
-            <div style="display:flex;gap:6px;">
-              <button type="button" class="btn btn-sm ${p.theme === "dark" ? "btn-soft" : ""}" id="setDarkBtn">${T("settings.dark")}</button>
-              <button type="button" class="btn btn-sm ${p.theme === "light" ? "btn-soft" : ""}" id="setLightBtn">${T("settings.light")}</button>
-            </div>
-          </div>
-        </div>
-        <div class="perf-row">
-          <div class="perf-top">
-            <strong>${T("settings.fontSize")}</strong>
-            <span>${Math.round((p.fontScale || 1) * 100)}%</span>
-          </div>
-          <input type="range" id="fontScaleRange" min="0.88" max="1.2" step="0.02" value="${p.fontScale || 1}" style="accent-color:var(--accent);" />
-        </div>
-        <div class="perf-row">
-          <label class="perf-top" style="cursor:pointer;">
-            <span><strong>${T("settings.lowMotion")}</strong><br/><small style="color:var(--text-muted);">${T("settings.lowMotionDesc")}</small></span>
-            <input type="checkbox" id="lowMotionToggle" ${p.lowMotion ? "checked" : ""} style="accent-color:var(--accent);width:18px;height:18px;" />
-          </label>
-        </div>
-        <div class="perf-row">
-          <div class="perf-top">
-            <span><strong>${T("settings.reset")}</strong><br/><small style="color:var(--text-muted);">${T("settings.resetDesc")}</small></span>
-            <button type="button" class="btn btn-danger btn-sm" id="resetAllBtn">${T("settings.reset")}</button>
-          </div>
-        </div>
-      </div>`;
-
-    document.getElementById("setDarkBtn")?.addEventListener("click", () => {
-      app.state.prefs.theme = "dark"; window.QBStorage.save(app.state); applyPreferences(); renderSettings(false);
+    // Click backdrop to close modals
+    ["cmdModal", "examModal", "backupModal"].forEach((id) => {
+      const el = document.getElementById(id);
+      el.addEventListener("click", (e) => {
+        if (e.target === el) el.hidden = true;
+      });
     });
-    document.getElementById("setLightBtn")?.addEventListener("click", () => {
-      app.state.prefs.theme = "light"; window.QBStorage.save(app.state); applyPreferences(); renderSettings(false);
-    });
-    document.getElementById("fontScaleRange")?.addEventListener("input", (e) => {
-      app.state.prefs.fontScale = Number(e.target.value);
-      window.QBStorage.save(app.state);
-      applyPreferences();
-      renderSettings(false);
-    });
-    document.getElementById("lowMotionToggle")?.addEventListener("change", (e) => {
-      app.state.prefs.lowMotion = e.target.checked;
-      window.QBStorage.save(app.state);
-      applyPreferences();
-    });
-    document.getElementById("resetAllBtn")?.addEventListener("click", () => {
-      if (confirm("Reset all saved progress, mistakes, streaks, and bookmarks?")) {
-        app.state = window.QBStorage.reset();
-        window.QBStorage.save(app.state);
-        updateBadges();
-        applyPreferences();
-        showToast("Progress reset");
-        renderSettings(false);
-      }
-    });
-  }
 
-  document.addEventListener("DOMContentLoaded", init);
-
-  /* ---------- Desktop Sidebar Collapse (Focus Mode) ---------- */
-  (function initDesktopSidebarToggle() {
-    const KEY = "andro_qbank_hub_sidebar_collapsed";
-    const shell = document.getElementById("appShell");
-    const btn = document.getElementById("toggleSidebarDesktopBtn");
-    if (!shell || !btn) return;
-    const applyState = (collapsed) => {
-      shell.classList.toggle("sidebar-collapsed", Boolean(collapsed));
-      btn.setAttribute("aria-pressed", collapsed ? "true" : "false");
-      btn.title = collapsed ? "Show sidebar (Shift+S)" : "Hide sidebar (Shift+S)";
-    };
-    try {
-      if (localStorage.getItem(KEY) === "1") applyState(true);
-    } catch (_) {}
-    btn.addEventListener("click", () => {
-      const next = !shell.classList.contains("sidebar-collapsed");
-      applyState(next);
-      try { localStorage.setItem(KEY, next ? "1" : "0"); } catch (_) {}
+    // React to live OS dark/light changes when set to System
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+      if ((app.state.prefs.theme || "system") === "system") applyTheme();
     });
+
+    // Global Keyboard Shortcuts (zero sluggish motion on rapid actions)
     document.addEventListener("keydown", (e) => {
-      if (e.shiftKey && e.key.toLowerCase() === "s" && !/input|textarea|select/i.test((e.target && e.target.tagName) || "")) {
+      const cmdOpen = !document.getElementById("cmdModal").hidden;
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        btn.click();
+        if (cmdOpen) closeCmd();
+        else openCmd();
+        return;
+      }
+      if (e.key === "Escape") {
+        closeCmd();
+        document.getElementById("examModal").hidden = true;
+        document.getElementById("backupModal").hidden = true;
+        return;
+      }
+      if (cmdOpen) {
+        if (e.key === "ArrowDown") {
+          e.preventDefault();
+          app.cmdIndex = Math.min(app.cmdItems.length - 1, app.cmdIndex + 1);
+          renderCmdList(document.getElementById("cmdSearchInput").value);
+        } else if (e.key === "ArrowUp") {
+          e.preventDefault();
+          app.cmdIndex = Math.max(0, app.cmdIndex - 1);
+          renderCmdList(document.getElementById("cmdSearchInput").value);
+        } else if (e.key === "Enter" && app.cmdItems[app.cmdIndex]) {
+          e.preventDefault();
+          const fn = app.cmdItems[app.cmdIndex].run;
+          closeCmd();
+          fn();
+        }
+        return;
+      }
+
+      const tag = document.activeElement?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+      if (app.route === "quiz" && app.session && app.state.prefs.viewMode !== "scroll") {
+        const ses = app.session;
+        const q = ses.questions[ses.index];
+        if (!q) return;
+        const k = e.key.toLowerCase();
+
+        // Answer by 1-5 or A-E
+        const numIdx = ["1", "2", "3", "4", "5"].indexOf(k);
+        const letIdx = ["a", "b", "c", "d", "e"].indexOf(k);
+        const optIdx = numIdx !== -1 ? numIdx : letIdx;
+        if (optIdx !== -1 && optIdx < q.options.length) {
+          if (ses.mode === "exam" && !ses.submitted) {
+            ses.examChoices[q.id] = optIdx;
+            renderCurrentView(false);
+          } else if (ses.mode === "practice" && !app.state.answers[q.id]) {
+            recordAnswer(q, optIdx);
+            renderCurrentView(false);
+          }
+          return;
+        }
+        if (k === "enter" || k === " " || k === "arrowright") {
+          if (ses.index < ses.questions.length - 1) {
+            e.preventDefault();
+            ses.index++;
+            saveLastSessionSnapshot();
+            renderCurrentView(false);
+          }
+        } else if (k === "arrowleft") {
+          if (ses.index > 0) {
+            e.preventDefault();
+            ses.index--;
+            saveLastSessionSnapshot();
+            renderCurrentView(false);
+          }
+        } else if (k === "f" || k === "b") {
+          e.preventDefault();
+          if (app.state.bookmarks[q.id]) delete app.state.bookmarks[q.id];
+          else app.state.bookmarks[q.id] = true;
+          S.save(app.state);
+          updateNavCounts();
+          renderCurrentView(false);
+        } else if (k === "n") {
+          e.preventDefault();
+          const noteEl = document.getElementById(`note_${q.id}`);
+          if (noteEl) noteEl.focus();
+        }
       }
     });
-  })();
+  }
+
+  /* -------------------- Boot -------------------- */
+  async function init() {
+    applyTheme();
+    applyLang();
+    bindEvents();
+    try {
+      await loadAllData();
+      renderCurrentView(true);
+    } catch (e) {
+      document.getElementById("mainStage").innerHTML = `
+        <div class="empty-state">
+          <h2>Could not load manifest.json</h2>
+          <p>Deploy this folder on GitHub Pages or run a local HTTP server to load JSON data.</p>
+        </div>
+      `;
+    }
+  }
+
+  init();
 })();

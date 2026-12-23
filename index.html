@@ -1,139 +1,169 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr" data-theme="dark">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QBank Hub — 2nd Year Dentistry</title>
-  <meta name="description" content="Modular interactive Question Bank Hub for 2nd-year Dentistry (Cairo University)." />
+  <title>QBank Hub — Year 2 Dentistry</title>
+  <meta name="description" content="Fast, clean, bilingual dental question bank for Cairo University Year 2 Dentistry." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <div class="app-shell" id="appShell">
-    <!-- Persistent Sidebar (Desktop) / Slide Drawer (Mobile) -->
-    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
-      <div class="sidebar-top">
-        <a href="#dashboard" class="brand" data-route="dashboard">
+  <!-- Slim, opaque sticky Topbar (WCAG 2.2 SC 2.4.11 safe) -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-start">
+        <button class="brand" id="brandBtn" type="button" aria-label="QBank Hub Home">
           <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 28 28" fill="none">
-              <circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2" stroke-opacity="0.35"/>
-              <path d="M14 3a11 11 0 0 1 9.53 5.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-              <circle cx="14" cy="14" r="3.2" fill="currentColor"/>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="7" height="7" rx="1.8" />
+              <rect x="13" y="4" width="7" height="7" rx="1.8" />
+              <rect x="4" y="13" width="7" height="7" rx="1.8" />
+              <path d="M16.5 13v7M13 16.5h7" />
             </svg>
           </span>
-          <span class="brand-text">
-            <strong>QBank Hub</strong>
-            <small data-i18n="brand.sub">Dentistry · Year 2</small>
+          <span class="brand-copy">
+            <span class="brand-title">QBank Hub</span>
+            <span class="brand-sub" data-i18n="brandSub">تانية طب أسنان · جامعة القاهرة</span>
           </span>
-        </a>
-        <button class="icon-btn mobile-only" id="closeSidebarBtn" type="button" aria-label="Close menu"></button>
-      </div>
+        </button>
 
-      <nav class="nav-list" id="navList">
-        <button class="nav-item active" type="button" data-route="dashboard">
-          <span class="nav-icon" data-icon="home"></span>
-          <span class="nav-label" data-i18n="nav.dashboard">Dashboard</span>
-        </button>
-        <button class="nav-item" type="button" data-route="study">
-          <span class="nav-icon" data-icon="layers"></span>
-          <span class="nav-label" data-i18n="nav.study">Practice Setup</span>
-        </button>
-        <button class="nav-item" type="button" data-route="mistakes">
-          <span class="nav-icon" data-icon="alertCircle"></span>
-          <span class="nav-label" data-i18n="nav.mistakes">Mistakes Lab</span>
-          <span class="nav-badge" id="mistakesBadge">0</span>
-        </button>
-        <button class="nav-item" type="button" data-route="bookmarks">
-          <span class="nav-icon" data-icon="bookmark"></span>
-          <span class="nav-label" data-i18n="nav.bookmarks">Bookmarks</span>
-          <span class="nav-badge" id="bookmarksBadge">0</span>
-        </button>
-        <button class="nav-item" type="button" data-route="performance">
-          <span class="nav-icon" data-icon="barChart"></span>
-          <span class="nav-label" data-i18n="nav.performance">Performance</span>
-        </button>
-        <button class="nav-item" type="button" data-route="settings">
-          <span class="nav-icon" data-icon="sliders"></span>
-          <span class="nav-label" data-i18n="nav.settings">Settings</span>
-        </button>
-      </nav>
-
-      <div class="sidebar-footer">
-        <div class="streak-mini" id="sidebarStreak">
-          <span class="streak-dot"></span>
-          <span id="sidebarStreakText">0 day streak</span>
-        </div>
-        <button class="shortcuts-trigger" type="button" id="openShortcutsBtn">
-          <span class="nav-icon" data-icon="keyboard"></span>
-          <span data-i18n="nav.shortcuts">Shortcuts</span>
-          <kbd>?</kbd>
-        </button>
-      </div>
-    </aside>
-
-    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
-
-    <!-- Main Workspace -->
-    <div class="main-column">
-      <header class="topbar">
-        <div class="topbar-left">
-          <button class="icon-btn mobile-only" id="openSidebarBtn" type="button" aria-label="Open menu"></button>
-          <button class="icon-btn desktop-only" id="toggleSidebarDesktopBtn" type="button" aria-label="Toggle sidebar" title="Toggle sidebar (Shift+S)">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="3" width="18" height="18" rx="2"/>
-              <line x1="9" y1="3" x2="9" y2="21"/>
-            </svg>
+        <nav class="top-nav" aria-label="Primary Navigation">
+          <button class="nav-link is-active" data-nav="home" type="button" data-i18n="navHome">الرئيسية</button>
+          <button class="nav-link" data-nav="wrong" type="button">
+            <span data-i18n="navWrong">مراجعة أخطائي</span>
+            <span class="nav-count num" id="navWrongCount" hidden>0</span>
           </button>
-          <div class="topbar-title-wrap">
-            <h1 class="topbar-title" id="topbarTitle" data-i18n="nav.dashboard">Dashboard</h1>
-            <span class="topbar-meta" id="topbarMeta">Cairo University · Term 1 &amp; 2</span>
-          </div>
-        </div>
+          <button class="nav-link" data-nav="bookmarks" type="button">
+            <span data-i18n="navBookmarks">المحفوظة</span>
+            <span class="nav-count num" id="navBmCount" hidden>0</span>
+          </button>
+        </nav>
+      </div>
 
-        <div class="topbar-actions">
-          <div class="lang-switch" role="group" aria-label="UI language">
-            <button type="button" class="lang-btn active" data-lang="en">EN</button>
-            <button type="button" class="lang-btn" data-lang="ar">عربي</button>
-          </div>
-          <button class="icon-btn" id="themeToggleBtn" type="button" aria-label="Toggle theme" title="Toggle theme"></button>
-        </div>
-      </header>
+      <div class="topbar-end">
+        <button class="cmd-trigger" id="cmdOpenBtn" type="button" aria-label="Open Command Palette">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <span class="cmd-trigger-label" data-i18n="searchBtn">بحث</span>
+          <kbd class="kbd" dir="ltr">Ctrl K</kbd>
+        </button>
 
-      <main class="view-stage" id="viewStage" tabindex="-1">
-        <div class="loading-state" id="initialLoader">
-          <div class="orbit-loader" aria-hidden="true"></div>
-          <p data-i18n="state.loading">Loading question bank...</p>
-        </div>
-      </main>
+        <button class="tool-btn" id="langToggleBtn" type="button" aria-label="Switch language">
+          <span id="langToggleLabel" dir="ltr">EN</span>
+        </button>
+
+        <button class="tool-btn" id="themeToggleBtn" type="button" aria-label="Toggle theme" title="System / Light / Dark">
+          <span id="themeIconSlot" aria-hidden="true"></span>
+        </button>
+
+        <button class="tool-btn" id="backupOpenBtn" type="button" aria-label="Backup and Data" title="Backup & Data">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12" />
+            <path d="m7 10 5 5 5-5" />
+            <path d="M4 19h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main stage -->
+  <div class="page-wrap">
+    <!-- Persistent Breadcrumb bar (Trunk Test compliance) -->
+    <nav class="breadcrumbs" id="breadcrumbs" aria-label="Breadcrumb" hidden></nav>
+
+    <main id="mainStage" class="main-stage" tabindex="-1">
+      <div class="loading-card">
+        <div class="spinner" aria-hidden="true"></div>
+        <span>Loading QBank Hub...</span>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>QBank Hub · Year 2 Dentistry · Cairo University</span>
+        <span class="footer-hints">
+          <kbd class="kbd" dir="ltr">Ctrl K</kbd> <span data-i18n="scCmd">البحث السريع</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <kbd class="kbd" dir="ltr">1–4</kbd> <span data-i18n="scAnswer">اختيار الإجابة</span>
+          <span class="sep" aria-hidden="true">·</span>
+          <kbd class="kbd" dir="ltr">F</kbd> <span data-i18n="scFlag">حفظ السؤال</span>
+        </span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Command Palette Modal (Ctrl+K / Cmd+K) -->
+  <div class="modal-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-labelledby="cmdSearchInput" hidden>
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-3.5-3.5" />
+        </svg>
+        <input id="cmdSearchInput" type="text" autocomplete="off" spellcheck="false" data-i18n-placeholder="cmdPlaceholder" placeholder="ابحث عن مادة، تشابتر، وضع، أو أمر..." />
+        <kbd class="kbd" dir="ltr">Esc</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList" role="listbox"></div>
+      <div class="cmd-footer">
+        <span data-i18n="cmdHintNav">↑↓ تنقل</span>
+        <span data-i18n="cmdHintOpen">↵ فتح</span>
+        <span data-i18n="cmdHintEsc">Esc إغلاق</span>
+      </div>
     </div>
   </div>
 
-  <!-- Keyboard Shortcuts Modal -->
-  <div class="modal-backdrop" id="shortcutsModal" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle">
+  <!-- Exam Countdown Manager Modal -->
+  <div class="modal-backdrop" id="examModal" role="dialog" aria-modal="true" aria-labelledby="examModalTitle" hidden>
+    <div class="modal-dialog">
       <div class="modal-head">
-        <h2 id="shortcutsTitle" data-i18n="shortcuts.title">Keyboard Guide</h2>
-        <button class="icon-btn" id="closeShortcutsBtn" type="button" aria-label="Close"></button>
+        <h2 id="examModalTitle" data-i18n="examTitle">أقرب امتحان</h2>
+        <button class="tool-btn" id="examModalClose" type="button" aria-label="Close">✕</button>
       </div>
-      <div class="shortcut-grid">
-        <div class="shortcut-row"><kbd>A – E</kbd> / <kbd>1 – 5</kbd> <span data-i18n="shortcuts.choose">Choose option</span></div>
-        <div class="shortcut-row"><kbd>Enter</kbd> <span data-i18n="shortcuts.next">Next question</span></div>
-        <div class="shortcut-row"><kbd>←</kbd> / <kbd>→</kbd> <span data-i18n="shortcuts.nav">Navigate questions</span></div>
-        <div class="shortcut-row"><kbd>Shift + B</kbd> <span data-i18n="shortcuts.bookmark">Toggle bookmark</span></div>
-        <div class="shortcut-row"><kbd>?</kbd> <span data-i18n="shortcuts.guide">Open this guide</span></div>
-        <div class="shortcut-row"><kbd>Esc</kbd> <span data-i18n="shortcuts.close">Close dialog</span></div>
+      <div class="modal-body">
+        <div id="examListWrap" class="stack-sm"></div>
+        <form id="examAddForm" class="exam-form">
+          <input id="examTitleInput" class="input" type="text" required data-i18n-placeholder="examNamePlaceholder" placeholder="مثال: Oral Histology Final" />
+          <input id="examDateInput" class="input" type="date" required />
+          <button class="btn btn-primary" type="submit" data-i18n="examAdd">إضافة امتحان</button>
+        </form>
       </div>
     </div>
   </div>
 
-  <!-- Toast Container -->
+  <!-- Backup & Data Modal -->
+  <div class="modal-backdrop" id="backupModal" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h2 id="backupModalTitle" data-i18n="backupTitle">النسخ الاحتياطي والبيانات</h2>
+        <button class="tool-btn" id="backupModalClose" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body stack-md">
+        <p class="body-muted" id="backupSummary"></p>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="exportJsonBtn" type="button" data-i18n="exportBtn">تصدير JSON</button>
+          <label class="btn btn-secondary file-btn">
+            <span data-i18n="importBtn">استيراد JSON</span>
+            <input type="file" id="importJsonInput" accept=".json,application/json" hidden />
+          </label>
+        </div>
+        <div class="divider-row">
+          <button class="btn btn-danger-outline" id="resetProgressBtn" type="button" data-i18n="resetBtn">مسح التقدم</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notifications -->
   <div class="toast-region" id="toastRegion" aria-live="polite"></div>
 
-  <script src="js/icons.js"></script>
-  <script src="js/i18n.js"></script>
   <script src="js/storage.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

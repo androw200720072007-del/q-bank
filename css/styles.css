@@ -1625,3 +1625,114 @@ body.low-motion *::after {
     max-width: 1420px;
   }
 }
+
+/* === QBank Hub v9 Upgrades === */
+
+/* 1. Smooth View Transitions API radial circular reveal for Dark / Light toggle */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 9999; }
+
+html.theme-fading,
+html.theme-fading body,
+html.theme-fading .sidebar,
+html.theme-fading .topbar,
+html.theme-fading .surface-card,
+html.theme-fading .kpi-card {
+  transition: background-color 0.34s var(--ease-out), color 0.28s var(--ease-out), border-color 0.28s var(--ease-out) !important;
+}
+
+/* 2. Quiz Focus Mode (Fullscreen / Distraction-Free) */
+.app-shell.quiz-focus-mode .sidebar,
+.app-shell.quiz-focus-mode .sidebar-backdrop,
+.app-shell.quiz-focus-mode .topbar {
+  display: none !important;
+}
+.app-shell.quiz-focus-mode {
+  grid-template-columns: 1fr !important;
+  display: block !important;
+}
+.app-shell.quiz-focus-mode .main-column {
+  margin-inline-start: 0 !important;
+  width: 100% !important;
+}
+.app-shell.quiz-focus-mode .view-stage {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 20px 48px;
+}
+.focus-mode-btn.is-active {
+  background: var(--accent-soft);
+  border-color: var(--border-accent);
+  color: var(--accent-bright);
+}
+
+/* 3. Live Font Size Slider & Preview Card in Settings */
+.font-slider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.font-slider-row input[type="range"] {
+  flex: 1;
+  accent-color: var(--accent);
+  cursor: pointer;
+  height: 6px;
+}
+.font-preview-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  background: var(--bg-recessed);
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.2s var(--ease-out);
+}
+.font-preview-box:hover {
+  border-color: var(--border-accent);
+}
+.font-preview-stem {
+  font-size: calc(15px * var(--ui-font-scale, 1));
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+.font-preview-opt {
+  font-size: calc(13.5px * var(--ui-font-scale, 1));
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.55;
+}
+.font-scale-pill {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--accent-bright);
+  background: var(--accent-soft);
+  padding: 3px 10px;
+  border-radius: var(--r-full);
+  font-size: 0.82rem;
+}
+
+/* 4. Apply --ui-font-scale cleanly to question stems & options */
+.q-stem {
+  font-size: calc(1.06rem * var(--ui-font-scale, 1));
+}
+.opt-text {
+  font-size: calc(0.95rem * var(--ui-font-scale, 1));
+}
+
+/* 5. Chapter count badge cue on Dashboard subject cards */
+.subject-chapters-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent-bright);
+}

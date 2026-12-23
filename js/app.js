@@ -293,6 +293,62 @@
     btn.innerHTML = isDark ? I.sun : I.moon;
   }
 
+  function toggleThemeAnimated(nextTheme, evt) {
+    const prev = document.documentElement.getAttribute("data-theme") || "dark";
+    const target = nextTheme || (prev === "dark" ? "light" : "dark");
+    if (target === prev) return;
+
+    const btn = document.getElementById("themeToggleBtn");
+    const rect = btn ? btn.getBoundingClientRect() : null;
+    const x = evt && typeof evt.clientX === "number" && evt.clientX > 0 ? evt.clientX : (rect ? rect.left + rect.width / 2 : window.innerWidth - 36);
+    const y = evt && typeof evt.clientY === "number" && evt.clientY > 0 ? evt.clientY : (rect ? rect.top + rect.height / 2 : 32);
+    const endRadius = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+
+    const applyNext = () => {
+      app.state.prefs.theme = target;
+      document.documentElement.setAttribute("data-theme", target);
+      window.QBStorage.save(app.state);
+      updateThemeIcon();
+    };
+
+    const reduceMotion = app.state.prefs.lowMotion || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (document.startViewTransition && !reduceMotion) {
+      const vt = document.startViewTransition(applyNext);
+      vt.ready.then(() => {
+        document.documentElement.animate(
+          { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${endRadius}px at ${x}px ${y}px)`] },
+          { duration: 480, easing: "cubic-bezier(0.22, 1, 0.36, 1)", pseudoElement: "::view-transition-new(root)" }
+        );
+      }).catch(() => {});
+    } else if (!reduceMotion) {
+      document.documentElement.classList.add("theme-fading");
+      applyNext();
+      setTimeout(() => document.documentElement.classList.remove("theme-fading"), 360);
+    } else {
+      applyNext();
+    }
+  }
+
+  let isQuizFocusMode = false;
+  function setQuizFocusMode(enabled, tryFullscreen = true) {
+    isQuizFocusMode = Boolean(enabled);
+    const shell = document.getElementById("appShell");
+    if (shell) shell.classList.toggle("quiz-focus-mode", isQuizFocusMode);
+    if (tryFullscreen) {
+      if (isQuizFocusMode && document.documentElement.requestFullscreen && !document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else if (!isQuizFocusMode && document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    }
+    const fBtn = document.getElementById("focusModeBtn");
+    if (fBtn) {
+      fBtn.classList.toggle("is-active", isQuizFocusMode);
+      const isAr = app.state.prefs.lang === "ar";
+      fBtn.textContent = isQuizFocusMode ? (isAr ? "خروج من التركيز" : "Exit Focus") : (isAr ? "وضع التركيز" : "Focus Mode");
+    }
+  }
+
   function hydrateStaticIcons() {
     document.querySelectorAll("[data-icon]").forEach((el) => {
       const name = el.getAttribute("data-icon");
@@ -324,12 +380,8 @@
     document.getElementById("closeSidebarBtn")?.addEventListener("click", closeMobileSidebar);
     document.getElementById("sidebarBackdrop")?.addEventListener("click", closeMobileSidebar);
 
-    document.getElementById("themeToggleBtn")?.addEventListener("click", () => {
-      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      app.state.prefs.theme = next;
-      document.documentElement.setAttribute("data-theme", next);
-      window.QBStorage.save(app.state);
-      updateThemeIcon();
+    document.getElementById("themeToggleBtn")?.addEventListener("click", (e) => {
+      toggleThemeAnimated(null, e);
     });
 
     document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -365,6 +417,14 @@
     if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
 
     const modal = document.getElementById("shortcutsModal");
+    if (e.key.toLowerCase() === "f" && app.route === "session" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      const tag = (document.activeElement && document.activeElement.tagName) || "";
+      if (tag !== "INPUT" && tag !== "TEXTAREA") {
+        e.preventDefault();
+        setQuizFocusMode(!isQuizFocusMode, true);
+        return;
+      }
+    }
     if (e.key === "Escape") {
       if (!modal.hidden) modal.hidden = true;
       closeMobileSidebar();
@@ -439,6 +499,7 @@
   }
 
   function navigate(route) {
+    if (route !== "session" && isQuizFocusMode) setQuizFocusMode(false, true);
     if (route !== "session") stopTimer();
     app.route = route;
     document.querySelectorAll(".nav-item").forEach((btn) => {
@@ -1250,13 +1311,17 @@
           <span>${acc}% ${T("session.accuracy")}</span>
           <span id="sessionTimer">${timerLabel}</span>
         </div>
-        <button type="button" class="btn btn-soft btn-sm" id="finishTopBtn">${I.check} ${T("session.submit")}</button>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="btn btn-sm focus-mode-btn ${isQuizFocusMode ? "is-active" : ""}" id="focusModeBtn" title="Toggle fullscreen focus mode (F)">${isQuizFocusMode ? (app.state.prefs.lang === "ar" ? "خروج من التركيز" : "Exit Focus") : (app.state.prefs.lang === "ar" ? "وضع التركيز" : "Focus Mode")}</button>
+          <button type="button" class="btn btn-soft btn-sm" id="finishTopBtn">${I.check} ${T("session.submit")}</button>
+        </div>
       </div>
       ${bodyHtml}
       ${dotsHtml}
     `;
 
     document.getElementById("exitSessionBtn")?.addEventListener("click", () => navigate("study"));
+    document.getElementById("focusModeBtn")?.addEventListener("click", () => setQuizFocusMode(!isQuizFocusMode, true));
     document.getElementById("finishTopBtn")?.addEventListener("click", finishSession);
     document.getElementById("finishQBtn")?.addEventListener("click", finishSession);
     document.getElementById("prevQBtn")?.addEventListener("click", () => {
@@ -1563,9 +1628,18 @@
         <div class="perf-row">
           <div class="perf-top">
             <strong>${T("settings.fontSize")}</strong>
-            <span>${Math.round((p.fontScale || 1) * 100)}%</span>
+            <span class="font-scale-pill" id="fontScaleValue">${Math.round((p.fontScale || 1) * 100)}%</span>
           </div>
-          <input type="range" id="fontScaleRange" min="0.88" max="1.2" step="0.02" value="${p.fontScale || 1}" style="accent-color:var(--accent);" />
+          <div class="font-slider-row">
+            <span style="font-size:0.78rem;color:var(--text-muted);font-weight:600;">A</span>
+            <input type="range" id="fontScaleRange" min="0.84" max="1.32" step="0.02" value="${p.fontScale || 1}" aria-label="Font size slider" />
+            <span style="font-size:1.22rem;color:var(--text-primary);font-weight:700;">A</span>
+            <button type="button" class="btn btn-sm" id="fontScaleResetBtn" title="Reset font size">100%</button>
+          </div>
+          <div class="font-preview-box">
+            <p class="font-preview-stem">Q: Which beta-lactam antibiotic is active against Pseudomonas aeruginosa?</p>
+            <p class="font-preview-opt">A) Amoxicillin &nbsp;·&nbsp; B) Piperacillin (Correct) &nbsp;·&nbsp; C) Penicillin G</p>
+          </div>
         </div>
         <div class="perf-row">
           <label class="perf-top" style="cursor:pointer;">
@@ -1581,17 +1655,32 @@
         </div>
       </div>`;
 
-    document.getElementById("setDarkBtn")?.addEventListener("click", () => {
-      app.state.prefs.theme = "dark"; window.QBStorage.save(app.state); applyPreferences(); renderSettings(false);
+    document.getElementById("setDarkBtn")?.addEventListener("click", (e) => {
+      toggleThemeAnimated("dark", e);
+      document.getElementById("setDarkBtn")?.classList.add("btn-soft");
+      document.getElementById("setLightBtn")?.classList.remove("btn-soft");
     });
-    document.getElementById("setLightBtn")?.addEventListener("click", () => {
-      app.state.prefs.theme = "light"; window.QBStorage.save(app.state); applyPreferences(); renderSettings(false);
+    document.getElementById("setLightBtn")?.addEventListener("click", (e) => {
+      toggleThemeAnimated("light", e);
+      document.getElementById("setLightBtn")?.classList.add("btn-soft");
+      document.getElementById("setDarkBtn")?.classList.remove("btn-soft");
     });
     document.getElementById("fontScaleRange")?.addEventListener("input", (e) => {
-      app.state.prefs.fontScale = Number(e.target.value);
+      const val = Number(e.target.value);
+      app.state.prefs.fontScale = val;
+      document.documentElement.style.setProperty("--ui-font-scale", String(val));
+      const badge = document.getElementById("fontScaleValue");
+      if (badge) badge.textContent = `${Math.round(val * 100)}%`;
       window.QBStorage.save(app.state);
-      applyPreferences();
-      renderSettings(false);
+    });
+    document.getElementById("fontScaleResetBtn")?.addEventListener("click", () => {
+      app.state.prefs.fontScale = 1;
+      document.documentElement.style.setProperty("--ui-font-scale", "1");
+      const range = document.getElementById("fontScaleRange");
+      if (range) range.value = "1";
+      const badge = document.getElementById("fontScaleValue");
+      if (badge) badge.textContent = "100%";
+      window.QBStorage.save(app.state);
     });
     document.getElementById("lowMotionToggle")?.addEventListener("change", (e) => {
       app.state.prefs.lowMotion = e.target.checked;
@@ -1610,6 +1699,11 @@
     });
   }
 
+  document.addEventListener("fullscreenchange", () => {
+    if (!document.fullscreenElement && isQuizFocusMode) {
+      setQuizFocusMode(false, false);
+    }
+  });
   document.addEventListener("DOMContentLoaded", init);
 
   /* ---------- Desktop Sidebar Collapse (Focus Mode) ---------- */

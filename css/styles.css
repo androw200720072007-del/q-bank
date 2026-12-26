@@ -2498,3 +2498,71 @@ html.theme-fading .kpi-card {
     border-radius: 999px !important;
   }
 }
+
+
+/* =====================================================================
+   v13 CRITICAL FIX: Fix collapsed Liquid Glass rail grid + opacity:0 bug
+   ===================================================================== */
+@media (min-width: 961px) {
+  .app-shell.sidebar-collapsed,
+  .app-shell.desktop-sidebar-collapsed {
+    display: block !important;
+    grid-template-columns: none !important;
+  }
+
+  .app-shell.sidebar-collapsed .sidebar,
+  .app-shell.desktop-sidebar-collapsed .sidebar {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    position: fixed !important;
+    top: 50vh !important;
+    inset-inline-start: 16px !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    width: 76px !important;
+    height: auto !important;
+    padding: 14px 10px !important;
+    border-radius: 30px !important;
+    overflow: visible !important;
+  }
+
+  .app-shell.sidebar-collapsed .main-column,
+  .app-shell.desktop-sidebar-collapsed .main-column {
+    margin-inline-start: 108px !important;
+    width: calc(100% - 108px) !important;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+
+  .app-shell.sidebar-collapsed .topbar,
+  .app-shell.desktop-sidebar-collapsed .topbar {
+    width: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  .app-shell.sidebar-collapsed .view-stage,
+  .app-shell.desktop-sidebar-collapsed .view-stage {
+    max-width: 1380px !important;
+    margin-inline: auto !important;
+    width: 100% !important;
+  }
+
+  /* Ensure every icon inside the glass rail is crisp & visible */
+  .app-shell.sidebar-collapsed .nav-item,
+  .app-shell.desktop-sidebar-collapsed .nav-item {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    visibility: visible !important;
+  }
+}
+
+/* Mobile safety: never push content off-screen when narrow */
+@media (max-width: 960px) {
+  .app-shell.sidebar-collapsed .main-column {
+    margin-inline-start: 0 !important;
+    width: 100% !important;
+  }
+}

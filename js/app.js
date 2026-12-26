@@ -80,8 +80,11 @@
         sidebarDefaultMigratedV24: true,
         donutRange: "all",
         timerSubjectId: "pathology",
-        timerPresetMins: 25
-      }
+        timerPresetMins: 25,
+        defaultQuizCount: 30,
+        soundMuted: false
+      },
+      activeSession: null
     };
   }
 
@@ -131,6 +134,10 @@
   /* Focus picker state */
   let focusSelectedTag = "ALL";
   let focusPickerOpen = false;
+  let focusSelectedChapterIds = new Set();
+  let focusChapterSearchTerm = "";
+  let focusSubjectIdState = store.prefs.timerSubjectId || "pathology";
+  let streakToastTimer = null;
 
   function saveStore() {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch {}
@@ -142,6 +149,150 @@
     const m = String(d.getMonth() + 1).padStart(2, "0");
     const day = String(d.getDate()).padStart(2, "0");
     return `${y}-${m}-${day}`;
+  }
+
+  function fmtHHMMSS(totalSec) {
+    const s = Math.max(0, Math.floor(Number(totalSec) || 0));
+    const hh = String(Math.floor(s / 3600)).padStart(2, "0");
+    const mm = String(Math.floor((s % 3600) / 60)).padStart(2, "0");
+    const ss = String(s % 60).padStart(2, "0");
+    return `${hh}:${mm}:${ss}`;
+  }
+
+  function playStreakSound(streak) {
+    if (store.prefs.soundMuted) return;
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      const ctx = new AudioCtx();
+      const notes = streak >= 15 ? [523.25, 659.25, 783.99, 1046.5] : [523.25, 659.25, 783.99];
+      notes.forEach((freq, i) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "triangle";
+        osc.frequency.value = freq;
+        const start = ctx.currentTime + i * 0.07;
+        gain.gain.setValueAtTime(0.0001, start);
+        gain.gain.exponentialRampToValueAtTime(0.11, start + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.24);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(start);
+        osc.stop(start + 0.26);
+      });
+      setTimeout(() => { try { ctx.close(); } catch {} }, 600);
+    } catch {}
+  }
+
+  function showStreakToast(streak) {
+    const el = document.getElementById("streakToast");
+    const textEl = document.getElementById("streakToastText");
+    if (!el || !textEl) return;
+    const isAr = store.prefs.lang === "ar";
+    textEl.textContent = isAr
+      ? `برافو! ${streak} إجابات صح ورا بعض`
+      : `Nice! ${streak} correct in a row`;
+    el.classList.remove("show");
+    void el.offsetWidth;
+    el.classList.add("show");
+    playStreakSound(streak);
+    clearTimeout(streakToastTimer);
+    streakToastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+  }
+
+  function applyQuestionLimit(pool, count) {
+    const n = Number(count) || 0;
+    if (n <= 0 || pool.length <= n) return pool;
+    return pool.slice(0, n);
+  }
+
+  function renderCountPickerHTML(prefix, currentVal) {
+    const presets = [10, 20, 30, 50, 0];
+    const isPreset = presets.includes(Number(currentVal));
+    return presets.map(v => {
+      const active = Number(currentVal) === v ? "active-chip" : "";
+      const label = v === 0 ? "All" : String(v);
+      return `<button type="button" data-${prefix}count="${v}" class="chip font-semibold ${active}">${label}</button>`;
+    }).join("") + `<input type="number" id="${prefix}CountCustom" min="1" max="2000" placeholder="Custom" value="${isPreset ? "" : (currentVal || "")}" class="count-input-mini" aria-label="Custom question count" />`;
+  }
+
+  function persistActiveSession() {
+    if (!activeQuiz || activeQuiz.summaryShown) return;
+    store.activeSession = {
+      title: activeQuiz.title,
+      color: activeQuiz.color,
+      subjectId: activeQuiz.subjectId,
+      questionIds: activeQuiz.questions.map(q => q.id),
+      idx: activeQuiz.idx,
+      inFocus: !!activeQuiz.inFocus,
+      startTs: activeQuiz.startTs,
+      streak: activeQuiz.streak || 0,
+      bestStreak: activeQuiz.bestStreak || 0,
+      sessionWrongIds: activeQuiz.sessionWrongIds || [],
+      sessionCorrectIds: activeQuiz.sessionCorrectIds || [],
+      meta: activeQuiz.meta || null
+    };
+    saveStore();
+  }
+
+  function renderResumeBanner() {
+    const mount = document.getElementById("resumeSessionMount");
+    if (!mount) return;
+    const ses = store.activeSession;
+    if (!ses || !Array.isArray(ses.questionIds) || !ses.questionIds.length) {
+      mount.classList.add("hidden");
+      mount.innerHTML = "";
+      return;
+    }
+    const validQs = ses.questionIds.map(id => questionsById[id]).filter(Boolean);
+    if (!validQs.length) {
+      store.activeSession = null;
+      saveStore();
+      mount.classList.add("hidden");
+      return;
+    }
+    const qPos = Math.min(ses.idx + 1, validQs.length);
+    mount.classList.remove("hidden");
+    mount.innerHTML = `
+      <div class="resume-banner">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background:${ses.color || "#10b981"};"></span>
+          <div class="min-w-0">
+            <div class="text-sm font-bold truncate">Resume: ${esc(ses.title)}</div>
+            <div class="text-xs" style="color: var(--text-muted);">Question ${qPos} of ${validQs.length} · Best streak: ${ses.bestStreak || 0}</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="discardSessionBtn" class="btn-ghost px-3 py-1.5 text-xs font-semibold">Discard</button>
+          <button type="button" id="resumeSessionBtn" class="btn-emerald px-4 py-1.5 text-xs font-semibold">Resume</button>
+        </div>
+      </div>`;
+    document.getElementById("discardSessionBtn").onclick = () => {
+      store.activeSession = null;
+      saveStore();
+      renderResumeBanner();
+      showToast("Saved session discarded");
+    };
+    document.getElementById("resumeSessionBtn").onclick = () => {
+      activeQuiz = {
+        title: ses.title,
+        color: ses.color || "#10b981",
+        subjectId: ses.subjectId,
+        questions: validQs,
+        idx: Math.min(ses.idx || 0, validQs.length - 1),
+        showExp: false,
+        inFocus: false,
+        startTs: ses.startTs || Date.now(),
+        streak: ses.streak || 0,
+        bestStreak: ses.bestStreak || 0,
+        sessionWrongIds: Array.isArray(ses.sessionWrongIds) ? ses.sessionWrongIds : [],
+        sessionCorrectIds: Array.isArray(ses.sessionCorrectIds) ? ses.sessionCorrectIds : [],
+        meta: ses.meta || null,
+        summaryShown: false
+      };
+      openOverlay(activeQuiz.title, activeQuiz.color, `<div id="overlayQuizMount"></div>`);
+      renderActiveQuiz();
+    };
   }
 
   function fmtDur(totalSec) {
@@ -763,10 +914,15 @@
     }
 
     const meta = SUBJECT_META[curId] || SUBJECT_META.pathology;
-    const mm = String(Math.floor(timerSecondsLeft / 60)).padStart(2, "0");
-    const ss = String(timerSecondsLeft % 60).padStart(2, "0");
-    const txt = `${mm}:${ss}`;
-    const totalSec = (store.prefs.timerPresetMins || 25) * 60;
+    const txt = fmtHHMMSS(timerSecondsLeft);
+    const totalSec = Math.max(60, (store.prefs.timerPresetMins || 25) * 60);
+    const chInput = document.getElementById("customTimerHours");
+    const cmInput = document.getElementById("customTimerMins");
+    if (chInput && document.activeElement !== chInput && cmInput && document.activeElement !== cmInput) {
+      const pMins = Number(store.prefs.timerPresetMins) || 25;
+      chInput.value = String(Math.floor(pMins / 60));
+      cmInput.value = String(pMins % 60);
+    }
     const frac = Math.max(0, Math.min(1, timerSecondsLeft / totalSec));
 
     document.getElementById("timerDisplay").textContent = txt;
@@ -900,6 +1056,7 @@
     renderActivityPanel();
     renderExamCard();
     renderTimerUI();
+    renderResumeBanner();
     renderWrongAndBookmarks();
     attachSpotlight();
     if (window.lucide) lucide.createIcons();
@@ -1026,9 +1183,10 @@
                 <button type="button" id="smSelNoneBtn" class="font-semibold bg-transparent border-none cursor-pointer" style="color: var(--text-muted);">None</button>
               </div>
             </div>
-            <div class="flex flex-col gap-2 max-h-60 overflow-y-auto pr-1" id="smChList">
+            <div class="flex flex-col gap-2" id="smChList">
               ${s.chapters.map(c => {
                 const cSolved = c.questions.filter(q => !!store.answers[q.id]).length;
+                const cNew = Math.max(0, c.questions.length - cSolved);
                 const checked = selectedChIds.has(c.id) ? "checked" : "";
                 return `
                   <label class="chapter-row">
@@ -1036,9 +1194,23 @@
                       <input type="checkbox" data-smch="${esc(c.id)}" ${checked} />
                       <span class="text-sm font-medium truncate">${esc(c.title)}</span>
                     </div>
-                    <span class="text-xs font-semibold flex-shrink-0" style="color: var(--text-muted);">${cSolved}/${c.questions.length}</span>
+                    <div class="flex items-center gap-1.5 flex-shrink-0">
+                      <span class="unsolved-pill ${cNew === 0 ? "done" : ""}">${cNew === 0 ? "Done" : `${cNew} new`}</span>
+                      <span class="text-xs font-semibold" style="color: var(--text-muted);">${cSolved}/${c.questions.length}</span>
+                    </div>
                   </label>`;
               }).join("")}
+            </div>
+          </div>
+
+          <!-- Question Count Selector -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold" style="color: var(--text-muted);">Number of Questions</span>
+              <span class="text-[11px] font-semibold" style="color: var(--accent);" id="smCountSummary">${(store.prefs.defaultQuizCount || 0) === 0 ? "All selected" : `${store.prefs.defaultQuizCount} Qs`}</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5" id="smCountRow">
+              ${renderCountPickerHTML("sm", store.prefs.defaultQuizCount)}
             </div>
           </div>
 
@@ -1107,25 +1279,60 @@
         selectedChIds = new Set();
         renderModalContent();
       };
+      document.querySelectorAll("#smCountRow [data-smcount]").forEach(btn => {
+        btn.onclick = () => {
+          store.prefs.defaultQuizCount = Number(btn.dataset.smcount);
+          saveStore();
+          renderModalContent();
+        };
+      });
+      const smCustomInput = document.getElementById("smCountCustom");
+      if (smCustomInput) {
+        smCustomInput.oninput = () => {
+          const val = parseInt(smCustomInput.value, 10);
+          if (val > 0) {
+            store.prefs.defaultQuizCount = val;
+            saveStore();
+            document.querySelectorAll("#smCountRow [data-smcount]").forEach(b => b.classList.remove("active-chip"));
+            const sumEl = document.getElementById("smCountSummary");
+            if (sumEl) sumEl.textContent = `${val} Qs`;
+          }
+        };
+      }
+
       document.getElementById("smStartSelectedBtn").onclick = () => {
-        const pool = filterPool("selected");
-        if (!pool.length) { showToast("No questions match your selection."); return; }
-        launchQuiz({ title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: false });
+        const fullPool = filterPool("selected");
+        if (!fullPool.length) { showToast("No questions match your selection."); return; }
+        const reqCount = Number(store.prefs.defaultQuizCount) || 0;
+        const pool = applyQuestionLimit(fullPool, reqCount);
+        if (reqCount > 0 && fullPool.length < reqCount) showToast(`Starting with all ${fullPool.length} available questions`);
+        launchQuiz({
+          title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: false,
+          meta: { chapterIds: Array.from(selectedChIds), tag: selectedTag, requestedCount: reqCount || 30 }
+        });
       };
       document.getElementById("smUnsolvedBtn").onclick = () => {
-        const pool = filterPool("unsolved");
-        if (!pool.length) { showToast("All selected questions are already solved!"); return; }
-        launchQuiz({ title: `${s.short} · Unsolved`, color: s.color, subjectId: s.id, questions: pool, inFocus: false });
+        const fullPool = filterPool("unsolved");
+        if (!fullPool.length) { showToast("All selected questions are already solved!"); return; }
+        const reqCount = Number(store.prefs.defaultQuizCount) || 0;
+        const pool = applyQuestionLimit(fullPool, reqCount);
+        if (reqCount > 0 && fullPool.length < reqCount) showToast(`Starting with all ${fullPool.length} unsolved questions`);
+        launchQuiz({
+          title: `${s.short} · Unsolved`, color: s.color, subjectId: s.id, questions: pool, inFocus: false,
+          meta: { chapterIds: Array.from(selectedChIds), tag: "Unsolved", requestedCount: reqCount || 30 }
+        });
       };
       document.getElementById("smMistakesBtn").onclick = () => {
-        const pool = filterPool("mistakes");
-        if (!pool.length) return;
-        launchQuiz({ title: `${s.short} · Mistakes`, color: "#f43f5e", subjectId: s.id, questions: pool, inFocus: false });
+        const fullPool = filterPool("mistakes");
+        if (!fullPool.length) return;
+        const pool = applyQuestionLimit(fullPool, Number(store.prefs.defaultQuizCount) || 0);
+        launchQuiz({ title: `${s.short} · Mistakes`, color: "#f43f5e", subjectId: s.id, questions: pool, inFocus: false, meta: { chapterIds: Array.from(selectedChIds), tag: "Wrong", requestedCount: 30 } });
       };
       document.getElementById("smSavedBtn").onclick = () => {
-        const pool = filterPool("saved");
-        if (!pool.length) return;
-        launchQuiz({ title: `${s.short} · Saved`, color: "#06b6d4", subjectId: s.id, questions: pool, inFocus: false });
+        const fullPool = filterPool("saved");
+        if (!fullPool.length) return;
+        const pool = applyQuestionLimit(fullPool, Number(store.prefs.defaultQuizCount) || 0);
+        launchQuiz({ title: `${s.short} · Saved`, color: "#06b6d4", subjectId: s.id, questions: pool, inFocus: false, meta: { chapterIds: Array.from(selectedChIds), tag: "Bookmarked", requestedCount: 30 } });
       };
       document.getElementById("smOpenTimerBtn").onclick = () => {
         store.prefs.timerSubjectId = s.id;
@@ -1207,9 +1414,15 @@
     launchQuiz({ title: "Quick Quiz", color: "#10b981", subjectId: pool[0].subjectId, questions: pool, inFocus: false });
   }
 
-  function launchQuiz({ title, color, subjectId, questions, inFocus }) {
+  function launchQuiz({ title, color, subjectId, questions, inFocus, meta = null }) {
     if (!questions || !questions.length) { showToast("No matching questions."); return; }
-    activeQuiz = { title, color, subjectId, questions, idx: 0, showExp: false, inFocus: !!inFocus, startTs: Date.now() };
+    activeQuiz = {
+      title, color, subjectId, questions, idx: 0, showExp: false, inFocus: !!inFocus,
+      startTs: Date.now(), streak: 0, bestStreak: 0,
+      sessionWrongIds: [], sessionCorrectIds: [],
+      meta, summaryShown: false
+    };
+    persistActiveSession();
     if (inFocus) {
       document.getElementById("focusTimerStage").classList.add("hidden");
       document.getElementById("focusQuizStage").classList.remove("hidden");
@@ -1246,6 +1459,8 @@
             }).join("")}
           </div>
           <div class="flex items-center gap-1.5">
+            ${(activeQuiz.streak || 0) >= 2 ? `<span class="chip font-bold" style="background:rgba(16,185,129,0.14); color:#059669; border-color:rgba(16,185,129,0.35);">🔥 ${activeQuiz.streak}</span>` : ""}
+            <button type="button" id="qzSoundBtn" class="chip font-semibold" title="Toggle celebration sound">${store.prefs.soundMuted ? "🔇" : "🔔"}</button>
             <button type="button" id="qzBmBtn" class="chip inline-flex items-center gap-1 font-semibold">
               <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isBm ? "fill-current text-cyan-500" : ""}"></i>
               <span>${isBm ? "Saved" : "Save"}</span>
@@ -1287,7 +1502,7 @@
           </div>
           <button type="button" id="qzNextBtn" class="btn-emerald px-4 py-2 text-xs font-semibold">${activeQuiz.idx < activeQuiz.questions.length - 1 ? "Next →" : "Finish"}</button>
         </div>
-        <div class="text-[11px] text-center" style="color: var(--text-muted);">Shortcuts: 1–5 / A–E answer · ← / → nav · R reset · E explanation · B bookmark</div>
+        <div class="text-[11px] text-center" style="color: var(--text-muted);">Shortcuts: 1–5 answer · Enter/Space next · ← / → nav · R reset · E exp · B bookmark</div>
       </div>`;
 
     if (window.lucide) lucide.createIcons();
@@ -1295,6 +1510,13 @@
     mount.querySelectorAll("[data-qopt]").forEach(btn => {
       btn.onclick = () => pickQuizOption(Number(btn.dataset.qopt));
     });
+    const soundBtn = document.getElementById("qzSoundBtn");
+    if (soundBtn) soundBtn.onclick = () => {
+      store.prefs.soundMuted = !store.prefs.soundMuted;
+      saveStore();
+      renderActiveQuiz();
+      showToast(store.prefs.soundMuted ? "Celebration sound muted" : "Celebration sound on");
+    };
     document.getElementById("qzBmBtn").onclick = () => toggleQuizBookmark();
     document.getElementById("qzRepBtn").onclick = () => {
       if (store.reported[q.id]) delete store.reported[q.id];
@@ -1303,9 +1525,9 @@
       renderActiveQuiz();
       showToast(store.reported[q.id] ? "Flagged for review" : "Report removed");
     };
-    document.getElementById("qzPrevBtn").onclick = () => { if (activeQuiz.idx > 0) { activeQuiz.idx--; activeQuiz.showExp = false; renderActiveQuiz(); } };
+    document.getElementById("qzPrevBtn").onclick = () => { if (activeQuiz.idx > 0) { activeQuiz.idx--; activeQuiz.showExp = false; persistActiveSession(); renderActiveQuiz(); } };
     document.getElementById("qzNextBtn").onclick = () => {
-      if (activeQuiz.idx < activeQuiz.questions.length - 1) { activeQuiz.idx++; activeQuiz.showExp = false; renderActiveQuiz(); }
+      if (activeQuiz.idx < activeQuiz.questions.length - 1) { activeQuiz.idx++; activeQuiz.showExp = false; persistActiveSession(); renderActiveQuiz(); }
       else finishActiveQuiz();
     };
     document.getElementById("qzResetBtn").onclick = () => { delete store.answers[q.id]; saveStore(); renderActiveQuiz(); };
@@ -1321,14 +1543,20 @@
     const today = todayKey();
     store.activity[today] = (Number(store.activity[today]) || 0) + 1;
     if (correct) {
+      activeQuiz.streak = (activeQuiz.streak || 0) + 1;
+      activeQuiz.bestStreak = Math.max(activeQuiz.bestStreak || 0, activeQuiz.streak);
+      if (!activeQuiz.sessionCorrectIds.includes(q.id)) activeQuiz.sessionCorrectIds.push(q.id);
+      if (activeQuiz.streak % 5 === 0) showStreakToast(activeQuiz.streak);
       if (store.mistakes[q.id]) {
         store.resolvedMistakes[q.id] = { count: store.mistakes[q.id], resolvedAt: Date.now() };
         delete store.mistakes[q.id];
       }
     } else {
+      activeQuiz.streak = 0;
+      if (!activeQuiz.sessionWrongIds.includes(q.id)) activeQuiz.sessionWrongIds.push(q.id);
       store.mistakes[q.id] = (Number(store.mistakes[q.id]) || 0) + 1;
     }
-    saveStore();
+    persistActiveSession();
     renderSnapshotAndBars();
     renderHeatmap();
     renderActiveQuiz();
@@ -1350,17 +1578,135 @@
     if (elapsedSec >= 10 && !activeQuiz.inFocus) {
       logStudySeconds(activeQuiz.subjectId, elapsedSec, `Quiz: ${activeQuiz.title}`, "quiz");
     }
-    if (activeQuiz.inFocus) {
+    store.activeSession = null;
+    saveStore();
+
+    const mount = activeQuiz.inFocus
+      ? document.getElementById("focusQuizBody")
+      : document.getElementById("overlayQuizMount");
+    if (!mount) {
+      const wasFocus = activeQuiz.inFocus;
       activeQuiz = null;
-      document.getElementById("focusQuizStage").classList.add("hidden");
-      document.getElementById("focusTimerStage").classList.remove("hidden");
+      if (wasFocus) {
+        document.getElementById("focusQuizStage").classList.add("hidden");
+        document.getElementById("focusTimerStage").classList.remove("hidden");
+      } else closeOverlay();
       renderAll();
-    } else {
-      activeQuiz = null;
-      closeOverlay();
-      renderAll();
-      showToast("Quiz finished & saved!");
+      return;
     }
+
+    const total = activeQuiz.questions.length;
+    const sessionAnswers = activeQuiz.questions.map(q => ({ q, a: store.answers[q.id] })).filter(x => !!x.a);
+    const correctCount = sessionAnswers.filter(x => x.a.correct).length;
+    const wrongQs = sessionAnswers.filter(x => !x.a.correct).map(x => x.q);
+    const wrongCount = wrongQs.length;
+    const accuracy = sessionAnswers.length ? Math.round((correctCount / sessionAnswers.length) * 100) : 0;
+    const bestStreak = activeQuiz.bestStreak || 0;
+    const highScore = accuracy >= 80 && sessionAnswers.length >= 3;
+
+    // Find remaining UNSOLVED questions from the same chapter selection
+    const s = subjects.find(x => x.id === activeQuiz.subjectId);
+    const chIds = (activeQuiz.meta && Array.isArray(activeQuiz.meta.chapterIds) && activeQuiz.meta.chapterIds.length)
+      ? new Set(activeQuiz.meta.chapterIds)
+      : null;
+    let remainingNew = [];
+    if (s) {
+      const scope = chIds ? s.chapters.filter(c => chIds.has(c.id)).flatMap(c => c.questions) : s.questions;
+      remainingNew = scope.filter(q => !store.answers[q.id]);
+    }
+    const batchTarget = (activeQuiz.meta && activeQuiz.meta.requestedCount) || Number(store.prefs.defaultQuizCount) || 30;
+    const nextBatchCount = remainingNew.length ? Math.min(batchTarget, remainingNew.length) : 0;
+    const isAr = store.prefs.lang === "ar";
+    const headline = highScore
+      ? (isAr ? `أداء ممتاز! جبت ${accuracy}%` : `Awesome score! ${accuracy}%`)
+      : (isAr ? `خلصت الجلسة — ${accuracy}%` : `Session Complete — ${accuracy}%`);
+    const recLine = highScore && nextBatchCount > 0
+      ? (isAr ? `جاهز تكمل كمان ${nextBatchCount} سؤال جديد من نفس الشابتر؟` : `Ready for ${nextBatchCount} more new questions from the same chapter?`)
+      : (remainingNew.length === 0
+          ? (isAr ? "ممتاز! خلصت كل الأسئلة الجديدة في الشابتر ده." : "All new questions in this chapter are finished!")
+          : (isAr ? `متاح لسه ${remainingNew.length} سؤال جديد في نفس الشابتر.` : `${remainingNew.length} new questions remain in this chapter.`));
+
+    activeQuiz.summaryShown = true;
+    const ctxRef = activeQuiz;
+    renderAll();
+
+    mount.innerHTML = `
+      <div class="flex flex-col gap-5 text-center py-2">
+        <div class="mx-auto w-14 h-14 rounded-2xl flex items-center justify-center text-2xl" style="background: ${highScore ? "rgba(16,185,129,0.16)" : "rgba(6,182,212,0.14)"};">
+          ${highScore ? "🏆" : "📊"}
+        </div>
+        <div>
+          <h3 class="text-xl font-bold">${headline}</h3>
+          <p class="text-xs sm:text-sm mt-1.5" style="color: var(--text-muted);">${recLine}</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div class="summary-stat-box">
+            <div class="text-lg font-bold text-emerald-500">${correctCount}</div>
+            <div class="text-[11px]" style="color: var(--text-muted);">Correct</div>
+          </div>
+          <div class="summary-stat-box">
+            <div class="text-lg font-bold text-rose-500">${wrongCount}</div>
+            <div class="text-[11px]" style="color: var(--text-muted);">Wrong</div>
+          </div>
+          <div class="summary-stat-box">
+            <div class="text-lg font-bold">🔥 ${bestStreak}</div>
+            <div class="text-[11px]" style="color: var(--text-muted);">Best Streak</div>
+          </div>
+          <div class="summary-stat-box">
+            <div class="text-lg font-bold tabular-nums">${fmtHHMMSS(elapsedSec)}</div>
+            <div class="text-[11px]" style="color: var(--text-muted);">Time (${sessionAnswers.length}/${total})</div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+          ${nextBatchCount > 0 ? `
+            <button type="button" id="sumNextNewBtn" class="btn-emerald flex-1 py-2.5 px-4 text-sm font-semibold">
+              ${nextBatchCount} New Qs (Same Chapter)
+            </button>` : `
+            <button type="button" id="sumChooseOtherBtn" class="btn-emerald flex-1 py-2.5 px-4 text-sm font-semibold">
+              Choose Another Chapter
+            </button>`}
+          <button type="button" id="sumReviewWrongBtn" class="btn-ghost flex-1 py-2.5 px-4 text-sm font-semibold" ${wrongCount === 0 ? "disabled style='opacity:.45;cursor:not-allowed;'" : ""}>
+            Review Mistakes (${wrongCount})
+          </button>
+          <button type="button" id="sumChangeChBtn" class="btn-coral flex-1 py-2.5 px-4 text-sm font-semibold">
+            Change Chapter
+          </button>
+        </div>
+      </div>`;
+
+    if (window.lucide) lucide.createIcons();
+
+    const nextNewBtn = document.getElementById("sumNextNewBtn");
+    if (nextNewBtn) {
+      nextNewBtn.onclick = () => {
+        const pool = remainingNew.slice(0, nextBatchCount);
+        launchQuiz({ title: `${s ? s.short : "Quiz"} · New`, color: ctxRef.color, subjectId: ctxRef.subjectId, questions: pool, inFocus: ctxRef.inFocus, meta: ctxRef.meta });
+      };
+    }
+    const otherBtn = document.getElementById("sumChooseOtherBtn");
+    const changeBtn = document.getElementById("sumChangeChBtn");
+    const goChange = () => {
+      if (ctxRef.inFocus) {
+        activeQuiz = null;
+        document.getElementById("focusQuizStage").classList.add("hidden");
+        document.getElementById("focusTimerStage").classList.remove("hidden");
+        focusPickerOpen = true;
+        document.getElementById("focusPickerPanel").classList.add("open");
+        populateFocusPicker(ctxRef.subjectId);
+      } else {
+        activeQuiz = null;
+        openSubjectModal(ctxRef.subjectId);
+      }
+    };
+    if (otherBtn) otherBtn.onclick = goChange;
+    if (changeBtn) changeBtn.onclick = goChange;
+
+    document.getElementById("sumReviewWrongBtn").onclick = () => {
+      if (!wrongQs.length) return;
+      launchQuiz({ title: "Session Mistakes", color: "#f43f5e", subjectId: ctxRef.subjectId, questions: wrongQs, inFocus: ctxRef.inFocus, meta: ctxRef.meta });
+    };
   }
 
   /* Exam Modal */
@@ -1523,26 +1869,119 @@
     renderTimerUI();
   }
 
-  /* Focus Mode */
-  function populateFocusPicker(subjectId) {
-    const subSel = document.getElementById("focusSubjectSelect");
-    const chapSel = document.getElementById("focusChapterSelect");
-    const tagBox = document.getElementById("focusTagChips");
-    const countEl = document.getElementById("focusPickerCount");
-    const s = subjects.find(x => x.id === subjectId) || subjects[0];
-    if (!s) return;
+  /* Focus Mode: Glass Cards Picker with Search, Multi-select & Question Count */
+  function getFocusFilteredPool() {
+    const s = subjects.find(x => x.id === focusSubjectIdState) || subjects[0];
+    if (!s) return [];
+    let pool = s.chapters.filter(c => focusSelectedChapterIds.has(c.id)).flatMap(c => c.questions);
+    if (focusSelectedTag === "Unsolved") pool = pool.filter(q => !store.answers[q.id]);
+    else if (focusSelectedTag === "Bookmarked") pool = pool.filter(q => !!store.bookmarks[q.id]);
+    else if (focusSelectedTag === "Wrong") pool = pool.filter(q => !!store.mistakes[q.id]);
+    else if (focusSelectedTag !== "ALL") pool = pool.filter(q => q.tags.includes(focusSelectedTag));
+    return pool;
+  }
 
-    subSel.innerHTML = subjects.map(x => `<option value="${x.id}" ${x.id === s.id ? "selected" : ""}>${store.prefs.lang === "ar" ? x.ar : x.name} (${x.questions.length} Qs)</option>`).join("");
-    chapSel.innerHTML = `<option value="ALL">All Chapters (${s.questions.length} Qs)</option>` +
-      s.chapters.map(c => `<option value="${esc(c.id)}">${esc(c.title)} (${c.questions.length})</option>`).join("");
+  function updateFocusPickerSummary() {
+    const countEl = document.getElementById("focusPickerCount");
+    const labelEl = document.getElementById("focusStartQuizLabel");
+    const pool = getFocusFilteredPool();
+    const req = Number(store.prefs.defaultQuizCount) || 0;
+    const finalCount = req > 0 ? Math.min(req, pool.length) : pool.length;
+    if (countEl) countEl.textContent = `${pool.length} matching`;
+    if (labelEl) labelEl.textContent = finalCount > 0 ? `Start Solving (${finalCount} Qs)` : "No Matching Questions";
+  }
+
+  function populateFocusPicker(subjectId, resetChapters = false) {
+    const subBox = document.getElementById("focusSubjectCards");
+    const chBox = document.getElementById("focusChapterList");
+    const tagBox = document.getElementById("focusTagChips");
+    const countRow = document.getElementById("focusCountRow");
+    const searchInput = document.getElementById("focusChapterSearch");
+    const s = subjects.find(x => x.id === subjectId) || subjects[0];
+    if (!s || !subBox || !chBox) return;
+
+    if (focusSubjectIdState !== s.id || resetChapters || focusSelectedChapterIds.size === 0) {
+      focusSubjectIdState = s.id;
+      focusSelectedChapterIds = new Set(s.chapters.map(c => c.id));
+    }
+
+    subBox.innerHTML = subjects.map(x => `
+      <button type="button" data-fsub="${x.id}" class="focus-subject-pill ${x.id === s.id ? "active" : ""}">
+        <span class="w-2 h-2 rounded-full flex-shrink-0" style="background:${x.color};"></span>
+        <span>${store.prefs.lang === "ar" ? x.ar : x.short}</span>
+        <span class="text-[10px]" style="color: var(--text-muted);">${x.questions.length}</span>
+      </button>`).join("");
+
+    subBox.querySelectorAll("[data-fsub]").forEach(btn => {
+      btn.onclick = () => {
+        store.prefs.timerSubjectId = btn.dataset.fsub;
+        saveStore();
+        focusChapterSearchTerm = "";
+        if (searchInput) searchInput.value = "";
+        populateFocusPicker(btn.dataset.fsub, true);
+        renderTimerUI();
+      };
+    });
+
+    const term = (focusChapterSearchTerm || "").trim().toLowerCase();
+    const visibleCh = s.chapters.filter(c => !term || c.title.toLowerCase().includes(term));
+    chBox.innerHTML = visibleCh.length ? visibleCh.map(c => {
+      const cSolved = c.questions.filter(q => !!store.answers[q.id]).length;
+      const cNew = Math.max(0, c.questions.length - cSolved);
+      const checked = focusSelectedChapterIds.has(c.id);
+      return `
+        <label class="focus-chapter-card ${checked ? "selected" : ""}">
+          <div class="flex items-center gap-2 min-w-0">
+            <input type="checkbox" data-fch="${esc(c.id)}" ${checked ? "checked" : ""} />
+            <span class="text-xs font-semibold truncate">${esc(c.title)}</span>
+          </div>
+          <div class="flex items-center gap-1.5 flex-shrink-0">
+            <span class="unsolved-pill ${cNew === 0 ? "done" : ""}">${cNew === 0 ? "Done" : `${cNew} new`}</span>
+            <span class="text-[11px]" style="color: var(--text-muted);">${cSolved}/${c.questions.length}</span>
+          </div>
+        </label>`;
+    }).join("") : `<div class="text-xs py-3 text-center" style="color: var(--text-muted);">No chapters match "${esc(term)}"</div>`;
+
+    chBox.querySelectorAll("[data-fch]").forEach(chk => {
+      chk.onchange = () => {
+        if (chk.checked) focusSelectedChapterIds.add(chk.dataset.fch);
+        else focusSelectedChapterIds.delete(chk.dataset.fch);
+        chk.closest(".focus-chapter-card")?.classList.toggle("selected", chk.checked);
+        updateFocusPickerSummary();
+      };
+    });
 
     const allTags = ["ALL", "Unsolved", ...s.tags, "Bookmarked", "Wrong"];
     if (!allTags.includes(focusSelectedTag)) focusSelectedTag = "ALL";
     tagBox.innerHTML = allTags.map(t => `<button type="button" data-ftag="${esc(t)}" class="chip ${focusSelectedTag === t ? "active-chip" : ""}">${t === "Past Exams" ? "★ " + t : esc(t)}</button>`).join("");
     tagBox.querySelectorAll("[data-ftag]").forEach(b => {
-      b.onclick = () => { focusSelectedTag = b.dataset.ftag; populateFocusPicker(subSel.value); };
+      b.onclick = () => { focusSelectedTag = b.dataset.ftag; populateFocusPicker(s.id, false); };
     });
-    countEl.textContent = `${s.questions.length} Qs · ${s.chapters.length} ch`;
+
+    if (countRow) {
+      countRow.innerHTML = renderCountPickerHTML("fc", store.prefs.defaultQuizCount);
+      countRow.querySelectorAll("[data-fccount]").forEach(b => {
+        b.onclick = () => {
+          store.prefs.defaultQuizCount = Number(b.dataset.fccount);
+          saveStore();
+          populateFocusPicker(s.id, false);
+        };
+      });
+      const fcInput = document.getElementById("fcCountCustom");
+      if (fcInput) {
+        fcInput.oninput = () => {
+          const val = parseInt(fcInput.value, 10);
+          if (val > 0) {
+            store.prefs.defaultQuizCount = val;
+            saveStore();
+            countRow.querySelectorAll("[data-fccount]").forEach(b => b.classList.remove("active-chip"));
+            updateFocusPickerSummary();
+          }
+        };
+      }
+    }
+
+    updateFocusPickerSummary();
   }
 
   function openFocusMode() {
@@ -1747,25 +2186,60 @@
     document.getElementById("focusPickerPanel").classList.toggle("open", focusPickerOpen);
     if (focusPickerOpen) populateFocusPicker(store.prefs.timerSubjectId);
   };
-  document.getElementById("focusSubjectSelect").onchange = e => {
-    store.prefs.timerSubjectId = e.target.value;
-    saveStore();
-    populateFocusPicker(store.prefs.timerSubjectId);
-    renderTimerUI();
-  };
+  const focusSearchEl = document.getElementById("focusChapterSearch");
+  if (focusSearchEl) {
+    focusSearchEl.oninput = () => {
+      focusChapterSearchTerm = focusSearchEl.value;
+      populateFocusPicker(focusSubjectIdState, false);
+    };
+  }
+  const focusSelAllBtn = document.getElementById("focusSelAllBtn");
+  if (focusSelAllBtn) {
+    focusSelAllBtn.onclick = () => {
+      const s = subjects.find(x => x.id === focusSubjectIdState);
+      if (!s) return;
+      focusSelectedChapterIds = new Set(s.chapters.map(c => c.id));
+      populateFocusPicker(s.id, false);
+    };
+  }
+  const focusSelNoneBtn = document.getElementById("focusSelNoneBtn");
+  if (focusSelNoneBtn) {
+    focusSelNoneBtn.onclick = () => {
+      focusSelectedChapterIds = new Set();
+      populateFocusPicker(focusSubjectIdState, false);
+    };
+  }
   document.getElementById("focusStartQuizBtn").onclick = () => {
-    const subjId = document.getElementById("focusSubjectSelect").value;
-    const chId = document.getElementById("focusChapterSelect").value;
-    const s = subjects.find(x => x.id === subjId);
+    const s = subjects.find(x => x.id === focusSubjectIdState) || subjects[0];
     if (!s) return;
-    let pool = chId === "ALL" ? [...s.questions] : ((s.chapters.find(c => c.id === chId) || {}).questions || []);
-    if (focusSelectedTag === "Unsolved") pool = pool.filter(q => !store.answers[q.id]);
-    else if (focusSelectedTag === "Bookmarked") pool = pool.filter(q => !!store.bookmarks[q.id]);
-    else if (focusSelectedTag === "Wrong") pool = pool.filter(q => !!store.mistakes[q.id]);
-    else if (focusSelectedTag !== "ALL") pool = pool.filter(q => q.tags.includes(focusSelectedTag));
-    if (!pool.length) { showToast("No questions match this chapter/tag."); return; }
-    launchQuiz({ title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: true });
+    const fullPool = getFocusFilteredPool();
+    if (!fullPool.length) { showToast("No questions match your selection."); return; }
+    const reqCount = Number(store.prefs.defaultQuizCount) || 0;
+    const pool = applyQuestionLimit(fullPool, reqCount);
+    if (reqCount > 0 && fullPool.length < reqCount) showToast(`Starting with all ${fullPool.length} available questions`);
+    launchQuiz({
+      title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: true,
+      meta: { chapterIds: Array.from(focusSelectedChapterIds), tag: focusSelectedTag, requestedCount: reqCount || 30 }
+    });
   };
+
+  const applyCustomTimerBtn = document.getElementById("applyCustomTimerBtn");
+  if (applyCustomTimerBtn) {
+    applyCustomTimerBtn.onclick = () => {
+      const h = Math.max(0, Math.min(12, parseInt(document.getElementById("customTimerHours").value, 10) || 0));
+      const m = Math.max(0, Math.min(59, parseInt(document.getElementById("customTimerMins").value, 10) || 0));
+      const totalMins = h * 60 + m;
+      if (totalMins < 1) { showToast("Enter at least 1 minute"); return; }
+      if (timerRunning) toggleTimer();
+      store.prefs.timerPresetMins = totalMins;
+      timerSecondsLeft = totalMins * 60;
+      timerElapsedSec = 0;
+      document.querySelectorAll(".timer-preset").forEach(b => b.classList.toggle("active-chip", Number(b.dataset.mins) === totalMins));
+      saveStore();
+      renderTimerUI();
+      showToast(`Timer set to ${fmtHHMMSS(timerSecondsLeft)}`);
+    };
+  }
 
   /* Global keyboard shortcuts */
   document.addEventListener("keydown", e => {
@@ -1785,8 +2259,21 @@
       else if (document.getElementById("focusTimerOverlay").classList.contains("open")) closeFocusMode();
       return;
     }
-    if (activeQuiz) {
+    if (activeQuiz && !activeQuiz.summaryShown) {
       const k = e.key.toLowerCase();
+      const curQ = activeQuiz.questions[activeQuiz.idx];
+      if ((e.key === "Enter" || e.key === " ") && curQ && store.answers[curQ.id]) {
+        e.preventDefault();
+        if (activeQuiz.idx < activeQuiz.questions.length - 1) {
+          activeQuiz.idx++;
+          activeQuiz.showExp = false;
+          persistActiveSession();
+          renderActiveQuiz();
+        } else {
+          finishActiveQuiz();
+        }
+        return;
+      }
       if (e.key === "ArrowRight") {
         if (activeQuiz.idx < activeQuiz.questions.length - 1) { activeQuiz.idx++; activeQuiz.showExp = false; renderActiveQuiz(); }
       } else if (e.key === "ArrowLeft") {

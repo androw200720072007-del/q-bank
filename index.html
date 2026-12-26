@@ -116,6 +116,7 @@
 
             <!-- OVERVIEW VIEW -->
             <section id="view-overview" class="view-section flex flex-col gap-5">
+              <div id="resumeSessionMount" class="hidden"></div>
               <!-- Hero Banner -->
               <div class="hero-banner p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div class="relative z-10 max-w-xl">
@@ -289,17 +290,31 @@
                     <circle id="timerProgressCircle" cx="110" cy="110" r="96" stroke="#10b981" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="603.19" stroke-dashoffset="0" style="transition: stroke-dashoffset 0.35s linear, stroke 0.25s ease;" />
                   </svg>
                   <div class="absolute inset-0 flex flex-col items-center justify-center">
-                    <div id="timerDisplay" class="text-5xl font-bold tracking-tight">25:00</div>
+                    <div id="timerDisplay" class="text-3xl sm:text-4xl font-bold tracking-tight tabular-nums">00:25:00</div>
                     <div id="timerActiveSubjectLabel" class="text-xs font-semibold mt-1.5" style="color: var(--text-muted);">Pharmacology</div>
                   </div>
                 </div>
 
                 <div class="flex flex-wrap items-center justify-center gap-2">
-                  <button class="chip timer-preset" data-mins="15">15 min</button>
-                  <button class="chip active-chip timer-preset" data-mins="25">25 min</button>
-                  <button class="chip timer-preset" data-mins="45">45 min</button>
-                  <button class="chip timer-preset" data-mins="60">60 min</button>
-                  <button class="chip timer-preset" data-mins="90">90 min</button>
+                  <button class="chip timer-preset" data-mins="15">15m</button>
+                  <button class="chip active-chip timer-preset" data-mins="25">25m</button>
+                  <button class="chip timer-preset" data-mins="45">45m</button>
+                  <button class="chip timer-preset" data-mins="60">1h</button>
+                  <button class="chip timer-preset" data-mins="90">1h 30m</button>
+                  <button class="chip timer-preset" data-mins="120">2h</button>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-2 px-3.5 py-2 rounded-2xl border" style="border-color: var(--border-subtle); background: var(--bg-surface);">
+                  <span class="text-xs font-semibold" style="color: var(--text-muted);">Custom:</span>
+                  <label class="inline-flex items-center gap-1 text-xs font-semibold">
+                    <input id="customTimerHours" type="number" min="0" max="12" value="0" class="timer-custom-input" aria-label="Custom timer hours" />
+                    <span style="color: var(--text-muted);">h</span>
+                  </label>
+                  <label class="inline-flex items-center gap-1 text-xs font-semibold">
+                    <input id="customTimerMins" type="number" min="0" max="59" value="25" class="timer-custom-input" aria-label="Custom timer minutes" />
+                    <span style="color: var(--text-muted);">m</span>
+                  </label>
+                  <button type="button" id="applyCustomTimerBtn" class="btn-emerald px-3.5 py-1.5 text-xs font-semibold">Set</button>
                 </div>
 
                 <div class="flex flex-wrap items-center justify-center gap-3">
@@ -412,7 +427,7 @@
           <circle id="focusProgressCircle" cx="110" cy="110" r="96" stroke="#10b981" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="603.19" stroke-dashoffset="0" style="transition: stroke-dashoffset 0.35s linear, stroke 0.25s ease;" />
         </svg>
         <div class="absolute inset-0 flex flex-col items-center justify-center">
-          <div id="focusTimerDisplay" class="text-6xl font-bold tracking-tight">25:00</div>
+          <div id="focusTimerDisplay" class="text-4xl sm:text-5xl font-bold tracking-tight tabular-nums">00:25:00</div>
           <div id="focusTimerStatus" class="text-xs font-medium mt-2" style="color: var(--text-muted);">Ready to focus</div>
         </div>
       </div>
@@ -431,31 +446,42 @@
       </button>
 
       <div id="focusPickerPanel" class="w-full text-start">
-        <div class="glass-card p-5 flex flex-col gap-4 mt-2">
-          <div class="flex items-center justify-between">
-            <h3 class="text-sm font-bold">Choose Chapter &amp; Tags</h3>
-            <span class="text-[11px] font-medium" style="color: var(--text-muted);" id="focusPickerCount">Ready</span>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <label class="flex flex-col gap-1.5 text-xs font-semibold">
-              Subject
-              <select id="focusSubjectSelect" class="px-3 py-2.5 rounded-xl border text-sm font-normal outline-none" style="border-color: var(--border-subtle); background: var(--bg-surface-solid); color: var(--text-primary);"></select>
-            </label>
-            <label class="flex flex-col gap-1.5 text-xs font-semibold">
-              Chapter
-              <select id="focusChapterSelect" class="px-3 py-2.5 rounded-xl border text-sm font-normal outline-none" style="border-color: var(--border-subtle); background: var(--bg-surface-solid); color: var(--text-primary);"></select>
-            </label>
+        <div class="glass-card p-5 flex flex-col gap-4 mt-2" style="overflow: visible;">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-sm font-bold">Choose Subject, Chapters &amp; Count</h3>
+            <span class="unsolved-pill" id="focusPickerCount">Ready</span>
           </div>
 
           <div class="flex flex-col gap-1.5">
-            <div class="text-xs font-semibold">Source &amp; Status Tags</div>
+            <div class="text-xs font-semibold" style="color: var(--text-muted);">Subject</div>
+            <div id="focusSubjectCards" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-semibold" style="color: var(--text-muted);">Chapters</span>
+              <div class="flex items-center gap-2 text-xs">
+                <button type="button" id="focusSelAllBtn" class="font-semibold text-emerald-600 dark:text-emerald-400 bg-transparent border-none cursor-pointer">Select All</button>
+                <button type="button" id="focusSelNoneBtn" class="font-semibold bg-transparent border-none cursor-pointer" style="color: var(--text-muted);">None</button>
+              </div>
+            </div>
+            <input id="focusChapterSearch" type="search" placeholder="Search chapters..." class="w-full px-3 py-2 rounded-xl border text-xs outline-none" style="border-color: var(--border-subtle); background: var(--bg-surface-solid); color: var(--text-primary);" />
+            <div id="focusChapterList" class="flex flex-col gap-1.5 max-h-56 overflow-y-auto pr-1"></div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="text-xs font-semibold" style="color: var(--text-muted);">Source &amp; Status Tags</div>
             <div id="focusTagChips" class="flex flex-wrap gap-1.5"></div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="text-xs font-semibold" style="color: var(--text-muted);">Number of Questions</div>
+            <div id="focusCountRow" class="flex flex-wrap items-center gap-1.5"></div>
           </div>
 
           <button id="focusStartQuizBtn" class="btn-coral w-full py-2.5 text-sm font-semibold inline-flex items-center justify-center gap-2">
             <i data-lucide="play" class="w-4 h-4 fill-current"></i>
-            <span>Start Solving Selected Questions</span>
+            <span id="focusStartQuizLabel">Start Solving Selected Questions</span>
           </button>
         </div>
       </div>
@@ -467,7 +493,7 @@
         <div class="flex items-center gap-2.5">
           <span id="focusBarDot" class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
           <span id="focusBarSubject" class="text-xs font-bold">Pharmacology</span>
-          <span id="focusBarTimer" class="text-sm font-bold px-2.5 py-0.5 rounded-lg" style="background: var(--border-subtle);">25:00</span>
+          <span id="focusBarTimer" class="text-sm font-bold px-2.5 py-0.5 rounded-lg tabular-nums" style="background: var(--border-subtle);">00:25:00</span>
           <button id="focusBarPauseBtn" class="chip text-[11px] font-semibold">Pause</button>
         </div>
         <div class="flex items-center gap-2">
@@ -488,9 +514,15 @@
     <button class="dock-btn" data-view="bookmarks" title="Bookmarks" aria-label="Bookmarks"><i data-lucide="bookmark" class="w-5 h-5"></i></button>
   </nav>
 
+  <!-- Non-blocking Streak Celebration Toast -->
+  <div id="streakToast" role="status" aria-live="polite">
+    <span class="streak-icon">🔥</span>
+    <span id="streakToastText">5 in a row!</span>
+  </div>
+
   <!-- Toast -->
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/app.js?v=22"></script>
+  <script src="js/app.js?v=30"></script>
 </body>
 </html>

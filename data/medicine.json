@@ -1,8 +1,8 @@
 {
   "subject": "medicine",
   "name": "Internal Medicine",
-  "updated": "2026-12-22",
-  "version": 7,
+  "updated": "2026-12-26",
+  "version": 28,
   "sourceNote": "Internal Medicine Term 1 Master Compact QBank (MED-422 + Sacred Midterm PDF) from Drive.",
   "chapters": [
     {
@@ -561,7 +561,7 @@
           "chapterTitle": "Cardiology (Term 1)",
           "topic": "Hypertension",
           "type": "mcq",
-          "stem": "(p.14) Which of the following is not an endocrinal cause of hypertension?",
+          "stem": "Which of the following is not an endocrinal cause of hypertension?",
           "options": [
             {
               "key": "A",
@@ -629,7 +629,7 @@
           "chapterTitle": "Cardiology (Term 1)",
           "topic": "Rheumatic Fever",
           "type": "mcq",
-          "stem": "(p.17) Which is not a major manifestation of Jones criteria in rheumatic fever?",
+          "stem": "Which is not a major manifestation of Jones criteria in rheumatic fever?",
           "options": [
             {
               "key": "A",
@@ -663,7 +663,7 @@
           "chapterTitle": "Cardiology (Term 1)",
           "topic": "Heart Failure",
           "type": "mcq",
-          "stem": "(p.15) General treatment of heart failure:",
+          "stem": "General treatment of heart failure:",
           "options": [
             {
               "key": "A",
@@ -2023,7 +2023,7 @@
           "chapterTitle": "Cardiology (Term 1)",
           "topic": "Hypertension",
           "type": "mcq",
-          "stem": "(p.33) How frequently should blood pressure be documented for a regular patient at the dental office?",
+          "stem": "How frequently should blood pressure be documented for a regular patient at the dental office?",
           "options": [
             {
               "key": "A",
@@ -3811,7 +3811,7 @@
           "chapterTitle": "Chest & Pulmonology (Term 1)",
           "topic": "Hemoptysis & Aspiration",
           "type": "mcq",
-          "stem": "Q3 (p.1) Bronchial asthma is characterised by:",
+          "stem": "Bronchial asthma is characterised by:",
           "options": [
             {
               "key": "A",
@@ -4117,7 +4117,7 @@
           "chapterTitle": "Chest & Pulmonology (Term 1)",
           "topic": "TB",
           "type": "mcq",
-          "stem": "Q7 (p.15) The two respiratory disorders that require anxiety reduction protocol before and during dental treatment are:",
+          "stem": "The two respiratory disorders that require anxiety reduction protocol before and during dental treatment are:",
           "options": [
             {
               "key": "A",
@@ -4185,7 +4185,7 @@
           "chapterTitle": "Chest & Pulmonology (Term 1)",
           "topic": "Suppurative Lung",
           "type": "mcq",
-          "stem": "Q23 (p.17) Which of the following is not a bronchial asthma symptom?",
+          "stem": "Which of the following is not a bronchial asthma symptom?",
           "options": [
             {
               "key": "A",
@@ -4321,7 +4321,7 @@
           "chapterTitle": "Chest & Pulmonology (Term 1)",
           "topic": "Hemoptysis & Aspiration",
           "type": "mcq",
-          "stem": "(p.21) Aspiration of oropharyngeal contents during dental care may be complicated by:",
+          "stem": "Aspiration of oropharyngeal contents during dental care may be complicated by:",
           "options": [
             {
               "key": "A",
@@ -4355,7 +4355,7 @@
           "chapterTitle": "Chest & Pulmonology (Term 1)",
           "topic": "Hemoptysis & Aspiration",
           "type": "mcq",
-          "stem": "Q13 (p.21) Hemoptysis is:",
+          "stem": "Hemoptysis is:",
           "options": [
             {
               "key": "A",
@@ -4491,7 +4491,7 @@
           "chapterTitle": "Chest & Pulmonology (Term 1)",
           "topic": "Extra / Out of Syllabus",
           "type": "mcq",
-          "stem": "(p.26) Which of the following is a typical manifestation of hyperventilation?",
+          "stem": "Which of the following is a typical manifestation of hyperventilation?",
           "options": [
             {
               "key": "A",
@@ -5005,23 +5005,23 @@
           "options": [
             {
               "key": "A",
-              "text": "Grade"
+              "text": "Grade 1"
             },
             {
               "key": "B",
-              "text": "Grade"
+              "text": "Grade 2"
             },
             {
               "key": "C",
-              "text": "Grade"
+              "text": "Grade 3"
             },
             {
               "key": "D",
-              "text": "Grade"
+              "text": "Grade 4"
             }
           ],
           "answer": "C",
-          "explanation": "",
+          "explanation": "mMRC Dyspnea Scale Grade 3: stops for breath after walking about 100 yards (100 m) or after a few minutes on level ground.",
           "pastExam": false,
           "repeat": 1,
           "negative": false,
@@ -7151,7 +7151,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Jaundice",
           "type": "mcq",
-          "stem": "(p.15) All of the following are causes of obstructive jaundice EXCEPT:",
+          "stem": "All of the following are causes of obstructive jaundice EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -7321,7 +7321,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Viral Hepatitis",
           "type": "mcq",
-          "stem": "(p.16) Which of the following is not a mode of transmission of viral hepatitis?",
+          "stem": "Which of the following is not a mode of transmission of viral hepatitis?",
           "options": [
             {
               "key": "A",
@@ -7491,7 +7491,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "Q1 (p.23) Which of the following is/are from complications of peptic ulcers?",
+          "stem": "Which of the following is/are from complications of peptic ulcers?",
           "options": [
             {
               "key": "A",
@@ -7525,7 +7525,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "Q2 (p.23) Which of the following lesions can cause hematemesis?",
+          "stem": "Which of the following lesions can cause hematemesis?",
           "options": [
             {
               "key": "A",
@@ -7559,7 +7559,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Liver Cell Failure & HE",
           "type": "mcq",
-          "stem": "(p.21) Which of the following is/are features of hepatocellular failure?",
+          "stem": "Which of the following is/are features of hepatocellular failure?",
           "options": [
             {
               "key": "A",
@@ -7627,7 +7627,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "(p.30) A 50-year-old man presents with epigastric pain. Which of the following suggests a diagnosis of peptic ulceration?",
+          "stem": "A 50-year-old man presents with epigastric pain. Which of the following suggests a diagnosis of peptic ulceration?",
           "options": [
             {
               "key": "A",
@@ -7695,7 +7695,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Dysphagia",
           "type": "mcq",
-          "stem": "(p.29) A 58-year-old man presents with dysphagia for solids for the past three months. He also complains of loss of weight & appetite. He has a past medical history of heartburn for the past five years. He undergoes endoscopy and the report mentions a small tumour at the lower end of the oesophagus. What is the most likely aetiological cause for the tumour?",
+          "stem": "A 58-year-old man presents with dysphagia for solids for the past three months. He also complains of loss of weight & appetite. He has a past medical history of heartburn for the past five years. He undergoes endoscopy and the report mentions a small tumour at the lower end of the oesophagus. What is the most likely aetiological cause for the tumour?",
           "options": [
             {
               "key": "A",
@@ -7729,7 +7729,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "(p.29) A 50-year-old man with known history of chronic hepatitis C, complains of vomiting blood and he has symptoms & signs of liver cirrhosis. What is the possible cause of his condition?",
+          "stem": "A 50-year-old man with known history of chronic hepatitis C, complains of vomiting blood and he has symptoms & signs of liver cirrhosis. What is the possible cause of his condition?",
           "options": [
             {
               "key": "A",
@@ -7763,7 +7763,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "(p.29) Which statement is false regarding duodenal ulcer?",
+          "stem": "Which statement is false regarding duodenal ulcer?",
           "options": [
             {
               "key": "A",
@@ -7797,7 +7797,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "(p.29) H. pylori is usually not associated with:",
+          "stem": "H. pylori is usually not associated with:",
           "options": [
             {
               "key": "A",
@@ -7831,7 +7831,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Liver Cirrhosis & Portal HTN",
           "type": "mcq",
-          "stem": "(p.26) Which of the following can cause ascites?",
+          "stem": "Which of the following can cause ascites?",
           "options": [
             {
               "key": "A",
@@ -7899,7 +7899,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "(p.26) Liver cirrhosis complications include:",
+          "stem": "Liver cirrhosis complications include:",
           "options": [
             {
               "key": "A",
@@ -7933,7 +7933,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Peptic Ulcer & GI Bleeding",
           "type": "mcq",
-          "stem": "(p.34) Which of the following are common causes of upper GI bleeding EXCEPT:",
+          "stem": "Which of the following are common causes of upper GI bleeding EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -7967,7 +7967,7 @@
           "chapterTitle": "GIT & Hepatology (Term 1)",
           "topic": "Liver Cirrhosis & Portal HTN",
           "type": "mcq",
-          "stem": "Q1 (p.36) During dental treatment of patients with liver cirrhosis, caution must be taken to avoid:",
+          "stem": "During dental treatment of patients with liver cirrhosis, caution must be taken to avoid:",
           "options": [
             {
               "key": "A",
@@ -11239,7 +11239,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "UMNL vs LMNL & Hemiplegia",
           "type": "mcq",
-          "stem": "Q17 (p.5) Which of the following is considered a metabolic cause of coma?",
+          "stem": "Which of the following is considered a metabolic cause of coma?",
           "options": [
             {
               "key": "A",
@@ -11409,7 +11409,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Syncope",
           "type": "mcq",
-          "stem": "Q22 (p.17) Which of the following is a cause of syncope?",
+          "stem": "Which of the following is a cause of syncope?",
           "options": [
             {
               "key": "A",
@@ -11443,7 +11443,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "Q10 (p.21) The presence of tongue deviation suggests damage to cranial nerve:",
+          "stem": "The presence of tongue deviation suggests damage to cranial nerve:",
           "options": [
             {
               "key": "A",
@@ -11477,7 +11477,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Extra / Out of Syllabus",
           "type": "mcq",
-          "stem": "(p.28) Which of the following is not a symptom of raised intracranial tension?",
+          "stem": "Which of the following is not a symptom of raised intracranial tension?",
           "options": [
             {
               "key": "A",
@@ -11511,7 +11511,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "(p.31) Which of the following can cause facial pain without abnormal signs?",
+          "stem": "Which of the following can cause facial pain without abnormal signs?",
           "options": [
             {
               "key": "A",
@@ -11545,7 +11545,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "(p.27) The presence of dysphagia suggests damage to cranial nerves:",
+          "stem": "The presence of dysphagia suggests damage to cranial nerves:",
           "options": [
             {
               "key": "A",
@@ -11579,7 +11579,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "(p.27) Trigeminal nerve impairment produces the following symptoms:",
+          "stem": "Trigeminal nerve impairment produces the following symptoms:",
           "options": [
             {
               "key": "A",
@@ -11613,7 +11613,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "(p.27) The presence of Bell's palsy suggests damage to the following cranial nerve:",
+          "stem": "The presence of Bell's palsy suggests damage to the following cranial nerve:",
           "options": [
             {
               "key": "A",
@@ -11647,7 +11647,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "(p.27) The typical signs of the facial nerve damage are the following EXCEPT:",
+          "stem": "The typical signs of the facial nerve damage are the following EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -11681,7 +11681,7 @@
           "chapterTitle": "Neurology (Term 1)",
           "topic": "Cranial Nerves & Bell's Palsy",
           "type": "mcq",
-          "stem": "(p.27) The following symptoms are the most common in trigeminal nerve lesion EXCEPT:",
+          "stem": "The following symptoms are the most common in trigeminal nerve lesion EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -13040,7 +13040,7 @@
     {
       "id": "med_appendix",
       "title": "Appendix (Term 2 / Other)",
-      "subtitle": "131 MCQs (131 answered)",
+      "subtitle": "129 MCQs (129 answered)",
       "badge": "Term 2",
       "questions": [
         {
@@ -13049,7 +13049,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q20 (p.5) Type 1 diabetes is characterized by:",
+          "stem": "Type 1 diabetes is characterized by:",
           "options": [
             {
               "key": "A",
@@ -13117,7 +13117,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.23) Which of these diseases is thyroid gland disease?",
+          "stem": "Which of these diseases is thyroid gland disease?",
           "options": [
             {
               "key": "A",
@@ -13185,7 +13185,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.21) Which of the following is a cause of tetany and carpopedal spasm?",
+          "stem": "Which of the following is a cause of tetany and carpopedal spasm?",
           "options": [
             {
               "key": "A",
@@ -13627,7 +13627,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.36) If a female patient came complaining of recent voice change, your differential diagnosis would include which of the following?",
+          "stem": "If a female patient came complaining of recent voice change, your differential diagnosis would include which of the following?",
           "options": [
             {
               "key": "A",
@@ -13661,7 +13661,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.36) During dental care of middle age female, you noticed fine tremors in the patient's hands and staring look. This may indicate which disease?",
+          "stem": "During dental care of middle age female, you noticed fine tremors in the patient's hands and staring look. This may indicate which disease?",
           "options": [
             {
               "key": "A",
@@ -13695,7 +13695,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.36) Which of the following can cause hypothyroidism?",
+          "stem": "Which of the following can cause hypothyroidism?",
           "options": [
             {
               "key": "A",
@@ -13749,40 +13749,6 @@
             }
           ],
           "answer": "A",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "MED-422 PY",
-          "examTag": "MED-422 PY",
-          "star": true
-        },
-        {
-          "id": "med_q440",
-          "chapterId": "med_appendix",
-          "chapterTitle": "Appendix (Term 2 / Other)",
-          "topic": "Appendix",
-          "type": "mcq",
-          "stem": "Q14 Excessive production of growth hormone in adults results in:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Tetany"
-            },
-            {
-              "key": "B",
-              "text": "Renal failure"
-            },
-            {
-              "key": "C",
-              "text": "Acromegaly"
-            },
-            {
-              "key": "D",
-              "text": "Gigantism"
-            }
-          ],
-          "answer": "C",
           "explanation": "",
           "pastExam": true,
           "repeat": 1,
@@ -13984,40 +13950,6 @@
             {
               "key": "D",
               "text": "Pineal glands"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "MED-422 PY",
-          "examTag": "MED-422 PY",
-          "star": true
-        },
-        {
-          "id": "med_q447",
-          "chapterId": "med_appendix",
-          "chapterTitle": "Appendix (Term 2 / Other)",
-          "topic": "Appendix",
-          "type": "mcq",
-          "stem": "Q36 In acromegaly which of the following is true?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Chronic regressive disease"
-            },
-            {
-              "key": "B",
-              "text": "Mostly caused by pituitary adenoma"
-            },
-            {
-              "key": "C",
-              "text": "Bleeding tendency"
-            },
-            {
-              "key": "D",
-              "text": "Hypocalcaemia"
             }
           ],
           "answer": "B",
@@ -14239,7 +14171,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.28) Which of the following can cause lymphadenopathy?",
+          "stem": "Which of the following can cause lymphadenopathy?",
           "options": [
             {
               "key": "A",
@@ -14307,7 +14239,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q44 (p.35) If a patient has enlarged cervical lymph nodes and has an abnormal blood cell count with very high white blood cell count, the most probable diagnosis is:",
+          "stem": "If a patient has enlarged cervical lymph nodes and has an abnormal blood cell count with very high white blood cell count, the most probable diagnosis is:",
           "options": [
             {
               "key": "A",
@@ -15803,7 +15735,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.22) Thick irregular leathery white plaques that cannot be easily rubbed off is characteristic of:",
+          "stem": "Thick irregular leathery white plaques that cannot be easily rubbed off is characteristic of:",
           "options": [
             {
               "key": "A",
@@ -15837,7 +15769,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.22) Ulcerated punched out lesions of the gingival interdental papillae are characteristic lesions of which disease:",
+          "stem": "Ulcerated punched out lesions of the gingival interdental papillae are characteristic lesions of which disease:",
           "options": [
             {
               "key": "A",
@@ -15871,7 +15803,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.22) Angular stomatitis is:",
+          "stem": "Angular stomatitis is:",
           "options": [
             {
               "key": "A",
@@ -15905,7 +15837,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.22) Topical therapy of pemphigus includes all of the following EXCEPT:",
+          "stem": "Topical therapy of pemphigus includes all of the following EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -15939,7 +15871,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.22) Minor aphthae is characterized by all of the following EXCEPT:",
+          "stem": "Minor aphthae is characterized by all of the following EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -15973,7 +15905,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.20) Erythema multiform major is characterized by all of the following EXCEPT:",
+          "stem": "Erythema multiform major is characterized by all of the following EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -16007,7 +15939,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.32) The cause of frequent recurrent oral ulceration is:",
+          "stem": "The cause of frequent recurrent oral ulceration is:",
           "options": [
             {
               "key": "A",
@@ -16045,7 +15977,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q1 (p.39) All of the following are complications of herpes simplex virus infection except:",
+          "stem": "All of the following are complications of herpes simplex virus infection except:",
           "options": [
             {
               "key": "A",
@@ -16079,7 +16011,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q2 (p.39) Hand foot and mouth disease is caused by:",
+          "stem": "Hand foot and mouth disease is caused by:",
           "options": [
             {
               "key": "A",
@@ -16113,7 +16045,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q3 (p.39) The following may be used in the treatment of pemphigus/lichen planus (dapsone/tacrolimus/steroids/MTX - stem clipped on right edge of p.39):",
+          "stem": "The following may be used in the treatment of pemphigus/lichen planus (dapsone/tacrolimus/steroids/MTX - stem clipped on right edge of p.39):",
           "options": [
             {
               "key": "A",
@@ -16147,7 +16079,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q4 (p.39) The following are manifestations of Behcet's disease except:",
+          "stem": "The following are manifestations of Behcet's disease except:",
           "options": [
             {
               "key": "A",
@@ -16181,7 +16113,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q5 (p.41) Cutaneous lichen planus presents by:",
+          "stem": "Cutaneous lichen planus presents by:",
           "options": [
             {
               "key": "A",
@@ -16215,7 +16147,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q6 (p.41) All of the following could be used in the treatment of herpes zoster except:",
+          "stem": "All of the following could be used in the treatment of herpes zoster except:",
           "options": [
             {
               "key": "A",
@@ -16249,7 +16181,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q7 (p.41) Erythema multiforme presents clinically by:",
+          "stem": "Erythema multiforme presents clinically by:",
           "options": [
             {
               "key": "A",
@@ -16283,7 +16215,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q8 (p.41) Pemphigus vulgaris is an autoimmune blistering disease that is characterized by:",
+          "stem": "Pemphigus vulgaris is an autoimmune blistering disease that is characterized by:",
           "options": [
             {
               "key": "A",
@@ -16317,7 +16249,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q9 (p.41) All of the following are clinical manifestations of oral candidiasis except:",
+          "stem": "All of the following are clinical manifestations of oral candidiasis except:",
           "options": [
             {
               "key": "A",
@@ -16351,7 +16283,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q10 (p.43) Paraneoplastic pemphigus is characterized by all of the following except:",
+          "stem": "Paraneoplastic pemphigus is characterized by all of the following except:",
           "options": [
             {
               "key": "A",
@@ -16385,7 +16317,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q11 (p.43) All of the following is true regarding erythema multiforme major except:",
+          "stem": "All of the following is true regarding erythema multiforme major except:",
           "options": [
             {
               "key": "A",
@@ -16419,7 +16351,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q12 (p.43) Regarding cicatricial pemphigoid the following is correct except:",
+          "stem": "Regarding cicatricial pemphigoid the following is correct except:",
           "options": [
             {
               "key": "A",
@@ -16453,7 +16385,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q13 (p.43) Treatment of oral lichen planus include all the following except:",
+          "stem": "Treatment of oral lichen planus include all the following except:",
           "options": [
             {
               "key": "A",
@@ -16487,7 +16419,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q14 (p.43) Extracutaneous manifestations of Behcet's disease include except:",
+          "stem": "Extracutaneous manifestations of Behcet's disease include except:",
           "options": [
             {
               "key": "A",
@@ -16521,7 +16453,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "Q15 (p.42) Hand foot and mouth disease:",
+          "stem": "Hand foot and mouth disease:",
           "options": [
             {
               "key": "A",
@@ -16555,7 +16487,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.20) Prevention of sexual transmission:",
+          "stem": "Prevention of sexual transmission:",
           "options": [
             {
               "key": "A",
@@ -16593,7 +16525,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.20) All of the following signs are characteristic of secondary Syphilis infection, EXCEPT:",
+          "stem": "All of the following signs are characteristic of secondary Syphilis infection, EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -16631,7 +16563,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.20) The following infections may present with genital ulcers, EXCEPT:",
+          "stem": "The following infections may present with genital ulcers, EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -16669,7 +16601,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.20) Which of the following is NOT present in the stigmata of early congenital syphilis?",
+          "stem": "Which of the following is NOT present in the stigmata of early congenital syphilis?",
           "options": [
             {
               "key": "A",
@@ -16707,7 +16639,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.20) Which of the following route has the highest relative risk of acquisition of HIV?",
+          "stem": "Which of the following route has the highest relative risk of acquisition of HIV?",
           "options": [
             {
               "key": "A",
@@ -16745,7 +16677,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.32) The following may present with painless ulcer (primary syphilis):",
+          "stem": "The following may present with painless ulcer (primary syphilis):",
           "options": [
             {
               "key": "A",
@@ -16779,7 +16711,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.32) Characteristic inflammatory cell infiltrate in primary syphilis chancre:",
+          "stem": "Characteristic inflammatory cell infiltrate in primary syphilis chancre:",
           "options": [
             {
               "key": "A",
@@ -16817,7 +16749,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.32) Serological tests are important in the diagnosis of Syphilis infections, EXCEPT:",
+          "stem": "Serological tests are important in the diagnosis of Syphilis infections, EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -16855,7 +16787,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.32) The following are modes of transmission of syphilis EXCEPT:",
+          "stem": "The following are modes of transmission of syphilis EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -16889,7 +16821,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.32) The causative organism of Syphilis is:",
+          "stem": "The causative organism of Syphilis is:",
           "options": [
             {
               "key": "A",
@@ -16923,7 +16855,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.37) The following stage of Syphilis is infectious stage EXCEPT:",
+          "stem": "The following stage of Syphilis is infectious stage EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -16957,7 +16889,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.37) Which of the following is mode of transmission of HIV infection?",
+          "stem": "Which of the following is mode of transmission of HIV infection?",
           "options": [
             {
               "key": "A",
@@ -16995,7 +16927,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.37) Which of the following signs/diseases are not considered sexually transmitted?",
+          "stem": "Which of the following signs/diseases are not considered sexually transmitted?",
           "options": [
             {
               "key": "A",
@@ -17028,50 +16960,12 @@
           "star": true
         },
         {
-          "id": "med_q535",
-          "chapterId": "med_appendix",
-          "chapterTitle": "Appendix (Term 2 / Other)",
-          "topic": "Appendix",
-          "type": "mcq",
-          "stem": "(p.47) Serological tests are important in the diagnosis of Syphilis infections, EXCEPT:",
-          "options": [
-            {
-              "key": "A",
-              "text": "VDRL"
-            },
-            {
-              "key": "B",
-              "text": "FTA"
-            },
-            {
-              "key": "C",
-              "text": "TPHA"
-            },
-            {
-              "key": "D",
-              "text": "TPI"
-            },
-            {
-              "key": "E",
-              "text": "HIV"
-            }
-          ],
-          "answer": "E",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": true,
-          "source": "MED-422 PY",
-          "examTag": "MED-422 PY",
-          "star": true
-        },
-        {
           "id": "med_q536",
           "chapterId": "med_appendix",
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.47) Single dose of suitable medical treatment can treat all of the following except:",
+          "stem": "Single dose of suitable medical treatment can treat all of the following except:",
           "options": [
             {
               "key": "A",
@@ -17109,7 +17003,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.47) Which of the following vaccines used for protection against STIs?",
+          "stem": "Which of the following vaccines used for protection against STIs?",
           "options": [
             {
               "key": "A",
@@ -17143,7 +17037,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.45) The following signs are characteristic of secondary syphilis EXCEPT:",
+          "stem": "The following signs are characteristic of secondary syphilis EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -17177,7 +17071,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.45) The following infections cause urethral discharge, EXCEPT:",
+          "stem": "The following infections cause urethral discharge, EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -17215,7 +17109,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.45) The following infections may present with ulcers EXCEPT:",
+          "stem": "The following infections may present with ulcers EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -17253,7 +17147,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.45) The most frequent cause of recurrent genital ulceration in Egypt is:",
+          "stem": "The most frequent cause of recurrent genital ulceration in Egypt is:",
           "options": [
             {
               "key": "A",
@@ -17282,50 +17176,12 @@
           "star": true
         },
         {
-          "id": "med_q542",
-          "chapterId": "med_appendix",
-          "chapterTitle": "Appendix (Term 2 / Other)",
-          "topic": "Appendix",
-          "type": "mcq",
-          "stem": "(p.46) Which of the following is NOT present in the stigmata of early congenital syphilis?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Hutchinson teeth"
-            },
-            {
-              "key": "B",
-              "text": "Mucous patches"
-            },
-            {
-              "key": "C",
-              "text": "Rhagades"
-            },
-            {
-              "key": "D",
-              "text": "Bulldog jaw"
-            },
-            {
-              "key": "E",
-              "text": "Moons"
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": true,
-          "source": "MED-422 PY",
-          "examTag": "MED-422 PY",
-          "star": true
-        },
-        {
           "id": "med_q543",
           "chapterId": "med_appendix",
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.46) The following are modes of transmission of HIV infection EXCEPT:",
+          "stem": "The following are modes of transmission of HIV infection EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -17359,7 +17215,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.46) Which of the following route has least relative risk of acquisition of HIV?",
+          "stem": "Which of the following route has least relative risk of acquisition of HIV?",
           "options": [
             {
               "key": "A",
@@ -17397,7 +17253,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.46) Which of the following lines of treatment is suitable for HPV infection?",
+          "stem": "Which of the following lines of treatment is suitable for HPV infection?",
           "options": [
             {
               "key": "A",
@@ -17431,7 +17287,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.44) The following complications are common after prolonged untreated male gonorrhea, EXCEPT:",
+          "stem": "The following complications are common after prolonged untreated male gonorrhea, EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -17469,7 +17325,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.44) Which of the following signs are not considered sexually transmitted?",
+          "stem": "Which of the following signs are not considered sexually transmitted?",
           "options": [
             {
               "key": "A",
@@ -17507,7 +17363,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.44) The following diseases may present with multiple genital ulcers EXCEPT:",
+          "stem": "The following diseases may present with multiple genital ulcers EXCEPT:",
           "options": [
             {
               "key": "A",
@@ -17545,7 +17401,7 @@
           "chapterTitle": "Appendix (Term 2 / Other)",
           "topic": "Appendix",
           "type": "mcq",
-          "stem": "(p.44) The characteristic cell infiltrate of primary syphilis chancre is:",
+          "stem": "The characteristic cell infiltrate of primary syphilis chancre is:",
           "options": [
             {
               "key": "A",
@@ -17569,6 +17425,82 @@
             }
           ],
           "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "MED-422 PY",
+          "examTag": "MED-422 PY",
+          "star": true
+        }
+      ]
+    },
+    {
+      "id": "med_acromegaly",
+      "title": "Acromegaly & GH",
+      "subtitle": "2 MCQs (moved from Appendix)",
+      "badge": "Acromegaly",
+      "questions": [
+        {
+          "id": "med_q440",
+          "chapterId": "med_acromegaly",
+          "chapterTitle": "Acromegaly & GH",
+          "topic": "Acromegaly & GH",
+          "type": "mcq",
+          "stem": "Q14 Excessive production of growth hormone in adults results in:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tetany"
+            },
+            {
+              "key": "B",
+              "text": "Renal failure"
+            },
+            {
+              "key": "C",
+              "text": "Acromegaly"
+            },
+            {
+              "key": "D",
+              "text": "Gigantism"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "MED-422 PY",
+          "examTag": "MED-422 PY",
+          "star": true
+        },
+        {
+          "id": "med_q447",
+          "chapterId": "med_acromegaly",
+          "chapterTitle": "Acromegaly & GH",
+          "topic": "Acromegaly & GH",
+          "type": "mcq",
+          "stem": "Q36 In acromegaly which of the following is true?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chronic regressive disease"
+            },
+            {
+              "key": "B",
+              "text": "Mostly caused by pituitary adenoma"
+            },
+            {
+              "key": "C",
+              "text": "Bleeding tendency"
+            },
+            {
+              "key": "D",
+              "text": "Hypocalcaemia"
+            }
+          ],
+          "answer": "B",
           "explanation": "",
           "pastExam": true,
           "repeat": 1,

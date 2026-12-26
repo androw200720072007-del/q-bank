@@ -1,8 +1,8 @@
 {
   "subject": "medicine",
   "name": "Internal Medicine",
-  "updated": "2026-12-23",
-  "version": 8,
+  "updated": "2026-12-26",
+  "version": 28,
   "sourceNote": "Internal Medicine Past Exams (Midterm 2024, Mid-Year 2022, Midterm Dec 2020, Resit & Extra Sheet) tagged with pastExam: true.",
   "chapters": [
     {
@@ -2591,7 +2591,7 @@
           "chapterTitle": "Resit + Extra Sheet (Past Exam)",
           "topic": "GIT & Hepatology",
           "type": "mcq",
-          "stem": "[Resit Q16] What route transmits hepatitis A and E?",
+          "stem": "What route transmits hepatitis A and E?",
           "options": [
             {
               "key": "A",
@@ -2625,7 +2625,7 @@
           "chapterTitle": "Resit + Extra Sheet (Past Exam)",
           "topic": "GIT & Hepatology",
           "type": "mcq",
-          "stem": "[Resit Q17] Which of the following causes of viral hepatitis is a DNA virus?",
+          "stem": "Which of the following causes of viral hepatitis is a DNA virus?",
           "options": [
             {
               "key": "A",
@@ -2659,7 +2659,7 @@
           "chapterTitle": "Resit + Extra Sheet (Past Exam)",
           "topic": "Chest & Pulmonology",
           "type": "mcq",
-          "stem": "[Resit Q25] A patient suffering from pulmonary TB with a severely painful tooth, persistent dry cough, fever, hemoptysis, and positive sputum culture. How would you manage the case?",
+          "stem": "A patient suffering from pulmonary TB with a severely painful tooth, persistent dry cough, fever, hemoptysis, and positive sputum culture. How would you manage the case?",
           "options": [
             {
               "key": "A",
@@ -2693,7 +2693,7 @@
           "chapterTitle": "Resit + Extra Sheet (Past Exam)",
           "topic": "Hematology & Bleeding",
           "type": "mcq",
-          "stem": "[Resit Q29] In cases of postoperative oral bleeding, for what period of time should tranexamic acid mouthwash be prescribed?",
+          "stem": "In cases of postoperative oral bleeding, for what period of time should tranexamic acid mouthwash be prescribed?",
           "options": [
             {
               "key": "A",
@@ -2727,7 +2727,7 @@
           "chapterTitle": "Resit + Extra Sheet (Past Exam)",
           "topic": "Hematology & Bleeding",
           "type": "mcq",
-          "stem": "[Resit Q30] The INR should be measured prior to a major surgical procedure within a maximal duration of:",
+          "stem": "The INR should be measured prior to a major surgical procedure within a maximal duration of:",
           "options": [
             {
               "key": "A",

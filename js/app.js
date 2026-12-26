@@ -263,7 +263,7 @@
 
       for (const file of (s.files || [])) {
         try {
-          const fr = await fetch(`${file}?v=22`);
+          const fr = await fetch(`${file}?v=29`);
           if (fr.ok) {
             const json = await fr.json();
             for (const ch of (json.chapters || [])) {
@@ -449,7 +449,7 @@
       document.documentElement.classList.remove("theme-transitioning");
       if (wave) { wave.style.opacity = "0"; wave.style.clipPath = "none"; }
       themeAnimRunning = false;
-    }, 850);
+    }, 1750);
 
     if (typeof document.startViewTransition === "function") {
       try {
@@ -464,7 +464,7 @@
               ]
             },
             {
-              duration: 560,
+              duration: 1150,
               easing: "cubic-bezier(0.22, 1, 0.36, 1)",
               fill: "forwards",
               pseudoElement: "::view-transition-new(root)"
@@ -491,19 +491,19 @@
       wave.style.clipPath = `circle(0px at ${ox}px ${oy}px)`;
       void wave.offsetWidth;
       requestAnimationFrame(() => {
-        wave.style.transition = "clip-path 0.54s cubic-bezier(0.22, 1, 0.36, 1)";
+        wave.style.transition = "clip-path 1.15s cubic-bezier(0.22, 1, 0.36, 1)";
         wave.style.clipPath = `circle(${maxRadius}px at ${ox}px ${oy}px)`;
       });
       setTimeout(() => {
         applyNow();
-        wave.style.transition = "opacity 0.22s ease";
+        wave.style.transition = "opacity 0.32s ease";
         wave.style.opacity = "0";
         setTimeout(() => {
           clearTimeout(safetyTimer);
           wave.style.clipPath = "none";
           themeAnimRunning = false;
-        }, 230);
-      }, 480);
+        }, 340);
+      }, 1100);
     } else {
       applyNow();
       clearTimeout(safetyTimer);
@@ -588,9 +588,9 @@
         <div class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl border text-xs" style="background: var(--bg-surface-solid); border-color: var(--border-subtle);">
           <div class="flex items-center gap-2 min-w-0">
             <span class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background: ${m.color};"></span>
-            <span class="truncate font-medium">${m.short}</span>
+            <span class="font-medium whitespace-nowrap">${m.short}</span>
           </div>
-          <span class="font-semibold flex-shrink-0" style="color: var(--text-muted);">${s > 0 ? `${fmtDur(s)} · ${pct}%` : "0m"}</span>
+          <span class="font-semibold flex-shrink-0 whitespace-nowrap tabular-nums" style="color: var(--text-muted);">${s > 0 ? `${fmtDur(s)} · ${pct}%` : "0m"}</span>
         </div>`;
     }).join("");
 
@@ -1628,7 +1628,8 @@
     saveStore();
     renderAll();
   };
-  document.getElementById("replaySplashBtn").onclick = () => boot(true);
+  const replaySplashBtn = document.getElementById("replaySplashBtn");
+  if (replaySplashBtn) replaySplashBtn.onclick = () => boot(true);
   document.getElementById("openSearchBtn").onclick = openSearchModal;
   document.getElementById("openSearchMobileBtn").onclick = openSearchModal;
   document.getElementById("openBackupBtn").onclick = openBackupModal;

@@ -1,5 +1,5 @@
 {
-  "version": 22,
+  "version": 29,
   "updated": "2026-12-26",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
@@ -37,11 +37,12 @@
       "name": "Internal Medicine",
       "short": "Medicine",
       "term": "Term 1 & 2",
-      "description": "Drop data/medicine.json to update",
+      "description": "Term 1 & 2 · All 4 Systems + Standalone Acromegaly & GH (1063 Qs)",
       "files": [
         "data/medicine.json",
         "data/medicine_senny_midterm.json",
-        "data/medicine_past_exams.json"
+        "data/medicine_past_exams.json",
+        "data/medicine_medteam_full_add.json"
       ],
       "chapters": []
     },

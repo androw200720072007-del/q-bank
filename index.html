@@ -40,6 +40,11 @@
           <span class="nav-icon" data-icon="layers"></span>
           <span class="nav-label" data-i18n="nav.study">Practice Setup</span>
         </button>
+        <button class="nav-item" type="button" data-route="timer">
+          <span class="nav-icon" data-icon="clock"></span>
+          <span class="nav-label" data-i18n="nav.timer">Study Timer</span>
+          <span class="nav-badge timer-live-dot" id="timerLiveBadge" hidden>●</span>
+        </button>
         <button class="nav-item" type="button" data-route="mistakes">
           <span class="nav-icon" data-icon="alertCircle"></span>
           <span class="nav-label" data-i18n="nav.mistakes">Mistakes Lab</span>
@@ -110,6 +115,20 @@
     </div>
   </div>
 
+  <!-- Quick Add Study Time Modal -->
+  <div class="modal-backdrop" id="quickTimeModal" hidden>
+    <div class="modal-card modal-card-md" role="dialog" aria-modal="true" aria-labelledby="quickTimeTitle">
+      <div class="modal-head">
+        <div>
+          <h2 id="quickTimeTitle" data-i18n="timer.quickAdd">Quick Add Time</h2>
+          <p class="modal-sub" data-i18n="timer.quickAddSub">Log a lecture or study block in seconds</p>
+        </div>
+        <button class="icon-btn" id="closeQuickTimeBtn" type="button" aria-label="Close"></button>
+      </div>
+      <div id="quickTimeBody"></div>
+    </div>
+  </div>
+
   <!-- Keyboard Shortcuts Modal -->
   <div class="modal-backdrop" id="shortcutsModal" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="shortcutsTitle">
@@ -127,6 +146,9 @@
       </div>
     </div>
   </div>
+
+  <!-- Fullscreen Focus Mode Overlay (Timer + Inline Question Solving) -->
+  <div class="focus-overlay" id="timerFocusOverlay" hidden></div>
 
   <!-- Toast Container -->
   <div class="toast-region" id="toastRegion" aria-live="polite"></div>

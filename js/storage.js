@@ -3,12 +3,14 @@ window.QBStorage = (function () {
   const KEY = "andro_qbank_hub_v1";
 
   const defaults = () => ({
-    answers: {},       // qid -> { selected, correct, ts }
+    answers: {},          // qid -> { selected, correct, ts }
     mistakes: {},         // qid -> active miss count
     resolvedMistakes: {}, // qid -> { count, resolvedAt } (previously wrong, now solved right)
     bookmarks: {},        // qid -> true
     activity: {},         // YYYY-MM-DD -> count
-    sessions: [],         // recent completed sessions
+    sessions: [],         // recent completed quiz sessions
+    studyLog: [],         // [{ id, subjectId, seconds, source, note, date, ts }]
+    timerState: null,     // { subjectId, mode, targetMin, running, startedAt, elapsedSec }
     lastSession: null,    // resumable unfinished session snapshot
     prefs: {
       theme: "dark",
@@ -34,7 +36,9 @@ window.QBStorage = (function () {
         resolvedMistakes: parsed.resolvedMistakes || {},
         bookmarks: parsed.bookmarks || {},
         activity: parsed.activity || {},
-        sessions: Array.isArray(parsed.sessions) ? parsed.sessions : []
+        sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
+        studyLog: Array.isArray(parsed.studyLog) ? parsed.studyLog : [],
+        timerState: parsed.timerState && typeof parsed.timerState === "object" ? parsed.timerState : null
       };
     } catch (e) {
       return defaults();

@@ -190,7 +190,9 @@
               for (const ch of chArr) {
                 const rawList = Array.isArray(ch.questions) ? ch.questions : [];
                 if (!rawList.length) continue;
-                const cKey = normChapterKey(ch.title || ch.id);
+                const cKey = (ch.id && /^[a-z0-9_]+$/i.test(String(ch.id)))
+                  ? `id:${String(ch.id).toLowerCase()}`
+                  : normChapterKey(ch.title || ch.id);
                 if (!chapterMap.has(cKey)) {
                   chapterMap.set(cKey, {
                     meta: { id: ch.id || `${subj.id}_${cKey}`, title: ch.title || ch.id, subtitle: ch.subtitle || "", badge: ch.badge || "", file: fUrl },
@@ -518,6 +520,7 @@
     switch (app.route) {
       case "dashboard": renderDashboard(animate); break;
       case "study": renderStudySetup(animate); break;
+      case "timer": renderTimerView(animate); break;
       case "session": renderSession(animate); break;
       case "mistakes": renderMistakes(animate); break;
       case "bookmarks": renderBookmarks(animate); break;
@@ -674,6 +677,10 @@
         </div>
       </section>
 
+      <section class="surface-card study-donut-card ${anim(3)}" id="dashboardDonutCard">
+        ${renderStudyDonutInnerHTML()}
+      </section>
+
       <div class="section-head ${anim(4)}">
         <h2>${T("subjects.title")}</h2>
         <span>${T("subjects.meta")}</span>
@@ -696,6 +703,7 @@
     document.getElementById("dashBeginBtn")?.addEventListener("click", () => navigate("study"));
     document.getElementById("dashMistakesBtn")?.addEventListener("click", () => navigate("mistakes"));
     document.getElementById("dashResumeBtn")?.addEventListener("click", resumeLastSession);
+    bindStudyDonutEvents();
     document.querySelectorAll("[data-pick-subject]").forEach((card) => {
       card.addEventListener("click", () => {
         const sid = card.dataset.pickSubject;
@@ -1162,6 +1170,10 @@
         elapsedSec: s.elapsedSec
       });
       app.state.sessions = app.state.sessions.slice(0, 30);
+      if ((s.elapsedSec || 0) >= 10) {
+        const quizSubjId = (s.items && s.items[0] && s.items[0].subjectId) || app.setup.subjectId || "pathology";
+        logStudyTime(quizSubjId, s.elapsedSec, "quiz", s.label || "", true);
+      }
     }
     s.finished = true;
     s.summary = { correct, wrong, acc };
@@ -1732,4 +1744,856 @@
       }
     });
   })();
+
+  /* =====================================================================
+     v10: Subject-Colored Study Timer, Auto-Save & Dashboard Donut Ring
+     ===================================================================== */
+  const SUBJECT_COLORS = {
+    pharmacology: "#2dd4bf",
+    pathology: "#f43f5e",
+    medicine: "#3b82f6",
+    dental_materials: "#f59e0b",
+    microbiology: "#10b981",
+    oral_histology: "#a855f7"
+  };
+
+  let donutScope = "all"; // "today" | "all"
+  let studyTickId = null;
+
+  function getSubjectColor(subjectId) {
+    return SUBJECT_COLORS[subjectId] || "#2dd4bf";
+  }
+
+  function getSubjectName(subjectId) {
+    const s = (app.manifest?.subjects || []).find((x) => x.id === subjectId);
+    return s ? s.name : subjectId;
+  }
+
+  function formatStudyDuration(totalSec) {
+    const sec = Math.max(0, Math.round(totalSec || 0));
+    const h = Math.floor(sec / 3600);
+    const m = Math.floor((sec % 3600) / 60);
+    if (h > 0 && m > 0) return `${h}h ${m}m`;
+    if (h > 0) return `${h}h`;
+    if (m > 0) return `${m}m`;
+    return `${sec}s`;
+  }
+
+  function formatClock(totalSec) {
+    const s = Math.max(0, Math.floor(totalSec || 0));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const sec = s % 60;
+    const p = (n) => String(n).padStart(2, "0");
+    return h > 0 ? `${p(h)}:${p(m)}:${p(sec)}` : `${p(m)}:${p(sec)}`;
+  }
+
+  function getTimerState() {
+    if (!app.state.timerState || typeof app.state.timerState !== "object") {
+      app.state.timerState = {
+        subjectId: "pathology",
+        mode: "stopwatch", // "stopwatch" | "countdown"
+        targetMin: 45,
+        running: false,
+        startedAt: null,
+        elapsedSec: 0
+      };
+    }
+    return app.state.timerState;
+  }
+
+  function getLiveTimerElapsedSec() {
+    const ts = getTimerState();
+    let total = ts.elapsedSec || 0;
+    if (ts.running && ts.startedAt) {
+      total += Math.max(0, Math.floor((Date.now() - ts.startedAt) / 1000));
+    }
+    return total;
+  }
+
+  function syncTimerLiveBadge() {
+    const badge = document.getElementById("timerLiveBadge");
+    if (!badge) return;
+    badge.hidden = !getTimerState().running;
+  }
+
+  function logStudyTime(subjectId, seconds, source = "manual", note = "", silent = false) {
+    const cleanSec = Math.max(0, Math.round(seconds || 0));
+    if (cleanSec < 5) return false;
+    app.state.studyLog = Array.isArray(app.state.studyLog) ? app.state.studyLog : [];
+    app.state.studyLog.unshift({
+      id: `st_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+      subjectId: subjectId || "pathology",
+      seconds: cleanSec,
+      source,
+      note: String(note || "").trim().slice(0, 80),
+      date: window.QBStorage.todayStr(0),
+      ts: Date.now()
+    });
+    if (app.state.studyLog.length > 300) app.state.studyLog = app.state.studyLog.slice(0, 300);
+    window.QBStorage.save(app.state);
+    if (!silent) showToast(`${T("timer.savedToast")}: ${formatStudyDuration(cleanSec)} (${getSubjectName(subjectId)})`);
+    return true;
+  }
+
+  function deleteStudyLogEntry(id) {
+    app.state.studyLog = (app.state.studyLog || []).filter((e) => e.id !== id);
+    window.QBStorage.save(app.state);
+    if (app.route === "timer") renderTimerView(false);
+    if (app.route === "dashboard") {
+      const card = document.getElementById("dashboardDonutCard");
+      if (card) {
+        card.innerHTML = renderStudyDonutInnerHTML();
+        bindStudyDonutEvents();
+      }
+    }
+  }
+
+  function getStudyTotalsBySubject(scope = "all") {
+    const today = window.QBStorage.todayStr(0);
+    const totals = {};
+    let grand = 0;
+    for (const e of app.state.studyLog || []) {
+      if (scope === "today" && e.date !== today) continue;
+      const sec = Math.max(0, Number(e.seconds) || 0);
+      if (!sec) continue;
+      totals[e.subjectId] = (totals[e.subjectId] || 0) + sec;
+      grand += sec;
+    }
+    return { totals, grand };
+  }
+
+  function renderStudyDonutInnerHTML() {
+    const { totals, grand } = getStudyTotalsBySubject(donutScope);
+    const subjects = app.manifest?.subjects || [];
+    const r = 74;
+    const circ = 2 * Math.PI * r;
+    let offset = 0;
+    const segs = [];
+
+    if (grand > 0) {
+      for (const s of subjects) {
+        const val = totals[s.id] || 0;
+        if (val <= 0) continue;
+        const frac = val / grand;
+        const len = frac * circ;
+        segs.push(`<circle class="donut-seg" cx="100" cy="100" r="${r}" stroke="${getSubjectColor(s.id)}" stroke-dasharray="${len.toFixed(2)} ${(circ - len).toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" />`);
+        offset += len;
+      }
+    }
+
+    const legendHTML = subjects.map((s) => {
+      const val = totals[s.id] || 0;
+      const pct = grand > 0 ? Math.round((val / grand) * 100) : 0;
+      return `
+        <div class="donut-legend-item">
+          <div class="donut-legend-left">
+            <span class="subj-dot" style="background:${getSubjectColor(s.id)}"></span>
+            <span class="donut-legend-name ltr-block">${esc(s.short || s.name)}</span>
+          </div>
+          <span class="donut-legend-val">${val > 0 ? `${formatStudyDuration(val)} · ${pct}%` : "0m"}</span>
+        </div>`;
+    }).join("");
+
+    return `
+      <div class="donut-wrap">
+        <svg viewBox="0 0 200 200">
+          <circle class="donut-track" cx="100" cy="100" r="${r}" />
+          ${segs.join("")}
+        </svg>
+        <div class="donut-center">
+          <strong>${grand > 0 ? formatStudyDuration(grand) : "0m"}</strong>
+          <span>${donutScope === "today" ? T("donut.today") : T("donut.total")}</span>
+        </div>
+      </div>
+      <div class="donut-side">
+        <div class="donut-head">
+          <h3>${T("donut.title")}</h3>
+          <div class="donut-scope-tabs">
+            <button type="button" class="donut-scope-btn ${donutScope === "today" ? "active" : ""}" data-donut-scope="today">${T("donut.today")}</button>
+            <button type="button" class="donut-scope-btn ${donutScope === "all" ? "active" : ""}" data-donut-scope="all">${T("donut.all")}</button>
+          </div>
+        </div>
+        ${grand === 0 ? `<p class="donut-empty-msg">${T("donut.empty")}</p>` : ""}
+        <div class="donut-legend">${legendHTML}</div>
+        <div class="donut-actions">
+          <button type="button" class="btn btn-primary" id="donutOpenTimerBtn">${I.clock || ""} ${T("donut.openTimer")}</button>
+          <button type="button" class="btn btn-soft" id="donutQuickAddBtn">${I.plus || ""} ${T("donut.addTime")}</button>
+        </div>
+      </div>`;
+  }
+
+  function bindStudyDonutEvents() {
+    document.querySelectorAll("[data-donut-scope]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        donutScope = btn.dataset.donutScope;
+        const card = document.getElementById("dashboardDonutCard");
+        if (card) {
+          card.innerHTML = renderStudyDonutInnerHTML();
+          bindStudyDonutEvents();
+        }
+      });
+    });
+    document.getElementById("donutOpenTimerBtn")?.addEventListener("click", () => navigate("timer"));
+    document.getElementById("donutQuickAddBtn")?.addEventListener("click", () => openQuickTimeModal(getTimerState().subjectId));
+  }
+
+  function openQuickTimeModal(defaultSubjectId = "pathology") {
+    const modal = document.getElementById("quickTimeModal");
+    const body = document.getElementById("quickTimeBody");
+    const closeBtn = document.getElementById("closeQuickTimeBtn");
+    if (!modal || !body) return;
+    if (closeBtn) closeBtn.innerHTML = I.x;
+
+    let pickedSubj = defaultSubjectId || "pathology";
+    const subjects = app.manifest?.subjects || [];
+
+    const renderBody = () => {
+      body.innerHTML = `
+        <div class="manual-form">
+          <div class="subject-color-pills" style="justify-content:flex-start;">
+            ${subjects.map((s) => `
+              <button type="button" class="subj-chip ${s.id === pickedSubj ? "active" : ""}" style="--chip-color:${getSubjectColor(s.id)}" data-qm-subj="${s.id}">
+                <span class="subj-dot" style="background:${getSubjectColor(s.id)}"></span>
+                <span>${esc(s.short || s.name)}</span>
+              </button>`).join("")}
+          </div>
+          <div class="timer-presets" style="justify-content:flex-start;">
+            ${[15, 30, 60, 120].map((m) => `<button type="button" class="preset-pill" data-qm-preset="${m}">+${m >= 60 ? `${m / 60}h` : `${m}m`}</button>`).join("")}
+          </div>
+          <div class="manual-row">
+            <label class="field-label">${T("timer.hours")}
+              <input type="number" id="qmHours" class="text-input" min="0" max="24" value="0" />
+            </label>
+            <label class="field-label">${T("timer.minutes")}
+              <input type="number" id="qmMins" class="text-input" min="0" max="59" value="30" />
+            </label>
+          </div>
+          <label class="field-label">${T("timer.note")}
+            <input type="text" id="qmNote" class="text-input" placeholder="${T("timer.notePh")}" />
+          </label>
+          <button type="button" class="btn btn-primary" id="qmSubmitBtn">${I.plus || ""} ${T("timer.addBtn")}</button>
+        </div>`;
+
+      body.querySelectorAll("[data-qm-subj]").forEach((b) => {
+        b.addEventListener("click", () => { pickedSubj = b.dataset.qmSubj; renderBody(); });
+      });
+      body.querySelectorAll("[data-qm-preset]").forEach((b) => {
+        b.addEventListener("click", () => {
+          const mins = Number(b.dataset.qmPreset);
+          document.getElementById("qmHours").value = Math.floor(mins / 60);
+          document.getElementById("qmMins").value = mins % 60;
+        });
+      });
+      document.getElementById("qmSubmitBtn")?.addEventListener("click", () => {
+        const h = Math.max(0, Number(document.getElementById("qmHours").value) || 0);
+        const m = Math.max(0, Number(document.getElementById("qmMins").value) || 0);
+        const note = document.getElementById("qmNote").value || "";
+        const totalSec = (h * 3600) + (m * 60);
+        if (totalSec <= 0) return;
+        logStudyTime(pickedSubj, totalSec, "manual", note);
+        modal.hidden = true;
+        if (app.route === "dashboard") {
+          const card = document.getElementById("dashboardDonutCard");
+          if (card) { card.innerHTML = renderStudyDonutInnerHTML(); bindStudyDonutEvents(); }
+        } else if (app.route === "timer") {
+          renderTimerView(false);
+        }
+      });
+    };
+
+    renderBody();
+    modal.hidden = false;
+    closeBtn?.addEventListener("click", () => { modal.hidden = true; }, { once: true });
+    modal.addEventListener("click", (ev) => { if (ev.target === modal) modal.hidden = true; }, { once: true });
+  }
+
+  function ensureStudyTickLoop() {
+    if (studyTickId) clearInterval(studyTickId);
+    const ts = getTimerState();
+    syncTimerLiveBadge();
+    if (!ts.running) { studyTickId = null; return; }
+    studyTickId = setInterval(() => {
+      const cur = getTimerState();
+      if (!cur.running) {
+        clearInterval(studyTickId);
+        studyTickId = null;
+        syncTimerLiveBadge();
+        return;
+      }
+      const elapsed = getLiveTimerElapsedSec();
+      if (cur.mode === "countdown") {
+        const targetSec = (cur.targetMin || 45) * 60;
+        if (elapsed >= targetSec) {
+          cur.running = false;
+          cur.startedAt = null;
+          cur.elapsedSec = 0;
+          window.QBStorage.save(app.state);
+          logStudyTime(cur.subjectId, targetSec, "timer", `${cur.targetMin}m focus`);
+          clearInterval(studyTickId);
+          studyTickId = null;
+          syncTimerLiveBadge();
+          if (app.route === "timer") renderTimerView(false);
+          return;
+        }
+      }
+      if (app.route === "timer") updateTimerRingLive();
+    }, 1000);
+  }
+
+  function updateTimerRingLive() {
+    const ts = getTimerState();
+    const digits = document.getElementById("timerDigits");
+    const prog = document.getElementById("timerRingProg");
+    if (!digits || !prog) return;
+    const elapsed = getLiveTimerElapsedSec();
+    const r = 104;
+    const circ = 2 * Math.PI * r;
+    if (ts.mode === "countdown") {
+      const targetSec = (ts.targetMin || 45) * 60;
+      const left = Math.max(0, targetSec - elapsed);
+      digits.textContent = formatClock(left);
+      const ratio = targetSec > 0 ? Math.min(1, elapsed / targetSec) : 0;
+      prog.setAttribute("stroke-dashoffset", (circ * (1 - ratio)).toFixed(2));
+    } else {
+      digits.textContent = formatClock(elapsed);
+      const ratio = (elapsed % 3600) / 3600;
+      prog.setAttribute("stroke-dashoffset", (circ * (1 - ratio)).toFixed(2));
+    }
+    const fDigits = document.getElementById("focusTimerDigits");
+    const fProg = document.getElementById("focusTimerProg");
+    if (fDigits) fDigits.textContent = digits.textContent;
+    if (fProg) fProg.setAttribute("stroke-dashoffset", prog.getAttribute("stroke-dashoffset"));
+  }
+
+  function renderTimerView(animate = true) {
+    const ts = getTimerState();
+    const subjects = app.manifest?.subjects || [];
+    const activeColor = getSubjectColor(ts.subjectId);
+    const anim = (d) => (animate ? `anim-enter anim-d${d}` : "");
+    const r = 104;
+    const circ = 2 * Math.PI * r;
+    const elapsed = getLiveTimerElapsedSec();
+    const displayClock = ts.mode === "countdown"
+      ? formatClock(Math.max(0, (ts.targetMin || 45) * 60 - elapsed))
+      : formatClock(elapsed);
+    const initOffset = ts.mode === "countdown"
+      ? circ * (1 - Math.min(1, elapsed / Math.max(1, (ts.targetMin || 45) * 60)))
+      : circ * (1 - ((elapsed % 3600) / 3600));
+
+    const statusText = ts.running
+      ? T("timer.running")
+      : (elapsed > 0 ? T("timer.paused") : T("timer.ready"));
+
+    const logs = (app.state.studyLog || []).slice(0, 40);
+    const logsHTML = logs.length
+      ? logs.map((e) => {
+          const srcLabel = e.source === "timer" ? T("timer.srcTimer") : (e.source === "quiz" ? T("timer.srcQuiz") : T("timer.srcManual"));
+          return `
+            <div class="study-log-row">
+              <div class="study-log-left">
+                <span class="subj-dot" style="background:${getSubjectColor(e.subjectId)}"></span>
+                <div class="study-log-meta">
+                  <strong class="ltr-block">${esc(getSubjectName(e.subjectId))}${e.note ? ` · ${esc(e.note)}` : ""}</strong>
+                  <small>${srcLabel} · ${esc(e.date)}</small>
+                </div>
+              </div>
+              <div class="study-log-right">
+                <span class="study-log-dur">${formatStudyDuration(e.seconds)}</span>
+                <button type="button" class="log-del-btn" data-del-log="${esc(e.id)}" aria-label="Delete">${I.trash || "×"}</button>
+              </div>
+            </div>`;
+        }).join("")
+      : `<p class="donut-empty-msg">${T("timer.logEmpty")}</p>`;
+
+    document.getElementById("viewStage").innerHTML = `
+      <div class="timer-layout">
+        <section class="surface-card timer-hero-card ${anim(1)}">
+          <div class="timer-mode-switch">
+            <button type="button" class="timer-mode-btn ${ts.mode === "stopwatch" ? "active" : ""}" data-tmode="stopwatch">${T("timer.stopwatch")}</button>
+            <button type="button" class="timer-mode-btn ${ts.mode === "countdown" ? "active" : ""}" data-tmode="countdown">${T("timer.countdown")}</button>
+          </div>
+
+          <div class="subject-color-pills">
+            ${subjects.map((s) => `
+              <button type="button" class="subj-chip ${s.id === ts.subjectId ? "active" : ""}" style="--chip-color:${getSubjectColor(s.id)}" data-tsubj="${s.id}">
+                <span class="subj-dot" style="background:${getSubjectColor(s.id)}"></span>
+                <span>${esc(s.short || s.name)}</span>
+              </button>`).join("")}
+          </div>
+
+          <div class="timer-ring-box">
+            <svg viewBox="0 0 240 240">
+              <circle class="timer-ring-track" cx="120" cy="120" r="${r}" />
+              <circle id="timerRingProg" class="timer-ring-progress" cx="120" cy="120" r="${r}"
+                stroke="${activeColor}"
+                stroke-dasharray="${circ.toFixed(2)}"
+                stroke-dashoffset="${initOffset.toFixed(2)}" />
+            </svg>
+            <div class="timer-ring-center">
+              <div id="timerDigits" class="timer-digits">${displayClock}</div>
+              <span class="timer-status-pill" style="color:${ts.running ? activeColor : ""}">${statusText}</span>
+            </div>
+          </div>
+
+          ${ts.mode === "countdown" ? `
+            <div class="timer-presets">
+              ${[25, 45, 60, 90, 120].map((m) => `
+                <button type="button" class="preset-pill ${(ts.targetMin || 45) === m ? "active" : ""}" data-tpreset="${m}">${m >= 60 ? `${m / 60}h${m % 60 ? ` ${m % 60}m` : ""}` : `${m}m`}</button>`).join("")}
+            </div>` : ""}
+
+          <div class="timer-controls">
+            <button type="button" class="btn btn-primary" id="timerStartPauseBtn" style="background:${activeColor}; color:#041c1a; border-color:transparent;">
+              ${ts.running ? `${I.pause || ""} ${T("timer.pause")}` : `${I.play} ${elapsed > 0 ? T("timer.resume") : T("timer.start")}`}
+            </button>
+            ${elapsed > 0 ? `<button type="button" class="btn btn-soft" id="timerSaveStopBtn">${I.stop || ""} ${T("timer.saveStop")}</button>` : ""}
+            ${elapsed > 0 ? `<button type="button" class="btn" id="timerResetBtn">${I.refresh} ${T("timer.reset")}</button>` : ""}
+            <button type="button" class="btn btn-soft" id="timerFocusBtn">${I.eye} ${T("timer.focusMode")}</button>
+          </div>
+          <p class="donut-empty-msg">${T("timer.sub")}</p>
+        </section>
+
+        <div style="display:flex; flex-direction:column; gap:var(--sp-5);">
+          <section class="surface-card ${anim(2)}">
+            <div class="section-head" style="margin-bottom:12px;">
+              <h2 style="font-size:1.05rem;">${T("timer.quickAdd")}</h2>
+              <span>${T("timer.quickAddSub")}</span>
+            </div>
+            <div class="manual-form">
+              <div class="timer-presets" style="justify-content:flex-start;">
+                ${[15, 30, 60, 120].map((m) => `<button type="button" class="preset-pill" data-mpreset="${m}">+${m >= 60 ? `${m / 60}h` : `${m}m`}</button>`).join("")}
+              </div>
+              <div class="manual-row">
+                <label class="field-label">${T("timer.hours")}
+                  <input type="number" id="manualHours" class="text-input" min="0" max="24" value="1" />
+                </label>
+                <label class="field-label">${T("timer.minutes")}
+                  <input type="number" id="manualMins" class="text-input" min="0" max="59" value="0" />
+                </label>
+              </div>
+              <label class="field-label">${T("timer.note")}
+                <input type="text" id="manualNote" class="text-input" placeholder="${T("timer.notePh")}" />
+              </label>
+              <button type="button" class="btn btn-primary" id="manualAddBtn">${I.plus || ""} ${T("timer.addBtn")}</button>
+            </div>
+          </section>
+
+          <section class="surface-card ${anim(3)}">
+            <div class="section-head" style="margin-bottom:12px;">
+              <h2 style="font-size:1.05rem;">${T("timer.logTitle")}</h2>
+              <span>${(app.state.studyLog || []).length} entries</span>
+            </div>
+            <div class="study-log-list">${logsHTML}</div>
+          </section>
+        </div>
+      </div>
+    `;
+
+    document.querySelectorAll("[data-tmode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (ts.running) return;
+        ts.mode = btn.dataset.tmode;
+        ts.elapsedSec = 0;
+        window.QBStorage.save(app.state);
+        renderTimerView(false);
+      });
+    });
+
+    document.querySelectorAll("[data-tsubj]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        ts.subjectId = btn.dataset.tsubj;
+        window.QBStorage.save(app.state);
+        renderTimerView(false);
+      });
+    });
+
+    document.querySelectorAll("[data-tpreset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (ts.running) return;
+        ts.targetMin = Number(btn.dataset.tpreset);
+        ts.elapsedSec = 0;
+        window.QBStorage.save(app.state);
+        renderTimerView(false);
+      });
+    });
+
+    document.getElementById("timerStartPauseBtn")?.addEventListener("click", () => {
+      if (ts.running) {
+        ts.elapsedSec = getLiveTimerElapsedSec();
+        ts.running = false;
+        ts.startedAt = null;
+      } else {
+        ts.running = true;
+        ts.startedAt = Date.now();
+      }
+      window.QBStorage.save(app.state);
+      ensureStudyTickLoop();
+      renderTimerView(false);
+    });
+
+    document.getElementById("timerSaveStopBtn")?.addEventListener("click", () => {
+      const total = getLiveTimerElapsedSec();
+      ts.running = false;
+      ts.startedAt = null;
+      ts.elapsedSec = 0;
+      window.QBStorage.save(app.state);
+      ensureStudyTickLoop();
+      logStudyTime(ts.subjectId, total, "timer", ts.mode === "countdown" ? `${ts.targetMin}m focus` : "");
+      renderTimerView(false);
+    });
+
+    document.getElementById("timerResetBtn")?.addEventListener("click", () => {
+      ts.running = false;
+      ts.startedAt = null;
+      ts.elapsedSec = 0;
+      window.QBStorage.save(app.state);
+      ensureStudyTickLoop();
+      renderTimerView(false);
+    });
+
+    document.querySelectorAll("[data-mpreset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mins = Number(btn.dataset.mpreset);
+        document.getElementById("manualHours").value = Math.floor(mins / 60);
+        document.getElementById("manualMins").value = mins % 60;
+      });
+    });
+
+    document.getElementById("manualAddBtn")?.addEventListener("click", () => {
+      const h = Math.max(0, Number(document.getElementById("manualHours").value) || 0);
+      const m = Math.max(0, Number(document.getElementById("manualMins").value) || 0);
+      const note = document.getElementById("manualNote").value || "";
+      const totalSec = (h * 3600) + (m * 60);
+      if (totalSec <= 0) return;
+      logStudyTime(ts.subjectId, totalSec, "manual", note);
+      renderTimerView(false);
+    });
+
+    document.getElementById("timerFocusBtn")?.addEventListener("click", openTimerFocusMode);
+
+    document.querySelectorAll("[data-del-log]").forEach((btn) => {
+      btn.addEventListener("click", () => deleteStudyLogEntry(btn.dataset.delLog));
+    });
+
+    ensureStudyTickLoop();
+  }
+
+  // Resume live timer dot across page reloads
+  setTimeout(() => { if (getTimerState().running) ensureStudyTickLoop(); }, 250);
+
+
+  /* ---------- v11: Fullscreen Focus Mode + Inline Question Solving ---------- */
+  const focusState = {
+    open: false,
+    view: "timer", // "timer" | "picker" | "quiz"
+    subjectId: "pathology",
+    chapterId: "all",
+    items: [],
+    idx: 0,
+    responses: {}, // qid -> { selected, correct }
+    correct: 0,
+    wrong: 0
+  };
+
+  function getFocusClockText() {
+    const ts = getTimerState();
+    const elapsed = getLiveTimerElapsedSec();
+    return ts.mode === "countdown"
+      ? formatClock(Math.max(0, (ts.targetMin || 45) * 60 - elapsed))
+      : formatClock(elapsed);
+  }
+
+  function openTimerFocusMode() {
+    const overlay = document.getElementById("timerFocusOverlay");
+    if (!overlay) return;
+    focusState.open = true;
+    focusState.view = "timer";
+    focusState.subjectId = getTimerState().subjectId || "pathology";
+    overlay.hidden = false;
+    try {
+      if (!document.fullscreenElement && overlay.requestFullscreen) {
+        overlay.requestFullscreen().catch(() => {});
+      }
+    } catch (_) {}
+    renderFocusOverlay();
+    ensureStudyTickLoop();
+  }
+
+  function closeTimerFocusMode() {
+    const overlay = document.getElementById("timerFocusOverlay");
+    focusState.open = false;
+    if (overlay) overlay.hidden = true;
+    try {
+      if (document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    } catch (_) {}
+    if (app.route === "timer") renderTimerView(false);
+    else if (app.route === "dashboard") {
+      const card = document.getElementById("dashboardDonutCard");
+      if (card) { card.innerHTML = renderStudyDonutInnerHTML(); bindStudyDonutEvents(); }
+    }
+  }
+
+  function updateFocusLiveDigitsOnly() {
+    const el = document.getElementById("focusTimerDigits");
+    if (el) el.textContent = getFocusClockText();
+  }
+
+  function startFocusQuiz() {
+    const subj = (app.manifest?.subjects || []).find((s) => s.id === focusState.subjectId);
+    if (!subj) return;
+    let pool = [];
+    for (const ch of subj.chapters || []) {
+      if (focusState.chapterId !== "all" && ch.id !== focusState.chapterId) continue;
+      const bank = app.banks[ch.id];
+      if (bank && Array.isArray(bank.questions)) pool.push(...bank.questions);
+    }
+    if (!pool.length) {
+      showToast("No questions in this selection");
+      return;
+    }
+    focusState.items = pool;
+    focusState.idx = 0;
+    focusState.responses = {};
+    focusState.correct = 0;
+    focusState.wrong = 0;
+    focusState.view = "quiz";
+    renderFocusOverlay();
+  }
+
+  function renderFocusOverlay() {
+    const overlay = document.getElementById("timerFocusOverlay");
+    if (!overlay || !focusState.open) return;
+    const ts = getTimerState();
+    const color = getSubjectColor(ts.subjectId);
+    const clock = getFocusClockText();
+    const subjects = app.manifest?.subjects || [];
+    const r = 104;
+    const circ = 2 * Math.PI * r;
+    const elapsed = getLiveTimerElapsedSec();
+    const initOffset = ts.mode === "countdown"
+      ? circ * (1 - Math.min(1, elapsed / Math.max(1, (ts.targetMin || 45) * 60)))
+      : circ * (1 - ((elapsed % 3600) / 3600));
+
+    // Keep pinned topbar clock updating even when timer page isn't active
+    if (focusState._tickTimer) clearInterval(focusState._tickTimer);
+    focusState._tickTimer = setInterval(() => {
+      if (!focusState.open) { clearInterval(focusState._tickTimer); return; }
+      updateFocusLiveDigitsOnly();
+      const prog = document.getElementById("focusTimerProg");
+      if (prog) {
+        const curEl = getLiveTimerElapsedSec();
+        const ratio = ts.mode === "countdown"
+          ? Math.min(1, curEl / Math.max(1, (ts.targetMin || 45) * 60))
+          : ((curEl % 3600) / 3600);
+        prog.setAttribute("stroke-dashoffset", (circ * (1 - ratio)).toFixed(2));
+      }
+    }, 1000);
+
+    if (focusState.view === "timer") {
+      overlay.innerHTML = `
+        <div class="focus-topbar">
+          <div class="focus-topbar-left">
+            <span class="subj-dot" style="background:${color}"></span>
+            <strong class="ltr-block">${esc(getSubjectName(ts.subjectId))}</strong>
+          </div>
+          <div class="focus-topbar-right">
+            <button type="button" class="btn btn-soft" id="focusOpenPickerBtn">${I.layers} ${T("timer.solveQs")}</button>
+            <button type="button" class="btn" id="focusEndAllBtn">${I.x} ${T("timer.endFocus")}</button>
+          </div>
+        </div>
+        <div class="focus-center-stage">
+          <div class="timer-ring-box" style="width:270px;height:270px;">
+            <svg viewBox="0 0 240 240">
+              <circle class="timer-ring-track" cx="120" cy="120" r="${r}" />
+              <circle id="focusTimerProg" class="timer-ring-progress" cx="120" cy="120" r="${r}"
+                stroke="${color}"
+                stroke-dasharray="${circ.toFixed(2)}"
+                stroke-dashoffset="${initOffset.toFixed(2)}" />
+            </svg>
+            <div class="timer-ring-center">
+              <div id="focusTimerDigits" class="timer-digits">${clock}</div>
+              <span class="timer-status-pill" style="color:${ts.running ? color : ""}">${ts.running ? T("timer.running") : T("timer.paused")}</span>
+            </div>
+          </div>
+          <div class="timer-controls">
+            <button type="button" class="btn btn-primary" id="focusToggleRunBtn" style="background:${color}; color:#041c1a; border-color:transparent;">
+              ${ts.running ? `${I.pause || ""} ${T("timer.pause")}` : `${I.play} ${elapsed > 0 ? T("timer.resume") : T("timer.start")}`}
+            </button>
+            <button type="button" class="btn btn-soft" id="focusSolveNowBtn">${I.layers} ${T("timer.solveQs")}</button>
+            <button type="button" class="btn" id="focusEndAllBtn2">${I.x} ${T("timer.endFocus")}</button>
+          </div>
+        </div>`;
+
+      document.getElementById("focusToggleRunBtn")?.addEventListener("click", () => {
+        if (ts.running) {
+          ts.elapsedSec = getLiveTimerElapsedSec();
+          ts.running = false;
+          ts.startedAt = null;
+        } else {
+          ts.running = true;
+          ts.startedAt = Date.now();
+        }
+        window.QBStorage.save(app.state);
+        ensureStudyTickLoop();
+        renderFocusOverlay();
+      });
+      document.getElementById("focusOpenPickerBtn")?.addEventListener("click", () => { focusState.view = "picker"; renderFocusOverlay(); });
+      document.getElementById("focusSolveNowBtn")?.addEventListener("click", () => { focusState.view = "picker"; renderFocusOverlay(); });
+      document.getElementById("focusEndAllBtn")?.addEventListener("click", closeTimerFocusMode);
+      document.getElementById("focusEndAllBtn2")?.addEventListener("click", closeTimerFocusMode);
+      return;
+    }
+
+    if (focusState.view === "picker") {
+      const pickedSubj = subjects.find((s) => s.id === focusState.subjectId) || subjects[0];
+      const chs = pickedSubj ? (pickedSubj.chapters || []) : [];
+      overlay.innerHTML = `
+        <div class="focus-topbar">
+          <div class="focus-topbar-left">
+            <span class="focus-timer-pill" style="border-color:${color}">
+              <span class="subj-dot" style="background:${color}"></span>
+              <span id="focusTimerDigits">${clock}</span>
+            </span>
+          </div>
+          <div class="focus-topbar-right">
+            <button type="button" class="btn" id="focusBackTimerBtn">${I.arrowLeft} ${T("timer.endQs")}</button>
+            <button type="button" class="btn" id="focusEndAllBtn">${I.x} ${T("timer.endFocus")}</button>
+          </div>
+        </div>
+        <div class="focus-center-stage">
+          <div class="surface-card focus-picker-card">
+            <h2 style="margin:0 0 12px; font-size:1.15rem;">${T("timer.pickChapter")}</h2>
+            <div class="subject-color-pills" style="justify-content:flex-start; margin-bottom:14px;">
+              ${subjects.map((s) => `
+                <button type="button" class="subj-chip ${s.id === focusState.subjectId ? "active" : ""}" style="--chip-color:${getSubjectColor(s.id)}" data-fsubj="${s.id}">
+                  <span class="subj-dot" style="background:${getSubjectColor(s.id)}"></span>
+                  <span>${esc(s.short || s.name)}</span>
+                </button>`).join("")}
+            </div>
+            <div class="focus-chapter-grid">
+              <button type="button" class="preset-pill ${focusState.chapterId === "all" ? "active" : ""}" data-fch="all">${T("timer.allChapters")}</button>
+              ${chs.map((c) => `
+                <button type="button" class="preset-pill ${focusState.chapterId === c.id ? "active" : ""}" data-fch="${esc(c.id)}">${esc(c.title)} (${c.count || 0})</button>`).join("")}
+            </div>
+            <button type="button" class="btn btn-primary" id="focusStartQuizBtn">${I.play} ${T("timer.startSolving")}</button>
+          </div>
+        </div>`;
+
+      overlay.querySelectorAll("[data-fsubj]").forEach((b) => {
+        b.addEventListener("click", () => {
+          focusState.subjectId = b.dataset.fsubj;
+          focusState.chapterId = "all";
+          renderFocusOverlay();
+        });
+      });
+      overlay.querySelectorAll("[data-fch]").forEach((b) => {
+        b.addEventListener("click", () => { focusState.chapterId = b.dataset.fch; renderFocusOverlay(); });
+      });
+      document.getElementById("focusStartQuizBtn")?.addEventListener("click", startFocusQuiz);
+      document.getElementById("focusBackTimerBtn")?.addEventListener("click", () => { focusState.view = "timer"; renderFocusOverlay(); });
+      document.getElementById("focusEndAllBtn")?.addEventListener("click", closeTimerFocusMode);
+      return;
+    }
+
+    // Inline Quiz Solving View inside Focus Mode with Pinned Timer Bar!
+    const q = focusState.items[focusState.idx];
+    const resp = q ? focusState.responses[q.id] : null;
+    const isBookmarked = q && app.state.bookmarks[q.id];
+    const letters = ["A", "B", "C", "D", "E"];
+
+    overlay.innerHTML = `
+      <div class="focus-topbar">
+        <div class="focus-topbar-left">
+          <span class="focus-timer-pill" style="border-color:${color}">
+            <span class="subj-dot" style="background:${color}"></span>
+            <span id="focusTimerDigits">${clock}</span>
+          </span>
+          <button type="button" class="btn btn-soft" id="focusToggleRunBtn" style="padding:6px 12px;">
+            ${ts.running ? (I.pause || "❚❚") : I.play}
+          </button>
+          <span class="pill accent">${focusState.idx + 1} / ${focusState.items.length}</span>
+          <span class="pill" style="color:var(--ok);">✓ ${focusState.correct}</span>
+          <span class="pill" style="color:var(--err);">✗ ${focusState.wrong}</span>
+        </div>
+        <div class="focus-topbar-right">
+          <button type="button" class="btn btn-soft" id="focusEndQsBtn">${T("timer.endQs")}</button>
+          <button type="button" class="btn" id="focusEndAllBtn">${I.x} ${T("timer.endFocus")}</button>
+        </div>
+      </div>
+      <div class="focus-quiz-stage">
+        <div class="focus-q-card">
+          <div class="focus-q-meta">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <span class="pill accent ltr-block">${esc(q.chapterTitle || "")}</span>
+              ${q.sourceTag ? `<span class="pill ltr-block">${esc(q.sourceTag)}</span>` : ""}
+              ${q.star || q.pastExam ? `<span class="pill" style="color:var(--warn);">★ Past Exam</span>` : ""}
+            </div>
+            <button type="button" class="icon-btn" id="focusBmBtn" aria-label="Bookmark">${isBookmarked ? I.bookmarkFill : I.bookmark}</button>
+          </div>
+          <p class="focus-q-stem ltr-block">${highlightNegatives(esc(q.stem || ""))}</p>
+          <div class="focus-opt-list">
+            ${(q.options || []).map((opt, oi) => {
+              let cls = "";
+              if (resp) {
+                if (oi === q.answer) cls = "correct";
+                else if (oi === resp.selected && !resp.correct) cls = "wrong";
+              }
+              return `
+                <button type="button" class="focus-opt-btn ${cls}" data-fopt="${oi}" ${resp ? "disabled" : ""}>
+                  <span class="focus-opt-letter">${letters[oi] || oi + 1}.</span>
+                  <span>${esc(typeof opt === "object" ? (opt.text || "") : String(opt))}</span>
+                </button>`;
+            }).join("")}
+          </div>
+          <div class="focus-q-nav">
+            <button type="button" class="btn" id="focusPrevBtn" ${focusState.idx === 0 ? "disabled" : ""}>${I.arrowLeft} ${T("session.prev")}</button>
+            <button type="button" class="btn btn-primary" id="focusNextBtn" ${focusState.idx >= focusState.items.length - 1 ? "disabled" : ""}>${T("session.next")} ${I.arrowRight}</button>
+          </div>
+        </div>
+      </div>`;
+
+    document.getElementById("focusToggleRunBtn")?.addEventListener("click", () => {
+      if (ts.running) {
+        ts.elapsedSec = getLiveTimerElapsedSec();
+        ts.running = false;
+        ts.startedAt = null;
+      } else {
+        ts.running = true;
+        ts.startedAt = Date.now();
+      }
+      window.QBStorage.save(app.state);
+      ensureStudyTickLoop();
+      renderFocusOverlay();
+    });
+    document.getElementById("focusBmBtn")?.addEventListener("click", () => {
+      toggleBookmark(q.id);
+      renderFocusOverlay();
+    });
+    overlay.querySelectorAll("[data-fopt]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (focusState.responses[q.id]) return;
+        const oi = Number(btn.dataset.fopt);
+        const ok = q.answer >= 0 ? oi === q.answer : true;
+        focusState.responses[q.id] = { selected: oi, correct: ok };
+        if (ok) focusState.correct++;
+        else focusState.wrong++;
+        recordAnswer(q, oi, ok);
+        renderFocusOverlay();
+      });
+    });
+    document.getElementById("focusPrevBtn")?.addEventListener("click", () => {
+      if (focusState.idx > 0) { focusState.idx--; renderFocusOverlay(); }
+    });
+    document.getElementById("focusNextBtn")?.addEventListener("click", () => {
+      if (focusState.idx < focusState.items.length - 1) { focusState.idx++; renderFocusOverlay(); }
+    });
+    document.getElementById("focusEndQsBtn")?.addEventListener("click", () => {
+      focusState.view = "timer";
+      renderFocusOverlay();
+    });
+    document.getElementById("focusEndAllBtn")?.addEventListener("click", closeTimerFocusMode);
+  }
+
 })();

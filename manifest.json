@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updated": "2026-12-23",
+  "version": 11,
+  "updated": "2026-12-26",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
@@ -23,10 +23,12 @@
       "name": "General Pathology",
       "short": "Pathology",
       "term": "Term 1",
-      "description": "Drop data/pathology.json to update",
+      "description": "Ch. 1–7 · Ch. 4–6 Pack + Dr. El-Nemr + Senny",
       "files": [
         "data/pathology.json",
-        "data/pathology_senny_midterm.json"
+        "data/pathology_senny_midterm.json",
+        "data/pathology_ch4_6_new.json",
+        "data/pathology_elnemr_add.json"
       ],
       "chapters": []
     },

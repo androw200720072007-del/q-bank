@@ -2596,4 +2596,45 @@
     document.getElementById("focusEndAllBtn")?.addEventListener("click", closeTimerFocusMode);
   }
 
+
+  /* ---------- v12: Default-Collapsed Liquid Glass Rail + Boot Splash ---------- */
+  (function initV12Chrome() {
+    // One-time non-destructive migration to open collapsed as centered 76px Liquid Glass rail
+    try {
+      if (!localStorage.getItem("sidebarDefaultMigratedV24")) {
+        localStorage.setItem("andro_qbank_hub_sidebar_collapsed", "1");
+        localStorage.setItem("sidebarDefaultMigratedV24", "1");
+      }
+      const shell = document.getElementById("appShell");
+      const isCol = localStorage.getItem("andro_qbank_hub_sidebar_collapsed") === "1";
+      if (shell && isCol) {
+        shell.classList.add("sidebar-collapsed");
+      }
+    } catch (_) {}
+
+    // Real boot splash progress tied to actual app.allQuestions hydration
+    const splash = document.getElementById("bootSplash");
+    const bar = document.getElementById("bootBarFill");
+    const txt = document.getElementById("bootStatusText");
+    if (!splash) return;
+
+    let pct = 28;
+    const step = setInterval(() => {
+      pct = Math.min(88, pct + 14);
+      if (bar) bar.style.width = `${pct}%`;
+      if (app.allQuestions && app.allQuestions.length > 0) {
+        clearInterval(step);
+        if (bar) bar.style.width = "100%";
+        if (txt) txt.textContent = `${app.allQuestions.length.toLocaleString()} questions ready`;
+        setTimeout(() => splash.classList.add("is-hidden"), 220);
+      }
+    }, 90);
+
+    // Safety timeout so splash never blocks even offline
+    setTimeout(() => {
+      clearInterval(step);
+      splash.classList.add("is-hidden");
+    }, 3500);
+  })();
+
 })();

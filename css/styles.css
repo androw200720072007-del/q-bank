@@ -2291,3 +2291,210 @@ html.theme-fading .kpi-card {
   margin-top: 18px;
   flex-wrap: wrap;
 }
+
+
+/* =====================================================================
+   v12: Apple Liquid Glass Collapsed Rail + Nova Jump + Soft Bounce + Boot
+   ===================================================================== */
+.boot-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: var(--bg-canvas);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.35s var(--ease-out), visibility 0.35s var(--ease-out);
+}
+.boot-splash.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.boot-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 34px;
+  border-radius: 24px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+  min-width: 260px;
+}
+.boot-logo {
+  width: 44px;
+  height: 44px;
+  color: var(--accent-bright);
+  animation: bootSpin 1.8s linear infinite;
+}
+@keyframes bootSpin { to { transform: rotate(360deg); } }
+.boot-card strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+.boot-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: var(--r-full);
+  background: var(--bg-elevated);
+  overflow: hidden;
+}
+.boot-bar span {
+  display: block;
+  width: 22%;
+  height: 100%;
+  border-radius: var(--r-full);
+  background: linear-gradient(90deg, var(--accent), var(--accent-bright));
+  transition: width 0.25s var(--ease-out);
+}
+.boot-card small {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+/* Soft Unified Staggered Bounce */
+@keyframes softStaggerBounce {
+  0%   { opacity: 0; transform: translateY(14px) scale(0.978); }
+  68%  { opacity: 1; transform: translateY(-2.5px) scale(1.006); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.anim-enter {
+  animation: softStaggerBounce 0.48s var(--ease-spring) both !important;
+}
+
+/* Nova Launcher Jump Hover Animation */
+@keyframes novaLauncherJump {
+  0%   { transform: translateY(0) scale(1); }
+  45%  { transform: translateY(-6px) scale(1.09); }
+  75%  { transform: translateY(1px) scale(0.98); }
+  100% { transform: translateY(-2px) scale(1.05); }
+}
+
+/* Default-Collapsed Vertically Centered 76px Apple Liquid Glass Pill Rail (Desktop) */
+@media (min-width: 961px) {
+  .app-shell.sidebar-collapsed .main-column,
+  .app-shell.desktop-sidebar-collapsed .main-column {
+    margin-inline-start: 104px !important;
+  }
+
+  .app-shell.sidebar-collapsed .sidebar,
+  .app-shell.desktop-sidebar-collapsed .sidebar {
+    position: fixed !important;
+    top: 50vh !important;
+    inset-inline-start: 16px !important;
+    bottom: auto !important;
+    transform: translateY(-50%) !important;
+    width: 76px !important;
+    height: auto !important;
+    max-height: calc(100vh - 48px) !important;
+    padding: 14px 10px !important;
+    border-radius: 30px !important;
+    overflow: visible !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+    z-index: 60 !important;
+    backdrop-filter: blur(26px) saturate(185%) !important;
+    -webkit-backdrop-filter: blur(26px) saturate(185%) !important;
+  }
+
+  [data-theme="dark"] .app-shell.sidebar-collapsed .sidebar,
+  [data-theme="dark"] .app-shell.desktop-sidebar-collapsed .sidebar {
+    background: linear-gradient(180deg, rgba(22, 34, 42, 0.72), rgba(11, 18, 24, 0.68)) !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    box-shadow:
+      0 20px 50px rgba(0, 0, 0, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.24),
+      inset 0 -1px 0 rgba(45, 212, 191, 0.12) !important;
+  }
+
+  [data-theme="light"] .app-shell.sidebar-collapsed .sidebar,
+  [data-theme="light"] .app-shell.desktop-sidebar-collapsed .sidebar {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.78), rgba(235, 245, 245, 0.72)) !important;
+    border: 1px solid rgba(15, 23, 42, 0.10) !important;
+    box-shadow:
+      0 18px 44px rgba(15, 23, 42, 0.14),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+  }
+
+  .app-shell.sidebar-collapsed .brand-text,
+  .app-shell.desktop-sidebar-collapsed .brand-text,
+  .app-shell.sidebar-collapsed .nav-label,
+  .app-shell.desktop-sidebar-collapsed .nav-label,
+  .app-shell.sidebar-collapsed .sidebar-footer,
+  .app-shell.desktop-sidebar-collapsed .sidebar-footer {
+    display: none !important;
+  }
+
+  .app-shell.sidebar-collapsed .sidebar-top,
+  .app-shell.desktop-sidebar-collapsed .sidebar-top {
+    justify-content: center !important;
+    padding: 4px 0 8px !important;
+    width: 100% !important;
+  }
+
+  .app-shell.sidebar-collapsed .brand,
+  .app-shell.desktop-sidebar-collapsed .brand {
+    justify-content: center !important;
+    gap: 0 !important;
+  }
+
+  .app-shell.sidebar-collapsed .nav-list,
+  .app-shell.desktop-sidebar-collapsed .nav-list {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .app-shell.sidebar-collapsed .nav-item,
+  .app-shell.desktop-sidebar-collapsed .nav-item {
+    width: 48px !important;
+    height: 48px !important;
+    padding: 0 !important;
+    gap: 0 !important;
+    border-radius: 16px !important;
+    justify-content: center !important;
+    align-items: center !important;
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  .app-shell.sidebar-collapsed .nav-item .nav-icon,
+  .app-shell.desktop-sidebar-collapsed .nav-item .nav-icon {
+    margin: 0 !important;
+  }
+
+  .app-shell.sidebar-collapsed .nav-item:hover,
+  .app-shell.desktop-sidebar-collapsed .nav-item:hover {
+    animation: novaLauncherJump 0.36s var(--ease-spring) forwards !important;
+    z-index: 5 !important;
+  }
+
+  .app-shell.sidebar-collapsed .nav-item.active,
+  .app-shell.desktop-sidebar-collapsed .nav-item.active {
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.28), rgba(16, 185, 129, 0.18)) !important;
+    border: 1px solid rgba(45, 212, 191, 0.42) !important;
+    box-shadow: 0 6px 18px rgba(20, 184, 166, 0.22) !important;
+  }
+
+  .app-shell.sidebar-collapsed .nav-badge,
+  .app-shell.desktop-sidebar-collapsed .nav-badge {
+    position: absolute !important;
+    top: 4px !important;
+    inset-inline-end: 4px !important;
+    min-width: 16px !important;
+    height: 16px !important;
+    padding: 0 4px !important;
+    font-size: 0.62rem !important;
+    line-height: 16px !important;
+    border-radius: 999px !important;
+  }
+}

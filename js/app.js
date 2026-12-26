@@ -64,6 +64,7 @@
       mistakes: {},
       resolvedMistakes: {},
       bookmarks: {},
+      notes: {},
       activity: {},
       sessions: [],
       studyLog: [],
@@ -84,7 +85,9 @@
         defaultQuizCount: 30,
         soundMuted: false
       },
-      activeSession: null
+      activeSession: null,
+      globalStreak: 0,
+      bestGlobalStreak: 0
     };
   }
 
@@ -106,6 +109,9 @@
       if (!merged.mistakes || typeof merged.mistakes !== "object") merged.mistakes = {};
       if (!merged.resolvedMistakes || typeof merged.resolvedMistakes !== "object") merged.resolvedMistakes = {};
       if (!merged.bookmarks || typeof merged.bookmarks !== "object") merged.bookmarks = {};
+      if (!merged.notes || typeof merged.notes !== "object") merged.notes = {};
+      if (typeof merged.globalStreak !== "number") merged.globalStreak = 0;
+      if (typeof merged.bestGlobalStreak !== "number") merged.bestGlobalStreak = 0;
       if (!merged.activity || typeof merged.activity !== "object") merged.activity = {};
       if (!merged.reported || typeof merged.reported !== "object") merged.reported = {};
       if (!merged.exam || typeof merged.exam !== "object") merged.exam = base.exam;
@@ -990,22 +996,31 @@
       });
     }
 
+    const bmIds = Object.keys(store.bookmarks).filter(id => store.bookmarks[id]);
+    const withNotesCount = bmIds.filter(id => !!(store.notes && store.notes[id])).length;
     const bFilterRow = document.getElementById("bookmarkSubjectFilterRow");
     if (bFilterRow) {
-      bFilterRow.innerHTML = `<button class="chip ${activeBookmarkFilter === "ALL" ? "active-chip" : ""}" data-bf="ALL">All</button>` +
+      bFilterRow.innerHTML =
+        `<button class="chip ${activeBookmarkFilter === "ALL" ? "active-chip" : ""}" data-bf="ALL">All</button>` +
+        `<button class="chip ${activeBookmarkFilter === "NOTES" ? "active-chip" : ""}" data-bf="NOTES">📝 Has Note (${withNotesCount})</button>` +
         subjects.map(s => `<button class="chip ${activeBookmarkFilter === s.id ? "active-chip" : ""}" data-bf="${s.id}">${s.short}</button>`).join("");
       bFilterRow.querySelectorAll("[data-bf]").forEach(b => {
         b.onclick = () => { activeBookmarkFilter = b.dataset.bf; renderWrongAndBookmarks(); };
       });
     }
     const bc = document.getElementById("bookmarksListContainer");
-    const bmIds = Object.keys(store.bookmarks).filter(id => store.bookmarks[id]);
-    const saved = bmIds.map(id => questionsById[id]).filter(q => q && (activeBookmarkFilter === "ALL" || q.subjectId === activeBookmarkFilter));
+    const saved = bmIds.map(id => questionsById[id]).filter(q => {
+      if (!q) return false;
+      if (activeBookmarkFilter === "ALL") return true;
+      if (activeBookmarkFilter === "NOTES") return !!(store.notes && store.notes[q.id]);
+      return q.subjectId === activeBookmarkFilter;
+    });
     if (bc) {
       bc.innerHTML = saved.length ? saved.slice(0, 60).map(q => {
         const m = SUBJECT_META[q.subjectId] || SUBJECT_META.pathology;
+        const noteTxt = (store.notes && store.notes[q.id]) || "";
         return `
-          <div class="glass-card p-4 flex flex-col gap-2">
+          <div class="glass-card p-4 flex flex-col gap-2.5">
             <div class="flex items-center justify-between gap-2">
               <div class="flex items-center gap-2 flex-wrap">
                 <span class="w-2.5 h-2.5 rounded-full" style="background: ${m.color};"></span>
@@ -1013,13 +1028,22 @@
                 ${q.tags.slice(0, 2).map(t => `<span class="chip text-[10.5px]">${esc(t)}</span>`).join("")}
               </div>
               <div class="flex items-center gap-3">
+                <button data-editnote="${esc(q.id)}" class="text-xs font-semibold text-cyan-600 dark:text-cyan-400 hover:underline bg-transparent border-none cursor-pointer">${noteTxt ? "Edit Note" : "+ Note"}</button>
                 <button data-openbm="${esc(q.id)}" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline bg-transparent border-none cursor-pointer">Open</button>
                 <button data-unbm="${esc(q.id)}" class="text-xs font-semibold text-rose-500 hover:underline bg-transparent border-none cursor-pointer">Remove</button>
               </div>
             </div>
             <div class="text-sm font-medium">${highlightNeg(q.stem)}</div>
+            ${noteTxt ? `<div class="q-note-display" dir="auto"><strong>📝</strong> ${esc(noteTxt)}</div>` : ""}
+            <div class="hidden q-note-box flex flex-col gap-2" data-noteeditor="${esc(q.id)}">
+              <textarea dir="auto" class="q-note-textarea" placeholder="اكتب ملاحظتك هنا...">${esc(noteTxt)}</textarea>
+              <div class="flex items-center justify-end gap-2">
+                <button type="button" data-cancelnote="${esc(q.id)}" class="btn-ghost px-3 py-1 text-xs font-semibold">Cancel</button>
+                <button type="button" data-savenote="${esc(q.id)}" class="btn-emerald px-3 py-1 text-xs font-semibold">Save</button>
+              </div>
+            </div>
           </div>`;
-      }).join("") : `<div class="glass-card p-8 text-center text-sm" style="color: var(--text-muted);">${bmIds.length ? "No saved questions match this subject." : "No bookmarks yet. Bookmark any question while solving!"}</div>`;
+      }).join("") : `<div class="glass-card p-8 text-center text-sm" style="color: var(--text-muted);">${bmIds.length ? "No saved questions match this filter." : "No bookmarks yet. Bookmark any question while solving!"}</div>`;
       bc.querySelectorAll("[data-openbm]").forEach(b => {
         b.onclick = () => {
           const q = questionsById[b.dataset.openbm];
@@ -1031,6 +1055,36 @@
           delete store.bookmarks[b.dataset.unbm];
           saveStore();
           renderAll();
+        };
+      });
+      bc.querySelectorAll("[data-editnote]").forEach(b => {
+        b.onclick = () => {
+          const box = bc.querySelector(`[data-noteeditor="${CSS.escape(b.dataset.editnote)}"]`);
+          if (box) {
+            box.classList.toggle("hidden");
+            if (!box.classList.contains("hidden")) box.querySelector("textarea")?.focus();
+          }
+        };
+      });
+      bc.querySelectorAll("[data-cancelnote]").forEach(b => {
+        b.onclick = () => {
+          bc.querySelector(`[data-noteeditor="${CSS.escape(b.dataset.cancelnote)}"]`)?.classList.add("hidden");
+        };
+      });
+      bc.querySelectorAll("[data-savenote]").forEach(b => {
+        b.onclick = () => {
+          const qid = b.dataset.savenote;
+          const box = bc.querySelector(`[data-noteeditor="${CSS.escape(qid)}"]`);
+          const val = (box?.querySelector("textarea")?.value || "").trim();
+          if (val) {
+            store.notes[qid] = val;
+            showToast("Note saved");
+          } else {
+            delete store.notes[qid];
+            showToast("Note removed");
+          }
+          saveStore();
+          renderWrongAndBookmarks();
         };
       });
     }
@@ -1418,7 +1472,8 @@
     if (!questions || !questions.length) { showToast("No matching questions."); return; }
     activeQuiz = {
       title, color, subjectId, questions, idx: 0, showExp: false, inFocus: !!inFocus,
-      startTs: Date.now(), streak: 0, bestStreak: 0,
+      startTs: Date.now(), streak: store.globalStreak || 0, bestStreak: store.globalStreak || 0,
+      showReport: false, reportMode: null, reportSuggested: null,
       sessionWrongIds: [], sessionCorrectIds: [],
       meta, summaryShown: false
     };
@@ -1459,14 +1514,17 @@
             }).join("")}
           </div>
           <div class="flex items-center gap-1.5">
-            ${(activeQuiz.streak || 0) >= 2 ? `<span class="chip font-bold" style="background:rgba(16,185,129,0.14); color:#059669; border-color:rgba(16,185,129,0.35);">🔥 ${activeQuiz.streak}</span>` : ""}
+            ${(store.globalStreak || 0) >= 2 ? `<span class="chip font-bold streak-pill-live" style="background:rgba(16,185,129,0.14); color:#059669; border-color:rgba(16,185,129,0.35);">🔥 ${store.globalStreak}</span>` : ""}
             <button type="button" id="qzSoundBtn" class="chip font-semibold" title="Toggle celebration sound">${store.prefs.soundMuted ? "🔇" : "🔔"}</button>
+            <button type="button" id="qzNoteBtn" class="chip inline-flex items-center gap-1 font-semibold" title="Personal note (auto-bookmarks on save)">
+              <span>📝 Note</span>${store.notes[q.id] ? `<span class="note-dot"></span>` : ""}
+            </button>
             <button type="button" id="qzBmBtn" class="chip inline-flex items-center gap-1 font-semibold">
               <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isBm ? "fill-current text-cyan-500" : ""}"></i>
               <span>${isBm ? "Saved" : "Save"}</span>
             </button>
-            <button type="button" id="qzRepBtn" class="chip inline-flex items-center gap-1 font-semibold" title="Report question">
-              <span>${isRep ? "⚑ Reported" : "⚑ Report"}</span>
+            <button type="button" id="qzRepBtn" class="chip inline-flex items-center gap-1 font-semibold" title="Report issue with this question" ${isRep ? 'style="border-color:rgba(244,63,94,0.5); color:#e11d48;"' : ""}>
+              <span>${isRep ? (store.reported[q.id]?.type === "not_in_curriculum" ? "⚑ Out of Scope" : store.reported[q.id]?.type === "wrong_answer" ? `⚑ Ans: ${esc(q.options[store.reported[q.id]?.suggestedAnswer]?.key || "?")}` : "⚑ Reported") : "⚑ Report"}</span>
             </button>
           </div>
         </div>
@@ -1494,6 +1552,51 @@
             ${q.explanation ? esc(q.explanation) : "No explanation recorded for this item."}
           </div>` : ""}
 
+        ${activeQuiz.showReport ? `
+          <div class="report-panel flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-rose-600 dark:text-rose-400">⚑ Report Question</span>
+              <button type="button" id="qzRepCloseBtn" class="text-xs bg-transparent border-none cursor-pointer" style="color: var(--text-muted);">✕</button>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="qzRepCurriculumBtn" class="btn-ghost px-3 py-2 text-xs font-semibold flex-1">
+                ${store.prefs.lang === "ar" ? "مش في المنهج" : "Not in curriculum"}
+              </button>
+              <button type="button" id="qzRepWrongAnsBtn" class="btn-ghost px-3 py-2 text-xs font-semibold flex-1" ${activeQuiz.reportMode === "wrong_answer" ? 'style="border-color:#f43f5e; color:#e11d48;"' : ""}>
+                ${store.prefs.lang === "ar" ? "الإجابة غلط" : "Wrong answer key"}
+              </button>
+            </div>
+            ${activeQuiz.reportMode === "wrong_answer" ? `
+              <div class="flex flex-col gap-2 pt-1 border-t" style="border-color: var(--border-subtle);">
+                <div class="text-[11.5px] font-semibold" style="color: var(--text-muted);">${store.prefs.lang === "ar" ? "اختار الإجابة الصح:" : "Select the correct option:"}</div>
+                <div class="flex flex-wrap gap-1.5" id="qzRepOptRow">
+                  ${q.options.map((opt, idx) => `<button type="button" data-repopt="${idx}" class="report-opt-chip ${activeQuiz.reportSuggested === idx ? "selected" : ""}">${esc(opt.key)}</button>`).join("")}
+                </div>
+                <input id="qzRepNoteInput" dir="auto" type="text" class="q-note-textarea" style="min-height:36px; padding:6px 10px;" placeholder="${store.prefs.lang === "ar" ? "سبب اختيارك (اختياري)..." : "Short reason (optional)..."}" value="${esc(store.reported[q.id]?.note || "")}" />
+                <div class="flex items-center justify-end gap-2">
+                  <button type="button" id="qzRepSubmitWrongBtn" class="btn-coral px-3.5 py-1.5 text-xs font-semibold">${store.prefs.lang === "ar" ? "إرسال التبليغ" : "Submit Report"}</button>
+                </div>
+              </div>` : ""}
+            ${isRep ? `
+              <div class="flex justify-end pt-1 border-t" style="border-color: var(--border-subtle);">
+                <button type="button" id="qzRepRemoveBtn" class="text-xs font-semibold text-rose-500 bg-transparent border-none cursor-pointer">${store.prefs.lang === "ar" ? "إزالة التبليغ" : "Remove Report"}</button>
+              </div>` : ""}
+          </div>` : ""}
+
+        ${activeQuiz.showNote ? `
+          <div class="q-note-box flex flex-col gap-2">
+            <div class="flex items-center justify-between text-xs font-semibold">
+              <span>📝 Personal Note</span>
+              <span class="text-[10.5px]" style="color: var(--text-muted);">Auto-saves to Bookmarks</span>
+            </div>
+            <textarea id="qzNoteInput" dir="auto" class="q-note-textarea" placeholder="اكتب ملاحظتك أو مفتاح الحفظ هنا... (e.g. side effect or exam trap)">${esc(store.notes[q.id] || "")}</textarea>
+            <div class="flex items-center justify-end gap-2">
+              ${store.notes[q.id] ? `<button type="button" id="qzNoteDelBtn" class="btn-ghost px-3 py-1.5 text-xs font-semibold text-rose-500">Delete</button>` : ""}
+              <button type="button" id="qzNoteSaveBtn" class="btn-emerald px-3.5 py-1.5 text-xs font-semibold">Save Note</button>
+            </div>
+          </div>` : (store.notes[q.id] ? `
+          <div class="q-note-display" dir="auto"><strong>📝 Note:</strong> ${esc(store.notes[q.id])}</div>` : "")}
+
         <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t" style="border-color: var(--border-subtle);">
           <div class="flex items-center gap-2">
             <button type="button" id="qzPrevBtn" class="btn-ghost px-3.5 py-2 text-xs font-semibold" ${activeQuiz.idx === 0 ? "disabled style='opacity:.4;'" : ""}>← Prev</button>
@@ -1517,13 +1620,91 @@
       renderActiveQuiz();
       showToast(store.prefs.soundMuted ? "Celebration sound muted" : "Celebration sound on");
     };
+    const noteBtn = document.getElementById("qzNoteBtn");
+    if (noteBtn) noteBtn.onclick = () => {
+      activeQuiz.showNote = !activeQuiz.showNote;
+      renderActiveQuiz();
+      if (activeQuiz.showNote) {
+        const ta = document.getElementById("qzNoteInput");
+        if (ta) ta.focus();
+      }
+    };
+    const noteSaveBtn = document.getElementById("qzNoteSaveBtn");
+    if (noteSaveBtn) noteSaveBtn.onclick = () => {
+      const val = (document.getElementById("qzNoteInput")?.value || "").trim();
+      if (val) {
+        store.notes[q.id] = val;
+        store.bookmarks[q.id] = true;
+        showToast("Note saved & question bookmarked");
+      } else {
+        delete store.notes[q.id];
+        showToast("Note cleared");
+      }
+      saveStore();
+      activeQuiz.showNote = false;
+      renderSnapshotAndBars();
+      renderActiveQuiz();
+    };
+    const noteDelBtn = document.getElementById("qzNoteDelBtn");
+    if (noteDelBtn) noteDelBtn.onclick = () => {
+      delete store.notes[q.id];
+      saveStore();
+      activeQuiz.showNote = false;
+      renderActiveQuiz();
+      showToast("Note deleted");
+    };
     document.getElementById("qzBmBtn").onclick = () => toggleQuizBookmark();
     document.getElementById("qzRepBtn").onclick = () => {
-      if (store.reported[q.id]) delete store.reported[q.id];
-      else store.reported[q.id] = { ts: Date.now(), subjectId: q.subjectId };
-      saveStore();
+      activeQuiz.showReport = !activeQuiz.showReport;
+      activeQuiz.reportMode = store.reported[q.id]?.type === "wrong_answer" ? "wrong_answer" : null;
+      activeQuiz.reportSuggested = typeof store.reported[q.id]?.suggestedAnswer === "number" ? store.reported[q.id].suggestedAnswer : null;
       renderActiveQuiz();
-      showToast(store.reported[q.id] ? "Flagged for review" : "Report removed");
+    };
+    const repClose = document.getElementById("qzRepCloseBtn");
+    if (repClose) repClose.onclick = () => { activeQuiz.showReport = false; renderActiveQuiz(); };
+    const repCurr = document.getElementById("qzRepCurriculumBtn");
+    if (repCurr) repCurr.onclick = () => {
+      store.reported[q.id] = { type: "not_in_curriculum", ts: Date.now(), subjectId: q.subjectId };
+      saveStore();
+      activeQuiz.showReport = false;
+      activeQuiz.reportMode = null;
+      renderActiveQuiz();
+      showToast(store.prefs.lang === "ar" ? "شكراً! تم تسجيل إن السؤال مش في المنهج" : "Thanks! Marked as not in curriculum");
+    };
+    const repWrong = document.getElementById("qzRepWrongAnsBtn");
+    if (repWrong) repWrong.onclick = () => {
+      activeQuiz.reportMode = "wrong_answer";
+      renderActiveQuiz();
+    };
+    mount.querySelectorAll("[data-repopt]").forEach(btn => {
+      btn.onclick = () => {
+        activeQuiz.reportSuggested = Number(btn.dataset.repopt);
+        mount.querySelectorAll("[data-repopt]").forEach(b => b.classList.toggle("selected", b === btn));
+      };
+    });
+    const repSubmitWrong = document.getElementById("qzRepSubmitWrongBtn");
+    if (repSubmitWrong) repSubmitWrong.onclick = () => {
+      if (activeQuiz.reportSuggested === null || activeQuiz.reportSuggested === undefined) {
+        showToast(store.prefs.lang === "ar" ? "اختار الإجابة الصح الأول" : "Pick the correct option first");
+        return;
+      }
+      const note = (document.getElementById("qzRepNoteInput")?.value || "").trim();
+      store.reported[q.id] = { type: "wrong_answer", suggestedAnswer: activeQuiz.reportSuggested, note, ts: Date.now(), subjectId: q.subjectId };
+      saveStore();
+      activeQuiz.showReport = false;
+      activeQuiz.reportMode = null;
+      renderActiveQuiz();
+      const key = q.options[activeQuiz.reportSuggested]?.key || "";
+      showToast(store.prefs.lang === "ar" ? `شكراً! تم حفظ اقتراح الإجابة (${key})` : `Thanks! Saved suggested answer (${key})`);
+    };
+    const repRemove = document.getElementById("qzRepRemoveBtn");
+    if (repRemove) repRemove.onclick = () => {
+      delete store.reported[q.id];
+      saveStore();
+      activeQuiz.showReport = false;
+      activeQuiz.reportMode = null;
+      renderActiveQuiz();
+      showToast("Report removed");
     };
     document.getElementById("qzPrevBtn").onclick = () => { if (activeQuiz.idx > 0) { activeQuiz.idx--; activeQuiz.showExp = false; persistActiveSession(); renderActiveQuiz(); } };
     document.getElementById("qzNextBtn").onclick = () => {
@@ -1543,7 +1724,9 @@
     const today = todayKey();
     store.activity[today] = (Number(store.activity[today]) || 0) + 1;
     if (correct) {
-      activeQuiz.streak = (activeQuiz.streak || 0) + 1;
+      store.globalStreak = (store.globalStreak || 0) + 1;
+      store.bestGlobalStreak = Math.max(store.bestGlobalStreak || 0, store.globalStreak);
+      activeQuiz.streak = store.globalStreak;
       activeQuiz.bestStreak = Math.max(activeQuiz.bestStreak || 0, activeQuiz.streak);
       if (!activeQuiz.sessionCorrectIds.includes(q.id)) activeQuiz.sessionCorrectIds.push(q.id);
       if (activeQuiz.streak % 5 === 0) showStreakToast(activeQuiz.streak);
@@ -1552,6 +1735,7 @@
         delete store.mistakes[q.id];
       }
     } else {
+      store.globalStreak = 0;
       activeQuiz.streak = 0;
       if (!activeQuiz.sessionWrongIds.includes(q.id)) activeQuiz.sessionWrongIds.push(q.id);
       store.mistakes[q.id] = (Number(store.mistakes[q.id]) || 0) + 1;
@@ -1565,11 +1749,20 @@
   function toggleQuizBookmark() {
     if (!activeQuiz) return;
     const q = activeQuiz.questions[activeQuiz.idx];
-    if (store.bookmarks[q.id]) delete store.bookmarks[q.id];
-    else store.bookmarks[q.id] = true;
+    const adding = !store.bookmarks[q.id];
+    if (adding) store.bookmarks[q.id] = true;
+    else delete store.bookmarks[q.id];
     saveStore();
     renderSnapshotAndBars();
     renderActiveQuiz();
+    if (adding) {
+      const bmBtn = document.getElementById("qzBmBtn");
+      if (bmBtn) {
+        bmBtn.classList.remove("bm-anim-save");
+        void bmBtn.offsetWidth;
+        bmBtn.classList.add("bm-anim-save");
+      }
+    }
   }
 
   function finishActiveQuiz() {

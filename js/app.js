@@ -352,11 +352,45 @@
     if (src.includes("rabie")) tags.add("Dr. Rabie");
     if (src.includes("tarek")) tags.add("Dr. Tarek");
     if (src.includes("med q") || src.includes("med-422")) tags.add("MED Q");
+    const qType = String(raw.type || "").toLowerCase();
+    if (qType === "written") tags.add("Written");
+    if (qType === "tf" || (Array.isArray(raw.tags) && raw.tags.includes("TF"))) tags.add("True/False");
     return Array.from(tags);
   }
 
   function normalizeQuestion(raw, subjId, chId, chTitle) {
-    if (!raw || !raw.stem || !Array.isArray(raw.options) || raw.options.length < 2) return null;
+    if (!raw || !raw.stem) return null;
+    const qType = String(raw.type || "").toLowerCase();
+    if (qType === "written") {
+      const rawOpts = Array.isArray(raw.options) ? raw.options : [];
+      const letters = ["A", "B", "C", "D", "E", "F"];
+      const opts = rawOpts.map((o, i) => {
+        if (o && typeof o === "object") {
+          return { key: String(o.key || letters[i] || "").trim().toUpperCase(), text: String(o.text ?? o.label ?? o.value ?? "").trim() };
+        }
+        return { key: letters[i] || String(i), text: String(o ?? "").trim() };
+      }).filter(o => o.text.length > 0);
+      const exp = String(raw.explanation || raw.answerText || "").trim();
+      if (!exp) return null;
+      const id = String(raw.id || `${subjId}_${chId}_${Math.random().toString(36).slice(2, 9)}`);
+      return {
+        id,
+        subjectId: subjId,
+        chapterId: chId,
+        chapterTitle: chTitle,
+        topic: raw.topic || "Written",
+        type: "written",
+        stem: String(raw.stem),
+        options: opts,
+        answer: -1,
+        explanation: exp,
+        pastExam: !!(raw.pastExam || raw.star),
+        negative: false,
+        source: raw.source || raw.sourceTag || "",
+        tags: detectTags(raw, chTitle)
+      };
+    }
+    if (!Array.isArray(raw.options) || raw.options.length < 2) return null;
     const letters = ["A", "B", "C", "D", "E", "F"];
     const opts = raw.options.map((o, i) => {
       if (o && typeof o === "object") {
@@ -390,6 +424,7 @@
       chapterId: chId,
       chapterTitle: chTitle,
       topic: raw.topic || "",
+      type: qType === "tf" ? "tf" : "mcq",
       stem: String(raw.stem),
       options: opts,
       answer: ansIdx,
@@ -1532,6 +1567,15 @@
         <div class="text-xs font-medium" style="color: var(--text-muted);">${esc(q.chapterTitle)}${q.topic ? ` · ${esc(q.topic)}` : ""}</div>
         <div class="text-base font-semibold leading-relaxed">${highlightNeg(q.stem)}</div>
 
+        ${q.type === "written" ? `
+          ${q.options.length ? `<div class="flex flex-col gap-1.5" id="qzOptions">
+            ${q.options.map(opt => `<div class="quiz-opt" style="cursor:default; pointer-events:none;">
+              <span class="quiz-key">${esc(opt.key)}</span>
+              <span>${esc(opt.text)}</span>
+            </div>`).join("")}
+          </div>` : ""}
+          <div class="text-xs font-medium" style="color: var(--text-muted);">Written / Short Q&amp;A — press <strong>Show Exp</strong> (or <code>E</code>) to reveal the model answer.</div>
+        ` : `
         <div class="flex flex-col gap-2" id="qzOptions">
           ${q.options.map((opt, i) => {
             let cls = "quiz-opt";
@@ -1544,11 +1588,11 @@
               <span>${esc(opt.text)}</span>
             </button>`;
           }).join("")}
-        </div>
+        </div>`}
 
         ${(prev || activeQuiz.showExp) ? `
           <div class="p-3.5 rounded-xl text-xs leading-relaxed border" style="background: ${prev ? (prev.correct ? "rgba(16,185,129,0.10)" : "rgba(244,63,94,0.10)") : "var(--bg-surface)"}; border-color: ${prev ? (prev.correct ? "rgba(16,185,129,0.35)" : "rgba(244,63,94,0.35)") : "var(--border-subtle)"};">
-            ${prev ? `<strong>${prev.correct ? "Correct!" : `Wrong — Answer: ${esc(q.options[q.answer]?.key)}.`}</strong> ` : ""}
+            ${q.type === "written" ? `<strong>Model Answer:</strong> ` : (prev ? `<strong>${prev.correct ? "Correct!" : `Wrong — Answer: ${esc(q.options[q.answer]?.key)}.`}</strong> ` : "")}
             ${q.explanation ? esc(q.explanation) : "No explanation recorded for this item."}
           </div>` : ""}
 

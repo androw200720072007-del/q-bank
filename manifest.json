@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "updated": "2026-12-27",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
@@ -76,10 +76,11 @@
       "name": "Oral Histology",
       "short": "Oral Histo",
       "term": "Term 1 & 2",
-      "description": "6 Exam Chapters · Tooth Dev, Enamel, Dentin, Cementum, PDL & Pulp",
+      "description": "6 Exam Chapters + Extra Chapters · All Drive Sources + OCR Past Exams (Explicit Source Tags)",
       "files": [
         "data/oral_histology.json",
-        "data/oral_histology_senny_midterm.json"
+        "data/oral_histology_senny_midterm.json",
+        "data/oral_histology_drive_all.json"
       ],
       "chapters": []
     }

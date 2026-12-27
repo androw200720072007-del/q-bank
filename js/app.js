@@ -352,9 +352,9 @@
     if (src.includes("rabie")) tags.add("Dr. Rabie");
     if (src.includes("tarek")) tags.add("Dr. Tarek");
     if (src.includes("med q") || src.includes("med-422")) tags.add("MED Q");
-    const qType = String(raw.type || "").toLowerCase();
+    const qType = String(q.type || "").toLowerCase();
     if (qType === "written") tags.add("Written");
-    if (qType === "tf" || (Array.isArray(raw.tags) && raw.tags.includes("TF"))) tags.add("True/False");
+    if (qType === "tf" || (Array.isArray(q.tags) && q.tags.includes("TF"))) tags.add("True/False");
     return Array.from(tags);
   }
 

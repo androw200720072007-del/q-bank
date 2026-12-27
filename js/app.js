@@ -352,70 +352,50 @@
     if (src.includes("rabie")) tags.add("Dr. Rabie");
     if (src.includes("tarek")) tags.add("Dr. Tarek");
     if (src.includes("med q") || src.includes("med-422")) tags.add("MED Q");
-    const qType = String(q.type || "").toLowerCase();
-    if (qType === "written") tags.add("Written");
-    if (qType === "tf" || (Array.isArray(q.tags) && q.tags.includes("TF"))) tags.add("True/False");
     return Array.from(tags);
   }
 
   function normalizeQuestion(raw, subjId, chId, chTitle) {
     if (!raw || !raw.stem) return null;
-    const qType = String(raw.type || "").toLowerCase();
-    if (qType === "written") {
-      const rawOpts = Array.isArray(raw.options) ? raw.options : [];
-      const letters = ["A", "B", "C", "D", "E", "F"];
-      const opts = rawOpts.map((o, i) => {
-        if (o && typeof o === "object") {
-          return { key: String(o.key || letters[i] || "").trim().toUpperCase(), text: String(o.text ?? o.label ?? o.value ?? "").trim() };
-        }
-        return { key: letters[i] || String(i), text: String(o ?? "").trim() };
-      }).filter(o => o.text.length > 0);
-      const exp = String(raw.explanation || raw.answerText || "").trim();
-      if (!exp) return null;
-      const id = String(raw.id || `${subjId}_${chId}_${Math.random().toString(36).slice(2, 9)}`);
-      return {
-        id,
-        subjectId: subjId,
-        chapterId: chId,
-        chapterTitle: chTitle,
-        topic: raw.topic || "Written",
-        type: "written",
-        stem: String(raw.stem),
-        options: opts,
-        answer: -1,
-        explanation: exp,
-        pastExam: !!(raw.pastExam || raw.star),
-        negative: false,
-        source: raw.source || raw.sourceTag || "",
-        tags: detectTags(raw, chTitle)
-      };
-    }
-    if (!Array.isArray(raw.options) || raw.options.length < 2) return null;
+    const rawType = String(raw.type || "mcq").trim().toLowerCase();
+    const isOpenEnded = rawType === "written" || rawType === "complete";
     const letters = ["A", "B", "C", "D", "E", "F"];
-    const opts = raw.options.map((o, i) => {
-      if (o && typeof o === "object") {
-        const key = String(o.key || letters[i] || "").trim().toUpperCase();
-        const text = String(o.text ?? o.label ?? o.value ?? "").trim();
-        return { key, text };
-      }
-      return { key: letters[i] || String(i), text: String(o ?? "").trim() };
-    }).filter(o => o.text.length > 0);
-    if (opts.length < 2) return null;
+    const opts = Array.isArray(raw.options)
+      ? raw.options.map((o, i) => {
+          if (o && typeof o === "object") {
+            const key = String(o.key || letters[i] || "").trim().toUpperCase();
+            const text = String(o.text ?? o.label ?? o.value ?? "").trim();
+            return { key, text };
+          }
+          return { key: letters[i] || String(i), text: String(o ?? "").trim() };
+        }).filter(o => o.text.length > 0)
+      : [];
+
+    if (!isOpenEnded && opts.length < 2) return null;
 
     let ansIdx = -1;
-    if (typeof raw.answer === "number" && Number.isInteger(raw.answer)) {
-      if (raw.answer >= 0 && raw.answer < opts.length) ansIdx = raw.answer;
-    } else if (typeof raw.answer === "string") {
-      const a = raw.answer.trim().toUpperCase();
-      if (a === "MODEL" || a === "" || a === "-1") return null;
-      const byKey = opts.findIndex(o => o.key === a);
-      if (byKey >= 0) ansIdx = byKey;
-      else if (/^[0-9]+$/.test(a)) {
-        const n = Number(a);
-        if (n >= 0 && n < opts.length) ansIdx = n;
+    if (!isOpenEnded) {
+      if (typeof raw.answer === "number" && Number.isInteger(raw.answer)) {
+        if (raw.answer >= 0 && raw.answer < opts.length) ansIdx = raw.answer;
+      } else if (typeof raw.answer === "string") {
+        const a = raw.answer.trim().toUpperCase();
+        if (a === "MODEL" || a === "" || a === "-1") {
+          if (!raw.explanation) return null;
+        } else {
+          const byKey = opts.findIndex(o => o.key === a);
+          if (byKey >= 0) ansIdx = byKey;
+          else if (/^[0-9]+$/.test(a)) {
+            const n = Number(a);
+            if (n >= 0 && n < opts.length) ansIdx = n;
+          }
+        }
       }
+      if (ansIdx < 0) return null;
     }
-    if (ansIdx < 0) return null;
+
+    const qType = (rawType === "tf" || rawType === "complete" || rawType === "written")
+      ? rawType
+      : (opts.length === 2 && opts.every(o => /^(true|false)$/i.test(o.text)) ? "tf" : "mcq");
 
     const id = String(raw.id || `${subjId}_${chId}_${Math.random().toString(36).slice(2, 9)}`);
     return {
@@ -424,7 +404,8 @@
       chapterId: chId,
       chapterTitle: chTitle,
       topic: raw.topic || "",
-      type: qType === "tf" ? "tf" : "mcq",
+      type: qType,
+      isOpenEnded: qType === "written" || qType === "complete",
       stem: String(raw.stem),
       options: opts,
       answer: ansIdx,
@@ -437,7 +418,7 @@
   }
 
   async function loadAllData(onProgress) {
-    const res = await fetch("manifest.json?v=22");
+    const res = await fetch("manifest.json?v=34");
     if (!res.ok) throw new Error("Failed to load manifest.json");
     const manifest = await res.json();
     const list = manifest.subjects || [];
@@ -455,7 +436,7 @@
 
       for (const file of (s.files || [])) {
         try {
-          const fr = await fetch(`${file}?v=29`);
+          const fr = await fetch(`${file}?v=34`);
           if (fr.ok) {
             const json = await fr.json();
             for (const ch of (json.chapters || [])) {
@@ -1239,7 +1220,21 @@
 
     let selectedChIds = new Set(s.chapters.map(c => c.id));
     let selectedTag = "ALL";
+    let selectedType = "ALL";
     const filterTags = ["ALL", "Unsolved", ...s.tags];
+    const typeCounts = { mcq: 0, tf: 0, complete: 0, written: 0 };
+    s.questions.forEach(q => {
+      const qt = q.type || "mcq";
+      if (typeCounts[qt] !== undefined) typeCounts[qt]++;
+    });
+    const TYPE_LABELS = {
+      ALL: `All Types (${s.questions.length})`,
+      mcq: `MCQ (${typeCounts.mcq})`,
+      tf: `True / False (${typeCounts.tf})`,
+      complete: `Complete (${typeCounts.complete})`,
+      written: `Written (${typeCounts.written})`
+    };
+    const availableTypes = ["ALL", ...["mcq", "tf", "complete", "written"].filter(t => typeCounts[t] > 0)];
 
     function renderModalContent() {
       const html = `
@@ -1254,6 +1249,15 @@
               <div class="text-xl font-bold">${fmtDur(secs)}</div>
             </div>
           </div>
+
+          <!-- Question Type Filter Chips -->
+          ${availableTypes.length > 2 ? `
+          <div>
+            <div class="text-xs font-semibold mb-2" style="color: var(--text-muted);">Filter by Question Type</div>
+            <div class="flex flex-wrap gap-1.5" id="smTypeRow">
+              ${availableTypes.map(t => `<button type="button" data-smtype="${esc(t)}" class="chip ${selectedType === t ? "active-chip" : ""}">${esc(TYPE_LABELS[t])}</button>`).join("")}
+            </div>
+          </div>` : ""}
 
           <!-- Tag Filter Chips -->
           <div>
@@ -1345,12 +1349,16 @@
         if (mode === "mistakes") pool = s.questions.filter(q => !!store.mistakes[q.id]);
         else if (mode === "saved") pool = s.questions.filter(q => !!store.bookmarks[q.id]);
         else {
+          if (selectedType !== "ALL") pool = pool.filter(q => (q.type || "mcq") === selectedType);
           if (selectedTag === "Unsolved" || mode === "unsolved") pool = pool.filter(q => !store.answers[q.id]);
           else if (selectedTag !== "ALL") pool = pool.filter(q => q.tags.includes(selectedTag));
         }
         return pool;
       }
 
+      document.querySelectorAll("#smTypeRow [data-smtype]").forEach(b => {
+        b.onclick = () => { selectedType = b.dataset.smtype; renderModalContent(); };
+      });
       document.querySelectorAll("#smTagRow [data-smtag]").forEach(b => {
         b.onclick = () => { selectedTag = b.dataset.smtag; renderModalContent(); };
       });
@@ -1543,6 +1551,7 @@
           <div class="flex flex-wrap items-center gap-1.5">
             <span class="chip font-semibold">Q ${activeQuiz.idx + 1} / ${activeQuiz.questions.length}</span>
             <span class="chip" style="border-color:${m.color}44; color:${m.color};">${m.short}</span>
+            ${q.type && q.type !== "mcq" ? `<span class="chip font-semibold" style="background:rgba(99,102,241,0.12); color:#4f46e5; border-color:rgba(99,102,241,0.35);">${q.type === "tf" ? "True / False" : q.type === "complete" ? "Complete" : "Written"}</span>` : ""}
             ${q.tags.map(t => {
               const cls = t === "Past Exams" ? "badge-past" : t === "Senny" ? "badge-senny" : t === "Dr. El-Nemr" ? "badge-elnemr" : "";
               return `<span class="chip ${cls}">${t === "Past Exams" ? "★ " + t : esc(t)}</span>`;
@@ -1567,34 +1576,45 @@
         <div class="text-xs font-medium" style="color: var(--text-muted);">${esc(q.chapterTitle)}${q.topic ? ` · ${esc(q.topic)}` : ""}</div>
         <div class="text-base font-semibold leading-relaxed">${highlightNeg(q.stem)}</div>
 
-        ${q.type === "written" ? `
-          ${q.options.length ? `<div class="flex flex-col gap-1.5" id="qzOptions">
-            ${q.options.map(opt => `<div class="quiz-opt" style="cursor:default; pointer-events:none;">
-              <span class="quiz-key">${esc(opt.key)}</span>
-              <span>${esc(opt.text)}</span>
-            </div>`).join("")}
-          </div>` : ""}
-          <div class="text-xs font-medium" style="color: var(--text-muted);">Written / Short Q&amp;A — press <strong>Show Exp</strong> (or <code>E</code>) to reveal the model answer.</div>
+        ${q.isOpenEnded ? `
+          ${q.options.length ? `
+            <div class="flex flex-col gap-1.5 p-3 rounded-xl border text-xs leading-relaxed" style="background: var(--bg-surface); border-color: var(--border-subtle);">
+              ${q.options.map(opt => `<div><strong>${esc(opt.key)}.</strong> ${esc(opt.text)}</div>`).join("")}
+            </div>` : ""}
+          ${!(prev || activeQuiz.showExp) ? `
+            <button type="button" id="qzShowModelBtn" class="btn-emerald py-2.5 px-4 text-sm font-semibold self-start inline-flex items-center gap-2">
+              <i data-lucide="eye" class="w-4 h-4"></i>
+              <span>Show Model Answer</span>
+            </button>` : `
+            <div class="p-3.5 rounded-xl text-xs leading-relaxed border" style="background: ${prev ? (prev.correct ? "rgba(16,185,129,0.10)" : "rgba(244,63,94,0.10)") : "var(--bg-surface)"}; border-color: ${prev ? (prev.correct ? "rgba(16,185,129,0.35)" : "rgba(244,63,94,0.35)") : "var(--border-subtle)"}; white-space: pre-line;">
+              <strong class="block mb-1">${prev ? (prev.correct ? "✓ Marked Got It — Model Answer:" : "✗ Marked Missed — Model Answer:") : "Model Answer:"}</strong>${q.explanation ? esc(q.explanation) : "No model answer recorded for this item."}
+            </div>
+            ${!prev ? `
+              <div class="flex flex-wrap gap-2">
+                <button type="button" id="qzSelfGotBtn" class="btn-emerald py-2 px-4 text-xs font-semibold flex-1">✓ Got it right</button>
+                <button type="button" id="qzSelfMissBtn" class="btn-coral py-2 px-4 text-xs font-semibold flex-1">✗ Missed it</button>
+              </div>` : ""}`}
         ` : `
-        <div class="flex flex-col gap-2" id="qzOptions">
-          ${q.options.map((opt, i) => {
-            let cls = "quiz-opt";
-            if (prev) {
-              if (i === q.answer) cls += " correct";
-              else if (i === prev.selected && !prev.correct) cls += " wrong";
-            }
-            return `<button type="button" data-qopt="${i}" class="${cls}" ${prev ? "disabled" : ""}>
-              <span class="quiz-key">${esc(opt.key)}</span>
-              <span>${esc(opt.text)}</span>
-            </button>`;
-          }).join("")}
-        </div>`}
+          <div class="flex flex-col gap-2" id="qzOptions">
+            ${q.options.map((opt, i) => {
+              let cls = "quiz-opt";
+              if (prev) {
+                if (i === q.answer) cls += " correct";
+                else if (i === prev.selected && !prev.correct) cls += " wrong";
+              }
+              return `<button type="button" data-qopt="${i}" class="${cls}" ${prev ? "disabled" : ""}>
+                <span class="quiz-key">${esc(opt.key)}</span>
+                <span>${esc(opt.text)}</span>
+              </button>`;
+            }).join("")}
+          </div>
 
-        ${(prev || activeQuiz.showExp) ? `
-          <div class="p-3.5 rounded-xl text-xs leading-relaxed border" style="background: ${prev ? (prev.correct ? "rgba(16,185,129,0.10)" : "rgba(244,63,94,0.10)") : "var(--bg-surface)"}; border-color: ${prev ? (prev.correct ? "rgba(16,185,129,0.35)" : "rgba(244,63,94,0.35)") : "var(--border-subtle)"};">
-            ${q.type === "written" ? `<strong>Model Answer:</strong> ` : (prev ? `<strong>${prev.correct ? "Correct!" : `Wrong — Answer: ${esc(q.options[q.answer]?.key)}.`}</strong> ` : "")}
-            ${q.explanation ? esc(q.explanation) : "No explanation recorded for this item."}
-          </div>` : ""}
+          ${(prev || activeQuiz.showExp) ? `
+            <div class="p-3.5 rounded-xl text-xs leading-relaxed border" style="background: ${prev ? (prev.correct ? "rgba(16,185,129,0.10)" : "rgba(244,63,94,0.10)") : "var(--bg-surface)"}; border-color: ${prev ? (prev.correct ? "rgba(16,185,129,0.35)" : "rgba(244,63,94,0.35)") : "var(--border-subtle)"}; white-space: pre-line;">
+              ${prev ? `<strong>${prev.correct ? "Correct!" : `Wrong — Answer: ${esc(q.options[q.answer]?.key)}.`}</strong> ` : ""}
+              ${q.explanation ? esc(q.explanation) : "No explanation recorded for this item."}
+            </div>` : ""}
+        `}
 
         ${activeQuiz.showReport ? `
           <div class="report-panel flex flex-col gap-3">
@@ -1657,6 +1677,15 @@
     mount.querySelectorAll("[data-qopt]").forEach(btn => {
       btn.onclick = () => pickQuizOption(Number(btn.dataset.qopt));
     });
+    const showModelBtn = document.getElementById("qzShowModelBtn");
+    if (showModelBtn) showModelBtn.onclick = () => {
+      activeQuiz.showExp = true;
+      renderActiveQuiz();
+    };
+    const selfGotBtn = document.getElementById("qzSelfGotBtn");
+    if (selfGotBtn) selfGotBtn.onclick = () => gradeOpenEnded(true);
+    const selfMissBtn = document.getElementById("qzSelfMissBtn");
+    if (selfMissBtn) selfMissBtn.onclick = () => gradeOpenEnded(false);
     const soundBtn = document.getElementById("qzSoundBtn");
     if (soundBtn) soundBtn.onclick = () => {
       store.prefs.soundMuted = !store.prefs.soundMuted;
@@ -1772,6 +1801,33 @@
       store.bestGlobalStreak = Math.max(store.bestGlobalStreak || 0, store.globalStreak);
       activeQuiz.streak = store.globalStreak;
       activeQuiz.bestStreak = Math.max(activeQuiz.bestStreak || 0, activeQuiz.streak);
+      if (!activeQuiz.sessionCorrectIds.includes(q.id)) activeQuiz.sessionCorrectIds.push(q.id);
+      if (activeQuiz.streak % 5 === 0) showStreakToast(activeQuiz.streak);
+      if (store.mistakes[q.id]) {
+        store.resolvedMistakes[q.id] = { count: store.mistakes[q.id], resolvedAt: Date.now() };
+        delete store.mistakes[q.id];
+      }
+    } else {
+      store.globalStreak = 0;
+      activeQuiz.streak = 0;
+      if (!activeQuiz.sessionWrongIds.includes(q.id)) activeQuiz.sessionWrongIds.push(q.id);
+      store.mistakes[q.id] = (Number(store.mistakes[q.id]) || 0) + 1;
+    }
+    persistActiveSession();
+    renderSnapshotAndBars();
+    renderHeatmap();
+    renderActiveQuiz();
+  }
+
+  function gradeOpenEnded(correct) {
+    if (!activeQuiz) return;
+    const q = activeQuiz.questions[activeQuiz.idx];
+    if (!q || !q.isOpenEnded || store.answers[q.id]) return;
+    store.answers[q.id] = { selected: correct ? 1 : 0, correct: !!correct, ts: Date.now() };
+    activeQuiz.showExp = true;
+    if (correct) {
+      store.globalStreak = (Number(store.globalStreak) || 0) + 1;
+      activeQuiz.streak++;
       if (!activeQuiz.sessionCorrectIds.includes(q.id)) activeQuiz.sessionCorrectIds.push(q.id);
       if (activeQuiz.streak % 5 === 0) showStreakToast(activeQuiz.streak);
       if (store.mistakes[q.id]) {

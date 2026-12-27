@@ -1,6 +1,6 @@
 {
-  "version": 29,
-  "updated": "2026-12-26",
+  "version": 34,
+  "updated": "2026-12-27",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
@@ -28,7 +28,8 @@
         "data/pathology.json",
         "data/pathology_senny_midterm.json",
         "data/pathology_ch4_6_new.json",
-        "data/pathology_elnemr_add.json"
+        "data/pathology_elnemr_add.json",
+        "data/pathology_dr_tarek.json"
       ],
       "chapters": []
     },

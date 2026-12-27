@@ -352,13 +352,15 @@
     if (src.includes("rabie")) tags.add("Dr. Rabie");
     if (src.includes("tarek")) tags.add("Dr. Tarek");
     if (src.includes("med q") || src.includes("med-422")) tags.add("MED Q");
+    if (q.sourceTag && String(q.sourceTag).trim()) tags.add(String(q.sourceTag).trim());
+    if (q.solvedByAI) tags.add("AI-Solved");
     return Array.from(tags);
   }
 
   function normalizeQuestion(raw, subjId, chId, chTitle) {
     if (!raw || !raw.stem) return null;
     const rawType = String(raw.type || "mcq").trim().toLowerCase();
-    const isOpenEnded = rawType === "written" || rawType === "complete";
+    const isOpenEnded = rawType === "written" || rawType === "complete" || rawType === "scientific_term" || rawType === "enumerate";
     const letters = ["A", "B", "C", "D", "E", "F"];
     const opts = Array.isArray(raw.options)
       ? raw.options.map((o, i) => {
@@ -395,9 +397,12 @@
 
     const qType = (rawType === "tf" || rawType === "complete" || rawType === "written")
       ? rawType
-      : (opts.length === 2 && opts.every(o => /^(true|false)$/i.test(o.text)) ? "tf" : "mcq");
+      : ((rawType === "scientific_term" || rawType === "enumerate")
+        ? "written"
+        : (opts.length === 2 && opts.every(o => /^(true|false)$/i.test(o.text)) ? "tf" : "mcq"));
 
     const id = String(raw.id || `${subjId}_${chId}_${Math.random().toString(36).slice(2, 9)}`);
+    const expText = raw.explanation ? String(raw.explanation) : (raw.answerText ? String(raw.answerText) : "");
     return {
       id,
       subjectId: subjId,
@@ -409,7 +414,7 @@
       stem: String(raw.stem),
       options: opts,
       answer: ansIdx,
-      explanation: raw.explanation ? String(raw.explanation) : "",
+      explanation: expText,
       pastExam: !!(raw.pastExam || raw.star),
       negative: !!(raw.negative || /\b(EXCEPT|NOT|FALSE|INCORRECT|WRONG)\b/i.test(raw.stem)),
       source: raw.source || raw.sourceTag || "",
@@ -418,7 +423,7 @@
   }
 
   async function loadAllData(onProgress) {
-    const res = await fetch("manifest.json?v=34");
+    const res = await fetch("manifest.json?v=37");
     if (!res.ok) throw new Error("Failed to load manifest.json");
     const manifest = await res.json();
     const list = manifest.subjects || [];
@@ -1219,8 +1224,9 @@
     const solvedCount = s.questions.filter(q => !!store.answers[q.id]).length;
 
     let selectedChIds = new Set(s.chapters.map(c => c.id));
-    let selectedTag = "ALL";
-    let selectedType = "ALL";
+    let selectedTags = new Set();
+    let selectedUnsolvedOnly = false;
+    let selectedTypes = new Set();
     const filterTags = ["ALL", "Unsolved", ...s.tags];
     const typeCounts = { mcq: 0, tf: 0, complete: 0, written: 0 };
     s.questions.forEach(q => {
@@ -1236,7 +1242,23 @@
     };
     const availableTypes = ["ALL", ...["mcq", "tf", "complete", "written"].filter(t => typeCounts[t] > 0)];
 
+    function isTagActive(t) {
+      if (t === "ALL") return !selectedUnsolvedOnly && selectedTags.size === 0;
+      if (t === "Unsolved") return selectedUnsolvedOnly;
+      return selectedTags.has(t);
+    }
+    function isTypeActive(t) {
+      if (t === "ALL") return selectedTypes.size === 0;
+      return selectedTypes.has(t);
+    }
+
     function renderModalContent() {
+      const matchCount = s.chapters.filter(c => selectedChIds.has(c.id)).flatMap(c => c.questions).filter(q => {
+        if (selectedTypes.size > 0 && !selectedTypes.has(q.type || "mcq")) return false;
+        if (selectedUnsolvedOnly && !!store.answers[q.id]) return false;
+        if (selectedTags.size > 0 && !(q.tags || []).some(tg => selectedTags.has(tg))) return false;
+        return true;
+      }).length;
       const html = `
         <div class="flex flex-col gap-5">
           <div class="flex flex-wrap items-center justify-between gap-3">
@@ -1250,20 +1272,20 @@
             </div>
           </div>
 
-          <!-- Question Type Filter Chips -->
+          <!-- Question Type Filter Chips (Multi-Select) -->
           ${availableTypes.length > 2 ? `
           <div>
-            <div class="text-xs font-semibold mb-2" style="color: var(--text-muted);">Filter by Question Type</div>
+            <div class="text-xs font-semibold mb-2" style="color: var(--text-muted);">Filter by Question Type <span class="opacity-60 font-normal">(multi-select)</span></div>
             <div class="flex flex-wrap gap-1.5" id="smTypeRow">
-              ${availableTypes.map(t => `<button type="button" data-smtype="${esc(t)}" class="chip ${selectedType === t ? "active-chip" : ""}">${esc(TYPE_LABELS[t])}</button>`).join("")}
+              ${availableTypes.map(t => `<button type="button" data-smtype="${esc(t)}" class="chip ${isTypeActive(t) ? "active-chip" : ""}">${esc(TYPE_LABELS[t])}</button>`).join("")}
             </div>
           </div>` : ""}
 
-          <!-- Tag Filter Chips -->
+          <!-- Tag Filter Chips (Multi-Select) -->
           <div>
-            <div class="text-xs font-semibold mb-2" style="color: var(--text-muted);">Filter by Source / Status Tag</div>
+            <div class="text-xs font-semibold mb-2" style="color: var(--text-muted);">Filter by Source / Status Tag <span class="opacity-60 font-normal">(combine Unsolved + sources) · ${matchCount} match</span></div>
             <div class="flex flex-wrap gap-1.5" id="smTagRow">
-              ${filterTags.map(t => `<button type="button" data-smtag="${esc(t)}" class="chip ${selectedTag === t ? "active-chip" : ""}">${t === "Past Exams" ? "★ " + t : esc(t)}</button>`).join("")}
+              ${filterTags.map(t => `<button type="button" data-smtag="${esc(t)}" class="chip ${isTagActive(t) ? "active-chip" : ""}">${t === "Past Exams" ? "★ " + t : esc(t)}</button>`).join("")}
             </div>
           </div>
 
@@ -1349,18 +1371,31 @@
         if (mode === "mistakes") pool = s.questions.filter(q => !!store.mistakes[q.id]);
         else if (mode === "saved") pool = s.questions.filter(q => !!store.bookmarks[q.id]);
         else {
-          if (selectedType !== "ALL") pool = pool.filter(q => (q.type || "mcq") === selectedType);
-          if (selectedTag === "Unsolved" || mode === "unsolved") pool = pool.filter(q => !store.answers[q.id]);
-          else if (selectedTag !== "ALL") pool = pool.filter(q => q.tags.includes(selectedTag));
+          if (selectedTypes.size > 0) pool = pool.filter(q => selectedTypes.has(q.type || "mcq"));
+          if (selectedUnsolvedOnly || mode === "unsolved") pool = pool.filter(q => !store.answers[q.id]);
+          if (selectedTags.size > 0) pool = pool.filter(q => (q.tags || []).some(tg => selectedTags.has(tg)));
         }
         return pool;
       }
 
       document.querySelectorAll("#smTypeRow [data-smtype]").forEach(b => {
-        b.onclick = () => { selectedType = b.dataset.smtype; renderModalContent(); };
+        b.onclick = () => {
+          const t = b.dataset.smtype;
+          if (t === "ALL") selectedTypes.clear();
+          else if (selectedTypes.has(t)) selectedTypes.delete(t);
+          else selectedTypes.add(t);
+          renderModalContent();
+        };
       });
       document.querySelectorAll("#smTagRow [data-smtag]").forEach(b => {
-        b.onclick = () => { selectedTag = b.dataset.smtag; renderModalContent(); };
+        b.onclick = () => {
+          const t = b.dataset.smtag;
+          if (t === "ALL") { selectedTags.clear(); selectedUnsolvedOnly = false; }
+          else if (t === "Unsolved") selectedUnsolvedOnly = !selectedUnsolvedOnly;
+          else if (selectedTags.has(t)) selectedTags.delete(t);
+          else selectedTags.add(t);
+          renderModalContent();
+        };
       });
       document.querySelectorAll("#smChList [data-smch]").forEach(chk => {
         chk.onchange = () => {
@@ -1405,7 +1440,7 @@
         if (reqCount > 0 && fullPool.length < reqCount) showToast(`Starting with all ${fullPool.length} available questions`);
         launchQuiz({
           title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: false,
-          meta: { chapterIds: Array.from(selectedChIds), tag: selectedTag, requestedCount: reqCount || 30 }
+          meta: { chapterIds: Array.from(selectedChIds), tag: (selectedUnsolvedOnly ? ["Unsolved"] : []).concat(Array.from(selectedTags)).join(", ") || "ALL", requestedCount: reqCount || 30 }
         });
       };
       document.getElementById("smUnsolvedBtn").onclick = () => {

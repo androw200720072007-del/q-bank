@@ -1224,7 +1224,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": true,
           "source": "Candyyy Past Exams, Dr. Tarek Repair Exam",
           "star": true,
@@ -1259,7 +1259,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Candyyy Past Exams, Dr. Tarek Repair Exam",
           "star": true,
@@ -2419,7 +2419,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Candyyy Past Exams, Dr. Tarek Repair Exam",
           "star": true,
@@ -2524,7 +2524,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Candyyy Past Exams, Dr. Tarek Repair Exam",
           "star": true,
@@ -3181,7 +3181,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 3,
+          "repeat": 4,
           "negative": true,
           "source": "Candyyy Past Exams, Dr. Maged Past Exams, Dr. Tarek Circulatory Exam",
           "star": true,
@@ -3762,41 +3762,6 @@
           "chapterId": "path_ch5",
           "chapterTitle": "Ch. 5 — Disorders of Blood Flow",
           "num": 32
-        },
-        {
-          "topic": "5.1 Edema (Pathogenesis, Exudate vs. Transudate & Types)",
-          "type": "mcq",
-          "stem": "The following types of oedema are pitting except?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Nutritional odema."
-            },
-            {
-              "key": "B",
-              "text": "Nephrotic oedema ."
-            },
-            {
-              "key": "C",
-              "text": "Cardiac oedema."
-            },
-            {
-              "key": "D",
-              "text": "Oedema caused by filariasis."
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": true,
-          "source": "Quiz 3 (2028 Model Answer)",
-          "star": true,
-          "examTag": "Past Exam",
-          "id": "path_ch5_q_33",
-          "chapterId": "path_ch5",
-          "chapterTitle": "Ch. 5 — Disorders of Blood Flow",
-          "num": 33
         },
         {
           "topic": "5.2 Hyperemia & Congestion",
@@ -5944,7 +5909,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Candyyy Past Exams, Dr. Tarek Circulatory Exam",
           "star": true,
@@ -6196,41 +6161,6 @@
           "repeat": 1,
           "negative": false,
           "source": "Dr. Eman 2025 Hemodynamic Disorders MCQs"
-        },
-        {
-          "id": "path_ch5_q_103",
-          "num": 103,
-          "chapterId": "path_ch5",
-          "chapterTitle": "Ch. 5 — Disorders of Blood Flow",
-          "topic": "5.5 Ischemia & Infarction",
-          "type": "mcq",
-          "stem": "Infarcts of arterial occlusion in solid organs such as the kidneys and heart are:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Red (hemorrhagic)"
-            },
-            {
-              "key": "B",
-              "text": "Liquefactive"
-            },
-            {
-              "key": "C",
-              "text": "White (pale / anemic)"
-            },
-            {
-              "key": "D",
-              "text": "Septic"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "CU Medicine INT 208 Past Exams (Elnemr Q34)",
-          "star": true,
-          "examTag": "Past Exam"
         },
         {
           "topic": "5.6 Gangrene & Shock",
@@ -7695,7 +7625,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "Candyyy Past Exams",
           "star": true,
@@ -7774,41 +7704,6 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "num": 19
-        },
-        {
-          "topic": "6.1 General Bacterial Infections (Toxemia, Bacteremia, Septicemia, Pyaemia)",
-          "type": "mcq",
-          "stem": "Septicemia is defined as:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Organismal toxins in circulation"
-            },
-            {
-              "key": "B",
-              "text": "Circulation of low doses of bacteria"
-            },
-            {
-              "key": "C",
-              "text": "Circulation of septic emboli"
-            },
-            {
-              "key": "D",
-              "text": "Circulation of large numbers of bacteria releasing their toxins"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "Candyyy Past Exams",
-          "star": true,
-          "examTag": "Past Exam",
-          "id": "path_ch6_q_20",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "num": 20
         },
         {
           "topic": "6.1 General Bacterial Infections (Toxemia, Bacteremia, Septicemia, Pyaemia)",
@@ -8426,7 +8321,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Maged (Ch. 6)",
           "id": "path_ch6_q_38",
@@ -8838,7 +8733,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": true,
           "source": "Candyyy Past Exams, Dr. Maged Past Exams",
           "star": true,
@@ -8882,41 +8777,6 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "num": 51
-        },
-        {
-          "topic": "6.2 Tuberculosis",
-          "type": "mcq",
-          "stem": "Which of the following is not a feature of Pott's disease of the spine (Tuberculosis):",
-          "options": [
-            {
-              "key": "A",
-              "text": "Gummatous osteitis."
-            },
-            {
-              "key": "B",
-              "text": "Cold abscess."
-            },
-            {
-              "key": "C",
-              "text": "Paraplegia"
-            },
-            {
-              "key": "D",
-              "text": "Intervening discs are destroyed."
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 2,
-          "negative": true,
-          "source": "Candyyy Past Exams, Dr. Maged Past Exams",
-          "star": true,
-          "examTag": "Past Exam",
-          "id": "path_ch6_q_52",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "num": 52
         },
         {
           "topic": "6.2 Tuberculosis",
@@ -9013,7 +8873,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Candyyy Past Exams, Dr. Tarek Bacterial Exam",
           "star": true,
@@ -9083,7 +8943,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Candyyy Past Exams",
           "star": true,
@@ -9509,7 +9369,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Eman 2025 Bacterial Infections MCQs"
         },
@@ -9579,7 +9439,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Eman 2025 Bacterial Infections MCQs"
         },
@@ -9649,7 +9509,7 @@
           "answer": "E",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "Dr. Eman 2025 Bacterial Infections MCQs"
         },
@@ -9847,7 +9707,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Dr. Maged (Ch. 6), Dr. Tarek Bacterial Exam",
           "star": true,
@@ -10055,7 +9915,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "Candyyy Past Exams",
           "star": true,
@@ -10064,41 +9924,6 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "num": 85
-        },
-        {
-          "topic": "6.3 Syphilis",
-          "type": "mcq",
-          "stem": "Condyloma lata are:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Painless macules & papules all over the body"
-            },
-            {
-              "key": "B",
-              "text": "Bulky skin papules at areas of moist skin"
-            },
-            {
-              "key": "C",
-              "text": "Painless macules & papules on mucus membrane"
-            },
-            {
-              "key": "D",
-              "text": "Scaly desquamation of palms & soles"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 2,
-          "negative": false,
-          "source": "Candyyy Past Exams, Dr. Tarek Bacterial Exam",
-          "star": true,
-          "examTag": "Past Exam",
-          "id": "path_ch6_q_86",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "num": 86
         },
         {
           "topic": "6.3 Syphilis",
@@ -10335,7 +10160,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Tarek Bacterial Exam",
           "star": true,
@@ -10370,7 +10195,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Tarek Bacterial Exam",
           "star": true,
@@ -10764,41 +10589,6 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "num": 105
-        },
-        {
-          "topic": "6.4 Leprosy",
-          "type": "mcq",
-          "stem": "Actinomycosis is caused by:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Fungus."
-            },
-            {
-              "key": "B",
-              "text": "Gram-positive bacteria."
-            },
-            {
-              "key": "C",
-              "text": "Anaerobic bacteria."
-            },
-            {
-              "key": "D",
-              "text": "Acid fast bacteria."
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "Quiz 2 (2028 Model Answer)",
-          "star": true,
-          "examTag": "Past Exam",
-          "id": "path_ch6_q_106",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "num": 106
         },
         {
           "topic": "6.5 Actinomycosis, Rhinoscleroma & Others",
@@ -11355,131 +11145,6 @@
           "examTag": "Past Exam"
         },
         {
-          "id": "path_ch6_tf_10",
-          "num": 10,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Tubercle bacilli can be killed by sunlight.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q58)"
-        },
-        {
-          "id": "path_ch6_tf_11",
-          "num": 11,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Pathogenicity of tubercle bacilli is related to their powerful exotoxins.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q59)"
-        },
-        {
-          "id": "path_ch6_tf_12",
-          "num": 12,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Epithelioid cells are modified epithelial cells.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q60)"
-        },
-        {
-          "id": "path_ch6_tf_13",
-          "num": 13,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Langhans giant cells result from fusion of macrophages.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q61)"
-        },
-        {
-          "id": "path_ch6_tf_14",
-          "num": 14,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Host reaction to tubercle bacilli can be proliferative or exudative.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q62)"
-        },
-        {
           "id": "path_ch6_tf_15",
           "num": 15,
           "chapterId": "path_ch6",
@@ -11505,181 +11170,6 @@
           "source": "Dr. Eman 2025 T/F (Q63)"
         },
         {
-          "id": "path_ch6_tf_16",
-          "num": 16,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "The delayed hypersensitivity reaction in tuberculosis is harmful and beneficial to the patient at the same time.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q64)"
-        },
-        {
-          "id": "path_ch6_tf_17",
-          "num": 17,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Kidney is one of the sites of primary tuberculosis.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q65)"
-        },
-        {
-          "id": "path_ch6_tf_18",
-          "num": 18,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Lung is one of the sites of primary tuberculosis.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q66)"
-        },
-        {
-          "id": "path_ch6_tf_19",
-          "num": 19,
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "6.2 Tuberculosis",
-          "type": "tf",
-          "stem": "Tuberculous cold abscess is a wrong name because it contains caseous material and NOT pus.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Eman 2025 T/F (Q67)"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "The reaction of the body in secondary tuberculosis is different from that of primary infection.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q68)",
-          "num": 20,
-          "id": "path_ch6_tf_20",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "Tuberculous infection can be transmitted transplacentally.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q69)",
-          "num": 21,
-          "id": "path_ch6_tf_21",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "Syphilitic infection cannot be transmitted transplacentally.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Eman 2025 T/F (Q70)",
-          "num": 22,
-          "id": "path_ch6_tf_22",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
           "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
           "type": "tf",
           "stem": "Syphilitic infection can be transmitted transplacentally (across the placenta).",
@@ -11701,106 +11191,6 @@
           "source": "Dr. Eman 2025 T/F (Q71)",
           "num": 23,
           "id": "path_ch6_tf_23",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "Gumma is a characteristic syphilitic lesion that occurs in its secondary stage.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q72)",
-          "num": 24,
-          "id": "path_ch6_tf_24",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "Chancre is a characteristic syphilitic lesion that occurs in its tertiary stage.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q73)",
-          "num": 25,
-          "id": "path_ch6_tf_25",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "The type of lepromatous lesion depends mainly on the virulence of the organism.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "F",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q74)",
-          "num": 26,
-          "id": "path_ch6_tf_26",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections"
-        },
-        {
-          "topic": "6.2–6.5 TB, Syphilis, Leprosy & Actinomycosis",
-          "type": "tf",
-          "stem": "Leprosy is an infectious disease.",
-          "options": [
-            {
-              "key": "T",
-              "text": "True"
-            },
-            {
-              "key": "F",
-              "text": "False"
-            }
-          ],
-          "answer": "T",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Eman 2025 T/F (Q75)",
-          "num": 27,
-          "id": "path_ch6_tf_27",
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections"
         },

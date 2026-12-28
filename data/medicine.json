@@ -141,7 +141,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "Past Exam - Midterm Dec 2020",
           "examTag": "Midterm Dec 2020",
@@ -175,7 +175,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Midterm Dec 2020",
           "examTag": "Midterm Dec 2020",
@@ -583,7 +583,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -624,40 +624,6 @@
           "star": false
         },
         {
-          "id": "med_q19",
-          "chapterId": "med_cardio",
-          "chapterTitle": "Cardiology (Term 1)",
-          "topic": "Rheumatic Fever",
-          "type": "mcq",
-          "stem": "Which is not a major manifestation of Jones criteria in rheumatic fever?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Chorea"
-            },
-            {
-              "key": "B",
-              "text": "Erythema nodosum"
-            },
-            {
-              "key": "C",
-              "text": "Subcutaneous nodule"
-            },
-            {
-              "key": "D",
-              "text": "Polyarthritis"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "MED-422 QBank",
-          "examTag": "MED-422",
-          "star": false
-        },
-        {
           "id": "med_q20",
           "chapterId": "med_cardio",
           "chapterTitle": "Cardiology (Term 1)",
@@ -685,7 +651,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -821,7 +787,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 3,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -1059,7 +1025,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 3,
           "negative": false,
           "source": "College Bank",
           "examTag": "Dr. Rabe3 / Bank",
@@ -1093,7 +1059,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 4,
           "negative": true,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -3833,7 +3799,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -3867,7 +3833,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Midterm Dec 2020",
           "examTag": "Midterm Dec 2020",
@@ -3901,7 +3867,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Midterm Dec 2020",
           "examTag": "Midterm Dec 2020",
@@ -3935,7 +3901,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "Past Exam - Midterm Dec 2020",
           "examTag": "Midterm Dec 2020",
@@ -3969,7 +3935,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Midterm Dec 2020",
           "examTag": "Midterm Dec 2020",
@@ -4105,7 +4071,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -4139,7 +4105,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -4173,7 +4139,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 3,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -4207,7 +4173,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -4241,7 +4207,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -4275,7 +4241,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -4309,7 +4275,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -4377,7 +4343,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -4547,7 +4513,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "MED-422 QBank",
           "examTag": "MED-422",
@@ -4826,40 +4792,6 @@
           "star": false
         },
         {
-          "id": "med_q178",
-          "chapterId": "med_chest",
-          "chapterTitle": "Chest & Pulmonology (Term 1)",
-          "topic": "Hemoptysis & Aspiration",
-          "type": "mcq",
-          "stem": "Hemoptysis is:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Vomiting of blood"
-            },
-            {
-              "key": "B",
-              "text": "Coughing of blood"
-            },
-            {
-              "key": "C",
-              "text": "Passage of black stool"
-            },
-            {
-              "key": "D",
-              "text": "Passage"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "MED-422 QBank",
-          "examTag": "MED-422",
-          "star": false
-        },
-        {
           "id": "med_q179",
           "chapterId": "med_chest",
           "chapterTitle": "Chest & Pulmonology (Term 1)",
@@ -5125,7 +5057,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 QBank",
           "examTag": "MED-422",
@@ -5188,40 +5120,6 @@
             {
               "key": "D",
               "text": "Rheumatic mitral stenosis."
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "MED-422 QBank",
-          "examTag": "MED-422",
-          "star": false
-        },
-        {
-          "id": "med_q189",
-          "chapterId": "med_chest",
-          "chapterTitle": "Chest & Pulmonology (Term 1)",
-          "topic": "Hemoptysis & Aspiration",
-          "type": "mcq",
-          "stem": "Hemoptysis may occur in:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Anticoagulation."
-            },
-            {
-              "key": "B",
-              "text": "Chest wall hematoma."
-            },
-            {
-              "key": "C",
-              "text": "Fracture rib."
-            },
-            {
-              "key": "D",
-              "text": "Herpetic neuritis."
             }
           ],
           "answer": "A",
@@ -5841,40 +5739,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": false,
-          "source": "MED-422 QBank",
-          "examTag": "MED-422",
-          "star": false
-        },
-        {
-          "id": "med_q208",
-          "chapterId": "med_chest",
-          "chapterTitle": "Chest & Pulmonology (Term 1)",
-          "topic": "Hemoptysis & Aspiration",
-          "type": "mcq",
-          "stem": "Which does not belong to the triad of symptomatic bronchial asthma?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Hemoptysis."
-            },
-            {
-              "key": "B",
-              "text": "Dyspnea."
-            },
-            {
-              "key": "C",
-              "text": "Cough."
-            },
-            {
-              "key": "D",
-              "text": "Wheezes."
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
           "source": "MED-422 QBank",
           "examTag": "MED-422",
           "star": false
@@ -7173,7 +7037,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -7207,7 +7071,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7241,7 +7105,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7275,7 +7139,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7309,7 +7173,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7343,7 +7207,7 @@
           "answer": "A",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -7377,7 +7241,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7411,7 +7275,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7479,7 +7343,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Past Exam - Cairo Univ Jan 2022",
           "examTag": "Cairo Univ Jan 2022",
@@ -7615,7 +7479,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "College Bank",
           "examTag": "Dr. Rabe3 / Bank",
@@ -8091,7 +7955,7 @@
           "answer": "B",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -11431,7 +11295,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 3,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -11707,40 +11571,6 @@
           "negative": true,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
-          "star": true
-        },
-        {
-          "id": "med_q380",
-          "chapterId": "med_neuro",
-          "chapterTitle": "Neurology (Term 1)",
-          "topic": "Syncope",
-          "type": "mcq",
-          "stem": "Which of the following is a cause of syncope?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Hypoglycemia"
-            },
-            {
-              "key": "B",
-              "text": "Neurocardiogenic (vasovagal)"
-            },
-            {
-              "key": "C",
-              "text": "Epilepsy"
-            },
-            {
-              "key": "D",
-              "text": "None of the above"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "College Bank",
-          "examTag": "Dr. Rabe3 / Bank",
           "star": true
         },
         {
@@ -13647,9 +13477,9 @@
             }
           ],
           "answer": "C",
-          "explanation": "",
+          "explanation": "Both hypothyroidism (myxedema of vocal cords) and acromegaly (laryngeal/soft-tissue thickening) cause deepening/hoarseness of voice.",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -16665,7 +16495,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "MED-422 PY",
           "examTag": "MED-422 PY",
@@ -17201,44 +17031,6 @@
             }
           ],
           "answer": "D",
-          "explanation": "",
-          "pastExam": true,
-          "repeat": 1,
-          "negative": true,
-          "source": "MED-422 PY",
-          "examTag": "MED-422 PY",
-          "star": true
-        },
-        {
-          "id": "med_q544",
-          "chapterId": "med_appendix",
-          "chapterTitle": "Appendix (Term 2 / Other)",
-          "topic": "Appendix",
-          "type": "mcq",
-          "stem": "Which of the following route has least relative risk of acquisition of HIV?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Receptive oral"
-            },
-            {
-              "key": "B",
-              "text": "Insertive anal"
-            },
-            {
-              "key": "C",
-              "text": "Insertive vaginal"
-            },
-            {
-              "key": "D",
-              "text": "Receptive anal"
-            },
-            {
-              "key": "E",
-              "text": "Insertive"
-            }
-          ],
-          "answer": "E",
           "explanation": "",
           "pastExam": true,
           "repeat": 1,

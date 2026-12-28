@@ -1,6 +1,6 @@
 {
-  "version": 37,
-  "updated": "2026-12-27",
+  "version": "v46",
+  "updated": "2026-12-28",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
@@ -10,8 +10,8 @@
       "id": "pharmacology",
       "name": "Pharmacology",
       "short": "Pharma",
-      "term": "Term 1",
-      "description": "3 Unified Chapters · General, ANS & Chemotherapy (★ Past Exam)",
+      "term": "Term 1 & 2",
+      "description": "5 Chapters · General, ANS, Chemo, Term 2 & Practical (1,651 Qs + 226 Senny)",
       "files": [
         "data/pharmacology.json",
         "data/pharmacology_senny_midterm.json"
@@ -52,7 +52,7 @@
       "name": "Dental Materials",
       "short": "Materials",
       "term": "Term 1 & 2",
-      "description": "Drop data/dental_materials.json to update",
+      "description": "Basic Materials (7 Ch · 1504 Qs) · Telegram 2023 + 24 Drive PDFs + 6 OCR Exams/Banks + Senny",
       "files": [
         "data/dental_materials.json",
         "data/dental_materials_senny_midterm.json"
@@ -64,7 +64,7 @@
       "name": "Microbiology",
       "short": "Micro",
       "term": "Term 1 & 2",
-      "description": "Drop data/microbiology.json to update",
+      "description": "4 Chapters · 1,373 Qs (All 379 AI Answered w/ Explanations) + 204 Senny",
       "files": [
         "data/microbiology.json",
         "data/microbiology_senny_midterm.json"
@@ -84,5 +84,6 @@
       ],
       "chapters": []
     }
-  ]
+  ],
+  "note": "FINAL ALL-SOLVED: 0 unsolved across all 6 subjects, 0 duplicate IDs, Dental Materials (336) & Pharmacology (942) & Microbiology (366) solved with AI Answered tag + explanation."
 }

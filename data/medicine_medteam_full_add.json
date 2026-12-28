@@ -292,41 +292,6 @@
           "star": false
         },
         {
-          "id": "medteam_cardio_q9",
-          "chapterId": "med_cardio",
-          "chapterTitle": "Cardiology (Term 1)",
-          "topic": "Cardiology",
-          "type": "mcq",
-          "stem": "Which of the following is a clinical picture of acute pulmonary edema:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Dyspnea"
-            },
-            {
-              "key": "B",
-              "text": "Cyanosis"
-            },
-            {
-              "key": "C",
-              "text": "Dependent"
-            },
-            {
-              "key": "D",
-              "text": "Blood-tinged frothy sputum"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Medicine Team — Cardiology QBank",
-          "sourceTag": "College Bank",
-          "examTag": "Cardio Team",
-          "star": false
-        },
-        {
           "id": "medteam_cardio_q10",
           "chapterId": "med_cardio",
           "chapterTitle": "Cardiology (Term 1)",
@@ -13491,41 +13456,6 @@
           "repeat": 1,
           "negative": true,
           "source": "Dr. Rabie — Pharma Line (Endocrine MCQ)",
-          "sourceTag": "Dr. Rabie",
-          "examTag": "Acromegaly",
-          "star": false
-        },
-        {
-          "id": "rabie_2025_q2_voice",
-          "chapterId": "med_acromegaly",
-          "chapterTitle": "Acromegaly & GH",
-          "topic": "Acromegaly & GH",
-          "type": "mcq",
-          "stem": "If a female patient came complaining of recent voice changes, your differential diagnosis would include which of the following?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Hypothyroidism, Acromegaly"
-            },
-            {
-              "key": "B",
-              "text": "Cushing's disease, Hypothyroidism"
-            },
-            {
-              "key": "C",
-              "text": "Hyperthyroidism, Acromegaly"
-            },
-            {
-              "key": "D",
-              "text": "Cushing's disease, Hyperthyroidism"
-            }
-          ],
-          "answer": "A",
-          "explanation": "Both hypothyroidism (myxedema of vocal cords) and acromegaly (laryngeal/soft-tissue thickening) cause deepening/hoarseness of voice.",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Rabie — 2025 Mock Exam (Q2)",
           "sourceTag": "Dr. Rabie",
           "examTag": "Acromegaly",
           "star": false

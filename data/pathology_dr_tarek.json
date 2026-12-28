@@ -938,41 +938,6 @@
           "star": false
         },
         {
-          "id": "tarek_ci_40",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "A type of necrosis present in tuberculosis",
-          "options": [
-            {
-              "key": "A",
-              "text": "Coagulative necrosis"
-            },
-            {
-              "key": "B",
-              "text": "Liquefactive necrosis"
-            },
-            {
-              "key": "C",
-              "text": "Fat necrosis"
-            },
-            {
-              "key": "D",
-              "text": "Caseous necrosis"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.4)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_ci_41",
           "chapterId": "path_ch1",
           "chapterTitle": "Ch. 1 — Cell Injury",
@@ -1469,111 +1434,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": false,
-          "source": "Dr. Tarek Final Revision (p.4)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_ci_61",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "Necrosis of the following lesions is liquifactive type except:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Abcess:"
-            },
-            {
-              "key": "B",
-              "text": "Brain infarct:"
-            },
-            {
-              "key": "C",
-              "text": "Amoebic liver abscess ;"
-            },
-            {
-              "key": "D",
-              "text": "Renal infarct"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Tarek Final Revision (p.4)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_ci_63",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "An irritant acting on the tissue may cause:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Degeneration"
-            },
-            {
-              "key": "B",
-              "text": "Necrosis."
-            },
-            {
-              "key": "C",
-              "text": "Cellular proliferation."
-            },
-            {
-              "key": "D",
-              "text": "All of the above. *"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.4)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_ci_64",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "The following are features of apoptosis except:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Commonly caused by bacterial infections:"
-            },
-            {
-              "key": "B",
-              "text": "Characterized by fragmentation of nucleus"
-            },
-            {
-              "key": "C",
-              "text": "Characterized by formation of membrane blebs"
-            },
-            {
-              "key": "D",
-              "text": "May occur in malignant tumors"
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
           "source": "Dr. Tarek Final Revision (p.4)",
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -2148,80 +2008,6 @@
           "star": false
         },
         {
-          "id": "tarek_ci_81",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "One of these types of necrosis don't appear grossly:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Caseous"
-            },
-            {
-              "key": "B",
-              "text": "Coagulative"
-            },
-            {
-              "key": "C",
-              "text": "Enzymatic"
-            },
-            {
-              "key": "D",
-              "text": "Fibrinoid"
-            },
-            {
-              "key": "E",
-              "text": "Liquefactive"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.16)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_ci_82",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "A 56-year-old man recovered from a myocardial infarction after his myocardium was entirely saved\" by immediate thrombolytic therapy. If it had been possible to examine microscopic sections of his heart during his ischemic episode, which of the following would be the most likely cellular change to be found?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Karyolysis"
-            },
-            {
-              "key": "B",
-              "text": "Karyorrhexis"
-            },
-            {
-              "key": "C",
-              "text": "Pyknosis"
-            },
-            {
-              "key": "D",
-              "text": "Swelling of the endoplasmic reticulum"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.4)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_ci_86",
           "chapterId": "path_ch1",
           "chapterTitle": "Ch. 1 — Cell Injury",
@@ -2244,41 +2030,6 @@
             {
               "key": "D",
               "text": "Reversible injury"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.4)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_ci_87",
-          "chapterId": "path_ch1",
-          "chapterTitle": "Ch. 1 — Cell Injury",
-          "topic": "Cell Injury",
-          "type": "mcq",
-          "stem": "Cell membrane is disrupted in one of the following cell changes",
-          "options": [
-            {
-              "key": "A",
-              "text": "Steatosis"
-            },
-            {
-              "key": "B",
-              "text": "Apoptosis"
-            },
-            {
-              "key": "C",
-              "text": "Hypertrophy"
-            },
-            {
-              "key": "D",
-              "text": "Necrosis"
             }
           ],
           "answer": "D",
@@ -3571,115 +3322,6 @@
           "star": false
         },
         {
-          "id": "tarek_acc_18",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "Abnormal melanin deposition can be seen at:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Neurofibromatosis"
-            },
-            {
-              "key": "B",
-              "text": "Brown atrophy of the heart"
-            },
-            {
-              "key": "C",
-              "text": "Leukemia"
-            },
-            {
-              "key": "D",
-              "text": "Xanthoma"
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_acc_19",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "Hyalinosis can be seen at:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Leiomyoma"
-            },
-            {
-              "key": "B",
-              "text": "Alcoholic hepatitis"
-            },
-            {
-              "key": "C",
-              "text": "Keloid (old scar)"
-            },
-            {
-              "key": "D",
-              "text": "All of the above"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_acc_20",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "Amyloidosis can be seen in the pancreas:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Acute pancreatitis"
-            },
-            {
-              "key": "B",
-              "text": "Chronic pancreatitis"
-            },
-            {
-              "key": "C",
-              "text": "Cancer pancreas"
-            },
-            {
-              "key": "D",
-              "text": "Type I diabetes"
-            },
-            {
-              "key": "E",
-              "text": "Type II diabetes"
-            }
-          ],
-          "answer": "E",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_acc_22",
           "chapterId": "path_ch2",
           "chapterTitle": "Ch. 2 — Accumulation & Deposition",
@@ -4065,41 +3707,6 @@
           "star": false
         },
         {
-          "id": "tarek_acc_39",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "Calcification of normal tissue due to hypercalcaemia is termed:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Dystrophic calcification"
-            },
-            {
-              "key": "B",
-              "text": "Metastatic calcification"
-            },
-            {
-              "key": "C",
-              "text": "Tumoral calcinosis"
-            },
-            {
-              "key": "D",
-              "text": "Phlebolith"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_acc_41",
           "chapterId": "path_ch2",
           "chapterTitle": "Ch. 2 — Accumulation & Deposition",
@@ -4227,41 +3834,6 @@
             {
               "key": "D",
               "text": "Mitochondrial calcification"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_acc_49",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "Which of the following statements is true about dystrophic calcification?",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is due to hypercalcaemia."
-            },
-            {
-              "key": "B",
-              "text": "It affects healthy tissues.:"
-            },
-            {
-              "key": "C",
-              "text": "It can be seen in tuberculosis:"
-            },
-            {
-              "key": "D",
-              "text": "It is due to hyperparathyroidism."
             }
           ],
           "answer": "C",
@@ -5263,41 +4835,6 @@
           "star": false
         },
         {
-          "id": "tarek_acc_103",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "Calcification in the lumen of artery affected by atherosclerosis is called ?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Fibrinoid necrosis"
-            },
-            {
-              "key": "B",
-              "text": "Enzymatic fat necrosis"
-            },
-            {
-              "key": "C",
-              "text": "Metastatic calcification"
-            },
-            {
-              "key": "D",
-              "text": "Dystrophic calcification"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_acc_108",
           "chapterId": "path_ch2",
           "chapterTitle": "Ch. 2 — Accumulation & Deposition",
@@ -5327,41 +4864,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": true,
-          "source": "Dr. Tarek Final Revision (p.21)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_acc_109",
-          "chapterId": "path_ch2",
-          "chapterTitle": "Ch. 2 — Accumulation & Deposition",
-          "topic": "Accumulations",
-          "type": "mcq",
-          "stem": "A 60-year-old woman with breast cancer and wide spread bony metastases is found to have calcification of multiple organs. The calcifications are best described as:",
-          "options": [
-            {
-              "key": "A",
-              "text": "(A)dystrophic with decreased serum calcium."
-            },
-            {
-              "key": "B",
-              "text": "(B)dystrophic with increased serum calcium."
-            },
-            {
-              "key": "C",
-              "text": "(C)metastatic with decreased serum calcium."
-            },
-            {
-              "key": "D",
-              "text": "(D)metastatic with increased serum calcium."
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
           "source": "Dr. Tarek Final Revision (p.21)",
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -6259,7 +5761,7 @@
           "answer": "D",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Tarek Final Revision (p.45)",
           "sourceTag": "Dr. Tarek",
@@ -6359,41 +5861,6 @@
             {
               "key": "D",
               "text": "Infiltration with excess neutrophils"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Tarek Final Revision (p.45)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_inf_20",
-          "chapterId": "path_ch3",
-          "chapterTitle": "Ch. 3 — Inflammation (New QBank)",
-          "topic": "Inflammation",
-          "type": "mcq",
-          "stem": "Furuncle shows all the following except: a",
-          "options": [
-            {
-              "key": "A",
-              "text": "A type of acute localized inflammation"
-            },
-            {
-              "key": "B",
-              "text": "Its preferred site is palm of the hand"
-            },
-            {
-              "key": "C",
-              "text": "Caused by pyogenic bacteria that secrete coagulase enzyme"
-            },
-            {
-              "key": "D",
-              "text": "Always related to a hair follicle"
             }
           ],
           "answer": "B",
@@ -7387,41 +6854,6 @@
           "star": false
         },
         {
-          "id": "tarek_inf_50",
-          "chapterId": "path_ch3",
-          "chapterTitle": "Ch. 3 — Inflammation (New QBank)",
-          "topic": "Inflammation",
-          "type": "mcq",
-          "stem": "Infectious granuloma include the following EXCEPT",
-          "options": [
-            {
-              "key": "A",
-              "text": "Tuberculosis"
-            },
-            {
-              "key": "B",
-              "text": "Bilharziasis"
-            },
-            {
-              "key": "C",
-              "text": "Silicosis"
-            },
-            {
-              "key": "D",
-              "text": "Leprosy"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Tarek Final Revision (p.45)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_inf_51",
           "chapterId": "path_ch3",
           "chapterTitle": "Ch. 3 — Inflammation (New QBank)",
@@ -7486,41 +6918,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": true,
-          "source": "Dr. Tarek Final Revision (p.45)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_inf_56",
-          "chapterId": "path_ch3",
-          "chapterTitle": "Ch. 3 — Inflammation (New QBank)",
-          "topic": "Inflammation",
-          "type": "mcq",
-          "stem": "Which of the following inflammatory disease is characterized by pseudo membrane Formation:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Lobar pneumonia"
-            },
-            {
-              "key": "B",
-              "text": "Bronchial asthma."
-            },
-            {
-              "key": "C",
-              "text": "Diphtheria"
-            },
-            {
-              "key": "D",
-              "text": "Cellulitis"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
           "source": "Dr. Tarek Final Revision (p.45)",
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -9589,41 +8986,6 @@
           "star": false
         },
         {
-          "id": "tarek_inf_142",
-          "chapterId": "path_ch3",
-          "chapterTitle": "Ch. 3 — Inflammation (New QBank)",
-          "topic": "Inflammation",
-          "type": "mcq",
-          "stem": "Staphylococcus aureus can produce the following suppurative inflammation",
-          "options": [
-            {
-              "key": "A",
-              "text": "Cellulitis"
-            },
-            {
-              "key": "B",
-              "text": "Meningitis"
-            },
-            {
-              "key": "C",
-              "text": "Appendicitis"
-            },
-            {
-              "key": "D",
-              "text": "Carbuncle"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.45)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_inf_144",
           "chapterId": "path_ch3",
           "chapterTitle": "Ch. 3 — Inflammation (New QBank)",
@@ -11428,41 +10790,6 @@
           "star": false
         },
         {
-          "id": "tarek_rep_17",
-          "chapterId": "path_ch4",
-          "chapterTitle": "Ch. 4 — Healing & Repair",
-          "topic": "Healing & Repair",
-          "type": "mcq",
-          "stem": "In liver healing by fibrosis (liver cirrhosis) occurs if:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Injury affects parenchynial cells only."
-            },
-            {
-              "key": "B",
-              "text": "Injury affects portal tracts only."
-            },
-            {
-              "key": "C",
-              "text": "Injury affects the peritoneal covering."
-            },
-            {
-              "key": "D",
-              "text": "Injury affects liver cells & the framework"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.74)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_rep_18",
           "chapterId": "path_ch4",
           "chapterTitle": "Ch. 4 — Healing & Repair",
@@ -11743,41 +11070,6 @@
           "star": false
         },
         {
-          "id": "tarek_rep_34",
-          "chapterId": "path_ch4",
-          "chapterTitle": "Ch. 4 — Healing & Repair",
-          "topic": "Healing & Repair",
-          "type": "mcq",
-          "stem": "Which of the following growth factors is fibrogenic and growth inhibitory factor:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Transforming growth factor beta (TGF-8). i:"
-            },
-            {
-              "key": "B",
-              "text": "Epidermal growth factor (EGF)."
-            },
-            {
-              "key": "C",
-              "text": "Transforming growth factor alpha (TGFa)."
-            },
-            {
-              "key": "D",
-              "text": "Fibroblast growth factor (FGF)."
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.74)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_rep_35",
           "chapterId": "path_ch4",
           "chapterTitle": "Ch. 4 — Healing & Repair",
@@ -11951,41 +11243,6 @@
             }
           ],
           "answer": "E",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.74)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_rep_45",
-          "chapterId": "path_ch4",
-          "chapterTitle": "Ch. 4 — Healing & Repair",
-          "topic": "Healing & Repair",
-          "type": "mcq",
-          "stem": "The following tissue heal by fibrosis",
-          "options": [
-            {
-              "key": "A",
-              "text": "Bone"
-            },
-            {
-              "key": "B",
-              "text": "Bone marrow"
-            },
-            {
-              "key": "C",
-              "text": "Peripheral nerve"
-            },
-            {
-              "key": "D",
-              "text": "Cardiac muscle"
-            }
-          ],
-          "answer": "D",
           "explanation": "",
           "pastExam": false,
           "repeat": 1,
@@ -12879,41 +12136,6 @@
           "star": false
         },
         {
-          "id": "tarek_rep_86",
-          "chapterId": "path_ch4",
-          "chapterTitle": "Ch. 4 — Healing & Repair",
-          "topic": "Healing & Repair",
-          "type": "mcq",
-          "stem": "Granulation tissue is characterized by all of the following except:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Red moist surface"
-            },
-            {
-              "key": "B",
-              "text": "Bleeds on touch"
-            },
-            {
-              "key": "C",
-              "text": "Easily infected"
-            },
-            {
-              "key": "D",
-              "text": "Granular surface"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Tarek Final Revision (p.86)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_tf_rep_1",
           "topic": "Healing & Repair",
           "type": "tf",
@@ -13429,41 +12651,6 @@
           "star": false
         },
         {
-          "id": "tarek_infec_14",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Which of the following cytokines have role in pathogenesis of tuberculosis:",
-          "options": [
-            {
-              "key": "A",
-              "text": "IFN-y"
-            },
-            {
-              "key": "B",
-              "text": "CSFs. FA"
-            },
-            {
-              "key": "C",
-              "text": "IL-6."
-            },
-            {
-              "key": "D",
-              "text": "IL-23."
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_infec_15",
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
@@ -13818,41 +13005,6 @@
           "star": false
         },
         {
-          "id": "tarek_infec_37",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Tuberculoid leprosy characterized by:",
-          "options": [
-            {
-              "key": "A",
-              "text": "The tissue reaction consists of caseating granulomas."
-            },
-            {
-              "key": "B",
-              "text": "The granulomas surround the nerve fibers in the dermis."
-            },
-            {
-              "key": "C",
-              "text": "Visceral lesions."
-            },
-            {
-              "key": "D",
-              "text": "Nasal nodules and ulcers."
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_infec_39",
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
@@ -13923,45 +13075,6 @@
           "star": false
         },
         {
-          "id": "tarek_infec_41",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "The lipid capsule of the tubercle bacilli is responsible for:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Its immunologic activity"
-            },
-            {
-              "key": "B",
-              "text": "Multidrug resistance ES"
-            },
-            {
-              "key": "C",
-              "text": "Resisting destruction by the lysosmal enzymes"
-            },
-            {
-              "key": "D",
-              "text": "Granulomatous formation ."
-            },
-            {
-              "key": "E",
-              "text": "Caseation"
-            }
-          ],
-          "answer": "C",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_infec_42",
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
@@ -13987,41 +13100,6 @@
             }
           ],
           "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_infec_43",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Epithelioid cells are modified: 3",
-          "options": [
-            {
-              "key": "A",
-              "text": "Macrophages"
-            },
-            {
-              "key": "B",
-              "text": "Lymphocytes"
-            },
-            {
-              "key": "C",
-              "text": "Plasma cells"
-            },
-            {
-              "key": "D",
-              "text": "Epithelial cells"
-            }
-          ],
-          "answer": "A",
           "explanation": "",
           "pastExam": false,
           "repeat": 1,
@@ -14061,45 +13139,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_infec_45",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "The following is NOT a features of the tubercuous granuloma:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Epithelioid cells"
-            },
-            {
-              "key": "B",
-              "text": "Langhan s giant cells"
-            },
-            {
-              "key": "C",
-              "text": "Caseation"
-            },
-            {
-              "key": "D",
-              "text": "Lymphocytes"
-            },
-            {
-              "key": "E",
-              "text": "Neutrophils"
-            }
-          ],
-          "answer": "E",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
           "source": "Dr. Tarek Final Revision (p.188)",
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -14636,41 +13675,6 @@
           "star": false
         },
         {
-          "id": "tarek_infec_63",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Which of the following is not correct about cardiovascular syphilis:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Abdominal aorta is the most common"
-            },
-            {
-              "key": "B",
-              "text": "Aortic aneurysm is a common Complication Affected part of aorta"
-            },
-            {
-              "key": "C",
-              "text": "Gumma of the interventricular system causes heart block"
-            },
-            {
-              "key": "D",
-              "text": "It is seen in tertiary syphilis"
-            }
-          ],
-          "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_infec_66",
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
@@ -14735,41 +13739,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": true,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_infec_68",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Condylomata lata is a manifestation of: cS a",
-          "options": [
-            {
-              "key": "A",
-              "text": "Primary stage of syphilis E"
-            },
-            {
-              "key": "B",
-              "text": "Secondary stage of syphilis"
-            },
-            {
-              "key": "C",
-              "text": "Latent syphilis"
-            },
-            {
-              "key": "D",
-              "text": "Benign late syphilis"
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
           "source": "Dr. Tarek Final Revision (p.188)",
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -14986,41 +13955,6 @@
           "star": false
         },
         {
-          "id": "tarek_infec_78",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Which of the following is true about chronic fibrocaseous pulmonary tuberculosis:",
-          "options": [
-            {
-              "key": "A",
-              "text": "It is form of secondary pulmonary tuberculosis"
-            },
-            {
-              "key": "B",
-              "text": "It is characterized by cavitary lesions; mostly apical"
-            },
-            {
-              "key": "C",
-              "text": "It may be complicated by systemic amyloidosis"
-            },
-            {
-              "key": "D",
-              "text": "All of the above"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.200)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
           "id": "tarek_infec_79",
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
@@ -15048,42 +13982,7 @@
           "answer": "C",
           "explanation": "",
           "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_infec_81",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Which of the following statements is true about hepar lobatum: E",
-          "options": [
-            {
-              "key": "A",
-              "text": "This is liver cirrhosis caused by chronic hepatitis"
-            },
-            {
-              "key": "B",
-              "text": "This is hepatic fibrosis caused by bilharzial affection of the liver"
-            },
-            {
-              "key": "C",
-              "text": "This is a hamartomatous lesion affecting the caudate lobe of the liver"
-            },
-            {
-              "key": "D",
-              "text": "This is syphilitic affection of the liver characterized by multiple gummata"
-            }
-          ],
-          "answer": "D",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dr. Tarek Final Revision (p.188)",
           "sourceTag": "Dr. Tarek",
@@ -15311,41 +14210,6 @@
           "pastExam": false,
           "repeat": 1,
           "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_infec_90",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Which of the following statements is not true about syphilitic affection of the tongue:",
-          "options": [
-            {
-              "key": "A",
-              "text": "Tongue lesions may develop in all stages."
-            },
-            {
-              "key": "B",
-              "text": "Syphilitic affection may be in the form of gumma at secondary syphilis"
-            },
-            {
-              "key": "C",
-              "text": "Syphilitic affection may be in the form of ulceration"
-            },
-            {
-              "key": "D",
-              "text": "Syphilitic affection may be precancerous."
-            }
-          ],
-          "answer": "B",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": true,
           "source": "Dr. Tarek Final Revision (p.188)",
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -15972,41 +14836,6 @@
             }
           ],
           "answer": "A",
-          "explanation": "",
-          "pastExam": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dr. Tarek Final Revision (p.188)",
-          "sourceTag": "Dr. Tarek",
-          "examTag": "Dr. Tarek",
-          "star": false
-        },
-        {
-          "id": "tarek_infec_125",
-          "chapterId": "path_ch6",
-          "chapterTitle": "Ch. 6 — Bacterial Infections",
-          "topic": "Infections & Hypersensitivity",
-          "type": "mcq",
-          "stem": "Which of the following statements is true about Leprosy?",
-          "options": [
-            {
-              "key": "A",
-              "text": "This is a fungal disease"
-            },
-            {
-              "key": "B",
-              "text": "Lepromatous leprosy is the mildest form"
-            },
-            {
-              "key": "C",
-              "text": "Ithas a short incubation period"
-            },
-            {
-              "key": "D",
-              "text": "Neural involvement is common"
-            }
-          ],
-          "answer": "D",
           "explanation": "",
           "pastExam": false,
           "repeat": 1,
@@ -16885,7 +15714,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -16912,7 +15741,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -16939,7 +15768,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -16993,7 +15822,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17020,7 +15849,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17047,7 +15876,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17074,7 +15903,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": true,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17101,7 +15930,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17263,7 +16092,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17290,7 +16119,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17317,7 +16146,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17344,7 +16173,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17398,7 +16227,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17425,7 +16254,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17452,7 +16281,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",
@@ -17479,7 +16308,7 @@
           "chapterId": "path_ch6",
           "chapterTitle": "Ch. 6 — Bacterial Infections",
           "pastExam": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "sourceTag": "Dr. Tarek",
           "examTag": "Dr. Tarek",

@@ -1,14 +1,14 @@
 {
   "subject": "medicine",
   "name": "Internal Medicine",
-  "updated": "2026-12-26",
-  "version": 28,
-  "sourceNote": "Internal Medicine Term 1 Master Compact QBank (MED-422 + Sacred Midterm PDF) from Drive.",
+  "updated": "2026-12-29",
+  "version": 47,
+  "sourceNote": "Internal Medicine Term 1 & 2 Master QBank (incl. 81 NEW Dr. Tarek Medicine questions tagged Dr. Tarek).",
   "chapters": [
     {
       "id": "med_cardio",
       "title": "Cardiology (Term 1)",
-      "subtitle": "111 MCQs (111 answered)",
+      "subtitle": "170 questions (170 answered)",
       "badge": "Term 1",
       "questions": [
         {
@@ -3762,13 +3762,2125 @@
           "source": "MED-422 QBank",
           "examTag": "MED-422",
           "star": false
+        },
+        {
+          "id": "med_tarek_cardio_001",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "mcq",
+          "stem": "A 64-year-old man presents to the emergency department with chest pain, fever, fatigue, and arthralgias. history for rheumatic heart disease and a dental procedure a few weeks before admission. The most likely organism is",
+          "options": [
+            {
+              "key": "A",
+              "text": "viridans streptococci."
+            },
+            {
+              "key": "B",
+              "text": "Staphylococcus aureus."
+            },
+            {
+              "key": "C",
+              "text": "Enterococcus faecalis."
+            },
+            {
+              "key": "D",
+              "text": "Pseudomonas."
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q1)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_002",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "A 71-year-old man presented with fever, myalgias, dyspnea on exertion for 10 days. Six weeks ago, he underwent aortic valve replacement for calcific aortic stenosis. Four of four blood cultures are positive and aortic valve vegetations are present. which of the following organisms is the most likely cause?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Staphylococcus epidermidis"
+            },
+            {
+              "key": "B",
+              "text": "Brucella melitensis"
+            },
+            {
+              "key": "C",
+              "text": "Enterococcus faecium"
+            },
+            {
+              "key": "D",
+              "text": "Viridans streptococci"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q2)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_003",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "A 45-year-old woman is scheduled for a major dental extraction in 3 days. She has a history of rheumatic heart disease with mitral regurgitation. She is allergic to penicillin. Her physician asks whether she should receive antibiotic prophylaxis before her procedure. The most appropriate response is",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, ampicillin 2 g orally 1 hour before the procedure."
+            },
+            {
+              "key": "B",
+              "text": "Yes, clindamycin 600 mg orally 1 hour before the procedure."
+            },
+            {
+              "key": "C",
+              "text": "Yes, cephalexin 500 mg orally 2 hours before the procedure."
+            },
+            {
+              "key": "D",
+              "text": "No, the most recent guidelines do not recommend prophylaxis in this situation."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q3)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_004",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "In a patient with subacute endocarditis, which of the following laboratory findings do not support the diagnosis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Vegetation by ECO"
+            },
+            {
+              "key": "B",
+              "text": "Positive culture"
+            },
+            {
+              "key": "C",
+              "text": "Decreased erythrocyte sedimentation rate"
+            },
+            {
+              "key": "D",
+              "text": "Elevated CRP"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q4)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_005",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "The dental procedures associated with the highest risk of developing (IE)",
+          "options": [
+            {
+              "key": "A",
+              "text": "Removal of superficial caries"
+            },
+            {
+              "key": "B",
+              "text": "Procedures that involve manipulation of gingival tissue or the periapical region of the teeth, or perforation of the oral mucosa."
+            },
+            {
+              "key": "C",
+              "text": "Routine anesthetic injections through non-infected tissue"
+            },
+            {
+              "key": "D",
+              "text": "Taking dental radiographs"
+            },
+            {
+              "key": "E",
+              "text": "Placement of removable prosthodontic or orthodontic appliances"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q5)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_006",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following is LEAST likely to have contributed to an increased number of infective endocarditis cases over the past decades?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Increase in intravenous"
+            },
+            {
+              "key": "B",
+              "text": "Decrease in prophylactic antibiotic use"
+            },
+            {
+              "key": "C",
+              "text": "Increased life expectancy"
+            },
+            {
+              "key": "D",
+              "text": "Increased incidence of rheumatic heart disease"
+            },
+            {
+              "key": "E",
+              "text": "Increased number of invasive intravascular procedures"
+            }
+          ],
+          "answer": "E",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q6)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_007",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following most significantly increases the risk of developing endocarditis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Younger age"
+            },
+            {
+              "key": "B",
+              "text": "Routine dental cleaning"
+            },
+            {
+              "key": "C",
+              "text": "Mitral valve prolapses without regurgitation"
+            },
+            {
+              "key": "D",
+              "text": "Female sex"
+            },
+            {
+              "key": "E",
+              "text": "Mitral valve prolapses with regurgitation"
+            }
+          ],
+          "answer": "E",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q7)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_008",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "The condition associated with the highest risk of developing infective endocarditis (IE) is",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mitral valve prolapses without regurgitation."
+            },
+            {
+              "key": "B",
+              "text": "The presence of a prosthetic heart valve."
+            },
+            {
+              "key": "C",
+              "text": "Rheumatic fever without valvular defects."
+            },
+            {
+              "key": "D",
+              "text": "Intravenous drug abuse."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q8)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_009",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following is a risk factor for developing infective endocarditis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tobacco smoking"
+            },
+            {
+              "key": "B",
+              "text": "No prior history of infective endocarditis"
+            },
+            {
+              "key": "C",
+              "text": "Chronic intravenous access for chemotherapy"
+            },
+            {
+              "key": "D",
+              "text": "Liver metastasis"
+            },
+            {
+              "key": "E",
+              "text": "Alcohol abuse"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q9)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_010",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following is present in all cases of infective endocarditis, regardless of the etiology?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Congenital heart defect"
+            },
+            {
+              "key": "B",
+              "text": "Cardiac endothelial damage"
+            },
+            {
+              "key": "C",
+              "text": "Degenerative valvular disease"
+            },
+            {
+              "key": "D",
+              "text": "Valvular prolapse"
+            },
+            {
+              "key": "E",
+              "text": "A history of intravascular catheterization"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q10)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_011",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following is a risk factor for isolated right-sided native valve infective endocarditis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tuberculosis"
+            },
+            {
+              "key": "B",
+              "text": "Mitral valve prolapses"
+            },
+            {
+              "key": "C",
+              "text": "Rheumatic heart disease"
+            },
+            {
+              "key": "D",
+              "text": "Intravenous drug use"
+            },
+            {
+              "key": "E",
+              "text": "Recent prostate surgery"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q11)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_012",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following lesions is associated with infective endocarditis and presents as painful, red, raised lesions found on the hands and feet?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Osler's nodes"
+            },
+            {
+              "key": "B",
+              "text": "Erythema nodosum"
+            },
+            {
+              "key": "C",
+              "text": "Urticarial hemorrhages"
+            },
+            {
+              "key": "D",
+              "text": "Janeway lesions"
+            },
+            {
+              "key": "E",
+              "text": "Roth spots"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q12)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_013",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of the following signs is LEAST likely to be associated with infective endocarditis?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Murmur"
+            },
+            {
+              "key": "B",
+              "text": "Splenomegaly"
+            },
+            {
+              "key": "C",
+              "text": "Decreased deep tendon reflexes"
+            },
+            {
+              "key": "D",
+              "text": "Congestive heart failure"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q13)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_014",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "mcq",
+          "stem": "A 14-year-old boy presents with fever, fleeting arthritis. Which of the following might contribute to diagnosis of rheumatic fever?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Normal CRP"
+            },
+            {
+              "key": "B",
+              "text": "A prolonged PR interval on ECG"
+            },
+            {
+              "key": "C",
+              "text": "Positive Romberg’s sign"
+            },
+            {
+              "key": "D",
+              "text": "The finding of tender nodules in the fingertips."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q17)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_015",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "A 40-year-old female with mitral stenosis consults for advice regarding operative procedures. In which of the following circumstances would antibiotic prophylaxis of infective endocarditis not be required?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Caesarian section"
+            },
+            {
+              "key": "B",
+              "text": "Cardiac catheterization"
+            },
+            {
+              "key": "C",
+              "text": "Dental scaling"
+            },
+            {
+              "key": "D",
+              "text": "Removal of a lipoma"
+            },
+            {
+              "key": "E",
+              "text": "Termination of pregnancy"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q18)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_016",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "A male patient with Aortic regurgitation presented to your dental clinic for tooth extraction. After 2 weeks, he developed fever and toxemia diagnosed as infective endocarditis, the expected causative organism is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Staphylococcus aureus."
+            },
+            {
+              "key": "B",
+              "text": "Streptococcus viridans."
+            },
+            {
+              "key": "C",
+              "text": "Streptococcus faecalis."
+            },
+            {
+              "key": "D",
+              "text": "Klebsiella."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q20)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_017",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Infective endocarditis prophylaxis is recommended in the following dental procedures except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Incision and drainage of abscesses."
+            },
+            {
+              "key": "B",
+              "text": "Dental implant placement."
+            },
+            {
+              "key": "C",
+              "text": "Postoperative suture removal."
+            },
+            {
+              "key": "D",
+              "text": "Endodontic therapy."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q21)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_018",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "The most appropriate antibiotic prophylaxis against IE in a patient with VSD undergoing to perform endodontic therapy is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cefotaxime."
+            },
+            {
+              "key": "B",
+              "text": "Ampicillin."
+            },
+            {
+              "key": "C",
+              "text": "Amoxicillin."
+            },
+            {
+              "key": "D",
+              "text": "Gentamicin."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q23)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_019",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "The most appropriate antibiotic prophylaxis against IE in a patient with aortic regurgitation undergoing to perform tooth extraction is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Ceftazidime."
+            },
+            {
+              "key": "B",
+              "text": "Cefotaxime."
+            },
+            {
+              "key": "C",
+              "text": "Ampicillin."
+            },
+            {
+              "key": "D",
+              "text": "Amoxicillin."
+            },
+            {
+              "key": "E",
+              "text": "Gentamicin."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q26)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_020",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "The following skin lesions are characteristic of IE except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Splinter hemorrhage"
+            },
+            {
+              "key": "B",
+              "text": "Erythema marginatum"
+            },
+            {
+              "key": "C",
+              "text": "Osler’s nodule"
+            },
+            {
+              "key": "D",
+              "text": "Janeway’s nodule"
+            },
+            {
+              "key": "E",
+              "text": "Clubbing of fingers."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q29)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_021",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "mcq",
+          "stem": "about rheumatic fever all are true except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "After infection with group A streptococci"
+            },
+            {
+              "key": "B",
+              "text": "Diffuse endocarditis"
+            },
+            {
+              "key": "C",
+              "text": "Fever"
+            },
+            {
+              "key": "D",
+              "text": "Permanent joint deformity"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q31)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_022",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "mcq",
+          "stem": "major criteria of rheumatic fever include:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tachycardia"
+            },
+            {
+              "key": "B",
+              "text": "Fever"
+            },
+            {
+              "key": "C",
+              "text": "Elevated ESR"
+            },
+            {
+              "key": "D",
+              "text": "Arthritis"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q32)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_023",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "Diagnosis of hypertension require:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Two reading above 140\\90."
+            },
+            {
+              "key": "B",
+              "text": "Several readings above 140\\90 over several weeks."
+            },
+            {
+              "key": "C",
+              "text": "One reading above 140\\90 with positive family history."
+            },
+            {
+              "key": "D",
+              "text": "One reading above 140\\90 with presence of symptoms."
+            },
+            {
+              "key": "E",
+              "text": "Hypertension should be diagnosed by ambulatory monitoring."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q46)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_024",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "The first line for treatment of primary hypertension is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lifestyle Modifications."
+            },
+            {
+              "key": "B",
+              "text": "Diuretics (thiazide)."
+            },
+            {
+              "key": "C",
+              "text": "ACE Inhibitors."
+            },
+            {
+              "key": "D",
+              "text": "Calcium channel blockers."
+            },
+            {
+              "key": "E",
+              "text": "β - Adrenergic blockers."
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q47)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_025",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "Blood pressure reading of 130\\85 is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Stage 1 hypertension."
+            },
+            {
+              "key": "B",
+              "text": "Hypertensive crisis."
+            },
+            {
+              "key": "C",
+              "text": "Prehypertension."
+            },
+            {
+              "key": "D",
+              "text": "Stage 2 hypertension."
+            },
+            {
+              "key": "E",
+              "text": "Normal blood pressure."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q48)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_026",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "Stage I of hypertension defined as:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Systolic blood pressure<120 and pressure < 80"
+            },
+            {
+              "key": "B",
+              "text": "Systolic blood pressure 120-139 and diastolic blood pressure 80-89"
+            },
+            {
+              "key": "C",
+              "text": "Systolic blood pressure 140-159 and diastolic pressure 90-99"
+            },
+            {
+              "key": "D",
+              "text": "systolic blood pressure 130-139 diastolic blood pressure 90-99"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q49)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_027",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "Commonest cause of secondary hypertension",
+          "options": [
+            {
+              "key": "A",
+              "text": "primary"
+            },
+            {
+              "key": "B",
+              "text": "Familial"
+            },
+            {
+              "key": "C",
+              "text": "Renal cause"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q50)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_028",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "In treatment of hypertension in a patient with renal disease, the target blood pressure is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lower than 120/80 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "Lower than 130/80 mmHg."
+            },
+            {
+              "key": "C",
+              "text": "Lower than 140/90 mmHg."
+            },
+            {
+              "key": "D",
+              "text": "Lower than 150/90 mmHg."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q52)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_029",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Epinephrine-containing Local anesthesia (LA) should not be given in excessive doses to hypertensive patients taking:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Diuretics."
+            },
+            {
+              "key": "B",
+              "text": "β blockers."
+            },
+            {
+              "key": "C",
+              "text": "Angiotensin converting enzymes inhibitors (ACE inhibitors)"
+            },
+            {
+              "key": "D",
+              "text": "Angiotensin II receptor blockers (ARBs)"
+            },
+            {
+              "key": "E",
+              "text": "Calcium channel blockers."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q53)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_030",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "All the following is true regarding hypertension except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "It is usually asymptomatic."
+            },
+            {
+              "key": "B",
+              "text": "It may have a curable etiology."
+            },
+            {
+              "key": "C",
+              "text": "It may cause left sided heart failure."
+            },
+            {
+              "key": "D",
+              "text": "Its treatment by a single drug with gradual increase of its dose is much better than multiple drugs."
+            },
+            {
+              "key": "E",
+              "text": "Some anti-hypertensive drugs may change dental management plane."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q54)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_031",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "In treatment of hypertension, the target blood pressure is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Lower than 120/80 mmHg"
+            },
+            {
+              "key": "B",
+              "text": "Lower than 130/80 mmHg."
+            },
+            {
+              "key": "C",
+              "text": "Lower than 140/90 mmHg."
+            },
+            {
+              "key": "D",
+              "text": "Lower than 150/90 mmHg."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q55)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_032",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Most common cause of sudden cardiac death",
+          "options": [
+            {
+              "key": "A",
+              "text": "Arrhythmia"
+            },
+            {
+              "key": "B",
+              "text": "Cerebral heamorrhage"
+            },
+            {
+              "key": "C",
+              "text": "Cancer"
+            },
+            {
+              "key": "D",
+              "text": "Ruptured aortic aneurysm"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q62)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_033",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Which of the following cardiovascular conditions can result in medical emergency in the dental clinic presenting by substernal pain, cold sweating, facial pallor.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Patent ductus arteriosus"
+            },
+            {
+              "key": "B",
+              "text": "Hypertension"
+            },
+            {
+              "key": "C",
+              "text": "Angina pectoris"
+            },
+            {
+              "key": "D",
+              "text": "Congestive heart failure"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q63)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_034",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "High output heart failure is seen in:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Thyrotoxicosis"
+            },
+            {
+              "key": "B",
+              "text": "Aortic stenosis"
+            },
+            {
+              "key": "C",
+              "text": "Cor pulmonale"
+            },
+            {
+              "key": "D",
+              "text": "Ischemic heart disease"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q64)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_035",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Manifestations of pulmonary congestion include:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Dyspnea."
+            },
+            {
+              "key": "B",
+              "text": "Orthopnea."
+            },
+            {
+              "key": "C",
+              "text": "Paroxysmal nocturnal dyspnea."
+            },
+            {
+              "key": "D",
+              "text": "All of the above."
+            },
+            {
+              "key": "E",
+              "text": "None of the above."
+            },
+            {
+              "key": "F",
+              "text": "Cardiomyopathy."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q68)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_036",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Left sided heart failure can be caused by:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pulmonary stenosis."
+            },
+            {
+              "key": "B",
+              "text": "Aortic stenosis."
+            },
+            {
+              "key": "C",
+              "text": "Mitral stenosis."
+            },
+            {
+              "key": "D",
+              "text": "Tricuspid stenosis."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q70)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_037",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "One of the following is not a cause of right sided heart failure:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pulmonary stenosis."
+            },
+            {
+              "key": "B",
+              "text": "Pulmonary hypertension."
+            },
+            {
+              "key": "C",
+              "text": "Aortic stenosis."
+            },
+            {
+              "key": "D",
+              "text": "Cardiomyopathy."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q72)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_038",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "a common cause of left sided heart failure is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pulmonary stenosis."
+            },
+            {
+              "key": "B",
+              "text": "COPD"
+            },
+            {
+              "key": "C",
+              "text": "Pulmonary hypertension."
+            },
+            {
+              "key": "D",
+              "text": "Systemic hypertension."
+            },
+            {
+              "key": "E",
+              "text": "Coughing of blood."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q73)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_039",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Orthopnea means:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Awareness of heart beats."
+            },
+            {
+              "key": "B",
+              "text": "Chest Pain or Discomfort."
+            },
+            {
+              "key": "C",
+              "text": "Coughing of sputum."
+            },
+            {
+              "key": "D",
+              "text": "Dyspnea when lying flat."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q74)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_040",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "Congestive heart failure means:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Failure of the left ventricle."
+            },
+            {
+              "key": "B",
+              "text": "Failure of the right ventricle."
+            },
+            {
+              "key": "C",
+              "text": "Failure of both ventricles."
+            },
+            {
+              "key": "D",
+              "text": "None of the above."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q78)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_041",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "A 76-year-old man fell to the floor while standing in a long row. He regained consciousness within 2 minutes. He was not incontinent of urine or stools",
+          "options": [
+            {
+              "key": "A",
+              "text": "Epilepsy"
+            },
+            {
+              "key": "B",
+              "text": "Hypoglycemia"
+            },
+            {
+              "key": "C",
+              "text": "Orthostatic hypotension"
+            },
+            {
+              "key": "D",
+              "text": "Transient ischemic attack"
+            },
+            {
+              "key": "E",
+              "text": "Vasovagal syncope"
+            }
+          ],
+          "answer": "E",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q92)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_042",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "A 79-year-old woman fell to the floor as she tried to get up from bed. She had recently been started on an ACE inhibitor for hypertension.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Epilepsy"
+            },
+            {
+              "key": "B",
+              "text": "Hypoglycemia"
+            },
+            {
+              "key": "C",
+              "text": "Orthostatic hypotension"
+            },
+            {
+              "key": "D",
+              "text": "Transient ischemic attack"
+            },
+            {
+              "key": "E",
+              "text": "Vasovagal syncope"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q93)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_043",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Syncope",
+          "type": "mcq",
+          "stem": "A 55-year-old diabetic collapsed on a long flight. On examination there was pallor and tachycardia",
+          "options": [
+            {
+              "key": "A",
+              "text": "Epilepsy"
+            },
+            {
+              "key": "B",
+              "text": "Hypoglycemia"
+            },
+            {
+              "key": "C",
+              "text": "Orthostatic hypotension"
+            },
+            {
+              "key": "D",
+              "text": "Transient ischemic attack"
+            },
+            {
+              "key": "E",
+              "text": "Vasovagal syncope"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q94)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_044",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Syncope",
+          "type": "mcq",
+          "stem": "A 71-year-old woman presents with hemiparesis and diplopia which resolved within 24 hours.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Epilepsy"
+            },
+            {
+              "key": "B",
+              "text": "Hypoglycemia"
+            },
+            {
+              "key": "C",
+              "text": "Orthostatic hypotension"
+            },
+            {
+              "key": "D",
+              "text": "Transient ischemic attack"
+            },
+            {
+              "key": "E",
+              "text": "Vasovagal syncope"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q95)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_045",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "IHD & Angina",
+          "type": "mcq",
+          "stem": "A male patient 55 years old with a history of ischemic heart disease presented to your dental clinic for Endodontic therapy. During the setting, he developed chest pain. The ideal action is to:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Transfer him immediately to the hospital."
+            },
+            {
+              "key": "B",
+              "text": "Give him Nitroglycerine."
+            },
+            {
+              "key": "C",
+              "text": "Give him Calcium channel blocker."
+            },
+            {
+              "key": "D",
+              "text": "Give him β blockers."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardiology Practice (p.20–35, Q97)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_061",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "mcq",
+          "stem": "Acute rheumatic fever (ARF) results from an autoimmune response to infection with.....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Viridans streptococci."
+            },
+            {
+              "key": "B",
+              "text": "Group A Streptococci."
+            },
+            {
+              "key": "C",
+              "text": "Staphylococcus aureus."
+            },
+            {
+              "key": "D",
+              "text": "Tropheryma whipplei."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Exams (p.68–73, Q2)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": true
+        },
+        {
+          "id": "med_tarek_cardio_062",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "Which of these cardiac conditions needs prophylaxis against infective endocarditis when a high risk procedure is performed??",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prosthetic cardiac valves."
+            },
+            {
+              "key": "B",
+              "text": "Previous infective endocarditis."
+            },
+            {
+              "key": "C",
+              "text": "Congenital Heart Diseases."
+            },
+            {
+              "key": "D",
+              "text": "All of the above."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Exams (p.68–73, Q3)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": true
+        },
+        {
+          "id": "med_tarek_cardio_064",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "mcq",
+          "stem": "All of them are signs of rheumatic fever except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Jane Way macules."
+            },
+            {
+              "key": "B",
+              "text": "Arthritis."
+            },
+            {
+              "key": "C",
+              "text": "Subcutaneous nodules"
+            },
+            {
+              "key": "D",
+              "text": "Chorea."
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Exams (p.68–73, Q5)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": true
+        },
+        {
+          "id": "med_tarek_cardio_065",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "In a patient with subacute endocarditis, which of the following investigation is needed",
+          "options": [
+            {
+              "key": "A",
+              "text": "Chest X -ray"
+            },
+            {
+              "key": "B",
+              "text": "blood picture"
+            },
+            {
+              "key": "C",
+              "text": "blood culture"
+            },
+            {
+              "key": "D",
+              "text": "CRP"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q1)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_066",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "mcq",
+          "stem": "A 45-year-old woman is scheduled fora major dental extraction in 3 days. She has a history or rheumatic heart disease with mitral regurgitation. She is allergic to penicillin. Her physician asks whether she should receive antibiotic prophylaxis before the procedure. The most appropriate response",
+          "options": [
+            {
+              "key": "A",
+              "text": "Yes, clindamycin 600 mg orally I hour before the procedure"
+            },
+            {
+              "key": "B",
+              "text": "Yes, ampicillin 1 g orally I hour"
+            },
+            {
+              "key": "C",
+              "text": "Yes, cephalexin 500 mg orally 2 hours before the procedure"
+            },
+            {
+              "key": "D",
+              "text": "Yes, ampicillin 2 g orally l hour before the procedure"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q2)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_067",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "hypertensive emergencies patient might present with",
+          "options": [
+            {
+              "key": "A",
+              "text": "Headache"
+            },
+            {
+              "key": "B",
+              "text": "Lower limb edema"
+            },
+            {
+              "key": "C",
+              "text": "Retinal hemorrhages"
+            },
+            {
+              "key": "D",
+              "text": "acute abdomen"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q7)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_068",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "secondary hypertension is caused by",
+          "options": [
+            {
+              "key": "A",
+              "text": "diabetes"
+            },
+            {
+              "key": "B",
+              "text": "Cushing"
+            },
+            {
+              "key": "C",
+              "text": "heart failure"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q8)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_069",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Hypertension",
+          "type": "mcq",
+          "stem": "All of the following is considered an endocrinal cause of secondary hypertension EXCEPT",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hyper parathyroid"
+            },
+            {
+              "key": "B",
+              "text": "Carcinoid Syndrome"
+            },
+            {
+              "key": "C",
+              "text": "Cushing"
+            },
+            {
+              "key": "D",
+              "text": "Conn Syndrome"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Corrected from duplicate Q10 numbering on p.74: Hyperparathyroidism, Cushing syndrome, and Conn syndrome are classic endocrine causes of secondary hypertension; carcinoid syndrome is not.",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q10)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_070",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "One of manifestations of left side heart failure",
+          "options": [
+            {
+              "key": "A",
+              "text": "Orthopnea"
+            },
+            {
+              "key": "B",
+              "text": "cyanosis"
+            },
+            {
+              "key": "C",
+              "text": "hypertension"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q12)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_071",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Heart Failure",
+          "type": "mcq",
+          "stem": "A 55-year-oId man is diagnosed with left sided heart failure. Which of the following most likely diagnostic symptom for his condition?",
+          "options": [
+            {
+              "key": "A",
+              "text": "ascites"
+            },
+            {
+              "key": "B",
+              "text": "vomiting"
+            },
+            {
+              "key": "C",
+              "text": "Orthopnea"
+            },
+            {
+              "key": "D",
+              "text": "clubbing"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q15)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_tf_001",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "tf",
+          "stem": "Arthritis is one of the most important major criteria of rheumatic fever.",
+          "options": [
+            {
+              "key": "T",
+              "text": "True"
+            },
+            {
+              "key": "F",
+              "text": "False"
+            }
+          ],
+          "answer": "T",
+          "explanation": "Migratory polyarthritis of large joints is one of the Jones major criteria (75% of first attacks).",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardio Practice (p.27, T&F)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_tf_002",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "IHD & Angina",
+          "type": "tf",
+          "stem": "Atherosclerosis is the most important cause of ischemic heart diseases.",
+          "options": [
+            {
+              "key": "T",
+              "text": "True"
+            },
+            {
+              "key": "F",
+              "text": "False"
+            }
+          ],
+          "answer": "T",
+          "explanation": "Ischemic heart disease is mainly due to atheroma or its complications (thrombosis).",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardio Practice (p.35, T&F)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_case_001",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Rheumatic Fever",
+          "type": "written",
+          "stem": "Case: A 15-year-old girl presents to clinic with a 3-week history of joint pain that began in her legs, resolved spontaneously, then involved her knees followed by her wrists. She recalls having a sore throat 2 weeks before symptoms began. Vitals: T 38°C, P 130 bpm, RR 12/min, BP 110/70. Exam: active arthritis in wrist joint, pansystolic murmur. What is the most likely diagnosis?",
+          "options": [],
+          "answer": "",
+          "answerText": "Rheumatic fever",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardio Practice (p.27, Case)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_case_002",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "Infective Endocarditis",
+          "type": "written",
+          "stem": "Case: A 12-year-old boy with rheumatic heart disease (AS) presents to the dental clinic for tooth extraction. (a) What is the possible risk? (b) How do you protect him from that risk? (c) What treatment is he already taking previously?",
+          "options": [],
+          "answer": "",
+          "answerText": "a) Infective endocarditis. b) Amoxicillin 2 g orally 1 h before (note: booklet prints 2 mg / 1 mg 6 hrs after; current prophylaxis is 2 g / 50 mg/kg child single dose 30–60 min pre-procedure). c) Long-acting penicillin.",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardio Practice (p.27, Case)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_cardio_case_003",
+          "chapterId": "med_cardio",
+          "chapterTitle": "Cardiology (Term 1)",
+          "topic": "IHD & Angina",
+          "type": "written",
+          "stem": "Case: A 48-year-old male presented to the dental clinic for endodontic therapy. During the session, he developed chest pain, sweating and pallor. What is your diagnosis?",
+          "options": [],
+          "answer": "",
+          "answerText": "Angina pectoris",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Cardio Practice (p.35, Case)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
         }
       ]
     },
     {
       "id": "med_chest",
       "title": "Chest & Pulmonology (Term 1)",
-      "subtitle": "91 MCQs (90 answered)",
+      "subtitle": "105 questions (105 answered)",
       "badge": "Term 1",
       "questions": [
         {
@@ -6762,13 +8874,580 @@
           "source": "MED-422 QBank",
           "examTag": "MED-422",
           "star": false
+        },
+        {
+          "id": "med_tarek_chest_046",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Bronchial Asthma",
+          "type": "mcq",
+          "stem": "asthma usually develops:",
+          "options": [
+            {
+              "key": "A",
+              "text": "before 7 years"
+            },
+            {
+              "key": "B",
+              "text": "before 17 years"
+            },
+            {
+              "key": "C",
+              "text": "before 70 years"
+            },
+            {
+              "key": "D",
+              "text": "non"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q1)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_047",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Bronchial Asthma",
+          "type": "mcq",
+          "stem": "Bronchial asthma subtype that is suspected to resolve at a time is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Atopic asthma."
+            },
+            {
+              "key": "B",
+              "text": "Childhood asthma."
+            },
+            {
+              "key": "C",
+              "text": "Adult-Onset asthma."
+            },
+            {
+              "key": "D",
+              "text": "Aspirin-sensitive asthma."
+            },
+            {
+              "key": "E",
+              "text": "Exercise-induced asthma. Corticosteroid."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q7)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_048",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Respiratory Signs & Gas Exchange",
+          "type": "mcq",
+          "stem": "Hypocapnia means:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Decreased levels of oxygen in the tissues."
+            },
+            {
+              "key": "B",
+              "text": "Decreased levels of oxygen in arterial blood."
+            },
+            {
+              "key": "C",
+              "text": "Increased levels of CO2 in the blood."
+            },
+            {
+              "key": "D",
+              "text": "Decreased levels of CO2 in the blood."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q8)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_049",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "COPD & Emphysema",
+          "type": "mcq",
+          "stem": "Pulmonary emphysema is defined ton be to air spaces…… terminal bronchioles",
+          "options": [
+            {
+              "key": "A",
+              "text": "Distal to"
+            },
+            {
+              "key": "B",
+              "text": "Proximal to"
+            },
+            {
+              "key": "C",
+              "text": "Along with"
+            },
+            {
+              "key": "D",
+              "text": "Behind"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q12)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_050",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "COPD & Emphysema",
+          "type": "mcq",
+          "stem": "Complications of COPD include respiratory failure include:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Respiratory failure"
+            },
+            {
+              "key": "B",
+              "text": "Polycythemia"
+            },
+            {
+              "key": "C",
+              "text": "Pneumothorax"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q13)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_051",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "COPD & Emphysema",
+          "type": "mcq",
+          "stem": "Shape of chest in acute bronchitis is:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Barrel shape"
+            },
+            {
+              "key": "B",
+              "text": "Normal"
+            },
+            {
+              "key": "C",
+              "text": "Pigeon chest"
+            },
+            {
+              "key": "D",
+              "text": "Fracture rib"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q14)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_052",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "COPD & Emphysema",
+          "type": "mcq",
+          "stem": "Regarding the pathogenesis of emphysema which of the following is true",
+          "options": [
+            {
+              "key": "A",
+              "text": "increased mucus clearing"
+            },
+            {
+              "key": "B",
+              "text": "Air way destruction"
+            },
+            {
+              "key": "C",
+              "text": "airway hyperresponsivness"
+            },
+            {
+              "key": "D",
+              "text": "Hypertrophy of mucus secreting glands"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q25)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_053",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Pneumonia & Suppurative Lung",
+          "type": "mcq",
+          "stem": "All are complications of Pneumonia except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bronchial asthma."
+            },
+            {
+              "key": "B",
+              "text": "Lung abscess."
+            },
+            {
+              "key": "C",
+              "text": "Respiratory failure."
+            },
+            {
+              "key": "D",
+              "text": "Pleural effusion."
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q29)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_054",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Respiratory Signs & Gas Exchange",
+          "type": "mcq",
+          "stem": "Which can cause sudden dyspnea:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Foreign body"
+            },
+            {
+              "key": "B",
+              "text": "Emphysema"
+            },
+            {
+              "key": "C",
+              "text": "Chronic bronchitis"
+            },
+            {
+              "key": "D",
+              "text": "None of the above"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q33)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_055",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Hemoptysis",
+          "type": "mcq",
+          "stem": "All are causes of hemoptysis except:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Oesophageal varices."
+            },
+            {
+              "key": "B",
+              "text": "Pneumonia."
+            },
+            {
+              "key": "C",
+              "text": "Cancer of lung."
+            },
+            {
+              "key": "D",
+              "text": "Coagulopathy (blood disease)."
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.50–54, Q35)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_060",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Respiratory Signs & Gas Exchange",
+          "type": "mcq",
+          "stem": "A patient who has attacks of cough, wheeze and dyspnea on exposure to dust and perfumes. He came to your practice with severe oral inflammation. Which of the following drugs should you should AVOID prescribing??",
+          "options": [
+            {
+              "key": "A",
+              "text": "Non-steroidal anti- inflammatory drugs."
+            },
+            {
+              "key": "B",
+              "text": "Paracetamol."
+            },
+            {
+              "key": "C",
+              "text": "Penicillin."
+            },
+            {
+              "key": "D",
+              "text": "Erythromycin."
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Exams (p.68–73, Q1)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": true
+        },
+        {
+          "id": "med_tarek_chest_063",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "COPD & Emphysema",
+          "type": "mcq",
+          "stem": "A 66 years old man who is smoking cigarettes, 3 packs daily. He is taking inhalers for dyspnea and cough. He is diagnosed with COPD. Which of the following is the first line of treatment??",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bronchodilators."
+            },
+            {
+              "key": "B",
+              "text": "Antibiotics."
+            },
+            {
+              "key": "C",
+              "text": "Mucolytics."
+            },
+            {
+              "key": "D",
+              "text": "Stop smoking."
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": true,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Exams (p.68–73, Q4)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": true
+        },
+        {
+          "id": "med_tarek_chest_072",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Bronchial Asthma",
+          "type": "mcq",
+          "stem": "Bronchial asthma is an allergic disease characterized by",
+          "options": [
+            {
+              "key": "A",
+              "text": "Fever"
+            },
+            {
+              "key": "B",
+              "text": "chest infection"
+            },
+            {
+              "key": "C",
+              "text": "cyanosis"
+            },
+            {
+              "key": "D",
+              "text": "Bronchospasm"
+            }
+          ],
+          "answer": "D",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q16)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_073",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Bronchial Asthma",
+          "type": "mcq",
+          "stem": "A 30-year-old woman attends the dental clinic for routine check-up and scaling. She has asthma Which of the following medications is she most likely receiving?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Antihistaminic"
+            },
+            {
+              "key": "B",
+              "text": "Beta Agonist"
+            },
+            {
+              "key": "C",
+              "text": "Beta Blocker"
+            },
+            {
+              "key": "D",
+              "text": "Antibiotics"
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q18)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_074",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Bronchial Asthma",
+          "type": "mcq",
+          "stem": "A 19-year-Old man with exercise induced asthma on salbutamol, however not control What is the most appropriate Step in management",
+          "options": [
+            {
+              "key": "A",
+              "text": "inhaled beclomethasone"
+            },
+            {
+              "key": "B",
+              "text": "inhaled sodium cromoglycate"
+            },
+            {
+              "key": "C",
+              "text": "c inhaled salmeterol"
+            },
+            {
+              "key": "D",
+              "text": "oral aminophylline"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": true,
+          "source": "Dr. Tarek Medicine — Dr. Amr El-Abd (p.73–76, Q19)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_case_001",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "Bronchial Asthma",
+          "type": "written",
+          "stem": "Case: A 51-year-old female presented to the dental clinic to take an oral impression. During the session, she developed cough, dyspnea, chest tightness and wheezes. What is your diagnosis?",
+          "options": [],
+          "answer": "",
+          "answerText": "Attack of bronchial asthma",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.51, Case)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_chest_case_002",
+          "chapterId": "med_chest",
+          "chapterTitle": "Chest & Pulmonology (Term 1)",
+          "topic": "COPD & Emphysema",
+          "type": "written",
+          "stem": "Case: A 66-year-old man with a 47-pack-year smoking history presents with progressive dyspnea and chronic cough productive of yellowish sputum for 2 years. Exam: pursed-lip breathing, mildly distended neck veins, bilateral barrel-shaped chest, poor air entry, inspiratory/expiratory wheezing, and lower limb pitting edema. What is your diagnosis?",
+          "options": [],
+          "answer": "",
+          "answerText": "COPD complicated with right-sided heart failure",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — Chest Practice (p.52, Case)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
         }
       ]
     },
     {
       "id": "med_git",
       "title": "GIT & Hepatology (Term 1)",
-      "subtitle": "127 MCQs (127 answered)",
+      "subtitle": "131 questions (131 answered)",
       "badge": "Term 1",
       "questions": [
         {
@@ -11087,6 +13766,146 @@
           "negative": false,
           "source": "MED-422 QBank",
           "examTag": "MED-422",
+          "star": false
+        },
+        {
+          "id": "med_tarek_git_056",
+          "chapterId": "med_git",
+          "chapterTitle": "GIT & Hepatology (Term 1)",
+          "topic": "Liver Cirrhosis & Portal HTN",
+          "type": "mcq",
+          "stem": "Cirrhosis is most accurately (definitively) diagnosed by _____________.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eye exam"
+            },
+            {
+              "key": "B",
+              "text": "Blood test"
+            },
+            {
+              "key": "C",
+              "text": "Liver biopsy"
+            },
+            {
+              "key": "D",
+              "text": "All of the above"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — GIT Practice (p.63–68, Q13)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_git_057",
+          "chapterId": "med_git",
+          "chapterTitle": "GIT & Hepatology (Term 1)",
+          "topic": "Viral Hepatitis",
+          "type": "mcq",
+          "stem": "Most reliable test for detection of hepatitis E infection is",
+          "options": [
+            {
+              "key": "A",
+              "text": "ELISA test for IgM anti-HEV"
+            },
+            {
+              "key": "B",
+              "text": "Western blot assay for IgM anti-HEV"
+            },
+            {
+              "key": "C",
+              "text": "Polymerase chain reaction for detection of HEV RNA"
+            },
+            {
+              "key": "D",
+              "text": "ELISA test for IgG anti-HEV"
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — GIT Practice (p.63–68, Q21)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_git_058",
+          "chapterId": "med_git",
+          "chapterTitle": "GIT & Hepatology (Term 1)",
+          "topic": "Jaundice",
+          "type": "mcq",
+          "stem": "Jaundice is a characteristic sign of:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Iron deficiency anemia."
+            },
+            {
+              "key": "B",
+              "text": "Hemolytic anemia."
+            },
+            {
+              "key": "C",
+              "text": "Megaloblastic anemia."
+            },
+            {
+              "key": "D",
+              "text": "Aplastic anemia."
+            }
+          ],
+          "answer": "B",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — GIT Practice (p.63–68, Q28)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
+          "star": false
+        },
+        {
+          "id": "med_tarek_git_059",
+          "chapterId": "med_git",
+          "chapterTitle": "GIT & Hepatology (Term 1)",
+          "topic": "Viral Hepatitis",
+          "type": "mcq",
+          "stem": "Patient with HAV is infectious:",
+          "options": [
+            {
+              "key": "A",
+              "text": "When he becomes jaundiced."
+            },
+            {
+              "key": "B",
+              "text": "After disappearance of jaundice."
+            },
+            {
+              "key": "C",
+              "text": "Before appearance of jaundice."
+            },
+            {
+              "key": "D",
+              "text": "None of the above."
+            }
+          ],
+          "answer": "C",
+          "explanation": "",
+          "pastExam": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Dr. Tarek Medicine — GIT Practice (p.63–68, Q29)",
+          "sourceTag": "Dr. Tarek",
+          "examTag": "Dr. Tarek",
           "star": false
         }
       ]

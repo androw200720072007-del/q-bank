@@ -1,6 +1,6 @@
 {
-  "version": "v46",
-  "updated": "2026-12-28",
+  "version": "v48-basics-organized",
+  "updated": "2026-12-30",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
@@ -57,7 +57,8 @@
         "data/dental_materials.json",
         "data/dental_materials_senny_midterm.json"
       ],
-      "chapters": []
+      "chapters": [],
+      "note": "Basics Ch. 1–7 sorted by textbook headings + Past Exams"
     },
     {
       "id": "microbiology",

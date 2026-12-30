@@ -9,7 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <link rel="stylesheet" href="css/styles.css?v=22" />
+  <link rel="stylesheet" href="css/styles.css?v=23" />
 </head>
 <body>
   <!-- Oversized Expanding Circular Wave Overlay for Dark Mode -->
@@ -395,14 +395,20 @@
 
   <!-- Frosted Glassmorphism Overlay Modal -->
   <div id="glassOverlay" role="dialog" aria-modal="true" aria-labelledby="overlayTitle">
-    <div class="overlay-topbar w-full max-w-3xl mb-4 px-4 py-2.5 rounded-full flex items-center justify-between gap-3">
+    <div class="overlay-topbar w-full max-w-3xl mb-4 px-4 py-2.5 rounded-full flex items-center justify-between gap-2">
       <div class="flex items-center gap-2.5 min-w-0">
         <span id="overlayDot" class="w-3 h-3 rounded-full bg-emerald-500 flex-shrink-0"></span>
         <span id="overlayTitle" class="text-sm font-bold truncate">QBank Hub</span>
       </div>
-      <button id="closeOverlayBtn" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-black/10 transition flex-shrink-0 bg-transparent border-none cursor-pointer" aria-label="Close modal" style="color: inherit;">
-        <i data-lucide="x" class="w-4 h-4"></i>
-      </button>
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <div id="overlayTimerWrap" class="hidden flex items-center gap-1.5">
+          <span id="overlayBarTimer" class="quiz-timer-pill" title="Study Timer">00:25:00</span>
+          <button type="button" id="overlayBarPauseBtn" class="chip text-[11px] font-semibold">Start</button>
+        </div>
+        <button id="closeOverlayBtn" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-black/10 transition flex-shrink-0 bg-transparent border-none cursor-pointer" aria-label="Close modal" style="color: inherit;">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
     </div>
     <div id="overlayBody" class="overlay-sheet w-full max-w-3xl glass-card p-6" style="background: var(--bg-surface-solid); color: var(--text-primary);"></div>
   </div>
@@ -470,7 +476,13 @@
           </div>
 
           <div class="flex flex-col gap-1.5">
-            <div class="text-xs font-semibold" style="color: var(--text-muted);">Source &amp; Status Tags</div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="text-xs font-semibold" style="color: var(--text-muted);">Source &amp; Status Tags <span id="focusTagModeHint" class="opacity-70 font-normal"></span></div>
+              <div class="tag-mode-toggle" id="focusTagModeToggle" role="group" aria-label="Tag filter mode">
+                <button type="button" class="tag-mode-btn active" data-ftmode="include">Include</button>
+                <button type="button" class="tag-mode-btn" data-ftmode="exclude">All except</button>
+              </div>
+            </div>
             <div id="focusTagChips" class="flex flex-wrap gap-1.5"></div>
           </div>
 
@@ -493,7 +505,7 @@
         <div class="flex items-center gap-2.5">
           <span id="focusBarDot" class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
           <span id="focusBarSubject" class="text-xs font-bold">Pharmacology</span>
-          <span id="focusBarTimer" class="text-sm font-bold px-2.5 py-0.5 rounded-lg tabular-nums" style="background: var(--border-subtle);">00:25:00</span>
+          <span id="focusBarTimer" class="quiz-timer-pill" title="Study Timer">00:25:00</span>
           <button id="focusBarPauseBtn" class="chip text-[11px] font-semibold">Pause</button>
         </div>
         <div class="flex items-center gap-2">
@@ -523,6 +535,6 @@
   <!-- Toast -->
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <script src="js/app.js?v=32"></script>
+  <script src="js/app.js?v=33"></script>
 </body>
 </html>

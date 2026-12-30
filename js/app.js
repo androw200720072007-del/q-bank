@@ -138,7 +138,9 @@
   let activeQuiz = null; // { title, color, subjectId, questions: [], idx: 0, showExp: false, inFocus: false, startTs: number, answeredThisRun: 0 }
 
   /* Focus picker state */
-  let focusSelectedTag = "ALL";
+  let focusSelectedTags = new Set();
+  let focusTagMode = "include"; // "include" | "exclude"
+  let focusStatusFilters = new Set(); // combinable: "Unsolved", "Bookmarked", "Wrong"
   let focusPickerOpen = false;
   let focusSelectedChapterIds = new Set();
   let focusChapterSearchTerm = "";
@@ -972,8 +974,22 @@
     // Focus pinned quiz bar
     document.getElementById("focusBarDot").style.background = meta.color;
     document.getElementById("focusBarSubject").textContent = meta.short;
-    document.getElementById("focusBarTimer").textContent = txt;
+    const focusBarTimerEl = document.getElementById("focusBarTimer");
+    focusBarTimerEl.textContent = txt;
+    focusBarTimerEl.classList.toggle("running", timerRunning);
     document.getElementById("focusBarPauseBtn").textContent = timerRunning ? "Pause" : "Start";
+
+    // Normal Overlay Quiz topbar timer
+    const ovWrap = document.getElementById("overlayTimerWrap");
+    const ovTimer = document.getElementById("overlayBarTimer");
+    const ovPause = document.getElementById("overlayBarPauseBtn");
+    if (ovWrap && ovTimer && ovPause) {
+      const showOvTimer = !!(activeQuiz && !activeQuiz.inFocus);
+      ovWrap.classList.toggle("hidden", !showOvTimer);
+      ovTimer.textContent = txt;
+      ovTimer.classList.toggle("running", timerRunning);
+      ovPause.textContent = timerRunning ? "Pause" : "Start";
+    }
 
     if (window.lucide) lucide.createIcons();
   }
@@ -1211,6 +1227,8 @@
   }
   function closeOverlay() {
     document.getElementById("glassOverlay").classList.remove("open");
+    const ovWrap = document.getElementById("overlayTimerWrap");
+    if (ovWrap) ovWrap.classList.add("hidden");
     if (activeQuiz && !activeQuiz.inFocus) activeQuiz = null;
   }
 
@@ -1225,6 +1243,7 @@
 
     let selectedChIds = new Set(s.chapters.map(c => c.id));
     let selectedTags = new Set();
+    let tagMode = "include"; // "include" | "exclude"
     let selectedUnsolvedOnly = false;
     let selectedTypes = new Set();
     const filterTags = ["ALL", "Unsolved", ...s.tags];
@@ -1247,18 +1266,34 @@
       if (t === "Unsolved") return selectedUnsolvedOnly;
       return selectedTags.has(t);
     }
+    function tagChipClass(t) {
+      if (t === "ALL" || t === "Unsolved") return isTagActive(t) ? "active-chip" : "";
+      if (!selectedTags.has(t)) return "";
+      return tagMode === "exclude" ? "exclude-chip" : "active-chip";
+    }
+    function tagChipLabel(t) {
+      const base = t === "Past Exams" ? "★ " + t : esc(t);
+      if (t !== "ALL" && t !== "Unsolved" && tagMode === "exclude" && selectedTags.has(t)) return "✕ " + base;
+      return base;
+    }
+    function computeMatchCount() {
+      return s.chapters.filter(c => selectedChIds.has(c.id)).flatMap(c => c.questions).filter(q => {
+        if (selectedTypes.size > 0 && !selectedTypes.has(q.type || "mcq")) return false;
+        if (selectedUnsolvedOnly && !!store.answers[q.id]) return false;
+        if (!matchesTagFilter(q, selectedTags, tagMode)) return false;
+        return true;
+      }).length;
+    }
     function isTypeActive(t) {
       if (t === "ALL") return selectedTypes.size === 0;
       return selectedTypes.has(t);
     }
 
     function renderModalContent() {
-      const matchCount = s.chapters.filter(c => selectedChIds.has(c.id)).flatMap(c => c.questions).filter(q => {
-        if (selectedTypes.size > 0 && !selectedTypes.has(q.type || "mcq")) return false;
-        if (selectedUnsolvedOnly && !!store.answers[q.id]) return false;
-        if (selectedTags.size > 0 && !(q.tags || []).some(tg => selectedTags.has(tg))) return false;
-        return true;
-      }).length;
+      const matchCount = computeMatchCount();
+      const modeHint = tagMode === "exclude"
+        ? (selectedTags.size > 0 ? `All except: ${Array.from(selectedTags).join(", ")}` : "Tap tags to exclude")
+        : "combine Unsolved + sources";
       const html = `
         <div class="flex flex-col gap-5">
           <div class="flex flex-wrap items-center justify-between gap-3">
@@ -1281,11 +1316,20 @@
             </div>
           </div>` : ""}
 
-          <!-- Tag Filter Chips (Multi-Select) -->
+          <!-- Tag Filter Chips (Multi-Select + All Except) -->
           <div>
-            <div class="text-xs font-semibold mb-2" style="color: var(--text-muted);">Filter by Source / Status Tag <span class="opacity-60 font-normal">(combine Unsolved + sources) · ${matchCount} match</span></div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="text-xs font-semibold" style="color: var(--text-muted);">
+                Filter by Source / Status Tag
+                <span class="opacity-75 font-normal" id="smTagHint" ${tagMode === "exclude" && selectedTags.size ? 'style="color:#e11d48;"' : ""}>(${esc(modeHint)}) · <span id="smMatchCount">${matchCount}</span> match</span>
+              </div>
+              <div class="tag-mode-toggle" id="smTagModeToggle" role="group" aria-label="Tag filter mode">
+                <button type="button" class="tag-mode-btn ${tagMode === "include" ? "active" : ""}" data-smmode="include">Include</button>
+                <button type="button" class="tag-mode-btn ${tagMode === "exclude" ? "active exclude-mode" : ""}" data-smmode="exclude">All except</button>
+              </div>
+            </div>
             <div class="flex flex-wrap gap-1.5" id="smTagRow">
-              ${filterTags.map(t => `<button type="button" data-smtag="${esc(t)}" class="chip ${isTagActive(t) ? "active-chip" : ""}">${t === "Past Exams" ? "★ " + t : esc(t)}</button>`).join("")}
+              ${filterTags.map(t => `<button type="button" data-smtag="${esc(t)}" class="chip ${tagChipClass(t)}">${tagChipLabel(t)}</button>`).join("")}
             </div>
           </div>
 
@@ -1373,7 +1417,7 @@
         else {
           if (selectedTypes.size > 0) pool = pool.filter(q => selectedTypes.has(q.type || "mcq"));
           if (selectedUnsolvedOnly || mode === "unsolved") pool = pool.filter(q => !store.answers[q.id]);
-          if (selectedTags.size > 0) pool = pool.filter(q => (q.tags || []).some(tg => selectedTags.has(tg)));
+          if (!selectedTags.size) { /* all tags */ } else pool = pool.filter(q => matchesTagFilter(q, selectedTags, tagMode));
         }
         return pool;
       }
@@ -1385,6 +1429,12 @@
           else if (selectedTypes.has(t)) selectedTypes.delete(t);
           else selectedTypes.add(t);
           renderModalContent();
+        };
+      });
+      document.querySelectorAll("#smTagModeToggle [data-smmode]").forEach(b => {
+        b.onclick = () => {
+          const m = b.dataset.smmode;
+          if (m !== tagMode) { tagMode = m; renderModalContent(); }
         };
       });
       document.querySelectorAll("#smTagRow [data-smtag]").forEach(b => {
@@ -1401,6 +1451,8 @@
         chk.onchange = () => {
           if (chk.checked) selectedChIds.add(chk.dataset.smch);
           else selectedChIds.delete(chk.dataset.smch);
+          const mcEl = document.getElementById("smMatchCount");
+          if (mcEl) mcEl.textContent = computeMatchCount();
         };
       });
       document.getElementById("smSelAllBtn").onclick = () => {
@@ -1440,7 +1492,7 @@
         if (reqCount > 0 && fullPool.length < reqCount) showToast(`Starting with all ${fullPool.length} available questions`);
         launchQuiz({
           title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: false,
-          meta: { chapterIds: Array.from(selectedChIds), tag: (selectedUnsolvedOnly ? ["Unsolved"] : []).concat(Array.from(selectedTags)).join(", ") || "ALL", requestedCount: reqCount || 30 }
+          meta: { chapterIds: Array.from(selectedChIds), tag: formatTagMetaLabel(selectedTags, tagMode, selectedUnsolvedOnly ? ["Unsolved"] : []), requestedCount: reqCount || 30 }
         });
       };
       document.getElementById("smUnsolvedBtn").onclick = () => {
@@ -1563,6 +1615,7 @@
       renderActiveQuiz();
     } else {
       openOverlay(title, color, `<div id="overlayQuizMount"></div>`);
+      renderTimerUI();
       renderActiveQuiz();
     }
   }
@@ -2197,15 +2250,31 @@
     renderTimerUI();
   }
 
-  /* Focus Mode: Glass Cards Picker with Search, Multi-select & Question Count */
+  /* Shared multi-select tag include/exclude matcher */
+  function matchesTagFilter(q, tagSet, mode) {
+    if (!tagSet || tagSet.size === 0) return true;
+    const qTags = q.tags || [];
+    if (mode === "exclude") return !qTags.some(tg => tagSet.has(tg));
+    return qTags.some(tg => tagSet.has(tg));
+  }
+  function formatTagMetaLabel(tagSet, mode, statusList = []) {
+    const parts = [...statusList];
+    if (tagSet && tagSet.size > 0) {
+      const names = Array.from(tagSet).join(", ");
+      parts.push(mode === "exclude" ? `All except: ${names}` : names);
+    }
+    return parts.length ? parts.join(" · ") : "ALL";
+  }
+
+  /* Focus Mode: Glass Cards Picker with Search, Multi-select Tags, All-Except & Question Count */
   function getFocusFilteredPool() {
     const s = subjects.find(x => x.id === focusSubjectIdState) || subjects[0];
     if (!s) return [];
     let pool = s.chapters.filter(c => focusSelectedChapterIds.has(c.id)).flatMap(c => c.questions);
-    if (focusSelectedTag === "Unsolved") pool = pool.filter(q => !store.answers[q.id]);
-    else if (focusSelectedTag === "Bookmarked") pool = pool.filter(q => !!store.bookmarks[q.id]);
-    else if (focusSelectedTag === "Wrong") pool = pool.filter(q => !!store.mistakes[q.id]);
-    else if (focusSelectedTag !== "ALL") pool = pool.filter(q => q.tags.includes(focusSelectedTag));
+    if (focusStatusFilters.has("Unsolved")) pool = pool.filter(q => !store.answers[q.id]);
+    if (focusStatusFilters.has("Bookmarked")) pool = pool.filter(q => !!store.bookmarks[q.id]);
+    if (focusStatusFilters.has("Wrong")) pool = pool.filter(q => !!store.mistakes[q.id]);
+    pool = pool.filter(q => matchesTagFilter(q, focusSelectedTags, focusTagMode));
     return pool;
   }
 
@@ -2279,11 +2348,66 @@
       };
     });
 
+    // Prune tags that don't belong to the active subject
+    const validSrcTags = new Set(s.tags || []);
+    Array.from(focusSelectedTags).forEach(tg => { if (!validSrcTags.has(tg)) focusSelectedTags.delete(tg); });
+
+    const modeToggle = document.getElementById("focusTagModeToggle");
+    if (modeToggle) {
+      modeToggle.querySelectorAll("[data-ftmode]").forEach(btn => {
+        const m = btn.dataset.ftmode;
+        btn.classList.toggle("active", m === focusTagMode);
+        btn.classList.toggle("exclude-mode", m === "exclude" && focusTagMode === "exclude");
+        btn.onclick = () => {
+          if (focusTagMode !== m) {
+            focusTagMode = m;
+            populateFocusPicker(s.id, false);
+          }
+        };
+      });
+    }
+    const modeHintEl = document.getElementById("focusTagModeHint");
+    if (modeHintEl) {
+      if (focusTagMode === "exclude") {
+        modeHintEl.style.color = focusSelectedTags.size ? "#e11d48" : "";
+        modeHintEl.textContent = focusSelectedTags.size
+          ? `(All except: ${Array.from(focusSelectedTags).join(", ")})`
+          : "(Tap tags to exclude)";
+      } else {
+        modeHintEl.style.color = "";
+        modeHintEl.textContent = focusSelectedTags.size ? "(multi-select)" : "(select multiple)";
+      }
+    }
+
+    const STATUS_TAGS = new Set(["Unsolved", "Bookmarked", "Wrong"]);
     const allTags = ["ALL", "Unsolved", ...s.tags, "Bookmarked", "Wrong"];
-    if (!allTags.includes(focusSelectedTag)) focusSelectedTag = "ALL";
-    tagBox.innerHTML = allTags.map(t => `<button type="button" data-ftag="${esc(t)}" class="chip ${focusSelectedTag === t ? "active-chip" : ""}">${t === "Past Exams" ? "★ " + t : esc(t)}</button>`).join("");
+    const isFocusTagAll = focusSelectedTags.size === 0 && focusStatusFilters.size === 0;
+    tagBox.innerHTML = allTags.map(t => {
+      let cls = "";
+      let label = t === "Past Exams" ? "★ " + t : esc(t);
+      if (t === "ALL") cls = isFocusTagAll ? "active-chip" : "";
+      else if (STATUS_TAGS.has(t)) cls = focusStatusFilters.has(t) ? "active-chip" : "";
+      else if (focusSelectedTags.has(t)) {
+        cls = focusTagMode === "exclude" ? "exclude-chip" : "active-chip";
+        if (focusTagMode === "exclude") label = "✕ " + label;
+      }
+      return `<button type="button" data-ftag="${esc(t)}" class="chip ${cls}">${label}</button>`;
+    }).join("");
     tagBox.querySelectorAll("[data-ftag]").forEach(b => {
-      b.onclick = () => { focusSelectedTag = b.dataset.ftag; populateFocusPicker(s.id, false); };
+      b.onclick = () => {
+        const t = b.dataset.ftag;
+        if (t === "ALL") {
+          focusSelectedTags.clear();
+          focusStatusFilters.clear();
+        } else if (STATUS_TAGS.has(t)) {
+          if (focusStatusFilters.has(t)) focusStatusFilters.delete(t);
+          else focusStatusFilters.add(t);
+        } else {
+          if (focusSelectedTags.has(t)) focusSelectedTags.delete(t);
+          else focusSelectedTags.add(t);
+        }
+        populateFocusPicker(s.id, false);
+      };
     });
 
     if (countRow) {
@@ -2502,6 +2626,8 @@
     renderAll();
   };
   document.getElementById("focusBarPauseBtn").onclick = toggleTimer;
+  const ovBarPauseEl = document.getElementById("overlayBarPauseBtn");
+  if (ovBarPauseEl) ovBarPauseEl.onclick = toggleTimer;
   document.getElementById("focusStartPauseBtn").onclick = toggleTimer;
   document.getElementById("focusResetBtn").onclick = () => {
     if (timerRunning) toggleTimer();
@@ -2547,7 +2673,7 @@
     if (reqCount > 0 && fullPool.length < reqCount) showToast(`Starting with all ${fullPool.length} available questions`);
     launchQuiz({
       title: s.name, color: s.color, subjectId: s.id, questions: pool, inFocus: true,
-      meta: { chapterIds: Array.from(focusSelectedChapterIds), tag: focusSelectedTag, requestedCount: reqCount || 30 }
+      meta: { chapterIds: Array.from(focusSelectedChapterIds), tag: formatTagMetaLabel(focusSelectedTags, focusTagMode, Array.from(focusStatusFilters)), requestedCount: reqCount || 30 }
     });
   };
 

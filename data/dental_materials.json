@@ -1,9 +1,9 @@
 {
   "subject": "dental_materials",
   "name": "Dental Materials",
-  "updated": "2026-12-30",
-  "version": "v48-basics-organized",
-  "sourceNote": "Basics in Dental Materials 2025 (Ch. 1–7) — organized & sorted by official textbook headings, with verified Cairo University Past Exam questions (2021 Final B, 2021 Oral, Final, 2025 2nd Quiz B) and Dr. Yaser/Dr. Basma quizzes prioritized first inside each heading. All legacy IDs & Senny preserved.",
+  "updated": "2026-12-31",
+  "version": "v53-past-exams-2021-2024-clean",
+  "sourceNote": "Audited & merged CU Finals 2014-2019 (OCR + visual verification), cropped Q116 stress-strain graph, fixed latent heat of fusion (C), split Value/Density OCR dump, all Senny midterm files untouched.",
   "chapters": [
     {
       "id": "mat_ch1",
@@ -1137,7 +1137,7 @@
           "chapterTitle": "Ch. 1 — Structure of Matter",
           "topic": "1.2.1.3 Metallic Bond",
           "type": "mcq",
-          "stem": "I'm reflective",
+          "stem": "Which type of chemical bond gives metals their reflective luster?",
           "options": [
             {
               "key": "A",
@@ -2807,26 +2807,6 @@
           "sectionOrder": 33
         },
         {
-          "id": "tg_dm_basic_sp_message68",
-          "chapterId": "mat_ch1",
-          "chapterTitle": "Ch. 1 — Structure of Matter",
-          "topic": "3.1.3 Imperfections in Crystalline Solids",
-          "type": "written",
-          "stem": "Theoretical strength of the materials is higher than the actual strength.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Due to the presence of crystalline defects or imperfections (e.g: point, line or plane defects)\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 33
-        },
-        {
           "id": "cu2014_mat_ch1_233338eb03",
           "chapterId": "mat_ch1",
           "chapterTitle": "Ch. 1 — Structure of Matter",
@@ -3790,46 +3770,6 @@
           "sectionOrder": 35
         },
         {
-          "id": "tg_dm_basic_sp_message71",
-          "chapterId": "mat_ch1",
-          "chapterTitle": "Ch. 1 — Structure of Matter",
-          "topic": "3.1 Crystalline Solids",
-          "type": "written",
-          "stem": "Amorphous solids have higher energy than crystalline solids.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Due to the random and irregular arrangements of atoms or molecules in the amorphous solids.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 2,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 35
-        },
-        {
-          "id": "tg_dm_basic_sp_message74",
-          "chapterId": "mat_ch1",
-          "chapterTitle": "Ch. 1 — Structure of Matter",
-          "topic": "3.1 Crystalline Solids",
-          "type": "written",
-          "stem": "Ceramics have high melting point.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Because ceramics have strong primary ionic bond.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 35
-        },
-        {
           "id": "tg_dm_basic_sp_message77",
           "chapterId": "mat_ch1",
           "chapterTitle": "Ch. 1 — Structure of Matter",
@@ -4399,11 +4339,11 @@
           "answer": "A",
           "explanation": "High thermal conductivity of metallic denture bases transmits hot/cold sensation to the mucosa, maintaining healthy underlying tissues.",
           "pastExam": true,
-          "star": false,
-          "examTag": "Dr. Yaser Basic Q&A",
+          "star": true,
+          "examTag": "Dr. Yaser Basic Q&A | CU Final 2024 Q31",
           "sourceTag": "Dr. Yaser Basic Q&A",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "basic mat ques and ans (Dr. Yaser).pdf | Basics Q&A (Dr. Yaser)",
           "sectionOrder": 40,
@@ -4684,12 +4624,12 @@
           ],
           "answer": "D",
           "explanation": "Answer: D) a & c\n[Source Key: basic mat ques and ans (Dr. Yaser).pdf]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Dr. Yaser Basic Q&A",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Dr. Yaser Basic Q&A | CU Final 2024 Oral Q4 | CU Final 2021 Q53",
           "sourceTag": "Dr. Yaser Basic Q&A",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 3,
           "negative": false,
           "source": "basic mat ques and ans (Dr. Yaser).pdf",
           "sectionOrder": 40
@@ -8047,26 +7987,6 @@
           "sectionOrder": 40
         },
         {
-          "id": "tg_dm_basic_sp_message70",
-          "chapterId": "mat_ch1",
-          "chapterTitle": "Ch. 1 — Structure of Matter",
-          "topic": "4 Correlation Between Structure & Properties",
-          "type": "written",
-          "stem": "Molecular solids are weaker than atomic solids.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Because Molecular solids have secondary bonds while, Atomic solids have strong primary bonds.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 40
-        },
-        {
           "id": "tg_dm_basic_sp_message72",
           "chapterId": "mat_ch1",
           "chapterTitle": "Ch. 1 — Structure of Matter",
@@ -8156,26 +8076,6 @@
           "options": [],
           "answer": "MODEL",
           "explanation": "Model Answer: Because they are formed due to the presence of electric dipole so they are weak physical forces.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 40
-        },
-        {
-          "id": "tg_dm_basic_sp_message80",
-          "chapterId": "mat_ch1",
-          "chapterTitle": "Ch. 1 — Structure of Matter",
-          "topic": "4 Correlation Between Structure & Properties",
-          "type": "written",
-          "stem": "Polymers are so much weaker and more flexible than metals and ceramics.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Because polymers have weak secondary bonds while, metals and ceramics have strong chemical bonds.\n[Original answer from Telegram spoiler]",
           "pastExam": false,
           "star": false,
           "examTag": "Extra",
@@ -8504,13 +8404,13 @@
           "chapterTitle": "Ch. 2 — Physical Properties",
           "topic": "1.1 Density",
           "type": "written",
-          "stem": "Give Reason: Value is the most important color parameter in dentistry. IIL. Give an account on: (7 marks ) |. Define density and mention its clinical significance . (3marks) i oe eeSSSeeeeSFSsSSsSeSSesSsesSsSC“‘FNU",
+          "stem": "Give Reason: Value is the most important color parameter in dentistry.",
           "options": [],
           "answer": "MODEL",
-          "explanation": "Unsolved (OCR from Mid term.pdf).",
-          "pastExam": false,
+          "explanation": "Because value describes the lightness or darkness (relative brightness) of a tooth on the gray scale (white to black), and the human eye is much more sensitive to small mismatches in value than in hue or chroma (rods detect brightness even in dim light). Note: The second question previously merged by OCR (\"Define density and mention its clinical significance\") is already stored separately under Midterm 2025.",
+          "pastExam": true,
           "star": true,
-          "examTag": "Extra",
+          "examTag": "Midterm OCR (Split) · Book Verified",
           "sourceTag": "Extra (OCR Cleanup)",
           "solvedByAI": false,
           "repeat": 1,
@@ -8582,12 +8482,12 @@
           ],
           "answer": "C",
           "explanation": "Answer: C) Better casting.\n[Audited vs. Basics in Dental Materials 2025]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Extra | CU Final 2024 Q32",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 11
@@ -8791,7 +8691,7 @@
           "chapterTitle": "Ch. 2 — Physical Properties",
           "topic": "2.2 Heat of Fusion",
           "type": "mcq",
-          "stem": "Which of the following statements property describes latent heat of fusion?",
+          "stem": "Which of the following statements properly describes latent heat of fusion?",
           "options": [
             {
               "key": "A",
@@ -8803,20 +8703,20 @@
             },
             {
               "key": "C",
-              "text": "Amount of heat liberated whers 1 g of a liquid changes into solid at the freezing point."
+              "text": "Amount of heat liberated when 1 g of a liquid changes into solid at the freezing point."
             },
             {
               "key": "D",
               "text": "Amount of heat needed when 1 g of a solid changes into liquid at the melting point."
             }
           ],
-          "answer": "D",
-          "explanation": "AI Answered: Latent heat of fusion is the heat absorbed when 1 g of solid transforms to liquid at constant melting temperature.",
+          "answer": "C",
+          "explanation": "Verified per Ch02_Physical_Properties.pdf (p. 20): When a molten liquid is cooled to solidify, it liberates the amount of heat gained (heat of fusion), termed \"latent heat of fusion\", keeping the temperature constant during solidification.",
           "pastExam": false,
           "star": false,
-          "examTag": "Physical Questions WM · AI Answered",
+          "examTag": "Physical Questions WM · Book Verified",
           "sourceTag": "Physical Questions WM",
-          "solvedByAI": true,
+          "solvedByAI": false,
           "repeat": 1,
           "negative": false,
           "source": "Physical Questions WM.pdf",
@@ -9145,11 +9045,11 @@
           "answer": "D",
           "explanation": "Low thermal diffusivity reduces the rate of transient heat transfer to the pulp relative to base thickness [Basics 2025, Ch. 2, p. 23].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q51",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q51)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q51)",
           "sectionOrder": 25
@@ -9496,12 +9396,12 @@
           ],
           "answer": "B",
           "explanation": "Answer: B) Marginal leakage\n[Audited vs. Basics in Dental Materials 2025]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Extra | CU Final 2024 Q30",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 26
@@ -9684,26 +9584,6 @@
           "sectionOrder": 26
         },
         {
-          "id": "tg_dm_basic_sp_message247",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "2.6 Coefficient of Thermal Expansion (α)",
-          "type": "written",
-          "stem": "Give Reason for: The coefficient of thermal expansion and contraction of the denture base material should match that of the artificial teeth.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: To avoid crazing and detachment of the artificial teeth from the base.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 2,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 26
-        },
-        {
           "id": "tg_dm_basic_sp_message263",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -9861,11 +9741,11 @@
           "answer": "A",
           "explanation": "Metamerism occurs when two objects match in color under one light source but mismatch under another light source [Basics 2025, Ch. 2, p. 40].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q73",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q73)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q73)",
           "sectionOrder": 51
@@ -10145,66 +10025,6 @@
           "sectionOrder": 52
         },
         {
-          "id": "tg_dm_basic_sp_message249",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.1.3.1 Reflection",
-          "type": "written",
-          "stem": "Give Reason for: Inadequate polishing of an aesthetic restorative material yields a dull restoration.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Due to diffuse light reflection where the light beams falling on the rough surface are reflected in different directions, thus fewer beams are reflected towards the observer's eyes giving a dull appearance.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 2,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 52
-        },
-        {
-          "id": "tg_dm_basic_sp_message323",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.1.3.1 Reflection",
-          "type": "written",
-          "stem": "Give Reason for: Two identical solids, one looks more dull and opaque than the other.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Due to rough surface that causes diffuse reflection and scattering centers that scatters light.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 52
-        },
-        {
-          "id": "tg_dm_basic_sp_message324",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.1.3.1 Reflection",
-          "type": "written",
-          "stem": "Give Reason for: An endodontically treated tooth appears dull when compared to a sound one.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: An endodontically treated tooth is non-vital, therefore it has lower value compared to a sound vital tooth.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 52
-        },
-        {
           "id": "dm_mat_ch2_a331556e12",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -10259,26 +10079,6 @@
           "repeat": 1,
           "negative": false,
           "source": "Quiz 5 - Physical Properties.pdf",
-          "sectionOrder": 54
-        },
-        {
-          "id": "tg_dm_basic_sp_message273",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.1.3.3 Scattering",
-          "type": "written",
-          "stem": "Give Reason for: A porous object gives a more opaque look to the material than a non-porous object.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Because the pores act as scattering centers that scatter the incident light leading to less light beams reaching the observer's eye. This causes a more opaque look.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 54
         },
         {
@@ -10752,26 +10552,6 @@
           "sectionOrder": 57
         },
         {
-          "id": "tg_dm_basic_sp_message226",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.2 Color Dimensions & Mixing",
-          "type": "written",
-          "stem": "Value is the most important color parameter in dentistry.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: because it is related to the aspect of vitality in human teeth. A dead tooth has lower value than a vital tooth. If a restoration hue (color) matches the adjacent dentition but…. its value is too high>> false look (too bright and artificial appearance). its value is too low >> dull (non-vital).\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 57
-        },
-        {
           "id": "tg_dm_basic_sp_message246",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -11123,26 +10903,6 @@
           "sectionOrder": 58
         },
         {
-          "id": "tg_dm_basic_sp_message322",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.2.4 Factors Affecting Color Perception",
-          "type": "written",
-          "stem": "Give Reason for: Dentist should not stare at the shade guide during shade selection for a long time.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: To avoid eye fatigue.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 58
-        },
-        {
           "id": "cu2015_mat_ch2_2e9ef6ed94",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -11208,8 +10968,8 @@
           "answer": "D",
           "explanation": "Official 2015 Key: D. In deep restorations a cement base is needed; low thermal conductivity is NOT advantageous in denture bases (it blocks physiologic thermal stimulation).",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2015",
+          "star": true,
+          "examTag": "CU Final 2015 Q132",
           "sourceTag": "CU Final 2015",
           "solvedByAI": false,
           "repeat": 1,
@@ -11430,8 +11190,8 @@
           "answer": "D",
           "explanation": "Official 2017 Key: D. Refractive index mismatch makes the interface visible as a line of demarcation.",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2017",
+          "star": true,
+          "examTag": "CU Final 2017 Q49",
           "sourceTag": "CU Final 2017",
           "solvedByAI": false,
           "repeat": 1,
@@ -11467,11 +11227,11 @@
           "answer": "D",
           "explanation": "Official 2019 Key: D. Ideal insulating bases have low thermal diffusivity and high electrical resistivity.",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2019",
+          "star": true,
+          "examTag": "CU Final 2019 | CU Final 2024 Oral Q12",
           "sourceTag": "CU Final 2019",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Cairo University Final Exam (2019) Q107"
         },
@@ -11615,10 +11375,10 @@
           "explanation": "AI Answered: Low density ensures retention/comfort and high thermal conductivity preserves palatal thermal sensation.\nLow density improves upper denture retention and patient comfort; high thermal conductivity maintains healthy mucosa via thermal stimulation [Basics 2025, Ch. 2, p. 19, 21].",
           "pastExam": true,
           "star": true,
-          "examTag": "Past Exam 2021 (Final B)",
+          "examTag": "Past Exam 2021 (Final B) | CU Final 2021 Q50",
           "sourceTag": "Past Exam",
           "solvedByAI": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Physical Questions WM.pdf",
           "sectionOrder": 59
@@ -11768,11 +11528,11 @@
           "answer": "A",
           "explanation": "Hue represents the dominant wavelength of light (the color family itself) [Basics 2025, Ch. 2, p. 33].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q31",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q31)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q31)",
           "sectionOrder": 59
@@ -11805,11 +11565,11 @@
           "answer": "C",
           "explanation": "Large metallic fillings (amalgam/gold inlay) conduct heat rapidly to the pulp and can cause thermal irritation/pulp shock [Basics 2025, Ch. 2, p. 21].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q49",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q49)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q49)",
           "sectionOrder": 59
@@ -11879,11 +11639,11 @@
           "answer": "C",
           "explanation": "A smooth, polished surface provides specular reflection and a glossy natural appearance [Basics 2025, Ch. 2, p. 28].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Oral Q1",
           "sourceTag": "Dental Biomaterials Oral Exam 2021 (Q1)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Oral Exam 2021 (Q1)",
           "sectionOrder": 59
@@ -11916,11 +11676,11 @@
           "answer": "C",
           "explanation": "Value (lightness/darkness) is the most important color parameter because it relates to tooth vitality [Basics 2025, Ch. 2, p. 33].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q28",
           "sourceTag": "Dental Biomaterials Final Exam (Q28)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q28)",
           "sectionOrder": 59
@@ -11953,11 +11713,11 @@
           "answer": "B",
           "explanation": "Smooth polished surfaces reflect light in one direction, producing specular reflection (shiny/glossy appearance) [Basics 2025, Ch. 2, p. 28].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q33",
           "sourceTag": "Dental Biomaterials Final Exam (Q33)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q33)",
           "sectionOrder": 59
@@ -11990,11 +11750,11 @@
           "answer": "C",
           "explanation": "Transparent materials allow light to pass through with minimal attenuation so objects can be clearly seen behind them [Basics 2025, Ch. 2, p. 30].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q34",
           "sourceTag": "Dental Biomaterials Final Exam (Q34)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q34)",
           "sectionOrder": 59
@@ -12555,12 +12315,12 @@
           ],
           "answer": "D",
           "explanation": "Answer: D) a &b\n[Source Key: questions optical and metallurgy (Dr. Yaser).pdf]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Dr. Yaser Optical/Metallurgy",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Dr. Yaser Optical/Metallurgy | CU Final 2024 Oral Q7",
           "sourceTag": "Dr. Yaser Optical/Metallurgy",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "questions optical and metallurgy (Dr. Yaser).pdf",
           "sectionOrder": 59
@@ -14431,43 +14191,6 @@
           "sectionOrder": 59
         },
         {
-          "id": "dm_ocr_mat_ch2_38bd63684e",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.2 Optical Properties (General)",
-          "type": "mcq",
-          "stem": "Whatis the effect of increasing the thickness of an esthetic restoration?",
-          "options": [
-            {
-              "key": "A",
-              "text": "Decreases its chroma."
-            },
-            {
-              "key": "B",
-              "text": "Increases its opacity."
-            },
-            {
-              "key": "C",
-              "text": "Increases its translucency."
-            },
-            {
-              "key": "D",
-              "text": "incceases its value."
-            }
-          ],
-          "answer": "B",
-          "explanation": "AI Answered: Increasing thickness absorbs and scatters more light, increasing opacity and decreasing translucency.",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Ch. 2/3 Q&A 2025 (OCR) · AI Answered",
-          "sourceTag": "Ch. 2/3 Q&A 2025 (OCR)",
-          "solvedByAI": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "Ch 3 q&a .pdf",
-          "sectionOrder": 59
-        },
-        {
           "id": "dm_ocr_mat_ch2_6cdcf3b5b9",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -14638,23 +14361,23 @@
           "chapterTitle": "Ch. 2 — Physical Properties",
           "topic": "5.2 Optical Properties (General)",
           "type": "mcq",
-          "stem": "What is the effect of increasing the thickness of an esthetic restoration.",
+          "stem": "What is the effect of increasing the thickness of an esthetic restoration?",
           "options": [
             {
               "key": "A",
-              "text": "Decreases it's chroma"
+              "text": "Decreases its chroma."
             },
             {
               "key": "B",
-              "text": "Increases it's opacity"
+              "text": "Increases its opacity."
             },
             {
               "key": "C",
-              "text": "Increases it's translucency"
+              "text": "Increases its translucency."
             },
             {
               "key": "D",
-              "text": "Increases it's value"
+              "text": "Increases its value."
             }
           ],
           "answer": "B",
@@ -16233,26 +15956,6 @@
           "sectionOrder": 59
         },
         {
-          "id": "tg_dm_basic_sp_message256",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.2 Optical Properties (General)",
-          "type": "written",
-          "stem": "Give Reason for: Close matching in the refractive index between matrix and fillers in composite resin restorative materials is necessary.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: Because a large difference in the refractive index between the two components decreases the translucency of the composite material.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 59
-        },
-        {
           "id": "tg_dm_basic_sp_message257",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -16513,26 +16216,6 @@
           "sectionOrder": 59
         },
         {
-          "id": "tg_dm_basic_sp_message305",
-          "chapterId": "mat_ch2",
-          "chapterTitle": "Ch. 2 — Physical Properties",
-          "topic": "5.2 Optical Properties (General)",
-          "type": "complete",
-          "stem": "Give Reason for: A high casting pressure is generally required for base metal alloys. ______",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: To avoid incomplete casting.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 59
-        },
-        {
           "id": "tg_dm_basic_sp_message321",
           "chapterId": "mat_ch2",
           "chapterTitle": "Ch. 2 — Physical Properties",
@@ -16601,19 +16284,27 @@
           "chapterTitle": "Ch. 3 — Mechanical Properties",
           "topic": "1 Force",
           "type": "mcq",
-          "stem": "In which material is the greatest stress generated, when subjected to = : force of 100 kg, # material A with cross sectional area =.1 em’ or a : material B with a cross sectional, area = Sem. a aA - LL BB c. the stress is the same . : 8- Which of the following tests is used to measure the hardness?",
+          "stem": "Which of the following tests is used to measure the hardness of a dental material?",
           "options": [
             {
               "key": "A",
-              "text": "Knoop. : ‘b. Toughness. : o. Resilience. + G. Yield strength. . Scanned with CamScanner , 9~ Which of the following dental materials have mechanical properties ‘ | ; that are time dependent? . _ . ot"
+              "text": "Knoop test."
+            },
+            {
+              "key": "B",
+              "text": "Impact test."
             },
             {
               "key": "C",
-              "text": "Dental amalgam. : ., ¥. _ dg. Alginate hydrocolloid. : :"
+              "text": "Resilience test."
+            },
+            {
+              "key": "D",
+              "text": "Yield strength test."
             }
           ],
           "answer": "A",
-          "explanation": "AI Answered: Knoop hardness testing is a standard microhardness indentation test.",
+          "explanation": "Answer: A) Knoop test. Knoop is a micro-hardness indentation test commonly used for brittle dental materials and tooth structure.",
           "pastExam": false,
           "star": false,
           "examTag": "Extra",
@@ -16642,43 +16333,6 @@
           "repeat": 1,
           "negative": false,
           "source": "أسئلة ميتالرجي وتارنش .pdf",
-          "sectionOrder": 10
-        },
-        {
-          "id": "dm_ocr_mat_ch3_edaab023b6",
-          "chapterId": "mat_ch3",
-          "chapterTitle": "Ch. 3 — Mechanical Properties",
-          "topic": "1 Force",
-          "type": "mcq",
-          "stem": "The yield strength is of greater importance than ultimate strength. TL: Choose the correct answer: : . . “Lathe energy required to fracture a material under sudden force is «.« “ : a, Toughness ; . e. Non of the above 7 - 2. The greatest stress to which 2 material can be subjected and return to . its original dimensions when the Joad is released is the: . - 2. Elestic limit of the material . . tp. Proportional Himit of the material - e Compressive strength of the material d@ Sheer 3 . 3-'The total work or energy required to rupture a material ist . . a, Resilience . . : b. Toughness oo . ;",
-          "options": [
-            {
-              "key": "A",
-              "text": "# . c Brittleness : : d, Ultimate strength . a , ¢. Non of the above * _ : 4: Malteability is the property that eauses the material: ~"
-            },
-            {
-              "key": "B",
-              "text": "To withstand permanent deformation without “fracture under — compressive load . | . c. To continue to deform under a given load without the increase in the - : Joad magnitude ."
-            },
-            {
-              "key": "D",
-              "text": "Non of the above . “= s.any internal force that is exerted throughout any unit area of a” . structure and that resists an external force applied to that area is: a Modulusof elasticity «== Creep"
-            },
-            {
-              "key": "C",
-              "text": "Impact strength 4. Stress : - & Brittle materials are chareeterized by: - . . 2. Ease of bumishing- 7 > b. Fracture occurs by crack propagation."
-            }
-          ],
-          "answer": "B",
-          "explanation": "AI Answered: Malleability is the ability to sustain permanent deformation without fracture under compressive stress.",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (OCR Cleanup)",
-          "solvedByAI": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "materials ch3 questions.pdf",
           "sectionOrder": 10
         },
         {
@@ -17490,7 +17144,7 @@
           "explanation": "Official 2018 Key: D. Creep occurs at stresses BELOW the yield strength over time near the softening point.",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2018",
+          "examTag": "CU Final 2018 Q75",
           "sourceTag": "CU Final 2018",
           "solvedByAI": false,
           "repeat": 1,
@@ -17603,7 +17257,7 @@
           "explanation": "AI Answered: Both maximum flexibility and resilience are derived solely from the elastic region of the stress-strain curve.",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2015",
+          "examTag": "CU Final 2015 · CU Final 2019 Q69",
           "sourceTag": "Dr. Basma Rev Mech",
           "solvedByAI": true,
           "repeat": 3,
@@ -17756,11 +17410,11 @@
           "answer": "A",
           "explanation": "Elastic strain is completely reversible/recoverable upon load removal [Basics 2025, Ch. 3, p. 47].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q29",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q29)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q29)",
           "sectionOrder": 20
@@ -17793,14 +17447,15 @@
           "answer": "C",
           "explanation": "Modulus of elasticity (E) is the slope of the linear elastic portion of the stress-strain curve, representing stiffness [Basics 2025, Ch. 3, p. 50].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Oral Q13",
           "sourceTag": "Dental Biomaterials Oral Exam 2021 (Q13)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Oral Exam 2021 (Q13)",
-          "sectionOrder": 20
+          "sectionOrder": 20,
+          "image": "assets/images/cu2021_oral_q13_stress_strain.png"
         },
         {
           "id": "pe_final_q54",
@@ -17830,11 +17485,11 @@
           "answer": "A",
           "explanation": "Malleability and ductility are demonstrated by a long plastic portion of the stress-strain curve; resilience and modulus are from the elastic region, and hardness is a surface property [Basics 2025, Ch. 3, p. 54].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q54",
           "sourceTag": "Dental Biomaterials Final Exam (Q54)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q54)",
           "sectionOrder": 20
@@ -17903,9 +17558,9 @@
           ],
           "answer": "C",
           "explanation": "AI Answered: Diametral compressive strength testing measures the tensile strength of brittle amalgam cylinders.",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Dr. Basma Rev Mech · AI Answered",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Q72",
           "sourceTag": "Dr. Basma Rev Mech",
           "solvedByAI": true,
           "repeat": 1,
@@ -18104,7 +17759,7 @@
           "chapterTitle": "Ch. 3 — Mechanical Properties",
           "topic": "2 Stress",
           "type": "mcq",
-          "stem": "The following stress-strain curves were produced from testing highest malleability is :",
+          "stem": "The following stress-strain curves were produced from testing different materials under compression. The material showing the highest malleability is:",
           "options": [
             {
               "key": "A",
@@ -18124,16 +17779,17 @@
             }
           ],
           "answer": "C",
-          "explanation": "AI Answered: The curve with the largest plastic deformation range before fracture represents the highest malleability/ductility.",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Dr. Basma Rev Mech · AI Answered",
+          "explanation": "Malleability is the ability of a material to withstand permanent (plastic) deformation under compressive stress without rupture. Curve 1 is brittle (very small strain). Curve 3 exhibits the greatest total compressive strain before fracture (further along the strain axis than Curve 2), indicating the highest malleability under compression.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2015 Q116",
           "sourceTag": "Dr. Basma Rev Mech",
-          "solvedByAI": true,
+          "solvedByAI": false,
           "repeat": 1,
           "negative": false,
-          "source": "Q- rev mechanical.pdf (Dr. Basma)",
-          "sectionOrder": 20
+          "source": "2015.pdf (CU Final 2015 Q116)",
+          "sectionOrder": 20,
+          "image": "assets/images/cu2015_q116_stress_strain.png"
         },
         {
           "id": "dm_mat_ch3_87daee82e0",
@@ -18424,35 +18080,15 @@
           "sectionOrder": 20
         },
         {
-          "id": "dm_ocr_mat_ch3_52393880d7",
-          "chapterId": "mat_ch3",
-          "chapterTitle": "Ch. 3 — Mechanical Properties",
-          "topic": "2 Stress",
-          "type": "written",
-          "stem": "Give Reason: Yield ster 35 the sixes et which the material Ligins to behave ina plestic m: viaer while Ultimate stress is the mesiimam. stress the material can withstand before fracture. — | . Yield stcoss is a gage of when the material star! to fail. It denotes the . functional failure of the material. . . |",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Unsolved (OCR from materials ch3 questions.pdf).",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (OCR Cleanup)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "materials ch3 questions.pdf",
-          "sectionOrder": 20
-        },
-        {
           "id": "dm_ocr_mat_ch3_89e43fd177",
           "chapterId": "mat_ch3",
           "chapterTitle": "Ch. 3 — Mechanical Properties",
           "topic": "2 Stress",
           "type": "written",
-          "stem": "Compare between crystalline and amorphous solids. .... (2 marks) | IV. |.a Draw stress strain curve for flexible , ductile, strong and resilient material. | 1.b what is the mode of fracture of this ductile material (3 marks ) |",
+          "stem": "Draw and label a stress-strain curve showing flexible, ductile, strong, and resilient materials, and state the mode of fracture of a ductile material.",
           "options": [],
           "answer": "MODEL",
-          "explanation": "Unsolved (OCR from Mid term.pdf).",
+          "explanation": "Plot stress (y-axis) vs strain (x-axis): flexible material has a low slope (low elastic modulus); strong material reaches high stress; resilient material has a large area under the elastic region; ductile material shows large plastic deformation before fracture. Ductile materials fail by shear/cup-and-cone fracture after necking.",
           "pastExam": false,
           "star": true,
           "examTag": "Extra",
@@ -19964,11 +19600,11 @@
           "answer": "C",
           "explanation": "Strain (ε) is the deformation (change in length) per unit original length (mm/mm, dimensionless) [Basics 2025, Ch. 3, p. 46].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q29",
           "sourceTag": "Dental Biomaterials Final Exam (Q29)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q29)",
           "sectionOrder": 30
@@ -21203,11 +20839,11 @@
           "answer": "D",
           "explanation": "Impact strength is the energy needed to fracture a material under a sudden load such as accidentally dropping a denture [Basics 2025, Ch. 3, p. 58].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q65",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q65)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q65)",
           "sectionOrder": 40
@@ -21240,11 +20876,11 @@
           "answer": "B",
           "explanation": "Hardness is a surface property describing resistance to permanent indentation, penetration, or scratching [Basics 2025, Ch. 3, p. 60].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Oral Q6",
           "sourceTag": "Dental Biomaterials Oral Exam (Q6)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Oral Exam (Q6)",
           "sectionOrder": 40
@@ -22521,11 +22157,11 @@
           ],
           "answer": "B",
           "explanation": "Answer: B) Toughness\n[Audited vs. Basics in Dental Materials 2025]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Q74",
           "sourceTag": "Extra (Telegram)",
-          "solvedByAI": true,
+          "solvedByAI": false,
           "repeat": 1,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
@@ -23603,9 +23239,9 @@
           ],
           "answer": "B",
           "explanation": "Answer: B) Stresses must be above yield strength\n[Audited vs. Basics in Dental Materials 2025]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2017 Q74",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
           "repeat": 1,
@@ -23770,12 +23406,12 @@
           ],
           "answer": "A",
           "explanation": "Answer: A) Brittle\n[Audited vs. Basics in Dental Materials 2025]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Extra | CU Final 2024 Q19",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 41
@@ -24139,10 +23775,10 @@
           "chapterTitle": "Ch. 3 — Mechanical Properties",
           "topic": "4.3 Yield Strength",
           "type": "written",
-          "stem": "Give Reason: Yield strength Ill. Define the following:",
+          "stem": "Define yield strength and explain why it is clinically more important than ultimate strength.",
           "options": [],
           "answer": "MODEL",
-          "explanation": "Unsolved (OCR from Ch 3 q&a .pdf).",
+          "explanation": "Yield strength is the stress at which a material exhibits a specified permanent (plastic) deformation (typically 0.1% or 0.2% offset). It is clinically more important than ultimate strength because once yield strength is exceeded, the restoration permanently deforms and fails functionally even before fracturing.",
           "pastExam": false,
           "star": false,
           "examTag": "Ch. 2/3 Q&A 2025 (OCR) · Unsolved",
@@ -24445,12 +24081,12 @@
           "options": [],
           "answer": "MODEL",
           "explanation": "Unsolved (OCR from Ch 3 q&a .pdf).",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Ch. 2/3 Q&A 2025 (OCR) · Unsolved",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Ch. 2/3 Q&A 2025 (OCR) · Unsolved | CU Final 2024 Q92",
           "sourceTag": "Ch. 2/3 Q&A 2025 (OCR)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Ch 3 q&a .pdf",
           "sectionOrder": 46
@@ -24591,7 +24227,7 @@
           "explanation": "AI Answered: Fracture toughness measures a material's resistance to crack propagation under stress.",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2015",
+          "examTag": "CU Final 2015 Q111",
           "sourceTag": "Dr. Basma Rev Mech",
           "solvedByAI": true,
           "repeat": 2,
@@ -24642,27 +24278,27 @@
           "chapterTitle": "Ch. 3 — Mechanical Properties",
           "topic": "4.7 Brittleness & Fracture Toughness",
           "type": "mcq",
-          "stem": "Which of the followin: fori ‘ | reperveinileten Hike heim i the principal 97. Which of the following is TRUE regarding the : respolisiblefontheleccharein n it is mainly mechanical properties of dental porcelain? \\ convéntionalglassisnem g' 2 bility oftheset | a, Brittle, high fracture toughness and high hardness | ‘ ee Sa Bea hige the poiycarboxyiic acid a. Decrease both the chemicai durability of glass / eae - ia re of the following ions is mainly and the crystallization of glass during firing. a nsible for the final setting of GI? b. Decrease the chemical durability of glass and",
+          "stem": "Which of the following is TRUE regarding the mechanical properties of dental porcelain?",
           "options": [
             {
               "key": "A",
-              "text": "Brittle, high fracture toughness and high hardness"
+              "text": "Brittle, high fracture toughness and high hardness."
             },
             {
               "key": "B",
-              "text": "Brittle, high fracture toughness and low hardness"
+              "text": "Brittle, high fracture toughness and low hardness."
             },
             {
               "key": "C",
-              "text": "Brittle, low fracture toughness and high hardness"
+              "text": "Brittle, low fracture toughness and high hardness."
             },
             {
               "key": "D",
-              "text": "Ductile, low fracture toughness and high hardness"
+              "text": "Ductile, low fracture toughness and high hardness."
             }
           ],
           "answer": "C",
-          "explanation": "AI Answered: Conventional glass ionomer sets via cross-linking of polycarboxylate chains by metal ions; porcelain is brittle with low fracture toughness and high hardness.",
+          "explanation": "Answer: C) Dental porcelain is brittle, has low fracture toughness, and high hardness.",
           "pastExam": false,
           "star": true,
           "examTag": "Extra",
@@ -24901,7 +24537,7 @@
           "explanation": "Official 2014 Key: D. Percentage elongation measures ductility/workability.",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2014",
+          "examTag": "CU Final 2014 · CU Final 2018 Q73",
           "sourceTag": "CU Final 2014",
           "solvedByAI": false,
           "repeat": 1,
@@ -25022,11 +24658,11 @@
           "answer": "D",
           "explanation": "Answer: D) Thickness. In three-point transverse bending, deflection is inversely proportional to the cube of thickness (1/d³) [Basics 2025, Ch. 3, p. 57].",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2019",
+          "star": true,
+          "examTag": "CU Final 2019 | CU Final 2021 Q30",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q30)",
           "solvedByAI": false,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q30) | Cairo University Final Exam (2019) Q73",
           "sectionOrder": 50
@@ -25355,11 +24991,11 @@
           "answer": "D",
           "explanation": "Repeated insertion and removal causes cyclic stress below the yield strength, leading to fatigue failure (progressive fracture) [Basics 2025, Ch. 3, p. 58].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q66",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q66)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q66)",
           "sectionOrder": 61
@@ -25532,11 +25168,11 @@
           "answer": "B",
           "explanation": "Impact strength (Charpy/Izod) measures the energy absorbed when a specimen is struck suddenly by a weighted pendulum [Basics 2025, Ch. 3, p. 58].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q27",
           "sourceTag": "Dental Biomaterials Final Exam (Q27)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q27)",
           "sectionOrder": 62
@@ -26299,6 +25935,98 @@
           "negative": false,
           "source": "basic MCQ (Dr. Yaser).pdf",
           "sectionOrder": 410
+        },
+        {
+          "id": "cu2018_mat_ch3_q70",
+          "chapterId": "mat_ch3",
+          "chapterTitle": "Ch. 3 — Mechanical Properties",
+          "topic": "3. Mechanical Properties",
+          "type": "mcq",
+          "stem": "Which of the following properties is a strain-related property?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Flexibility."
+            },
+            {
+              "key": "B",
+              "text": "Fracture strength."
+            },
+            {
+              "key": "C",
+              "text": "Ultimate strength."
+            },
+            {
+              "key": "D",
+              "text": "Yield limit."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Official 2018 key: A. Maximum flexibility is the strain at the proportional limit; the other options are stress values.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Q70",
+          "sourceTag": "CU Final 2018 Q70",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
+        },
+        {
+          "id": "cu2018_mat_ch3_c9",
+          "chapterId": "mat_ch3",
+          "chapterTitle": "Ch. 3 — Mechanical Properties",
+          "topic": "3. Mechanical Properties",
+          "type": "written",
+          "stem": "Correct the underlined word: Materials with high \"fatigue strength\" have high resistance to breakage when subjected to sudden impact load.",
+          "options": [],
+          "answer": "MODEL",
+          "explanation": "Correction: impact strength instead of \"fatigue strength\".",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Correct III.9",
+          "sourceTag": "CU Final 2018 Correct III.9",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
+        },
+        {
+          "id": "cu2021_o_q5",
+          "chapterId": "mat_ch3",
+          "chapterTitle": "Ch. 3 — Mechanical Properties",
+          "topic": "Past Exams (CU Finals)",
+          "type": "mcq",
+          "stem": "Zinc oxide Eugenol (ZOE) cement has good obtundent properties, however it cannot be used in some cases. Why should we avoid placing ZOE as a base below amalgam restorations?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Because ZOE has low tensile strength."
+            },
+            {
+              "key": "B",
+              "text": "Because ZOE has low modulus of elasticity."
+            },
+            {
+              "key": "C",
+              "text": "Because ZOE bonds mechanically to tooth structure."
+            },
+            {
+              "key": "D",
+              "text": "Because ZOE is highly soluble."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Answer: B) Because ZOE has low modulus of elasticity.\n[Verified from CU Final 2021 Oral Q5 & Basics in Dental Materials]",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2021 Oral Q5",
+          "sourceTag": "CU Past Exam",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "CU Final 2021 Oral Q5",
+          "sectionOrder": 99
         }
       ]
     },
@@ -26751,11 +26479,11 @@
           "answer": "D",
           "explanation": "Answer: D) Undesirable as it incorporates more voids. Thick adhesive films trap air bubbles/voids and increase polymerization shrinkage and thermal stresses, weakening the adhesive junction [Basics 2025, Ch. 4].",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2019",
+          "star": true,
+          "examTag": "CU Final 2019 | CU Final 2021 Q33",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q33)",
           "solvedByAI": false,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q33) | Cairo University Final Exam (2019) Q76",
           "sectionOrder": 10
@@ -26788,11 +26516,11 @@
           "answer": "A",
           "explanation": "Answer: A) The adherend should have high surface energy. Proper wetting requires high surface energy of the solid adherend and low surface tension/viscosity of the liquid adhesive [Basics 2025, Ch. 4].",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2019",
+          "star": true,
+          "examTag": "CU Final 2019 | CU Final 2021 Q34",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q34)",
           "solvedByAI": false,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q34) | Cairo University Final Exam (2019) Q77",
           "sectionOrder": 10
@@ -26862,11 +26590,11 @@
           "answer": "B",
           "explanation": "Large mismatch in coefficient of thermal expansion produces thermal stresses at the interface upon temperature change, weakening or breaking the bond [Basics 2025, Ch. 4, p. 70].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Oral Q15",
           "sourceTag": "Dental Biomaterials Oral Exam (Q15)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Oral Exam (Q15)",
           "sectionOrder": 10
@@ -26899,11 +26627,11 @@
           "answer": "A",
           "explanation": "Cohesion is the attraction between like molecules (similar materials), whereas adhesion is between unlike materials [Basics 2025, Ch. 4, p. 66].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q36",
           "sourceTag": "Dental Biomaterials Final Exam (Q36)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q36)",
           "sectionOrder": 10
@@ -26936,11 +26664,11 @@
           "answer": "C",
           "explanation": "The degree of wetting is measured by the contact angle; the smaller (more acute) the angle, the better the wettability [Basics 2025, Ch. 4, p. 67].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q37",
           "sourceTag": "Dental Biomaterials Final Exam (Q37)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q37)",
           "sectionOrder": 10
@@ -27065,7 +26793,7 @@
             },
             {
               "key": "D",
-              "text": "a & c e.All of the above."
+              "text": "a & c (Inhomogeneous composition & smear layer)"
             }
           ],
           "answer": "D",
@@ -27674,9 +27402,9 @@
           "options": [],
           "answer": "MODEL",
           "explanation": "Model Answer: Because waxes have low surface energy.",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Adhesion WM",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2017 Written II.2",
           "sourceTag": "Adhesion WM",
           "solvedByAI": false,
           "repeat": 1,
@@ -28300,12 +28028,12 @@
           ],
           "answer": "A",
           "explanation": "Answer: A) True\n[Audited vs. Basics in Dental Materials 2025]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Extra | CU Final 2024 Q39",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 10
@@ -29431,11 +29159,11 @@
           "answer": "C",
           "explanation": "Waxes have low surface energy, making them poorly wetted by water-based liquids [Basics 2025, Ch. 4, p. 69].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2024 Q35",
           "sourceTag": "Dental Biomaterials Final Exam (Q35)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam (Q35)",
           "sectionOrder": 12
@@ -30598,11 +30326,11 @@
           "answer": "B",
           "explanation": "Official 2016 Key: B. Acid etching increases surface area, cleanliness, and surface energy of enamel.",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2016",
+          "star": true,
+          "examTag": "CU Final 2016 | CU Final 2021 Q32",
           "sourceTag": "CU Final 2016",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Cairo University Final Exam (2016) Q62"
         },
@@ -30799,12 +30527,12 @@
           ],
           "answer": "A",
           "explanation": "Answer: A) It is done with 35-50% phosphoric acid\n[Source Key: Adhesion questions WM.pdf]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Adhesion WM",
+          "pastExam": true,
+          "star": true,
+          "examTag": "Adhesion WM | CU Final 2024 Q89",
           "sourceTag": "Adhesion WM",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Adhesion questions WM.pdf",
           "sectionOrder": 21
@@ -30991,7 +30719,7 @@
           "explanation": "Official 2019 Key: B. Dentin etching removes the smear layer and exposes collagen for micromechanical resin tag interlocking (while decreasing surface energy, requiring a primer).",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2019",
+          "examTag": "CU Final 2019 · CU Final 2018 Q80",
           "sourceTag": "CU Final 2019",
           "solvedByAI": false,
           "repeat": 1,
@@ -31026,11 +30754,11 @@
           "answer": "A",
           "explanation": "Dentin etching exposes low-surface-energy collagen; primer elevates the surface energy of dentin to improve wetting by the bonding agent [Basics 2025, Ch. 4, p. 75].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "Past Exam | CU Final 2021 Q68",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q68)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q68)",
           "sectionOrder": 22
@@ -31100,11 +30828,11 @@
           "answer": "A",
           "explanation": "Bonding to dentin is difficult due to higher water content (hydrophilic) and the presence of the smear layer [Basics 2025, Ch. 4, p. 75].",
           "pastExam": true,
-          "star": false,
-          "examTag": "Past Exam",
+          "star": true,
+          "examTag": "CU Final 2018 Q77 | CU Final 2024 Oral Q13",
           "sourceTag": "Dental Biomaterials Oral Exam (Q13)",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Dental Biomaterials Oral Exam (Q13)",
           "sectionOrder": 22
@@ -31354,6 +31082,296 @@
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 22
+        },
+        {
+          "id": "cu2015_mat_ch4_q135",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "4. Adhesion and Bonding",
+          "type": "mcq",
+          "stem": "The acid etchant used to bond resin composite to tooth surface:",
+          "options": [
+            {
+              "key": "A",
+              "text": "Creates a microscopically rough enamel surface."
+            },
+            {
+              "key": "B",
+              "text": "Is usually 10% phosphoric acid."
+            },
+            {
+              "key": "C",
+              "text": "Is usually applied for 3 minutes."
+            },
+            {
+              "key": "D",
+              "text": "Is then washed away using diluted phosphoric acid."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Acid etching (typically 35–37% phosphoric acid for ~15–30 s, rinsed with water) selectively demineralizes enamel rods to create a microscopically rough surface for micromechanical interlocking.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2015 Q135",
+          "sourceTag": "CU Final 2015 Q135",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2015.pdf"
+        },
+        {
+          "id": "cu2017_mat_ch4_q75",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "4. Adhesion and Bonding",
+          "type": "mcq",
+          "stem": "What is the role of acid etching of tooth structure before application of resin composite?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Decrease viscosity of bonding agent."
+            },
+            {
+              "key": "B",
+              "text": "Produce strong chemical bond."
+            },
+            {
+              "key": "C",
+              "text": "Increase dentin’s surface energy."
+            },
+            {
+              "key": "D",
+              "text": "Partial demineralization of the inorganic part of the tooth surface."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Acid etching partially demineralizes the inorganic hydroxyapatite crystals, creating microporosities for micromechanical interlocking of resin tags.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2017 Q75",
+          "sourceTag": "CU Final 2017 Q75",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2016&2017.pdf"
+        },
+        {
+          "id": "cu2017_mat_ch4_q76",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "4. Adhesion and Bonding",
+          "type": "mcq",
+          "stem": "Which of the following increases the strength of the adhesive junction?",
+          "options": [
+            {
+              "key": "A",
+              "text": "High setting shrinkage of the adhesive."
+            },
+            {
+              "key": "B",
+              "text": "High surface tension of the adhesive."
+            },
+            {
+              "key": "C",
+              "text": "Thick adhesive film."
+            },
+            {
+              "key": "D",
+              "text": "Thin film thickness of the adhesive."
+            }
+          ],
+          "answer": "D",
+          "explanation": "A thin adhesive film reduces internal voids/flaws and polymerization shrinkage stress, maximizing adhesive joint strength.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2017 Q76",
+          "sourceTag": "CU Final 2017 Q76",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2016&2017.pdf"
+        },
+        {
+          "id": "cu2017_mat_ch4_q77",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "4. Adhesion and Bonding",
+          "type": "mcq",
+          "stem": "Which of the following properties is considered an obstacle to bonding to tooth structure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Homogeneous composition of enamel and dentin."
+            },
+            {
+              "key": "B",
+              "text": "Presence of deep and narrow surface irregularities."
+            },
+            {
+              "key": "C",
+              "text": "Presence of wide and shallow surface irregularities."
+            },
+            {
+              "key": "D",
+              "text": "The absence of water film."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Deep and narrow (unfavorable) surface irregularities trap air bubbles and prevent the adhesive liquid from penetrating to achieve intimate contact.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2017 Q77",
+          "sourceTag": "CU Final 2017 Q77",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2016&2017.pdf"
+        },
+        {
+          "id": "cu2018_mat_ch4_q76",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "4. Adhesion and Bonding",
+          "type": "mcq",
+          "stem": "Which happens as a result of the high difference in coefficient of thermal expansion and contraction between an adhesive and the adherend?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Good adhesion."
+            },
+            {
+              "key": "B",
+              "text": "Poor adhesion."
+            },
+            {
+              "key": "C",
+              "text": "Decreased wetting."
+            },
+            {
+              "key": "D",
+              "text": "Decreased water contact angle."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Official 2018 key: B. Mismatch in thermal expansion/contraction induces interfacial stresses causing bond failure (poor adhesion) and microleakage.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Q76",
+          "sourceTag": "CU Final 2018 Q76",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
+        },
+        {
+          "id": "cu2018_mat_ch4_q79",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "4. Adhesion and Bonding",
+          "type": "mcq",
+          "stem": "Why is it difficult to produce adhesion in the oral cavity?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Homogeneous composition of enamel and dentin."
+            },
+            {
+              "key": "B",
+              "text": "Surface irregularities in the prepared cavity."
+            },
+            {
+              "key": "C",
+              "text": "Absence of water in the prepared cavity."
+            },
+            {
+              "key": "D",
+              "text": "b & c."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Official 2018 key: B. Tooth structure is heterogeneous and wet (not absent of water); unfavorable surface irregularities hinder complete wetting and intimate contact.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Q79",
+          "sourceTag": "CU Final 2018 Q79",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
+        },
+        {
+          "id": "cu2024_w_q38",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "Past Exams (CU Finals)",
+          "type": "mcq",
+          "stem": "What is the type of adhesion that occurs between polycarboxylate cement and tooth structure?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Cohesive forces."
+            },
+            {
+              "key": "B",
+              "text": "Physical forces."
+            },
+            {
+              "key": "C",
+              "text": "Mechanical bonding."
+            },
+            {
+              "key": "D",
+              "text": "Chemical bonding."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Answer: D) Chemical bonding.\n[Verified from CU Final 2024 Q38 & Basics in Dental Materials]",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2024 Q38",
+          "sourceTag": "CU Past Exam",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "CU Final 2024 Q38",
+          "sectionOrder": 99
+        },
+        {
+          "id": "cu2021_o_q4",
+          "chapterId": "mat_ch4",
+          "chapterTitle": "Ch. 4 — Adhesion & Bonding",
+          "topic": "Past Exams (CU Finals)",
+          "type": "mcq",
+          "stem": "What is the name of this step (where gel is applied to the tooth to produce micro-irregularities)?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Acid etching."
+            },
+            {
+              "key": "B",
+              "text": "Light curing."
+            },
+            {
+              "key": "C",
+              "text": "Applying bonding agent."
+            },
+            {
+              "key": "D",
+              "text": "Incremental packing."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Answer: A) Acid etching.\n[Verified from CU Final 2021 Oral Q4 & Basics in Dental Materials]",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2021 Oral Q4",
+          "sourceTag": "CU Past Exam",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "CU Final 2021 Oral Q4",
+          "sectionOrder": 99
         }
       ]
     },
@@ -34642,27 +34660,27 @@
           "chapterTitle": "Ch. 5 — Dental Polymers",
           "topic": "3 General Properties & Factors",
           "type": "mcq",
-          "stem": "Coupling agent is important to reinforce the | 22, Which of the following statements are t polymer in resin composite restorations. Give with respect to gypsum products? N reason for. ; a. The initial setting time of model plaster can b 16 Which of the following would result in the | © Common practice) allows lies inedel Iam degree of solubility that occurs in composites? harden for 60 minutes before its removal from | c. Disintegration of inorganic fillers altered easily by the operator with the use of",
+          "stem": "Why is a silane coupling agent important in resin composite restorations?",
           "options": [
             {
               "key": "A",
-              "text": "It decreases viscosity. detected clinically by the phenomenon knov"
+              "text": "It decreases viscosity of the matrix."
             },
             {
               "key": "B",
-              "text": "It absorbs ultraviolet light as loss of gloss. a"
+              "text": "It absorbs ultraviolet light."
             },
             {
               "key": "C",
-              "text": "It allows for increased water sorption. b. The initial setting time characterizes the end"
+              "text": "It increases water sorption."
             },
             {
               "key": "D",
-              "text": "It transfers stresses from the resin to the filler of the chemical reaction of model plaster"
+              "text": "It transfers stresses from the weak resin matrix to the strong inorganic filler."
             }
           ],
           "answer": "D",
-          "explanation": "AI Answered: The silane coupling agent chemically bonds filler to resin so occlusal stresses transfer efficiently.",
+          "explanation": "Answer: D) Silane coupling agent bonds the inorganic filler chemically to the organic resin matrix and transfers stresses between them.",
           "pastExam": false,
           "star": true,
           "examTag": "Extra",
@@ -36710,6 +36728,117 @@
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q55)",
           "sectionOrder": 50
+        },
+        {
+          "id": "cu2015_mat_ch5_q120",
+          "chapterId": "mat_ch5",
+          "chapterTitle": "Ch. 5 — Dental Polymers",
+          "topic": "5. Polymers",
+          "type": "mcq",
+          "stem": "Which of the following liquids may cause crazing of an acrylic denture base?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Monomer."
+            },
+            {
+              "key": "B",
+              "text": "Deionized water."
+            },
+            {
+              "key": "C",
+              "text": "Alcohol."
+            },
+            {
+              "key": "D",
+              "text": "(a and c)."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Organic solvents such as methyl methacrylate monomer and alcohol cause surface crazing (microcracks) in acrylic resin denture bases.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2015 Q120",
+          "sourceTag": "CU Final 2015 Q120",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2015.pdf"
+        },
+        {
+          "id": "cu2017_mat_ch5_w2_5",
+          "chapterId": "mat_ch5",
+          "chapterTitle": "Ch. 5 — Dental Polymers",
+          "topic": "5. Polymers",
+          "type": "written",
+          "stem": "Give reason: Excessive amount of residual monomer in the processed denture is undesirable.",
+          "options": [],
+          "answer": "MODEL",
+          "explanation": "Excess residual monomer acts as a plasticizer and chemical irritant: it (1) causes tissue irritation/allergic reaction (stomatitis), (2) reduces mechanical properties (strength, hardness, wear resistance), (3) increases water sorption and crazing, and (4) may lead to porosity and dimensional changes.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2017 Written II.5",
+          "sourceTag": "CU Final 2017 Written II.5",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2016&2017.pdf"
+        },
+        {
+          "id": "cu2018_mat_ch5_c6",
+          "chapterId": "mat_ch5",
+          "chapterTitle": "Ch. 5 — Dental Polymers",
+          "topic": "5. Polymers",
+          "type": "written",
+          "stem": "Correct the underlined word: Cracks on the surface of the acrylic resin denture base are referred to as \"dislocations\".",
+          "options": [],
+          "answer": "MODEL",
+          "explanation": "Correction: crazing instead of \"dislocations\".",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Correct III.6",
+          "sourceTag": "CU Final 2018 Correct III.6",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
+        },
+        {
+          "id": "cu2021_o_q15",
+          "chapterId": "mat_ch5",
+          "chapterTitle": "Ch. 5 — Dental Polymers",
+          "topic": "Past Exams (CU Finals)",
+          "type": "mcq",
+          "stem": "What is the amount of polymerization shrinkage of methyl methacrylate monomer?",
+          "options": [
+            {
+              "key": "A",
+              "text": "21%."
+            },
+            {
+              "key": "B",
+              "text": "6%."
+            },
+            {
+              "key": "C",
+              "text": "0.44%."
+            },
+            {
+              "key": "D",
+              "text": "0.23%."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Answer: A) 21%.\n[Verified from CU Final 2021 Oral Q15 & Basics in Dental Materials]",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2021 Oral Q15",
+          "sourceTag": "CU Past Exam",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "CU Final 2021 Oral Q15",
+          "sectionOrder": 99
         }
       ]
     },
@@ -37342,7 +37471,7 @@
           "explanation": "Official 2015 Key: B. Welding joins metals directly without an intermediate filler alloy.",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2015",
+          "examTag": "CU Final 2015 · CU Final 2018 Q84",
           "sourceTag": "CU Final 2015",
           "solvedByAI": false,
           "repeat": 1,
@@ -37452,11 +37581,11 @@
           "answer": "D",
           "explanation": "Official 2016 Key: D. Base metals are hard and cannot be pickled; electropolishing is used.",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2016",
+          "star": true,
+          "examTag": "CU Final 2016 | CU Final 2024 Oral Q10",
           "sourceTag": "CU Final 2016",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Cairo University Final Exam (2016) Q95"
         },
@@ -37825,11 +37954,11 @@
           "answer": "C",
           "explanation": "Official 2019 Key: C. Moderate strength with high ductility allows easy burnishing of inlay margins.",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2019",
+          "star": true,
+          "examTag": "CU Final 2019 | CU Final 2021 Q63",
           "sourceTag": "CU Final 2019",
           "solvedByAI": false,
-          "repeat": 1,
+          "repeat": 2,
           "negative": false,
           "source": "Cairo University Final Exam (2019) Q102"
         },
@@ -38430,10 +38559,10 @@
           "explanation": "Answer: B) Higher strength, higher hardness, lower ductility\n[Audited vs. Basics in Dental Materials 2025]\nCold working (strain hardening) creates fibrous grains and more dislocations, raising strength/hardness and lowering ductility [Basics 2025, Ch. 6, p. 102].",
           "pastExam": true,
           "star": true,
-          "examTag": "Past Exam 2021 (Final B)",
+          "examTag": "Past Exam 2021 (Final B) | CU Final 2021 Q36",
           "sourceTag": "Past Exam",
           "solvedByAI": true,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 11
@@ -38466,11 +38595,11 @@
           "answer": "C",
           "explanation": "Answer: C) An interstitial solid solution of iron and carbon with addition of chromium. Per Basics in Dental Materials (2025), Ch. 6, p. 14: stainless steel is an interstitial solid solution of small carbon atoms in iron spaces.",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2015",
+          "star": true,
+          "examTag": "CU Final 2015 | CU Final 2024 Q55 | CU Final 2024 Q56 | CU Final 2024 Oral Q18 | CU Final 2021 Q35 | CU Final 2021 Q60 | CU Final 2021 Oral Q14",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
-          "repeat": 2,
+          "repeat": 8,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026) | Cairo University Final Exam (2015) Q26",
           "sectionOrder": 11
@@ -41352,7 +41481,7 @@
           "chapterTitle": "Ch. 6 — Metallurgy",
           "topic": "1.1–1.4 Properties, Metalloids & Classification",
           "type": "mcq",
-          "stem": ".None of the above. s eee | ji. When all possible slip planes have been consumed:",
+          "stem": "When all possible slip planes in a metal have been consumed during cold working:",
           "options": [
             {
               "key": "A",
@@ -41364,44 +41493,24 @@
             },
             {
               "key": "C",
-              "text": "The movement of dislocation is easy."
+              "text": "The movement of dislocations becomes easy."
             },
             {
               "key": "D",
-              "text": "Fracture of metals may occur."
+              "text": "Fracture of the metal may occur."
             },
             {
               "key": "E",
-              "text": "b and d."
+              "text": "Both B and D."
             }
           ],
-          "answer": "D",
-          "explanation": "AI Answered: When all slip planes are exhausted by dislocation pile-up, fracture occurs.",
+          "answer": "E",
+          "explanation": "Answer: E) Cold working increases strength and hardness, decreases ductility, and once slip planes are exhausted further deformation leads to fracture.",
           "pastExam": false,
           "star": false,
           "examTag": "Extra",
           "sourceTag": "Extra (OCR Cleanup)",
           "solvedByAI": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "أسئلة ميتالرجي وتارنش .pdf",
-          "sectionOrder": 11
-        },
-        {
-          "id": "dm_ocr_mat_ch6_892e58e830",
-          "chapterId": "mat_ch6",
-          "chapterTitle": "Ch. 6 — Metallurgy",
-          "topic": "1.1–1.4 Properties, Metalloids & Classification",
-          "type": "written",
-          "stem": "Give Reason: Eutectic alloy > 2 phases (heterogenous) —> obstruction of disluetin i movenient —> + ductility +. Brittle. ; -11- Gold and copper have: : i -Atomic size difference less than 15% : - Same valency. oe . - Same space lattice. : 3 - No chemical affinity. supe 4 | 12- Incold worked metal — dislocations accumulate internally > consumption of'slip planes > obstruction of further dislocation movement —> 1 strength and hardness. . 13- Due to grain growth stage, where grains become larger with less grain \\ boundaries > ¥ strength, hardness and T ductility.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Unsolved (OCR from أسئلة ميتالرجي وتارنش .pdf).",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (OCR Cleanup)",
-          "solvedByAI": false,
           "repeat": 1,
           "negative": false,
           "source": "أسئلة ميتالرجي وتارنش .pdf",
@@ -43422,7 +43531,7 @@
           "explanation": "Official 2019 Key: C. Nitinol (Ni-Ti) exhibits shape memory and superelasticity.",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2019",
+          "examTag": "CU Final 2019 · CU Final 2018 Q83",
           "sourceTag": "CU Final 2019",
           "solvedByAI": false,
           "repeat": 1,
@@ -45412,7 +45521,7 @@
           "explanation": "Eutectic alloys have a low, definite melting point (eutectic temperature), making them suitable for soldering [Basics 2025, Ch. 6, p. 106].",
           "pastExam": true,
           "star": false,
-          "examTag": "CU Final 2019",
+          "examTag": "CU Final 2019 · CU Final 2018 Q86",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q38)",
           "solvedByAI": false,
           "repeat": 2,
@@ -46767,19 +46876,27 @@
           "chapterTitle": "Ch. 6 — Metallurgy",
           "topic": "2.1 Classification of Alloys",
           "type": "mcq",
-          "stem": "Due to the difference in composition of the parent alloy and solder alloy patient's mouth, the following may occur? . ;",
+          "stem": "Due to the difference in composition between the parent alloy and the solder alloy in the patient’s mouth, which type of corrosion may occur?",
           "options": [
             {
               "key": "A",
-              "text": "Concentration cell corrosion. ‘ ; |"
+              "text": "Concentration cell corrosion."
             },
             {
               "key": "B",
-              "text": "Galvanic cell corrosion. - | co Dry corrosion : : y | 3. if consumptio® of the electrons at the cathode is higher than the | production of electrons at the anode: ‘ ere )"
+              "text": "Galvanic cell corrosion."
+            },
+            {
+              "key": "C",
+              "text": "Dry corrosion."
+            },
+            {
+              "key": "D",
+              "text": "Passivation."
             }
           ],
           "answer": "B",
-          "explanation": "AI Answered: Dissimilar composition between parent metal and solder sets up a galvanic corrosion cell.",
+          "explanation": "Answer: B) Two dissimilar metals (parent alloy and solder) in saliva (electrolyte) form a galvanic cell, causing galvanic corrosion.",
           "pastExam": false,
           "star": false,
           "examTag": "Metallurgy & Tarnish (OCR) · AI Answered",
@@ -47332,26 +47449,6 @@
           "sectionOrder": 22
         },
         {
-          "id": "dm_ocr_mat_ch6_a79e3f6de7",
-          "chapterId": "mat_ch6",
-          "chapterTitle": "Ch. 6 — Metallurgy",
-          "topic": "2.2 Phase Diagrams, Coring & Homogenization",
-          "type": "written",
-          "stem": "Give Reason: cored structure jg a stable structure (low energy)» qhus it requires more energy and more time tO allow atomic giffosion than cold worked alloy \\ which is 4 stressed structure (t energy _> easier atomic giffusion)- ! | : : eee = : Pee r —_ :, 4 :",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Unsolved (OCR from أسئلة ميتالرجي وتارنش .pdf).",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (OCR Cleanup)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "أسئلة ميتالرجي وتارنش .pdf",
-          "sectionOrder": 22
-        },
-        {
           "id": "tg_dm_basic_message870",
           "chapterId": "mat_ch6",
           "chapterTitle": "Ch. 6 — Metallurgy",
@@ -47831,6 +47928,79 @@
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 31
+        },
+        {
+          "id": "cu2018_mat_ch6_q81",
+          "chapterId": "mat_ch6",
+          "chapterTitle": "Ch. 6 — Metallurgy",
+          "topic": "6. Metallurgy",
+          "type": "mcq",
+          "stem": "Which type of alloy is the steel?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Eutectic."
+            },
+            {
+              "key": "B",
+              "text": "Interstitial solid solution."
+            },
+            {
+              "key": "C",
+              "text": "Intermetallic compound."
+            },
+            {
+              "key": "D",
+              "text": "Substitutional solid solution."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Official 2018 key: B. Small carbon atoms occupy interstitial spaces between iron atoms, forming an interstitial solid solution.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Q81",
+          "sourceTag": "CU Final 2018 Q81",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
+        },
+        {
+          "id": "cu2021_w_q74",
+          "chapterId": "mat_ch6",
+          "chapterTitle": "Ch. 6 — Metallurgy",
+          "topic": "Past Exams (CU Finals)",
+          "type": "mcq",
+          "stem": "You were given two nickel titanium wires; one in the austenitic form and one in the martensitic form at room temperature. How can you distinguish them from each other?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The austenitic wire permanently deforms at room temperature and returns to its normal shape upon heating."
+            },
+            {
+              "key": "B",
+              "text": "The austenitic wire permanently deforms at room temperature and returns to its normal shape upon load removal."
+            },
+            {
+              "key": "C",
+              "text": "The martensitic wire permanently deforms at room temperature and returns to its normal shape upon load removal."
+            },
+            {
+              "key": "D",
+              "text": "The martensitic wire permanently deforms at room temperature and returns to its normal shape upon heating."
+            }
+          ],
+          "answer": "D",
+          "explanation": "Answer: D) The martensitic wire permanently deforms at room temperature and returns to its normal shape upon heating.\n[Verified from CU Final 2021 Q74 & Basics in Dental Materials]",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2021 Q74",
+          "sourceTag": "CU Past Exam",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "CU Final 2021 Q74",
+          "sectionOrder": 99
         }
       ]
     },
@@ -48094,11 +48264,11 @@
           "answer": "D",
           "explanation": "Answer: D) Increase corrosion resistance by passivity. Chromium forms a thin, adherent, non-porous, transparent chromium oxide passive layer protecting the underlying metal from corrosion [Basics 2025, Ch. 7].",
           "pastExam": true,
-          "star": false,
-          "examTag": "CU Final 2019",
+          "star": true,
+          "examTag": "CU Final 2019 | CU Final 2021 Q64",
           "sourceTag": "Dental Biomaterials Final Exam 2021 Form B (Q64)",
           "solvedByAI": false,
-          "repeat": 2,
+          "repeat": 3,
           "negative": false,
           "source": "Dental Biomaterials Final Exam 2021 Form B (Q64) | Cairo University Final Exam (2019) Q66",
           "sectionOrder": 10
@@ -48474,10 +48644,10 @@
           "chapterTitle": "Ch. 7 — Tarnish & Corrosion",
           "topic": "1 Tarnish & Passive Layer",
           "type": "written",
-          "stem": "Give Reason: The addition of chromium -and /or titanium’ in dental base metal alloys is | essential. ; = | 13.Dental amalgam alloy powder containing (Ag-Cu) eutectic alloy should be : stored in a cool dry place. . | - 14.Rate of’ corrosion depends on the relative position of metals in the : electromotive force series. Br fae ; 15 Eutectic alloys have low resistance to tarnish and corrosion. —",
+          "stem": "Give Reason: The addition of chromium and/or titanium in dental base metal alloys is essential.",
           "options": [],
           "answer": "MODEL",
-          "explanation": "Unsolved (OCR from أسئلة ميتالرجي وتارنش .pdf).",
+          "explanation": "Chromium and titanium form a thin, adherent, self-healing surface oxide layer (passivation layer) that prevents oxygen and oral fluids from reaching the underlying metal, providing high corrosion resistance.",
           "pastExam": false,
           "star": false,
           "examTag": "Extra",
@@ -48767,26 +48937,6 @@
           "examTag": "Extra",
           "sourceTag": "Extra (Telegram)",
           "solvedByAI": true,
-          "repeat": 1,
-          "negative": false,
-          "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
-          "sectionOrder": 10
-        },
-        {
-          "id": "tg_dm_basic_sp_message983",
-          "chapterId": "mat_ch7",
-          "chapterTitle": "Ch. 7 — Tarnish & Corrosion",
-          "topic": "1 Tarnish & Passive Layer",
-          "type": "written",
-          "stem": "Give Reason The addition of chromium and /or titanium in dental base metal alloys is essential.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Model Answer: To form the passive metal oxide layers (CrO and TiO₂) which are translucent, non-porous, adherent to the underlying metal surface thus stopping further corrosion of the metal.\n[Original answer from Telegram spoiler]",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (Telegram)",
-          "solvedByAI": false,
           "repeat": 1,
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
@@ -50185,19 +50335,27 @@
           "chapterTitle": "Ch. 7 — Tarnish & Corrosion",
           "topic": "2.2.1 Electrolytic Cell & EMF Series",
           "type": "mcq",
-          "stem": "Solder joints may corrode in patient's mouth. | 17. Localized corrosion is generally far more dangerous than uniform corrosion. : - 239% : De aS 1g.In case of presence of two dissimilar metals, We must increase anodel cathode area. TL Choose the correct answer: is In galvanic cell: :",
+          "stem": "In a galvanic cell:",
           "options": [
             {
               "key": "A",
-              "text": "Anode has highet electrode potential. db. Cathode has higher dissolution tendency- :"
+              "text": "Anode has higher electrode potential."
+            },
+            {
+              "key": "B",
+              "text": "Cathode has higher dissolution tendency."
             },
             {
               "key": "C",
               "text": "Cathode has higher electrode potential."
+            },
+            {
+              "key": "D",
+              "text": "Both electrodes dissolve equally."
             }
           ],
           "answer": "C",
-          "explanation": "AI Answered: In a galvanic cell, the cathode possesses the higher (more positive) electrode potential.",
+          "explanation": "Answer: C) In a galvanic cell, the cathode is more noble and has the higher (more positive) electrode potential, while the anode dissolves.",
           "pastExam": false,
           "star": false,
           "examTag": "Extra",
@@ -50238,26 +50396,6 @@
           "options": [],
           "answer": "MODEL",
           "explanation": "Model Answer: to galvanic cell corre sion. 9, 10 avoid stress cell corrosion.",
-          "pastExam": false,
-          "star": false,
-          "examTag": "Extra",
-          "sourceTag": "Extra (OCR Cleanup)",
-          "solvedByAI": false,
-          "repeat": 1,
-          "negative": false,
-          "source": "أسئلة ميتالرجي وتارنش .pdf",
-          "sectionOrder": 22
-        },
-        {
-          "id": "dm_ocr_mat_ch7_e04889177f",
-          "chapterId": "mat_ch7",
-          "chapterTitle": "Ch. 7 — Tarnish & Corrosion",
-          "topic": "2.2.1 Electrolytic Cell & EMF Series",
-          "type": "written",
-          "stem": "Give Reason: Solder joints may corrode in patient's mouth. | 17. Localized corrosion is generally far more dangerous than uniform corrosion. : - 239% : De 1g.In case of presence of two dissimilar metals, We must increase anodel cathode area.",
-          "options": [],
-          "answer": "MODEL",
-          "explanation": "Unsolved (OCR from أسئلة ميتالرجي وتارنش .pdf).",
           "pastExam": false,
           "star": false,
           "examTag": "Extra",
@@ -52068,6 +52206,25 @@
           "negative": false,
           "source": "Dental Materials MCQs Telegram Channel (FODCU_2026)",
           "sectionOrder": 30
+        },
+        {
+          "id": "cu2018_mat_ch7_c3",
+          "chapterId": "mat_ch7",
+          "chapterTitle": "Ch. 7 — Tarnish & Corrosion",
+          "topic": "7. Tarnish and Corrosion",
+          "type": "written",
+          "stem": "Correct the underlined word: Base metal alloys are characterized by the presence of a \"noble\" surface layer called passive layer.",
+          "options": [],
+          "answer": "MODEL",
+          "explanation": "Correction: oxide (protective passive oxide layer, e.g., Cr₂O₃, Al₂O₃, or TiO₂) instead of \"noble\". It is thin, adherent, non-porous, and transparent, protecting the underlying metal from corrosion.",
+          "pastExam": true,
+          "star": true,
+          "examTag": "CU Final 2018 Correct III.3",
+          "sourceTag": "CU Final 2018 Correct III.3",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "2018.pdf"
         }
       ]
     }

@@ -420,6 +420,7 @@
       pastExam: !!(raw.pastExam || raw.star),
       negative: !!(raw.negative || /\b(EXCEPT|NOT|FALSE|INCORRECT|WRONG)\b/i.test(raw.stem)),
       source: raw.source || raw.sourceTag || "",
+      image: raw.image || "",
       tags: detectTags(raw, chTitle)
     };
   }
@@ -1022,6 +1023,7 @@
               <button data-retry="${esc(q.id)}" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline bg-transparent border-none cursor-pointer">Retry</button>
             </div>
             <div class="text-sm font-medium">${highlightNeg(q.stem)}</div>
+            ${q.image ? `<div class="my-2.5"><img src="${esc(q.image)}" alt="Question figure" class="max-w-full rounded-xl border" style="max-height:320px;object-fit:contain;background:#fff;padding:6px;border-color:var(--border-subtle);" loading="lazy"></div>` : ""}
             <div class="text-xs" style="color: var(--text-muted);">Correct: ${esc(q.options[q.answer]?.key)}. ${esc(q.options[q.answer]?.text)}</div>
           </div>`;
       }).join("") : `<div class="glass-card p-8 text-center text-sm" style="color: var(--text-muted);">${wrongIds.length ? "No wrong questions match this subject filter." : "No wrong questions yet!"}</div>`;
@@ -1071,6 +1073,7 @@
               </div>
             </div>
             <div class="text-sm font-medium">${highlightNeg(q.stem)}</div>
+            ${q.image ? `<div class="my-2.5"><img src="${esc(q.image)}" alt="Question figure" class="max-w-full rounded-xl border" style="max-height:320px;object-fit:contain;background:#fff;padding:6px;border-color:var(--border-subtle);" loading="lazy"></div>` : ""}
             ${noteTxt ? `<div class="q-note-display" dir="auto"><strong>📝</strong> ${esc(noteTxt)}</div>` : ""}
             <div class="hidden q-note-box flex flex-col gap-2" data-noteeditor="${esc(q.id)}">
               <textarea dir="auto" class="q-note-textarea" placeholder="اكتب ملاحظتك هنا...">${esc(noteTxt)}</textarea>
@@ -1663,6 +1666,7 @@
 
         <div class="text-xs font-medium" style="color: var(--text-muted);">${esc(q.chapterTitle)}${q.topic ? ` · ${esc(q.topic)}` : ""}</div>
         <div class="text-base font-semibold leading-relaxed">${highlightNeg(q.stem)}</div>
+        ${q.image ? `<div class="my-2.5"><img src="${esc(q.image)}" alt="Question figure" class="max-w-full rounded-xl border" style="max-height:320px;object-fit:contain;background:#fff;padding:6px;border-color:var(--border-subtle);" loading="lazy"></div>` : ""}
 
         ${q.isOpenEnded ? `
           ${q.options.length ? `

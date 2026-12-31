@@ -1,6 +1,6 @@
 {
   "version": "v48-basics-organized",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "title": "QBank Hub — 2nd Year Dentistry",
   "subtitle": "Cairo University · Auto-Merge Multi-File Engine",
   "storageKey": "andro_qbank_hub_v1",
@@ -65,7 +65,7 @@
       "name": "Microbiology",
       "short": "Micro",
       "term": "Term 1 & 2",
-      "description": "4 Chapters · 1,373 Qs (All 379 AI Answered w/ Explanations) + 204 Senny",
+      "description": "4 Chapters · 1,358 Qs (All 379 AI Answered w/ Explanations) + 204 Senny",
       "files": [
         "data/microbiology.json",
         "data/microbiology_senny_midterm.json"

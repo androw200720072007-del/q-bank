@@ -1,8 +1,8 @@
 {
   "subject": "microbiology",
   "name": "Microbiology",
-  "updated": "2026-12-28",
-  "version": "v44",
+  "updated": "2026-12-31",
+  "version": "v54",
   "sourceNote": "Complete Term 1 + Immunology + Practical + Term 2 Systematic + Past Exams 2008–2021 (1373 unique Qs; 994 official keys, 379 Unsolved)",
   "chapters": [
     {
@@ -38836,6 +38836,62 @@
           "repeat": 1,
           "negative": false,
           "source": "Micro MCQ(2014-2018).pdf"
+        },
+        {
+          "id": "micro_prac_hesham_q17",
+          "chapterId": "micro_prac",
+          "chapterTitle": "Practical (Ch. 1–3) — Lab, Staining & Serology",
+          "topic": "Lab Safety & Practical",
+          "type": "tf",
+          "stem": "In the coagulase test, coagulation of plasma occurs in positive cases:",
+          "options": [
+            {
+              "key": "A",
+              "text": "True"
+            },
+            {
+              "key": "B",
+              "text": "False"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "star": false,
+          "examTag": "Practical Q&A · Official Key",
+          "sourceTag": "Practical Q&A (Dr. Hesham)",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Practical Questions & Answers.pdf (Dr. Hesham Esmat)"
+        },
+        {
+          "id": "micro_prac_hesham_q18",
+          "chapterId": "micro_prac",
+          "chapterTitle": "Practical (Ch. 1–3) — Lab, Staining & Serology",
+          "topic": "Lab Safety & Practical",
+          "type": "tf",
+          "stem": "Biochemical reactions must be done on a pure culture of the organism to be identified:",
+          "options": [
+            {
+              "key": "A",
+              "text": "True"
+            },
+            {
+              "key": "B",
+              "text": "False"
+            }
+          ],
+          "answer": "A",
+          "explanation": "",
+          "pastExam": false,
+          "star": false,
+          "examTag": "Practical Q&A · Official Key",
+          "sourceTag": "Practical Q&A (Dr. Hesham)",
+          "solvedByAI": false,
+          "repeat": 1,
+          "negative": false,
+          "source": "Practical Questions & Answers.pdf (Dr. Hesham Esmat)"
         }
       ]
     },
